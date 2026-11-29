@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**76 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 02:54 ET
+**76 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 11:34 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 

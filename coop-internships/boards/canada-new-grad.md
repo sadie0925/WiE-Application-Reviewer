@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**52 open** · newest first · removed when closed or after 60 days · Updated 2026-11-29 02:54 ET
+**51 open** · newest first · removed when closed or after 60 days · Updated 2026-11-29 11:34 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -61,4 +61,3 @@ Software engineering new-grad and entry-level roles in Canada.
 | Motorola | Junior Software Engineer - AI Agent Platform | Remote in Canada |  |  |  | 2026-10-04 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300) |
 | Citco | Junior AI Engineer | Halifax Regional Municipality, NS, Canada |  |  |  | 2026-10-02 | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20545) |
 | Fellow | Software Engineer New Grad | Ottawa, ON, Canada |  |  |  | 2026-10-01 | [Apply](https://jobs.ashbyhq.com/fellowai/f932dda0-8ad0-45d6-a327-d2143b7d82aa/application?embed=true) |
-| EvenUp | Software Engineer New Grad - AI Entities | Toronto, ON, Canada |  |  |  | 2026-09-30 | [Apply](https://jobs.ashbyhq.com/evenup/19eb22cd-9540-49ed-840b-6422714413b5/application?embed=true) |

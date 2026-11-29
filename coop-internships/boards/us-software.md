@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**720 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 02:54 ET
+**714 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 11:34 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -64,7 +64,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Signet Jewelers | Software Engineer Intern - Digital Commerce | Irving, TX | Summer 2027 |  | \$18–\$19.50/hr | 2026-11-24 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84703) |
 | Signet Jewelers | Software Engineer Intern - Digital Commerce | Irving, TX | Summer 2027 |  | \$18–\$19.50/hr | 2026-11-24 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Irving-TX/Software-Engineering-Intern--Digital-Commerce_REQ_84709) |
 | State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-24 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) |
-| T-Mobile | Software Engineer Intern | Overland Park, KS | Summer 2027 | US citizenship, No sponsorship | \$27–\$50/hr | 2026-11-24 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Intern_REQ381315) |
 | The Home Depot | Product & Engineering Co-op | Atlanta, GA |  | US work auth |  | 2026-11-24 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Product---Engineering-Co-Op_Req199629) |
 | University of St. Thomas | Graduate Assistant for Data Analytics Intern - Center for Well-Being | St Paul, MN |  |  | \$19/hr | 2026-11-24 | [Apply](https://studentemployment-stthomas.icims.com/jobs/10464/job?mobile=true&needsRedirect=false) |
 | Waters | IT Digital Intern | Milford, MA | Summer 2027 |  |  | 2026-11-24 | [Apply](https://uscareers-waters.icims.com/jobs/30387/job?mobile=true&needsRedirect=false) |
@@ -120,7 +119,6 @@ Software, data, and AI co-ops and internships in the United States.
 | ASML | AI Engineer Co-op Intern | San Diego, CA |  |  |  | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--AI-Engineer_J-00358475) |
 | ASML | Data & AI Intern - Controls | San Diego, CA |  | US work auth |  | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Data---AI--Controls_J-00357861) |
 | ASML | Diagnostics Engineer Intern | Hillsboro, OR | Summer 2026 | US citizenship, No sponsorship |  | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---Diagnostics-Engineer_J-00358468) |
-| 🔥 Bank of Montreal | Software Engineer Co-op Intern | San Ramon, CA | Winter/Spring 2027 |  | \$31–\$67/hr | 2026-11-22 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/San-Ramon-CA-USA/Software-Engineer--Winter-2027--Co-op-Internship---4-months_R260031974) |
 | Contoro | Robotics Software Engineer Intern - Autonomy - Automation | Austin, TX |  |  |  | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434/application?embed=true) |
 | Federal Home Loan Bank of Dallas | Digital Transformation Intern | Irving, TX | Summer 2027 |  |  | 2026-11-22 | [Apply](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/XMLNAME-2027-Summer-Digital-Transformation-Intern_REQ-457) |
 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern | Indianapolis, IN |  |  |  | 2026-11-22 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
@@ -298,7 +296,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Highmark Health | Healthcare Interoperability Data Engineer & Analyst Intern | Pittsburgh, PA | Summer 2027 | No sponsorship, US work auth |  | 2026-11-18 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Data-Engineer---Analyst-enGen-Undergraduate-Intern_J291722) |
 | Leidos | Software Developer Intern | Fort Belvoir, VA |  | US clearance, US citizenship, No sponsorship | \$20–\$36/hr | 2026-11-18 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1) |
 | Maersk | Insights & Analytics Intern | Santa Fe Springs, CA |  | US work auth | \$25–\$27/hr | 2026-11-18 | [Apply](https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/USA-California-Santa-Fe-Springs-90670/Intern--Insights---Analytics_R203969) |
-| Northrop Grumman | Artificial Intelligence/Machine Learning Engineer Intern | Morrisville, NC | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-11-18 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/XMLNAME-2027-AI-ML-Engineering-Intern---Morrisville-NC_R10261585-1) |
 | Piper Sandler | Data Engineering Intern | Minneapolis, MN | Summer 2027 |  | \$21/hr | 2026-11-18 | [Apply](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805) |
 | PTC | Full-Stack Engineer Intern - Cloud Data Management - CAD | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$36/hr | 2026-11-18 | [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015) |
 | Samsung | Business Operations & Data Analytics Intern | Plano, TX |  | No sponsorship |  | 2026-11-18 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135) |
@@ -727,6 +724,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Nintendo | Software Engineer Intern - Performance Tools | Redmond, WA | Summer 2027 | No sponsorship, US work auth | \$45/hr | 2026-10-30 | [Apply](https://careers.nintendo.com/?gh_jid=4473568009) |
 | Nintendo | Software Engineer Intern - Graphics | Redmond, WA | Summer 2027 | No sponsorship, US work auth | \$45/hr | 2026-10-30 | [Apply](https://careers.nintendo.com/?gh_jid=4473550009) |
 | Fussball Club Cincinnati LLC (“FC Cincinnati”) | First Team Sports Science Intern | Milford, OH | Winter/Spring 2027 |  |  | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/fccincinnati/jobs/8107647003) |
-| 🔥 Meta | Research Scientist Intern - Photorealistic Telepresence | Redmond, WA, Pittsburgh, PA |  |  | \$44–\$73/hr | 2026-10-30 | [Apply](https://www.metacareers.com/jobs/1358944629494375) |
-| Fussball Club Cincinnati LLC (“FC Cincinnati”) | Data Analyst Intern | Cincinnati, OH | Winter/Spring 2027 |  |  | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/fccincinnati/jobs/8105405003) |
-| AtriCure | IT ERP Data Migration Co-op | Mason, OH |  | US work auth |  | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/co-op_intern/jobs/4473614009) |
