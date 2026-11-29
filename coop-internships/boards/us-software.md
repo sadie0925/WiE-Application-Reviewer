@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**735 open** · newest first · removed when closed or after 30 days · Updated 2026-11-28 14:10 ET
+**718 open** · newest first · removed when closed or after 30 days · Updated 2026-11-28 19:32 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Water for Good | Impact Assessment and Reporting Intern | Bentonville, AR | Winter/Spring 2026 | No sponsorship, US work auth | \$14/hr | 2026-11-28 | [Apply](https://waterforgood.bamboohr.com/careers/175/) |
 | Applied Materials | Data Analyst Intern | Santa Clara, CA | Summer 2027 |  |  | 2026-11-27 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652) |
 | 🔥 Atoms | Software Engineer Intern | Seattle, WA, Mountain View, CA | Summer 2027 |  | \$70/hr | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
 | Total Quality Logistics | Software Development Intern | Cincinnati, OH | Summer 2027 | No sponsorship, US work auth | \$22/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19763) |
@@ -23,6 +24,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Veeva Systems | Software Engineer Intern | Pleasanton, CA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-11-25 | [Apply](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply) |
 | Veeva Systems | Software Engineer Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$35/hr | 2026-11-25 | [Apply](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply) |
 | Tombras | Data Science Intern | Knoxville, TN | Winter/Spring 2027 |  | \$18/hr | 2026-11-25 | [Apply](https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9) |
+| ManTech | C++ Developer Intern | Lexington Park, MD | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-11-25 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67268) |
 | 🔥 Tesla | Robotics Audio DSP Engineer Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://www.tesla.com/careers/search/job/291227) |
 | Starkey | Software Engineer Intern | Eden Prairie, MN |  |  | \$25/hr | 2026-11-25 | [Apply](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=dffb5d69-1f21-45e3-8929-c8a4746e349a) |
 | IXL Learning | Software Engineer Intern | San Mateo, CA | Summer 2026 |  | \$29–\$46/hr | 2026-11-25 | [Apply](https://www.ixl.com/company/jobs?gh_jid=8963039002) |
@@ -726,22 +728,3 @@ Software, data, and AI co-ops and internships in the United States.
 | AtriCure | IT ERP Data Migration Co-op | Mason, OH |  | US work auth |  | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/co-op_intern/jobs/4473614009) |
 | Newmont | Resource Modeling Intern | Denver, CO | Summer 2027 | US work auth | \$22.44–\$46.25/hr | 2026-10-30 | [Apply](https://jobs.newmont.com/us/en/job/45053) |
 | Stratolaunch | Manufacturing Systems & Data Intern - Systems | Mojave, CA | Summer 2027 | US citizenship | \$33–\$38/hr | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467824008) |
-| Astera | Robotics Systems Intern - Wheeled Platforms & Lifting Systems | Emeryville, CA |  |  | \$40/hr | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/astera/59578b73-571f-462d-a3d2-5f19b1ee6ed8/application?embed=true) |
-| Carnegie Mellon University | Agentic Development Intern | Pittsburgh, PA | Fall 2026 | No sponsorship, US work auth |  | 2026-10-29 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Agentic-Development-Intern_2025292-1) |
-| Carnegie Mellon University | Agentic Development Intern | Pittsburgh, PA | Fall 2026 | No sponsorship, US work auth |  | 2026-10-29 | [Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Agentic-Development-Intern_2025292) |
-| Carnegie Mellon University | Enabling Mission Capability at Scale Intern | Pittsburgh, PA | Summer 2027 | No sponsorship, US work auth |  | 2026-10-29 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) |
-| Carnegie Mellon University | Enabling Mission Capability at Scale Intern | Pittsburgh, PA | Summer 2027 | No sponsorship, US work auth |  | 2026-10-29 | [Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300) |
-| Carnegie Mellon University | Full-Stack Software Development Intern | Pittsburgh, PA | Fall 2026 | No sponsorship, US work auth |  | 2026-10-29 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-2) |
-| Carnegie Mellon University | Full-Stack Software Development Intern | Pittsburgh, PA | Fall 2026, Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-10-29 | [Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-1) |
-| John D. and Catherine T. MacArthur Foundation | Evaluation & Learning Intern | Chicago, IL | Summer 2027 |  | \$22/hr | 2026-10-29 | [Apply](https://macfound.wd1.myworkdayjobs.com/MAC_FOUND_EXT_CAREERS/job/Chicago-Office/Evaluation---Learning-Intern---Summer-2027_REQ-000362) |
-| Life Fitness | IT Intern | Rosemont, IL | Summer 2027 |  | \$19–\$23/hr | 2026-10-29 | [Apply](https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Rosemont-IL/IT-Intern_JR-025323) |
-| Nissan | Purchasing Transformation Intern | Franklin, TN | Summer 2027 | No sponsorship, US work auth |  | 2026-10-29 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Purchasing-Transformation-Intern---Summer-2027---Franklin--TN_R00214282) |
-| Symbotic | Customer Success Intern | Wilmington, MA | Summer 2027 |  | \$25–\$32.45/hr | 2026-10-29 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234) |
-| University of Miami | Data Science & AI Intern | Miami, FL |  |  |  | 2026-10-29 | [Apply](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Science---AI-Intern_R100102549) |
-| University of Miami | Data Science & AI Intern | Miami, FL |  |  |  | 2026-10-29 | [Apply](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Science---AI-Intern_R100102144) |
-| University of Miami | Data Science & AI Intern | Miami, FL |  |  |  | 2026-10-29 | [Apply](https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Science---AI-Intern_R100102550) |
-| Overland AI | Software Engineering Intern | Seattle, WA | Summer 2027 | US work auth | \$28–\$40/hr | 2026-10-29 | [Apply](https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e) |
-| Waggoner Financial | Software Engineer Intern | Lansing, MI |  |  | \$24–\$38/hr | 2026-10-29 | [Apply](https://apply.workable.com/waggoner-financial/j/FA0B644142/apply) |
-| 🔥 Microsoft | Applied Scientist Intern | Redmond, WA |  |  | \$32.83–\$64.67/hr | 2026-10-29 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557050150) |
-| 🔥 Meta | Research Scientist Intern - Multiple Teams | Seattle, WA, Bellevue, WA |  |  | \$44–\$73/hr | 2026-10-29 | [Apply](https://www.metacareers.com/jobs/1105933535765181) |
-| GM financial | Data Engineer Intern | Arlington, TX | Summer 2027 | No sponsorship |  | 2026-10-29 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261197) |

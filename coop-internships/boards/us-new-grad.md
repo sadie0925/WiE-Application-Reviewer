@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**465 open** · newest first · removed when closed or after 60 days · Updated 2026-11-28 14:10 ET
+**460 open** · newest first · removed when closed or after 60 days · Updated 2026-11-28 19:32 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -470,8 +470,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | Frontier Technology | Associate Software Developer | Norfolk, VA |  | US clearance |  | 2026-09-30 | [Apply](https://careers-ftidefense.icims.com/jobs/7096/job?mobile=true&needsRedirect=false) |
 | 🔥 Oracle | Undergrad Software Engineer - Oracle Cloud Infrastructure | Nashville, TN |  | Citizen/PR only, No sponsorship, US work auth | \$36–\$71/hr | 2026-09-30 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357) |
 | Star Mountain Capital | Portfolio Operations Engineer | Tampa, FL |  |  |  | 2026-09-30 | [Apply](https://job-boards.greenhouse.io/starmountaincapital/jobs/4426665009) |
-| Danaher | Desktop Software Engineer | Irvine, CA |  |  | \$34–\$48/hr | 2026-09-29 | [Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Engineer--Desktop-Software_R1320349) |
-| 🔥 RTX | Embedded Software Engineer 1 | East Hartford, CT |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-09-29 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Embedded-Software-Engineer-I--Onsite-_01878013) |
-| 🔥 RTX | Software Engineer/Developer 1 | Woburn, MA |  | US clearance, US citizenship, No sponsorship | \$30–\$58/hr | 2026-09-29 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-WOBURN-WB1--235-Presidential-Way--SPENCER-BLDG/Software-Engineer-Developer-I--Onsite-_01879028) |
-| 🔥 RTX | Software Engineer/Developer 1 | Tewksbury, MA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-09-29 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-Developer-I---Onsite-_01879022) |
-| 🔥 Panasonic Holdings | MTS 1 – Software Engineer - Embedded Systems & Linux | Irvine, CA |  | No sponsorship, US work auth | \$33.17–\$55.29/hr | 2026-09-29 | [Apply](https://careers.na.panasonic.com/jobs/50895?icims=1) |

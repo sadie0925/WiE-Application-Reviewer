@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**289 open** · newest first · removed when closed or after 30 days · Updated 2026-11-28 14:10 ET
+**281 open** · newest first · removed when closed or after 30 days · Updated 2026-11-28 19:32 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| General Dynamics Mission Systems | Electrical Design Engineer-Hardware Intern | Pittsfield, MA |  | US clearance, US citizenship, No sponsorship | \$26–\$29.25/hr | 2026-11-27 | [Apply](https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false) |
 | Total Quality Logistics | Product Management Intern | Cincinnati, OH | Summer 2027 | No sponsorship | \$17/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) |
 | OpenSesame | Product Intern | Remote in USA | Summer 2027 |  | \$20/hr | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418204) |
 | QuEra Computing | Technical Product Management Intern | Boston, MA |  |  |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
@@ -42,7 +43,6 @@ Other co-ops and internships in the United States (not software).
 | Northrop Grumman | Electronics Engineer Intern | Azusa, CA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$21.50–\$48/hr | 2026-11-23 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Azusa/XMLNAME-2027-Electronics-Engineer-Intern---Azusa-CA_R10262073-1) |
 | Pennsylvania State University | Electrical Engineer Intern | State College, PA |  | US clearance, US citizenship, No sponsorship |  | 2026-11-23 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Designer-Intern_REQ_0000084512) |
 | Philips | Marketing Operations Analyst Intern | Cambridge, MA | Summer 2027 | No sponsorship, US work auth | \$26–\$45/hr | 2026-11-23 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Intern---Marketing-Operations---Cambridge--MA---Summer-2027_593642) |
-| RTX | FPGA Electrical Engineer Intern - Summer 2027 | El Segundo, CA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20–\$42/hr | 2026-11-23 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/FPGA-Electrical-Engineer-Intern--Summer-2027-_01890532) |
 | Legrand | Electrical Engineer Intern | Canonsburg, PA | Summer 2027 |  |  | 2026-11-23 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) |
 | Seasats | Electronics Engineering Intern | San Diego, CA | Winter/Spring 2027 | US citizenship, US person, No sponsorship | \$30/hr | 2026-11-23 | [Apply](https://seasats.breezy.hr/p/58eb0549bc6d/apply) |
 | L3Harris Technologies | Specialist, Integration/Test Engineering Intern | Greenville, TX |  | US clearance, No sponsorship |  | 2026-11-23 | [Apply](https://jobs.l3harris.com/job/Greenville-(DoD-SkillBridge),-Specialist,-IntegrationTest-Engineering-TX-75402/1452921700/?ats=successfactors) |
@@ -291,11 +291,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 TikTok | Product Manager Intern - Global Monetization Product and Technology | Seattle, WA | Winter/Spring 2027 |  | \$33.25–\$52.25/hr | 2026-10-30 | [Apply](https://lifeattiktok.com/search/7701480558070597893) |
 | 🔥 TikTok | Product Manager Project Intern - Global Monetization Product and Technology | San Jose, CA | Winter/Spring 2027 |  | \$35–\$55/hr | 2026-10-30 | [Apply](https://lifeattiktok.com/search/7701486873210390837) |
 | Commonwealth of Massachusetts | HR Business Intelligence Co-op | Boston, MA | Winter/Spring 2027 |  |  | 2026-10-29 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260006KL) |
-| GlobalFoundries | Device Engineering Intern - Silicon Photonics | Malta, NY | Summer 2027 |  | \$20–\$40/hr | 2026-10-29 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604263) |
-| HP Inc. | Product Management Intern | Spring, TX | Summer 2026 | No sponsorship, US work auth | \$23–\$28/hr | 2026-10-29 | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Product-Management-Intern_UNI4358) |
-| HP Inc. | Product Management Intern | Spring, TX | Summer 2026 | No sponsorship, US work auth | \$23–\$28/hr | 2026-10-29 | [Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Product-Management-Intern_UNI4358-1) |
-| Signify | Product Manager Intern | Aurora, CO | Winter/Spring 2027 | No sponsorship, US work auth | \$22–\$31/hr | 2026-10-29 | [Apply](https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Aurora/Product-Management-Intern--Cooper-Lighting-Solutions---Spring-2027_366897) |
-| 🔥 Snowflake | Product Management Intern | Menlo Park, CA | Summer 2027 |  | \$60–\$70/hr | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application?embed=true) |
-| 🔥 Teamworks | Product Management MBA Intern | Remote in USA |  | No sponsorship | \$50–\$60/hr | 2026-10-29 | [Apply](https://jobs.ashbyhq.com/teamworks/13cc2066-5dfe-45ec-8064-3d7a20d9fc06/application?embed=true) |
-| 🔥 Dell Technologies | Product Management MBA Intern | Santa Clara, CA, Round Rock, TX (+1) |  |  | \$46.33–\$50.60/hr | 2026-10-29 | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297775) |
-| Diversified Automation | Hardware Engineering Co-op | Louisville, KY |  |  |  | 2026-10-29 | [Apply](https://jobs.lever.co/diversified-automation/7a1f1890-bc5d-4e5e-a510-7fe7f85660d3/apply) |
