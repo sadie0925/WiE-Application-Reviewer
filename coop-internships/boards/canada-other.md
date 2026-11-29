@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**42 open** · newest first · removed when closed or after 30 days · Updated 2026-11-28 19:32 ET
+**41 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 02:54 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -51,4 +51,3 @@ Other co-ops and internships in Canada (not software).
 | Qualcomm | Camera HW ASIC Verification Intern | Vancouver, BC, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-10-30 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721829462) |
 | Qualcomm | Camera Systems Intern | Vancouver, BC, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-10-30 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721876037) |
 | Qualcomm | High-Speed Electrical and Optical Systems Validation Co-op Intern - Interim Engineering Intern - HW | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$26–CA\$50/hr | 2026-10-30 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721874877) |
-| Qualcomm | Soft IP Engineer Co-op Intern | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$26–CA\$50/hr | 2026-10-29 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721862542) |

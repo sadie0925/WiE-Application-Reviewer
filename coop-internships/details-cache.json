@@ -7,10 +7,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -187,10 +187,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -329,10 +329,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$32–$36/hr",
 "seasons": [
 "Summer 2027"
@@ -384,10 +384,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22–$25.50/hr",
 "seasons": [
 "Summer 2026"
@@ -419,10 +419,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$29–$54/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -528,10 +528,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$27–$58/hr",
 "seasons": [
 "Summer 2027"
@@ -547,10 +547,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Winter 2027",
@@ -660,10 +660,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$25–$28/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -769,6 +769,27 @@
 "pay": "$36–$50/hr",
 "seasons": [
 "Summer 2026"
+],
+"sponsors_h1b": false,
+"v": 3
+},
+"078a0d59-f760-49ed-85e4-bee8ad39b32e": {
+"auth": [
+"US work auth",
+"No sponsorship"
+],
+"desc_terms": "Fall 2027, Summer 2027",
+"fetched": 1795938793,
+"functions": [
+"Software Engineering"
+],
+"page_checked": 1795938799,
+"page_pay": "",
+"page_status": 429,
+"page_tries": 1,
+"pay": "$27–$55/hr",
+"seasons": [
+"Summer 2027"
 ],
 "sponsors_h1b": false,
 "v": 3
@@ -905,10 +926,10 @@
 "functions": [
 "Hardware Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22–$41/hr",
 "seasons": [
 "Summer 2027"
@@ -960,10 +981,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -1157,10 +1178,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "CA$20–CA$24/hr",
 "seasons": [
 "Winter 2027"
@@ -1301,10 +1322,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$23.75–$54.30/hr",
 "seasons": [
 "Summer 2026"
@@ -1359,10 +1380,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$27–$50/hr",
 "seasons": [
 "Summer 2027"
@@ -1409,10 +1430,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2026"
@@ -1482,10 +1503,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$53–$73/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -1499,10 +1520,10 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -1577,10 +1598,10 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$34–$68/hr",
 "seasons": [
 "Summer 2027"
@@ -1655,10 +1676,10 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$50–$71/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -1705,10 +1726,10 @@
 "Hardware Engineering",
 "Hardware Systems Integration"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
-"page_status": 429,
-"page_tries": 3,
+"page_status": 200,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -1817,10 +1838,10 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1795912323,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$32–$64/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -1893,10 +1914,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$40–$56/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -2081,10 +2102,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -2136,10 +2157,10 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$32–$45/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -2361,10 +2382,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Winter 2027"
@@ -2504,10 +2525,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22–$32/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -2537,10 +2558,10 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 8,
+"page_tries": 9,
 "pay": "$20–$50/hr",
 "seasons": [
 "Summer 2027"
@@ -2613,10 +2634,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -2670,10 +2691,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$41–$57/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -2703,10 +2724,10 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$53–$106/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -3069,10 +3090,10 @@
 "Technical Product Management",
 "Product"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -3614,6 +3635,28 @@
 "sponsors_h1b": null,
 "v": 3
 },
+"243281e3-c7a9-42b8-a213-52ebfb710113": {
+"auth": [
+"US work auth",
+"No sponsorship"
+],
+"desc_terms": "Fall 2027, Summer 2027",
+"fetched": 1795938793,
+"functions": [
+"Mobile Engineering",
+"Software Engineering"
+],
+"page_checked": 1795938799,
+"page_pay": "",
+"page_status": 429,
+"page_tries": 1,
+"pay": "$27–$55/hr",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": false,
+"v": 3
+},
 "24381402-1346-48ef-9e6d-909cd81ca7d5": {
 "auth": [],
 "desc_terms": "",
@@ -3693,10 +3736,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$18–$39/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -3726,10 +3769,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$40/hr",
 "seasons": [
 "Summer 2027"
@@ -3901,10 +3944,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$71/hr",
 "seasons": [
 "Spring 2027"
@@ -3939,10 +3982,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$35–$52/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -4125,10 +4168,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$30–$58/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -4390,10 +4433,10 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -4412,10 +4455,10 @@
 "Data Science",
 "Data & Analytics"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -4483,10 +4526,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22/hr",
 "seasons": [
 "Summer 2026"
@@ -4775,10 +4818,10 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22–$41/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -5176,10 +5219,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22/hr",
 "seasons": [
 "Summer 2026"
@@ -5283,10 +5326,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795912323,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 2,
+"page_tries": 3,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -5428,10 +5471,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$36/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -5527,25 +5570,6 @@
 "sponsors_h1b": null,
 "v": 3
 },
-"3574f73e-f7bb-48db-9405-472749c30a29": {
-"auth": [
-"US clearance"
-],
-"desc_terms": "",
-"fetched": 1795480410,
-"functions": [
-"Embedded Engineering",
-"Software Engineering"
-],
-"page_checked": 1795480440,
-"page_pay": "$36–$68/hr",
-"page_status": 200,
-"page_tries": 1,
-"pay": "$36–$68/hr",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 3
-},
 "35b47a4a-aeb6-48c4-9256-a89ac86e0d76": {
 "auth": [
 "US work auth",
@@ -5557,10 +5581,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$38–$50/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -5680,10 +5704,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795912323,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$28–$56/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -5842,24 +5866,6 @@
 "Summer 2027"
 ],
 "sponsors_h1b": false,
-"v": 3
-},
-"38434b2b-bfda-48cf-ad0e-25b8565b11c2": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1795231214,
-"functions": [
-"Hardware Validation & Testing",
-"Hardware Engineering"
-],
-"page_checked": 1795232790,
-"page_pay": "$26–$50/hr",
-"page_status": 200,
-"pay": "$26–$50/hr",
-"seasons": [
-"Winter 2027"
-],
-"sponsors_h1b": null,
 "v": 3
 },
 "386eea05-38ba-4027-a00c-db6142e6b382": {
@@ -6032,10 +6038,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$38–$45/hr",
 "seasons": [
 "Summer 2027"
@@ -6072,10 +6078,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$25–$38/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -6142,10 +6148,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$28–$52/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -6180,10 +6186,10 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$36/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -6198,10 +6204,10 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -6214,10 +6220,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -6235,10 +6241,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22.97–$31.07/hr",
 "seasons": [
 "Summer 2027"
@@ -6386,10 +6392,10 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$36–$82/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -6419,10 +6425,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -6496,10 +6502,10 @@
 "Hardware Engineering",
 "Hardware Systems Integration"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -6609,10 +6615,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
-"page_pay": "",
-"page_status": 429,
-"page_tries": 3,
+"page_checked": 1795938798,
+"page_pay": "$20–$31/hr",
+"page_status": 200,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -6650,10 +6656,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892932,
-"page_pay": "",
-"page_status": 429,
-"page_tries": 3,
+"page_checked": 1795938797,
+"page_pay": "$35/hr",
+"page_status": 200,
+"page_tries": 4,
 "pay": "$35/hr",
 "seasons": [
 "Summer 2027"
@@ -6867,10 +6873,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -6990,10 +6996,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$21–$25/hr",
 "seasons": [
 "Summer 2027"
@@ -7042,10 +7048,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -7112,10 +7118,10 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$32–$36/hr",
 "seasons": [
 "Summer 2027"
@@ -7217,10 +7223,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$30/hr",
 "seasons": [
 "Summer 2027"
@@ -7252,10 +7258,10 @@
 "Technical Product Management",
 "Product"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$35–$41/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -7271,10 +7277,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$37–$55/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -7345,10 +7351,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$39–$53/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -7434,31 +7440,13 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$25–$38/hr",
 "seasons": [],
 "sponsors_h1b": false,
-"v": 3
-},
-"44e4939c-ec3e-41da-9010-55ab672fc672": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1795231095,
-"functions": [
-"Data & Analytics",
-"Business Intelligence"
-],
-"page_checked": 1795232679,
-"page_pay": "$24.50/hr",
-"page_status": 200,
-"pay": "CA$24.50/hr",
-"seasons": [
-"Winter 2027"
-],
-"sponsors_h1b": null,
 "v": 3
 },
 "4517ade3-c19e-483b-8589-1506dbcf03c8": {
@@ -7594,10 +7582,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$31.63–$58.75/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -7611,10 +7599,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -7650,10 +7638,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -7670,10 +7658,10 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -7689,10 +7677,10 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$86/hr",
 "seasons": [
 "Summer 2027"
@@ -7751,10 +7739,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$25–$27/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -7803,10 +7791,10 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -7856,10 +7844,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$18/hr",
 "seasons": [
 "Summer 2027"
@@ -7912,10 +7900,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$29.57–$43.99/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -8076,10 +8064,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$32–$43/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -8508,10 +8496,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "CA$46–CA$48/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -8738,10 +8726,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$27–$50/hr",
 "seasons": [
 "Summer 2027"
@@ -8846,10 +8834,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -8883,10 +8871,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": false,
@@ -9009,10 +8997,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$35–$55/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -9026,10 +9014,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -9172,10 +9160,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$27–$61/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -9472,10 +9460,10 @@
 "Board & Electronics Design",
 "Hardware Systems Integration"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$18–$48/hr",
 "seasons": [
 "Summer 2027"
@@ -9491,10 +9479,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$40/hr",
 "seasons": [
 "Summer 2027"
@@ -9936,10 +9924,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$17.90–$50.90/hr",
 "seasons": [
 "Summer 2027"
@@ -10046,10 +10034,10 @@
 "AI & Machine Learning",
 "Natural Language Processing & LLMs"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$25.80–$33.86/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -10608,10 +10596,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$17/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -10646,10 +10634,10 @@
 "Hardware Engineering",
 "Board & Electronics Design"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
-"page_status": 429,
-"page_tries": 3,
+"page_status": 200,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": false,
@@ -10771,10 +10759,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Winter 2027"
@@ -10811,10 +10799,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892932,
-"page_pay": "",
-"page_status": 429,
-"page_tries": 3,
+"page_checked": 1795938798,
+"page_pay": "$15/hr",
+"page_status": 200,
+"page_tries": 4,
 "pay": "$15/hr",
 "seasons": [
 "Winter 2027"
@@ -10932,26 +10920,6 @@
 "Summer 2027"
 ],
 "sponsors_h1b": false,
-"v": 3
-},
-"609fde11-6095-45a4-902f-79ecf7cee43f": {
-"auth": [
-"US work auth"
-],
-"desc_terms": "",
-"fetched": 1795835603,
-"functions": [
-"Software Engineering"
-],
-"page_checked": 1795892928,
-"page_pay": "",
-"page_status": 429,
-"page_tries": 3,
-"pay": "$27–$50/hr",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
 "v": 3
 },
 "60aa005f-3a6c-4b19-9df3-1583926e2739": {
@@ -11108,10 +11076,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$18–$48/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -11478,10 +11446,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": false,
@@ -11517,10 +11485,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$18/hr",
 "seasons": [
 "Summer 2027"
@@ -11769,10 +11737,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$86/hr",
 "seasons": [
 "Summer 2027"
@@ -11844,10 +11812,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -12010,10 +11978,10 @@
 "Technical Product Management",
 "Product"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -12028,10 +11996,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$17.80–$25.65/hr",
 "seasons": [
 "Summer 2027"
@@ -12069,10 +12037,10 @@
 "Hardware Engineering",
 "Board & Electronics Design"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$21.50–$48/hr",
 "seasons": [
 "Summer 2027"
@@ -12090,10 +12058,10 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -12425,10 +12393,10 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1795892932,
-"page_pay": "",
-"page_status": 429,
-"page_tries": 3,
+"page_checked": 1795938797,
+"page_pay": "$20–$31/hr",
+"page_status": 200,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -12542,6 +12510,28 @@
 "pay": "$20/hr",
 "seasons": [],
 "sponsors_h1b": null,
+"v": 3
+},
+"6ddc96e7-7a03-45dd-8835-d381761c26d0": {
+"auth": [
+"US work auth",
+"No sponsorship"
+],
+"desc_terms": "Fall 2027, Summer 2027",
+"fetched": 1795938793,
+"functions": [
+"Applied Machine Learning",
+"AI & Machine Learning"
+],
+"page_checked": 1795938799,
+"page_pay": "",
+"page_status": 429,
+"page_tries": 1,
+"pay": "$50–$59/hr",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": false,
 "v": 3
 },
 "6e1bbe95-8042-4358-809b-38088ef4297b": {
@@ -12777,10 +12767,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$23.70–$27.50/hr",
 "seasons": [
 "Summer 2027"
@@ -12900,10 +12890,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$71/hr",
 "seasons": [
 "Summer 2027"
@@ -13380,10 +13370,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22–$35/hr",
 "seasons": [
 "Summer 2027"
@@ -13454,10 +13444,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -13495,10 +13485,10 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -13903,10 +13893,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2026"
@@ -14215,10 +14205,10 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 9,
+"page_tries": 10,
 "pay": "$45–$56/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -14249,10 +14239,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2026"
@@ -14288,10 +14278,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$71/hr",
 "seasons": [
 "Summer 2027"
@@ -14310,10 +14300,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22–$41/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -14420,10 +14410,10 @@
 "Desktop Application Development",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -14457,10 +14447,10 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$27–$50/hr",
 "seasons": [
 "Summer 2027"
@@ -14512,10 +14502,10 @@
 "Computer Vision",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$24–$37/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -14539,24 +14529,6 @@
 "sponsors_h1b": null,
 "v": 3
 },
-"7dcf9c9c-985e-4e6f-a942-9cbe7521e917": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1795231213,
-"functions": [
-"Data Analysis",
-"Data & Analytics"
-],
-"page_checked": 1795232790,
-"page_pay": "",
-"page_status": 200,
-"pay": "",
-"seasons": [
-"Spring 2027"
-],
-"sponsors_h1b": null,
-"v": 3
-},
 "7e1a5aa8-5b28-4e3e-ac1b-f332da63dc00": {
 "auth": [
 "US work auth"
@@ -14566,10 +14538,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -14582,10 +14554,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$25/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -14622,28 +14594,6 @@
 "page_status": 200,
 "page_tries": 1,
 "pay": "$20–$30/hr",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": false,
-"v": 3
-},
-"7e8f0983-907b-4479-bc81-0ca013d30bcd": {
-"auth": [
-"US work auth",
-"No sponsorship"
-],
-"desc_terms": "Summer 2027",
-"fetched": 1795835604,
-"functions": [
-"Data & Analytics",
-"Business Intelligence"
-],
-"page_checked": 1795892929,
-"page_pay": "",
-"page_status": 429,
-"page_tries": 3,
-"pay": "$26–$45/hr",
 "seasons": [
 "Summer 2027"
 ],
@@ -14748,10 +14698,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$31–$67/hr",
 "seasons": [
 "Winter 2027"
@@ -14818,10 +14768,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795912323,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$40–$57/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -14837,10 +14787,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22–$32/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -14973,10 +14923,10 @@
 "Data Science",
 "Data & Analytics"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Spring 2027"
@@ -15173,10 +15123,10 @@
 "Computer Vision",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$37–$49/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -15311,10 +15261,10 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -15402,10 +15352,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$18–$19.50/hr",
 "seasons": [
 "Summer 2027"
@@ -15421,10 +15371,10 @@
 "Technical Product Management",
 "Product"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$38–$94/hr",
 "seasons": [
 "Summer 2027"
@@ -15528,10 +15478,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$32–$38/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -15654,10 +15604,10 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -15788,10 +15738,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -15940,10 +15890,10 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$52–$119/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -15956,10 +15906,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -16065,13 +16015,35 @@
 "Computer Vision",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$37–$49/hr",
 "seasons": [],
 "sponsors_h1b": null,
+"v": 3
+},
+"8adab7d9-0cd2-4e50-92c4-f9b5d27db3f8": {
+"auth": [
+"US work auth",
+"No sponsorship"
+],
+"desc_terms": "Fall 2027, Summer 2027",
+"fetched": 1795938793,
+"functions": [
+"Data Science",
+"Data & Analytics"
+],
+"page_checked": 1795938799,
+"page_pay": "",
+"page_status": 429,
+"page_tries": 1,
+"pay": "$32–$55/hr",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": false,
 "v": 3
 },
 "8b3352ea-112b-4f71-918d-804ba9de42a9": {
@@ -16231,10 +16203,10 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Spring 2027"
@@ -16363,10 +16335,10 @@
 "Hardware Engineering",
 "Hardware Systems Integration"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$18–$39/hr",
 "seasons": [
 "Summer 2027",
@@ -16423,10 +16395,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$29.57–$43.99/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -16478,10 +16450,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$15/hr",
 "seasons": [
 "Winter 2027"
@@ -16497,10 +16469,10 @@
 "Hardware Engineering",
 "Board & Electronics Design"
 ],
-"page_checked": 1795912323,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$41/hr",
 "seasons": [
 "Summer 2026"
@@ -16591,10 +16563,10 @@
 "Desktop Application Development",
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$37–$49/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -16626,10 +16598,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
-"page_pay": "",
-"page_status": 429,
-"page_tries": 3,
+"page_checked": 1795938797,
+"page_pay": "$20–$31/hr",
+"page_status": 200,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -16717,10 +16689,10 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$25–$34/hr",
 "seasons": [
 "Winter 2027"
@@ -16826,10 +16798,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -16902,10 +16874,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$25–$30/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -17139,10 +17111,10 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$25/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -17198,10 +17170,10 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": false,
@@ -17324,10 +17296,10 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$27–$50/hr",
 "seasons": [
 "Summer 2027"
@@ -17373,6 +17345,27 @@
 "sponsors_h1b": null,
 "v": 3
 },
+"96096863-3345-4809-bfaa-50340dd58a0f": {
+"auth": [
+"US citizenship",
+"US clearance"
+],
+"desc_terms": "Summer 2027",
+"fetched": 1795938793,
+"functions": [
+"Software Engineering"
+],
+"page_checked": 1795938799,
+"page_pay": "",
+"page_status": 429,
+"page_tries": 1,
+"pay": "$23–$36/hr",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": false,
+"v": 3
+},
 "963e4c6f-14c8-475f-9cf9-f337bb3994dc": {
 "auth": [],
 "desc_terms": "",
@@ -17381,10 +17374,10 @@
 "AI & Machine Learning",
 "Natural Language Processing & LLMs"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -17579,10 +17572,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "CA$20–CA$24/hr",
 "seasons": [
 "Winter 2027"
@@ -17694,10 +17687,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$28.18–$40.25/hr",
 "seasons": [
 "Summer 2027"
@@ -17847,10 +17840,10 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$23–$47/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -18060,10 +18053,10 @@
 "Hardware Engineering",
 "Board & Electronics Design"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$35–$41/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -18079,10 +18072,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$28–$52/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -18283,10 +18276,10 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -18375,10 +18368,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": false,
@@ -18395,10 +18388,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$42/hr",
 "seasons": [
 "Summer 2027"
@@ -18594,10 +18587,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$37–$39/hr",
 "seasons": [
 "Summer 2027"
@@ -18613,10 +18606,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -18788,10 +18781,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$18–$19.50/hr",
 "seasons": [
 "Summer 2027"
@@ -18881,10 +18874,10 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -18954,10 +18947,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -18989,10 +18982,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -19098,10 +19091,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22–$41/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -19164,10 +19157,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$37–$59/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -19183,10 +19176,10 @@
 "Mobile Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$37–$46/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -19289,10 +19282,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$34.89–$46.52/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -19400,10 +19393,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$25–$26/hr",
 "seasons": [
 "Summer 2027"
@@ -19492,10 +19485,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$86/hr",
 "seasons": [
 "Summer 2027"
@@ -19513,10 +19506,10 @@
 "Data Science",
 "Data & Analytics"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -19574,10 +19567,10 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1795892932,
-"page_pay": "",
-"page_status": 429,
-"page_tries": 3,
+"page_checked": 1795938797,
+"page_pay": "$21.20–$32.30/hr",
+"page_status": 200,
+"page_tries": 4,
 "pay": "$21.20–$32.30/hr",
 "seasons": [
 "Summer 2027"
@@ -19703,10 +19696,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -19797,10 +19790,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$28–$52/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -19999,26 +19992,6 @@
 "sponsors_h1b": false,
 "v": 3
 },
-"ac27249b-0f36-44ff-a07c-513168c4e98b": {
-"auth": [
-"US citizenship"
-],
-"desc_terms": "",
-"fetched": 1795231213,
-"functions": [
-"Data & Analytics",
-"Business Intelligence"
-],
-"page_checked": 1795232790,
-"page_pay": "$33–$38/hr",
-"page_status": 200,
-"pay": "$33–$38/hr",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 3
-},
 "ac6aa9c2-ad7f-4788-9694-b6b784eb53a2": {
 "auth": [
 "US work auth",
@@ -20085,10 +20058,10 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1795892931,
-"page_pay": "",
-"page_status": 429,
-"page_tries": 3,
+"page_checked": 1795938796,
+"page_pay": "$36–$82/hr",
+"page_status": 200,
+"page_tries": 4,
 "pay": "$36–$82/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -20102,10 +20075,10 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$86/hr",
 "seasons": [
 "Summer 2027"
@@ -20589,26 +20562,6 @@
 "sponsors_h1b": false,
 "v": 3
 },
-"b1af74c5-7bce-4b61-a57f-bdbb3cb3926e": {
-"auth": [
-"US work auth"
-],
-"desc_terms": "Fall 2027",
-"fetched": 1795231213,
-"functions": [
-"Data Science",
-"Data & Analytics"
-],
-"page_checked": 1795232790,
-"page_pay": "$22.44–$46.25/hr",
-"page_status": 200,
-"pay": "$22.44–$46.25/hr",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 3
-},
 "b1d9f56a-e2f8-42b6-ac39-13079b471af8": {
 "auth": [
 "US work auth",
@@ -20696,10 +20649,10 @@
 "AI & Machine Learning",
 "Natural Language Processing & LLMs"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "CA$23.50–CA$28.75/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -20946,10 +20899,10 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$24.25–$33/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -21105,10 +21058,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$23–$31/hr",
 "seasons": [
 "Spring 2027"
@@ -21148,25 +21101,6 @@
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
-"v": 3
-},
-"b5a395ae-42f1-46ba-a288-7d34298231bc": {
-"auth": [
-"US citizenship",
-"US clearance"
-],
-"desc_terms": "",
-"fetched": 1795835607,
-"functions": [
-"Software Engineering"
-],
-"page_checked": 1795892933,
-"page_pay": "",
-"page_status": 429,
-"page_tries": 3,
-"pay": "$37–$66/hr",
-"seasons": [],
-"sponsors_h1b": false,
 "v": 3
 },
 "b5b550d8-07b7-48d1-a1ba-9aa09a1cc8c1": {
@@ -21217,10 +21151,10 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$62–$77/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -21783,10 +21717,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795912323,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$44/hr",
 "seasons": [
 "Summer 2027"
@@ -21972,10 +21906,10 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$18–$48/hr",
 "seasons": [
 "Summer 2027"
@@ -22168,10 +22102,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$45/hr",
 "seasons": [
 "Summer 2027"
@@ -22292,10 +22226,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$19–$38/hr",
 "seasons": [
 "Summer 2027"
@@ -22390,10 +22324,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -22413,10 +22347,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2026"
@@ -22483,10 +22417,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$33–$36/hr",
 "seasons": [
 "Summer 2027"
@@ -22790,10 +22724,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$40/hr",
 "seasons": [
 "Summer 2027"
@@ -23150,10 +23084,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -23263,10 +23197,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$43–$50/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -23470,10 +23404,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22/hr",
 "seasons": [
 "Summer 2027"
@@ -23636,10 +23570,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -23945,10 +23879,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$33–$54/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -23978,10 +23912,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22.69–$34.04/hr",
 "seasons": [
 "Summer 2026"
@@ -24058,10 +23992,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -24168,10 +24102,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$25–$28/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -24185,10 +24119,10 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -24297,10 +24231,10 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -24431,10 +24365,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$18–$39/hr",
 "seasons": [
 "Summer 2027"
@@ -24516,10 +24450,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$47–$58/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -24735,10 +24669,10 @@
 "Data Science",
 "Data & Analytics"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -24772,10 +24706,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -24886,10 +24820,10 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$40–$82/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -24980,10 +24914,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$27–$50/hr",
 "seasons": [
 "Summer 2027"
@@ -25071,10 +25005,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$29–$32/hr",
 "seasons": [
 "Summer 2027"
@@ -25192,10 +25126,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -25213,10 +25147,10 @@
 "Data Science",
 "Data & Analytics"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$25/hr",
 "seasons": [
 "Summer 2027"
@@ -25449,10 +25383,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$35–$41/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -25466,10 +25400,10 @@
 "Data Science",
 "Data & Analytics"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$40/hr",
 "seasons": [
 "Summer 2027"
@@ -25715,10 +25649,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": false,
@@ -25941,9 +25875,9 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
-"page_tries": 17,
+"page_tries": 18,
 "pay": "$52/hr",
 "seasons": [
 "Summer 2027"
@@ -26009,10 +25943,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -26119,10 +26053,10 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -26211,10 +26145,10 @@
 "Hardware Engineering",
 "Board & Electronics Design"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -26248,10 +26182,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20/hr",
 "seasons": [
 "Summer 2027"
@@ -26339,10 +26273,10 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -26654,10 +26588,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$27–$58/hr",
 "seasons": [
 "Summer 2027"
@@ -26907,10 +26841,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$25–$52/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -27009,10 +26943,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$30–$58/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -27029,10 +26963,10 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$21.50–$48/hr",
 "seasons": [
 "Summer 2027"
@@ -27047,10 +26981,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -27207,10 +27141,10 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$40–$82/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -27264,10 +27198,10 @@
 "Hardware Engineering",
 "Board & Electronics Design"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$21.50–$48/hr",
 "seasons": [
 "Summer 2027"
@@ -27327,23 +27261,6 @@
 "sponsors_h1b": true,
 "v": 3
 },
-"e7a56e11-48f5-48b2-bcd3-6df311579665": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1795835602,
-"functions": [
-"Backend Engineering",
-"Software Engineering"
-],
-"page_checked": 1795892927,
-"page_pay": "",
-"page_status": 429,
-"page_tries": 3,
-"pay": "$31–$67/hr",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 3
-},
 "e7b2c1b2-7217-412f-a15b-4ec2479d0620": {
 "auth": [
 "US work auth",
@@ -27395,10 +27312,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -27484,10 +27401,10 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "CA$46–CA$48/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -27517,10 +27434,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$37–$59/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -27550,10 +27467,10 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -27587,10 +27504,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -27620,10 +27537,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Summer 2027"
@@ -27642,10 +27559,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -27673,10 +27590,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892927,
+"page_checked": 1795938793,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$18–$56/hr",
 "seasons": [
 "Summer 2026"
@@ -27891,10 +27808,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$22–$28/hr",
 "seasons": [
 "Summer 2027"
@@ -28045,10 +27962,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$23–$42/hr",
 "seasons": [
 "Summer 2027"
@@ -28063,10 +27980,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -28129,10 +28046,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "CA$23–CA$30/hr",
 "seasons": [
 "Winter 2027"
@@ -28310,10 +28227,10 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$60–$89/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -28346,10 +28263,10 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$42–$75/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -28404,10 +28321,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$60/hr",
 "seasons": [
 "Winter 2027"
@@ -28460,10 +28377,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -28482,10 +28399,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$35–$52/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -28568,10 +28485,10 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$20–$31.25/hr",
 "seasons": [
 "Winter 2027",
@@ -28695,10 +28612,10 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$29.57–$43.99/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -28749,10 +28666,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$16.50–$27.50/hr",
 "seasons": [
 "Summer 2027"
@@ -28888,10 +28805,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -28975,10 +28892,10 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$21.90/hr",
 "seasons": [
 "Summer 2027"
@@ -28993,10 +28910,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$27/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -29049,10 +28966,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$16–$24/hr",
 "seasons": [],
 "sponsors_h1b": false,
@@ -29066,10 +28983,10 @@
 "Quantitative Finance",
 "Quantitative Risk"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -29085,10 +29002,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$29.75–$47.60/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -29120,10 +29037,10 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892928,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$75–$89/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -29356,10 +29273,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938796,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [],
 "sponsors_h1b": null,
@@ -29391,10 +29308,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892933,
+"page_checked": 1795938799,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$17.90–$50.90/hr",
 "seasons": [
 "Summer 2027"
@@ -29467,10 +29384,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892931,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -29521,10 +29438,10 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Summer 2027"
@@ -29860,10 +29777,10 @@
 "Data Science",
 "Data & Analytics"
 ],
-"page_checked": 1795892930,
+"page_checked": 1795938795,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$45–$52/hr",
 "seasons": [
 "Summer 2027"
@@ -30113,10 +30030,10 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$29.75–$47.60/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -30150,10 +30067,10 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$36–$55/hr",
 "seasons": [],
 "sponsors_h1b": null,
@@ -30201,10 +30118,10 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938797,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$17.85–$24.15/hr",
 "seasons": [
 "Summer 2026"
@@ -30241,10 +30158,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892932,
+"page_checked": 1795938798,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "",
 "seasons": [
 "Spring 2027"
@@ -30429,10 +30346,10 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1795892929,
+"page_checked": 1795938794,
 "page_pay": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "pay": "$38–$47/hr",
 "seasons": [
 "Summer 2027"

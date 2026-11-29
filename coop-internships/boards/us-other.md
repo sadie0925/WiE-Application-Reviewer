@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**281 open** · newest first · removed when closed or after 30 days · Updated 2026-11-28 19:32 ET
+**279 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 02:54 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -42,7 +42,6 @@ Other co-ops and internships in the United States (not software).
 | Northrop Grumman | Electronics Engineer Intern | Manhattan Beach, CA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$21.50–\$48/hr | 2026-11-23 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Electronics-Engineer-Intern---Manhattan-Beach-CA_R10262075) |
 | Northrop Grumman | Electronics Engineer Intern | Azusa, CA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$21.50–\$48/hr | 2026-11-23 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Azusa/XMLNAME-2027-Electronics-Engineer-Intern---Azusa-CA_R10262073-1) |
 | Pennsylvania State University | Electrical Engineer Intern | State College, PA |  | US clearance, US citizenship, No sponsorship |  | 2026-11-23 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Designer-Intern_REQ_0000084512) |
-| Philips | Marketing Operations Analyst Intern | Cambridge, MA | Summer 2027 | No sponsorship, US work auth | \$26–\$45/hr | 2026-11-23 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Intern---Marketing-Operations---Cambridge--MA---Summer-2027_593642) |
 | Legrand | Electrical Engineer Intern | Canonsburg, PA | Summer 2027 |  |  | 2026-11-23 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) |
 | Seasats | Electronics Engineering Intern | San Diego, CA | Winter/Spring 2027 | US citizenship, US person, No sponsorship | \$30/hr | 2026-11-23 | [Apply](https://seasats.breezy.hr/p/58eb0549bc6d/apply) |
 | L3Harris Technologies | Specialist, Integration/Test Engineering Intern | Greenville, TX |  | US clearance, No sponsorship |  | 2026-11-23 | [Apply](https://jobs.l3harris.com/job/Greenville-(DoD-SkillBridge),-Specialist,-IntegrationTest-Engineering-TX-75402/1452921700/?ats=successfactors) |
@@ -290,4 +289,3 @@ Other co-ops and internships in the United States (not software).
 | MANN+HUMMEL | Product Management & Market Intelligence Intern | Gastonia, NC | Winter/Spring 2027 |  |  | 2026-10-30 | [Apply](https://careers.mann-hummel.com/job/Gastonia-Product-Management-&-Market-Intelligence-Intern-NC-28054/1453138533/?ats=successfactors) |
 | 🔥 TikTok | Product Manager Intern - Global Monetization Product and Technology | Seattle, WA | Winter/Spring 2027 |  | \$33.25–\$52.25/hr | 2026-10-30 | [Apply](https://lifeattiktok.com/search/7701480558070597893) |
 | 🔥 TikTok | Product Manager Project Intern - Global Monetization Product and Technology | San Jose, CA | Winter/Spring 2027 |  | \$35–\$55/hr | 2026-10-30 | [Apply](https://lifeattiktok.com/search/7701486873210390837) |
-| Commonwealth of Massachusetts | HR Business Intelligence Co-op | Boston, MA | Winter/Spring 2027 |  |  | 2026-10-29 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260006KL) |
