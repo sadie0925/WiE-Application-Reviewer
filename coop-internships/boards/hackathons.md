@@ -2,7 +2,7 @@
 
 Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline** is when applications close (blank if the organizer hasn't posted one). Events are removed once applications close or the event starts.
 
-**23 upcoming** · 1 Waterloo · 22 other Canada/US · Updated 2026-11-29 11:34 ET
+**24 upcoming** · 1 Waterloo · 23 other Canada/US · Updated 2026-11-29 17:51 ET
 
 [All boards](../README.md)
 
@@ -38,3 +38,4 @@ Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline*
 | Hack_NCState | Raleigh, North Carolina | 2027-02-06 |  | [Open](https://hackncstate.org/) |
 | InnovateHer | West Lafayette, Indiana | 2027-02-13 |  | [Open](https://innovateherhacks.org/) |
 | MakeUofT | Toronto, Ontario | 2027-02-13 |  | [Open](http://makeuoft.ca/) |
+| SF Hacks | San Francisco, CA | 2027-02-19 |  | [Open](https://sfhacks.io) |

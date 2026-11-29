@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**714 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 11:34 ET
+**701 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 17:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -711,16 +711,3 @@ Software, data, and AI co-ops and internships in the United States.
 | TRG | Full Stack Application Developer Intern | Dallas, TX |  |  |  | 2026-11-01 | [Apply](https://secure7.saashr.com/ta/6203759.careers?ShowJob=638057422&lang=en-US) |
 | Firework | Data Engineer Intern | San Mateo, CA |  |  | \$20–\$25/hr | 2026-10-30 | [Apply](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09/apply) |
 | 🔥 Meta | Research Scientist Intern - Video Recsys | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-10-30 | [Apply](https://www.metacareers.com/jobs/1553890293163197) |
-| Elucid | Software Engineer Intern | Boston, MA | Winter/Spring 2027 |  | \$35–\$40/hr | 2026-10-30 | [Apply](https://elucid.applytojob.com/apply/6VSEqF73l9/Software-Engineering-Intern-Spring-2027) |
-| Divergent Technologies | Business Intelligence Intern | Torrance, CA | Summer 2027 | US work auth | \$39–\$45/hr | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5393519008) |
-| Strada Education Foundation | Clear Outcomes and Data Science Intern | Washington, DC | Summer 2027 |  | \$22.75–\$25/hr | 2026-10-30 | [Apply](https://jobs.lever.co/stradaeducation/d8109e92-5156-48e2-879f-c9ea299e971b/apply) |
-| 🔥 Amazon | Software Engineer Intern - Machine Learning/Automated Reasoning | Boston, MA, Seattle, WA (+6) | Fall 2027, Summer 2027 |  | \$53–\$61/hr | 2026-10-30 | [Apply](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027) |
-| Sophinea | Mobile App Developer Intern | Manassas, VA |  |  |  | 2026-10-30 | [Apply](https://apply.workable.com/sophinea/j/B392177653/apply) |
-| 🔥 Meta | Research Scientist Intern - Multiple Teams | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-10-30 | [Apply](https://www.metacareers.com/jobs/1155292783739299) |
-| 🔥 Meta | Research Scientist Intern - Computer Vision - Video Intelligence | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-10-30 | [Apply](https://www.metacareers.com/jobs/1126899676481179) |
-| Obsidian Entertainment | Gameplay Engineer Intern | Irvine, CA | Summer 2027 |  | \$22–\$30/hr | 2026-10-30 | [Apply](https://obsidian.applytojob.com/apply/zxhj1ePGcR/Gameplay-Engineer-2027-Summer-Internship) |
-| 🔥 Toyota Research Institute | Accelerated Science Intern - Representation Learning for Molecules and Materials | Los Altos, CA |  |  | \$45–\$65/hr | 2026-10-30 | [Apply](https://jobs.lever.co/tri/9c851b9d-169d-4bb3-b164-828098e077e7/apply) |
-| Keysight Technologies | Quality Engineer Intern | Roseville, CA |  |  | \$28.72–\$30.93/hr | 2026-10-30 | [Apply](https://jobs.keysight.com/jobs/54736?icims=1) |
-| Nintendo | Software Engineer Intern - Performance Tools | Redmond, WA | Summer 2027 | No sponsorship, US work auth | \$45/hr | 2026-10-30 | [Apply](https://careers.nintendo.com/?gh_jid=4473568009) |
-| Nintendo | Software Engineer Intern - Graphics | Redmond, WA | Summer 2027 | No sponsorship, US work auth | \$45/hr | 2026-10-30 | [Apply](https://careers.nintendo.com/?gh_jid=4473550009) |
-| Fussball Club Cincinnati LLC (“FC Cincinnati”) | First Team Sports Science Intern | Milford, OH | Winter/Spring 2027 |  |  | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/fccincinnati/jobs/8107647003) |

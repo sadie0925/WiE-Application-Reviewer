@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**76 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 11:34 ET
+**75 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 17:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -34,7 +34,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Pason Systems | Software Developer Intern - Datahub | Calgary, AB, Canada | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8) |
 | HME | Development Intern | St-Bruno-de-Montarville, QC, Canada |  |  |  | 2026-11-20 | [Apply](https://hmeukg.rec.pro.ukg.net/HME1500HMEN/JobBoard/616b8ff0-9933-405d-9892-26f121d3a657/OpportunityDetail?opportunityId=85e04b3e-3362-406f-8d3e-b46fe7b5590f) |
 | MDA Space | Engineering Student Co-op - AI/ML Specialist | Richmond, BC, Canada | Winter/Spring 2027 | US clearance, Canadian citizen/PR | CA\$25–CA\$29/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=b5aef546-676b-4f7a-8c20-acfa8f25069f) |
-| MDA Space | Engineering Student Intern - Python Test Data Processing | Sainte-Anne-de-Bellevue, QC, Canada | Winter/Spring 2027 | Canadian citizen/PR |  | 2026-11-20 | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=67af442f-ca28-47b2-b86b-eaa3d5192fe0) |
 | Meridian Credit Union | Data and Artificial Intelligence Student Intern | Etobicoke, ON, Canada, St. Catharines, ON, Canada |  |  | CA\$25.50/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ea375757-76a7-4b9e-81d0-478ed7beb2e1) |
 | Dometic | Product Designer Co-op - Software | Vancouver, BC, Canada |  |  | CA\$24.50–CA\$28.50/hr | 2026-11-20 | [Apply](https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/1883c52c-7f1b-4c5d-97a8-113c61f2f7ad/OpportunityDetail?opportunityId=69fda379-1792-4110-8b62-200e8b7e75fe) |
 | Method | Engineering Resident Intern | Remote in USA, Santa Clara, CA (+2) |  |  | \$20/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/method/jobs/8208724003) |

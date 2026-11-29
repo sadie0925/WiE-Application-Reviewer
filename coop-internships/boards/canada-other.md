@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**41 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 11:34 ET
+**34 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 17:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -17,11 +17,7 @@ Other co-ops and internships in Canada (not software).
 | 🔥 NVIDIA | Product Management MBA Intern - GenAI Data Strategy | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) |
 | Altera | Embedded Solutions Intern | Toronto, ON, Canada |  | Canada work auth | CA\$46–CA\$48/hr | 2026-11-23 | [Apply](https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512) |
 | Thales | Hardware Intern | Montreal, QC, Canada |  | US person, Canadian citizen/PR |  | 2026-11-22 | [Apply](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Montreal/Stagiaire-hardware_R0348058-1) |
-| MDA Space | Engineering Student Intern - FPGA | Sainte-Anne-de-Bellevue, QC, Canada | Winter/Spring 2027 | US clearance, Canadian citizen/PR |  | 2026-11-20 | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=216d347b-2abb-43e8-8fbc-268adecf0aa3) |
-| MDA Space | Engineering Student Intern - FPGA Verification | Sainte-Anne-de-Bellevue, QC, Canada | Winter/Spring 2027 | US clearance, Canadian citizen/PR |  | 2026-11-20 | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=e40bbead-0940-4adb-9ae8-2b3d4d3d6874) |
 | MDA Space | Engineering Intern - Test Procedure Engineering | Sainte-Anne-de-Bellevue, QC, Canada | Winter/Spring 2027 | US clearance, Canadian citizen/PR |  | 2026-11-20 | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=23ba7a5c-469f-40f6-b33c-6e7bcbcf5355) |
-| MDA Space | Engineering Student Intern - Digital Electronics Test Station Design | Sainte-Anne-de-Bellevue, QC, Canada | Winter/Spring 2027 | Canadian citizen/PR |  | 2026-11-20 | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=080ac9a6-c9f4-4d51-bcf6-b4085e35e941) |
-| MDA Space | Engineering Student Intern - PCB Design and Electronic Integration | Sainte-Anne-de-Bellevue, QC, Canada | Winter/Spring 2027 | US clearance, Canadian citizen/PR |  | 2026-11-20 | [Apply](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=72d36cf7-637b-4e91-a9d6-660f11cb8075) |
 | Method | Product Management Intern | Remote in USA, Santa Clara, CA (+2) | Summer 2027 |  | \$20/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/method/jobs/8207585003) |
 | Avnan | Electronics Engineering Technologist Co-op | Mississauga, ON, Canada | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://avnan.bamboohr.com/careers/125/) |
 | Honeywell Aerospace | Electrical Engineer Intern | Kanata, Ottawa, ON, Canada |  | Canadian citizen/PR | CA\$24.04–CA\$28.12/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127344) |
@@ -48,6 +44,3 @@ Other co-ops and internships in Canada (not software).
 | TechInsights | Teardown Lab Co-op | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$20–CA\$25/hr | 2026-11-02 | [Apply](https://techinsights.applytojob.com/apply/ukjsdhXDr4/Teardown-Lab-Coop-Student-Winter-2027) |
 | Qualcomm | SoC Engineering Intern | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-02 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721914045) |
 | Spaceium | Electrical Intern | Ottawa, ON, Canada |  |  |  | 2026-11-01 | [Apply](https://job-boards.greenhouse.io/spaceium/jobs/4475283009) |
-| Qualcomm | Camera HW ASIC Verification Intern | Vancouver, BC, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-10-30 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721829462) |
-| Qualcomm | Camera Systems Intern | Vancouver, BC, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-10-30 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721876037) |
-| Qualcomm | High-Speed Electrical and Optical Systems Validation Co-op Intern - Interim Engineering Intern - HW | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$26–CA\$50/hr | 2026-10-30 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721874877) |

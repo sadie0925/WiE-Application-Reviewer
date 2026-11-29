@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**278 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 11:34 ET
+**274 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 17:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -155,7 +155,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Meta | Research Scientist Intern - Materials Architecture & Device Integration | Redmond, WA |  |  | \$42–\$73/hr | 2026-11-13 | [Apply](https://www.metacareers.com/jobs/1674297360998408) |
 | Koch Industries | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-13 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197821) |
 | FieldPulse | Product Intern | Dallas, TX |  |  |  | 2026-11-13 | [Apply](https://ats.rippling.com/fieldpulse/jobs/c62a858b-8eea-47e8-b481-07b9363d509f) |
-| Trane Technologies | Product Management Engineering Co-op | Pueblo, CO, Grand Rapids, MI |  |  | \$25.50/hr | 2026-11-13 | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-10435) |
 | 🔥 ServiceNow | Senior Outbound Product Manager Intern | San Diego, CA | Summer 2027 |  | \$55.46–\$71.09/hr | 2026-11-13 | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000161590090) |
 | Texas Instruments | Product Engineering Failure Analysis Intern | Dallas, TX |  | No sponsorship, US work auth |  | 2026-11-13 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016015) |
 | 🔥 ServiceNow | Senior Inbound Product Manager Intern | San Diego, CA | Summer 2027 |  | \$55.46–\$71.09/hr | 2026-11-13 | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000161584449) |
@@ -285,6 +284,3 @@ Other co-ops and internships in the United States (not software).
 | GlobalFoundries | Design Verification Engineer Intern | Richardson, TX | Summer 2027 |  | \$20–\$40/hr | 2026-11-01 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Design-Verification-Engineer-Intern--Summer-2027-_JR-2604024) |
 | NASA Jet Propulsion Laboratory | Electrical & Computer Engineering Intern - Flight Communications and Tracking Section - GNSS, Radiometric & Gravity Sensing Instruments Group | Pasadena, CA |  | US citizenship | \$21–\$26.50/hr | 2026-11-01 | [Apply](https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Academic-Part-Time-Intern_R6220) |
 | ODL | Corporate Product Management Intern | Zeeland, MI |  |  |  | 2026-11-01 | [Apply](https://odl.wd5.myworkdayjobs.com/odl/job/Zeeland-MI/Corporate-Product-Management-Intern_R004251) |
-| MANN+HUMMEL | Product Management & Market Intelligence Intern | Gastonia, NC | Winter/Spring 2027 |  |  | 2026-10-30 | [Apply](https://careers.mann-hummel.com/job/Gastonia-Product-Management-&-Market-Intelligence-Intern-NC-28054/1453138533/?ats=successfactors) |
-| 🔥 TikTok | Product Manager Intern - Global Monetization Product and Technology | Seattle, WA | Winter/Spring 2027 |  | \$33.25–\$52.25/hr | 2026-10-30 | [Apply](https://lifeattiktok.com/search/7701480558070597893) |
-| 🔥 TikTok | Product Manager Project Intern - Global Monetization Product and Technology | San Jose, CA | Winter/Spring 2027 |  | \$35–\$55/hr | 2026-10-30 | [Apply](https://lifeattiktok.com/search/7701486873210390837) |
