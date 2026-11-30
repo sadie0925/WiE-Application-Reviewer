@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**701 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 17:51 ET
+**700 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 22:47 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Micron Technology | Product Development AI Intern | Boise, ID |  | US work auth |  | 2026-11-28 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) |
 | Water for Good | Impact Assessment and Reporting Intern | Bentonville, AR | Winter/Spring 2026 | No sponsorship, US work auth | \$14/hr | 2026-11-28 | [Apply](https://waterforgood.bamboohr.com/careers/175/) |
 | Applied Materials | Data Analyst Intern | Santa Clara, CA | Summer 2027 |  |  | 2026-11-27 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652) |
 | 🔥 Atoms | Software Engineer Intern | Seattle, WA, Mountain View, CA | Summer 2027 |  | \$70/hr | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
@@ -709,5 +710,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Signet Jewelers | Data Analytics Intern | Akron, OH | Summer 2027 |  | \$19–\$20/hr | 2026-11-01 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Data-Analytics-Intern_REQ_84318-1) |
 | Valmont | Embedded Systems Engineer Intern | Valley, NE |  |  |  | 2026-11-01 | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Embedded-Systems-Engineering-Intern_R29223) |
 | TRG | Full Stack Application Developer Intern | Dallas, TX |  |  |  | 2026-11-01 | [Apply](https://secure7.saashr.com/ta/6203759.careers?ShowJob=638057422&lang=en-US) |
-| Firework | Data Engineer Intern | San Mateo, CA |  |  | \$20–\$25/hr | 2026-10-30 | [Apply](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09/apply) |
-| 🔥 Meta | Research Scientist Intern - Video Recsys | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-10-30 | [Apply](https://www.metacareers.com/jobs/1553890293163197) |

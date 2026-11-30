@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**452 open** · newest first · removed when closed or after 60 days · Updated 2026-11-29 17:51 ET
+**449 open** · newest first · removed when closed or after 60 days · Updated 2026-11-29 22:47 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -459,6 +459,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Pinterest | University Grad Software Engineer | Remote in USA |  | No sponsorship, US work auth | \$62–\$84/hr | 2026-10-01 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=7838591) |
 | 🔥 Amazon | Software Development Engineer - Robotics | Seattle, WA, Nashville, TN (+5) |  |  | \$59–\$62/hr | 2026-10-01 | [Apply](https://amazon.jobs/en/jobs/10567489/software-development-engineer-robotics-early-career-2027) |
 | RoviSys | Software Engineer/Developer | Thousand Oaks, CA |  |  | \$41–\$46/hr | 2026-10-01 | [Apply](https://careers-additionalrovisysopportunities.icims.com/jobs/2179/job?mobile=true&needsRedirect=false) |
-| 🔥 ByteDance | Software Engineer Graduate | San Jose, CA |  |  | \$14/hr | 2026-09-30 | [Apply](https://jobs.bytedance.com/en/position/7689561253011097909/detail) |
-| M&T Bank | Management Development Program - Forward Deployed Product Analyst | Wilmington, DE |  |  | \$29.57–\$43.99/hr | 2026-09-30 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Wilmington-DE/XMLNAME-2027-Management-Development-Program---IS-Business-Architecture-and-Execution--Wilmington--DE-_R89995) |
-| 🔥 RTX | Software Test Engineer 1 | Tucson, AZ |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-09-30 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Test-Engineer-I_01879609) |

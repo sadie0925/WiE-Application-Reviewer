@@ -1,18 +1,18 @@
 [
   {
-    "name": "CXC - Waterloo's Largest AI Hackathon",
-    "location": "University of Waterloo",
-    "url": "https://cxc.uwdatascience.ca",
-    "starts_at": "2027-02-01T00:00:00-05:00",
-    "ends_at": "",
     "deadline_at": "",
     "deadline_kind": "",
-    "when": "February 2027",
+    "ends_at": "",
+    "location": "University of Waterloo",
     "month_only": true,
+    "name": "CXC - Waterloo's Largest AI Hackathon",
+    "organizer": "UW Data Science Club",
+    "source": "club-linktree",
+    "starts_at": "2027-02-01T00:00:00-05:00",
     "status": "Upcoming",
     "tier": "uw",
-    "source": "club-linktree",
-    "organizer": "UW Data Science Club"
+    "url": "https://cxc.uwdatascience.ca",
+    "when": "February 2027"
   },
   {
     "name": "K-Dub Hacks",
@@ -309,6 +309,19 @@
     "deadline_at": "",
     "deadline_kind": "",
     "when": "FEB 19 - 21",
+    "status": "Upcoming",
+    "tier": "major",
+    "source": "mlh"
+  },
+  {
+    "name": "CUhackit",
+    "location": "Clemson, SC",
+    "url": "https://cuhack.it/",
+    "starts_at": "2027-02-20T15:00:00Z",
+    "ends_at": "2027-02-21T23:59:59Z",
+    "deadline_at": "",
+    "deadline_kind": "",
+    "when": "FEB 20 - 21",
     "status": "Upcoming",
     "tier": "major",
     "source": "mlh"

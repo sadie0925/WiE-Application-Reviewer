@@ -129,22 +129,6 @@
 "sponsors_h1b": null,
 "v": 3
 },
-"016fa4b5-f0be-4f7d-9eaa-5a420aa83638": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1795231212,
-"functions": [
-"Data Engineering",
-"Data & Analytics"
-],
-"page_checked": 1795232785,
-"page_pay": "",
-"page_status": 200,
-"pay": "$20–$25/hr",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 3
-},
 "01b25e77-d266-4fd0-b7a5-b44915daf85f": {
 "auth": [],
 "desc_terms": "",
@@ -7002,22 +6986,6 @@
 "sponsors_h1b": false,
 "v": 3
 },
-"42079b38-2a81-4395-8380-8127f696afaf": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1795231298,
-"functions": [
-"Backend Engineering",
-"Software Engineering"
-],
-"page_checked": 1795232904,
-"page_pay": "$14/hr",
-"page_status": 200,
-"pay": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 3
-},
 "423cda84-329b-4121-b2ca-e7f6f637cda7": {
 "auth": [],
 "desc_terms": "",
@@ -13136,25 +13104,6 @@
 "sponsors_h1b": null,
 "v": 3
 },
-"7525137e-4f3a-4f97-9fbb-f2d715545fb4": {
-"auth": [
-"US citizenship",
-"US clearance"
-],
-"desc_terms": "",
-"fetched": 1795231298,
-"functions": [
-"Desktop Application Development",
-"Software Engineering"
-],
-"page_checked": 1795232904,
-"page_pay": "$28–$52/hr",
-"page_status": 200,
-"pay": "$28–$52/hr",
-"seasons": [],
-"sponsors_h1b": false,
-"v": 3
-},
 "75359d3c-071a-4952-b187-7bdc22a0f482": {
 "auth": [
 "US clearance"
@@ -15902,6 +15851,25 @@
 "seasons": [
 "Summer 2027"
 ],
+"sponsors_h1b": null,
+"v": 3
+},
+"8d74a4e0-6d9b-40bf-b64e-16d6d5ecc516": {
+"auth": [
+"US work auth"
+],
+"desc_terms": "",
+"fetched": 1796010428,
+"functions": [
+"AI Application Engineering",
+"Software Engineering"
+],
+"page_checked": 1796010428,
+"page_pay": "",
+"page_status": 429,
+"page_tries": 1,
+"pay": "",
+"seasons": [],
 "sponsors_h1b": null,
 "v": 3
 },
@@ -21133,22 +21101,6 @@
 "seasons": [
 "Winter 2026"
 ],
-"sponsors_h1b": null,
-"v": 3
-},
-"b959d403-0812-4a78-bb85-338131c48a81": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1795231298,
-"functions": [
-"Product Management",
-"Product"
-],
-"page_checked": 1795232904,
-"page_pay": "$29.57–$43.99/hr",
-"page_status": 200,
-"pay": "$29.57–$43.99/hr",
-"seasons": [],
 "sponsors_h1b": null,
 "v": 3
 },
@@ -26748,22 +26700,6 @@
 "page_status": 429,
 "page_tries": 6,
 "pay": "$37–$59/hr",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 3
-},
-"e985983d-927d-468b-9444-57275a4b4f73": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1795231213,
-"functions": [
-"AI Research",
-"AI & Machine Learning"
-],
-"page_checked": 1795232785,
-"page_pay": "$44–$73/hr",
-"page_status": 200,
-"pay": "",
 "seasons": [],
 "sponsors_h1b": null,
 "v": 3
