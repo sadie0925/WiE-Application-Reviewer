@@ -1,44 +1,18 @@
 [
   {
+    "name": "CXC - Waterloo's Largest AI Hackathon",
+    "location": "University of Waterloo",
+    "url": "https://cxc.uwdatascience.ca",
+    "starts_at": "2027-02-01T00:00:00-05:00",
+    "ends_at": "",
     "deadline_at": "",
     "deadline_kind": "",
-    "ends_at": "",
-    "location": "University of Waterloo",
+    "when": "February 2027",
     "month_only": true,
-    "name": "CXC - Waterloo's Largest AI Hackathon",
-    "organizer": "UW Data Science Club",
-    "source": "club-linktree",
-    "starts_at": "2027-02-01T00:00:00-05:00",
     "status": "Upcoming",
     "tier": "uw",
-    "url": "https://cxc.uwdatascience.ca",
-    "when": "February 2027"
-  },
-  {
-    "name": "K-Dub Hacks",
-    "location": "Waterloo",
-    "url": "https://www.hackathonradar.com/database/hackathon/k-dub-hacks-2026",
-    "starts_at": "2026-11-29T23:59:59-05:00",
-    "ends_at": "",
-    "deadline_at": "",
-    "deadline_kind": "",
-    "when": "2026-11-29",
-    "status": "Upcoming",
-    "tier": "major",
-    "source": "hackathon-radar"
-  },
-  {
-    "name": "LooHacks",
-    "location": "Waterloo",
-    "url": "https://www.hackathonradar.com/database/hackathon/loohacks-2026",
-    "starts_at": "2026-11-29T23:59:59-05:00",
-    "ends_at": "",
-    "deadline_at": "",
-    "deadline_kind": "",
-    "when": "2026-11-29",
-    "status": "Upcoming",
-    "tier": "major",
-    "source": "hackathon-radar"
+    "source": "club-linktree",
+    "organizer": "UW Data Science Club"
   },
   {
     "name": "Workday Internal Hackathon",

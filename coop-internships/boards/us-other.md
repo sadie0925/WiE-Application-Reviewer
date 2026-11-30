@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**274 open** · newest first · removed when closed or after 30 days · Updated 2026-11-29 22:47 ET
+**271 open** · newest first · removed when closed or after 30 days · Updated 2026-11-30 09:35 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -82,7 +82,6 @@ Other co-ops and internships in the United States (not software).
 | First PREMIER Bank | Digital Innovation & Strategy Intern | Sioux Falls, SD |  |  |  | 2026-11-19 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Digital-Innovation---Strategy-Internship_R-551-1) |
 | Intel | Signal Integrity Engineer Intern | Phoenix, AZ | Summer 2026 |  | \$41/hr | 2026-11-19 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Signal-Integrity-Engineering-Intern_JR0289449) |
 | Littelfuse | R&D Engineering Intern | Rapid City, SD | Summer 2027 |  |  | 2026-11-19 | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Rapid-City/R-D-Engineering-Intern_JR-112833-1) |
-| Philips | Electrical Engineer Intern | San Diego, CA | Summer 2027 | No sponsorship, US work auth | \$29–\$32/hr | 2026-11-19 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Electrical-Engineer---San-Diego--CA---Summer-2027_594811) |
 | Sierra Space | Electrical Engineering Intern - Electrical Engineering | Madison, WI, Centennial, CO (+3) | Summer 2027 | US clearance, US citizenship, No sponsorship | \$31/hr | 2026-11-19 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Electrical-Engineering_R26563-1) |
 | State Street | Product Internship - Data Intelligence | Cambridge, MA | Summer 2027 |  |  | 2026-11-19 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/State-Street-Product-Team---Data-Intelligence---2027-Summer-Internship_R-801340) |
 | The Aerospace Corporation | Electronic Components Lab Intern | El Segundo, CA |  | US clearance, US citizenship, No sponsorship | \$25–\$30/hr | 2026-11-19 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electronic-Components-Lab-Undergrad-Intern_R017285) |
@@ -165,7 +164,6 @@ Other co-ops and internships in the United States (not software).
 | Reliable Robotics | Avionics Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$50/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/f4073938-ccdb-46fb-aa65-6715981d27ee/application?embed=true) |
 | 🔥 Reliable Robotics | FPGA Design Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$62/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54/application?embed=true) |
 | Reliable Robotics | Hardware Test Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$50/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e/application?embed=true) |
-| TC Energy | Intelligent Operations Technology Intern | Spokane, WA | Summer 2027 | US work auth |  | 2026-11-12 | [Apply](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Spokane-Washington/Intern--Intelligent-Operations-Technology_JR-10919) |
 | The Toro Company | CX and Customer Lifetime Value Intern - Operations Analyst | Bloomington, MN | Summer 2027 | No sponsorship, US work auth | \$20–\$29/hr | 2026-11-12 | [Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819) |
 | Watts Water | Product Management Co-op | Menomonee Falls, WI | Winter/Spring 2027, Summer 2027 |  |  | 2026-11-12 | [Apply](https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1) |
 | 🔥 Toyota Research Institute | Robotics Intern - Prototyping and Research Operations | Cambridge, MA |  |  | \$40–\$58/hr | 2026-11-12 | [Apply](https://jobs.lever.co/tri/4f1efb39-385b-4ff9-8e82-1459a6b22628/apply) |
@@ -179,7 +177,6 @@ Other co-ops and internships in the United States (not software).
 | Vishay Intertechnology | R&D Engineer Intern | Yankton, SD |  | US citizenship, US person |  | 2026-11-11 | [Apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Yankton-SD/R-D-Engineering-Intern_JR-21904) |
 | Vizient | Contract Operations Intern - Analytics | Irving, TX | Summer 2027 |  | \$25/hr | 2026-11-11 | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Contract-Operations---Analytics_36238R-1) |
 | McDonald's | Global Tech Infrastructure & Operations Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$32/hr | 2026-11-11 | [Apply](https://jobs.mcdonalds.com/job/Chicago-Global-Tech-Infrastructure-&-Operations-Intern-IL-60607/1449562300/?ats=successfactors) |
-| Exelon | Forestry/Vegetation Management Intern | Oakbrook Terrace, IL | Summer 2026 |  | \$20–\$31/hr | 2026-11-11 | [Apply](https://careers.comed.com/jobs/33847?icims=1&lang=en-us) |
 | 🔥 Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | Summer 2027 | US work auth | \$53–\$57/hr | 2026-11-11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008) |
 | 🔥 Lightmatter | Analog Engineering Intern | Mountain View, CA | Summer 2027 |  | \$53–\$57/hr | 2026-11-11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008) |
 | MSA Safety | Electrical Engineering Technology Intern Co-op | Cranberry Township, PA | Summer 2027 |  |  | 2026-11-11 | [Apply](https://careers.msasafety.com/jobs/10392?icims=1&lang=en-us) |
