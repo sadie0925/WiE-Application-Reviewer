@@ -2,7 +2,7 @@
 
 Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline** is when applications close (blank if the organizer hasn't posted one). Events are removed once applications close or the event starts.
 
-**23 upcoming** · 1 Waterloo · 22 other Canada/US · Updated 2026-11-30 09:35 ET
+**22 upcoming** · 1 Waterloo · 21 other Canada/US · Updated 2026-12-01 00:00 ET
 
 [All boards](../README.md)
 
@@ -16,7 +16,6 @@ Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline*
 
 | Event | Where | When | Deadline | Link |
 | ----- | ----- | ---- | -------- | ---- |
-| Workday Internal Hackathon | Pleasanton, CA | 2026-11-30 |  | [Open](https://connect.events.workday.com/aiaf) |
 | Hack Cats | Manhattan, Kansas | 2026-12-04 |  | [Open](https://hackkstate.tech/) |
 | Hack Canada 2027 | Toronto, Ontario | 2027-01-08 |  | [Open](https://hackcanada.org) |
 | SheHacks+ 11 | London, Ontario | 2027-01-08 |  | [Open](https://www.shehacks.ca/) |

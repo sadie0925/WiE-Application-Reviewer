@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**50 open** · newest first · removed when closed or after 60 days · Updated 2026-11-30 09:35 ET
+**47 open** · newest first · removed when closed or after 60 days · Updated 2026-12-01 00:00 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,7 +11,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | Orion Digital | Junior Full Stack AI Engineer | Remote in Canada |  |  | CA\$31–CA\$41/hr | 2026-11-26 | [Apply](https://mogo.applytojob.com/apply/yLhCvCiypq/Junior-Full-Stack-AI-Engineer) |
-| 🔥 Ciena | Software Engineer New Grad | Ottawa, ON, Canada |  |  | CA\$35–CA\$55/hr | 2026-11-26 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Engineering---New-Grad_R032171) |
 | WELLSTAR Technologies | Junior Software Developer | Remote in Canada |  |  | CA\$34–CA\$38/hr | 2026-11-25 | [Apply](https://wellhealthtechnologiescorp.applytojob.com/apply/URnVV0S4yQ/Junior-Software-Developer) |
 | WELLSTAR Technologies | Junior Software Developer | Remote in Canada |  |  | CA\$34–CA\$38/hr | 2026-11-25 | [Apply](https://wellhealthtechnologiescorp.applytojob.com/apply/5kq5CE1n76/Junior-Software-Developer) |
 | Prolucid Technologies | Junior Software Engineer | Mississauga, ON, Canada |  | Canada work auth | CA\$36–CA\$46/hr | 2026-11-24 | [Apply](https://apply.workable.com/prolucid-technologies/j/DBA98070BB/apply) |
@@ -22,7 +21,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | Gradient MSP | Junior Full Stack Developer | Remote in Canada |  |  |  | 2026-11-21 | [Apply](https://gradientmsp.bamboohr.com/careers/72/) |
 | 🔥 Affirm | Software Engineer 1 - Backend - Streaming Infra | Remote in Canada |  |  | CA\$49–CA\$73/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201471003) |
 | 🔥 Affirm | Software Engineer 1 - Fullstack - Disputes Platform | Remote in Canada |  |  | CA\$49–CA\$73/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8196691003) |
-| Octasic | Software Developer - Research & Development | Montreal, QC, Canada |  | US clearance |  | 2026-11-20 | [Apply](https://ats.rippling.com/octasic-inc/jobs/37d213b7-ac06-4ec0-9656-8dea3beff50f) |
 | Omnimed | ML Developer - Junior or Intermediate | Cookshire-Eaton, QC, Canada |  |  |  | 2026-11-20 | [Apply](https://omnimed.bamboohr.com/careers/73/) |
 | Keplar | Software Engineer New Grad | Toronto, ON, Canada, Waterloo, ON, Canada |  |  |  | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/keplar/9da9bb8e-d7f1-4247-b6da-8392ebc852bd/application?embed=true) |
 | CDPQ | Developer - Digital Solutions and Analytics - Liquid Markets | Montreal, QC, Canada |  |  |  | 2026-11-18 | [Apply](https://cdpq.wd10.myworkdayjobs.com/CDPQ/job/Montreal/Analyste--Analytique---Marchs-boursiers_R05211) |
@@ -59,4 +57,3 @@ Software engineering new-grad and entry-level roles in Canada.
 | Konrad Group | Mobile Developer Entry Level | Toronto, ON, Canada |  |  | CA\$41–CA\$46/hr | 2026-10-05 | [Apply](https://boards.greenhouse.io/embed/job_app?token=7976082003) |
 | Motorola | Junior Software Engineer - AI Agent Platform | Remote in Canada |  |  |  | 2026-10-04 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300) |
 | Citco | Junior AI Engineer | Halifax Regional Municipality, NS, Canada |  |  |  | 2026-10-02 | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20545) |
-| Fellow | Software Engineer New Grad | Ottawa, ON, Canada |  |  |  | 2026-10-01 | [Apply](https://jobs.ashbyhq.com/fellowai/f932dda0-8ad0-45d6-a327-d2143b7d82aa/application?embed=true) |
