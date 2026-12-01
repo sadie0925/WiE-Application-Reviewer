@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**47 open** · newest first · removed when closed or after 60 days · Updated 2026-12-01 00:00 ET
+**46 open** · newest first · removed when closed or after 60 days · Updated 2026-12-01 18:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -56,4 +56,3 @@ Software engineering new-grad and entry-level roles in Canada.
 | 🔥 Affirm | Software Engineer 1 - Fullstack - Search | Remote in Canada |  |  | CA\$49–CA\$73/hr | 2026-10-15 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8017342003) |
 | Konrad Group | Mobile Developer Entry Level | Toronto, ON, Canada |  |  | CA\$41–CA\$46/hr | 2026-10-05 | [Apply](https://boards.greenhouse.io/embed/job_app?token=7976082003) |
 | Motorola | Junior Software Engineer - AI Agent Platform | Remote in Canada |  |  |  | 2026-10-04 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300) |
-| Citco | Junior AI Engineer | Halifax Regional Municipality, NS, Canada |  |  |  | 2026-10-02 | [Apply](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20545) |
