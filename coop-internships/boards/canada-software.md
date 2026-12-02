@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**74 open** · newest first · removed when closed or after 30 days · Updated 2026-12-01 18:31 ET
+**75 open** · newest first · removed when closed or after 30 days · Updated 2026-12-02 13:27 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,13 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Klick | Associate Data Solutions Consultant Intern | Toronto, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$31–CA\$34/hr | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
+| Klick | Associate Analyst Intern | Toronto, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$29/hr | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670459) |
+| Zynga | Machine Learning Engineer Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$35–CA\$39/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004) |
+| Bruce Power | Data Analytics Development Student Intern | Ontario, Canada |  |  |  | 2026-11-30 | [Apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) |
+| Magna | AI Vision & Machine Learning Co-op | Brampton, ON, Canada |  |  | CA\$21.60–CA\$26.46/hr | 2026-11-30 | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) |
+| 🔥 NVIDIA | Deep Learning Software Engineer Intern | Toronto, ON, Canada, Canada (+1) | Summer 2027 |  | CA\$29–CA\$69/hr | 2026-11-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) |
+| OLG | Data & Analytics Student Intern | Toronto, ON, Canada, Sault Ste. Marie, ON, Canada | Winter/Spring 2027 |  | CA\$18.50–CA\$28.50/hr | 2026-11-30 | [Apply](https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Data---Analytics-Student_R26_00739) |
 | Qualcomm | Embedded Software Engineering Intern - Interim Engineering Intern - Systems | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-30 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722433802) |
 | KPMG | AI Builder Intern/Co-op | Montreal, QC, Canada, Toronto, ON, Canada (+2) | Summer 2027 |  | CA\$24–CA\$30/hr | 2026-11-30 | [Apply](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) |
 | Bank of Montreal | Data Analyst Intern Co-op | Toronto, ON, Canada | Summer 2027 |  | CA\$22–CA\$48/hr | 2026-11-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930) |
@@ -31,7 +38,6 @@ Software, data, and AI co-ops and internships in Canada.
 | 🔥 NVIDIA | Developer Technology Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$86/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178) |
 | 🔥 NVIDIA | Finance AI Engineer Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$71/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131) |
 | 🔥 NVIDIA | Software Engineer Intern - Simulation Technology | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$86/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) |
-| City of Campbell River | OMS Project Co-op - Capital Projects | Campbell River, BC, Canada | Winter/Spring 2027 |  | CA\$24.97/hr | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/CityOfCampbellRiver/744000163555848) |
 | KPMG | Junior Risk Analyst Intern | Toronto, ON, Canada, Victoria, BC, Canada (+12) |  |  | CA\$23–CA\$29/hr | 2026-11-24 | [Apply](https://careers.kpmg.ca/jobs/38148?icims=1&lang=en-us) |
 | Zynga | Software Engineer Intern | Toronto, ON, Canada |  |  | CA\$35–CA\$39/hr | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004) |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada |  |  |  | 2026-11-23 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10735) |
@@ -62,12 +68,9 @@ Software, data, and AI co-ops and internships in Canada.
 | Critical Environment Technologies | Computer Science Co-op | Delta, BC, Canada |  |  | CA\$21/hr | 2026-11-17 | [Apply](https://cetci.bamboohr.com/careers/92/) |
 | Angel Host | AI Product Engineer Intern Co-op | Montreal, QC, Canada | Winter/Spring 2026, Winter/Spring 2027 | Canadian citizen/PR |  | 2026-11-17 | [Apply](https://angelhost.bamboohr.com/careers/123/) |
 | Birdseye Security Solutions | Software Developer Intern | Mississauga, ON, Canada |  |  |  | 2026-11-17 | [Apply](https://birdseyeaccount.bamboohr.com/careers/286/) |
-| OLG | Forensic Investigations Intern | Sault Ste. Marie, ON, Canada | Winter/Spring 2027 |  | CA\$18.50–CA\$28.50/hr | 2026-11-16 | [Apply](https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Sault-Ste-Marie-Ontario-Canada/Student---Forensic-Investigations_R26_00701) |
 | W.W. Grainger | Customer Experience Intern | Thornhill, Vaughan, ON, Canada | Summer 2027 |  | CA\$25/hr | 2026-11-13 | [Apply](https://jobs.grainger.com/Canada/job/THORNHILL-GCAN-Customer-Experience-Intern-ON-L3T-7W8/1450621700/?ats=successfactors) |
 | Avanade | Data Engineering Intern | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$25/hr | 2026-11-12 | [Apply](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Winter-Internship---Canada-2027_R00371984) |
-| Ciena | Technical Solution Engineer Intern - SE&I | Montreal, QC, Canada, Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$25.50–CA\$35/hr | 2026-11-12 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Technical-Solution-Engineer--Intern---SE-I_R032114) |
 | 🔥 Huawei | Researcher Intern - Embodied AI | Edmonton, AB, Canada |  |  | CA\$50–CA\$74/hr | 2026-11-12 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-3) |
-| TMX Group | AI Engineer Intern | Toronto, ON, Canada | Winter/Spring 2027 | Canada work auth | CA\$25–CA\$28/hr | 2026-11-11 | [Apply](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680) |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | Summer 2027 |  |  | 2026-11-09 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677) |
 | Qualcomm | Firmware Engineering Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-09 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722038614) |
 | Brave | Software Engineer Intern | Remote in Canada | Fall 2026 |  | CA\$35/hr | 2026-11-06 | [Apply](https://job-boards.greenhouse.io/brave/jobs/8360001) |
@@ -82,5 +85,3 @@ Software, data, and AI co-ops and internships in Canada.
 | Ciena | Software Developer Co-op Intern | Remote in Canada, Québec City, QC, Canada | Winter/Spring 2027 |  | CA\$25.50–CA\$35/hr | 2026-11-02 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046) |
 | Qualcomm | Deep Learning Research Intern | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-02 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721913898) |
 | Textron | Information Technology Intern - Information Technology | Mirabel, QC, Canada | Winter/Spring 2027 |  |  | 2026-11-02 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=345269) |
-| Tecsys | Developer Intern | Montreal, QC, Canada |  |  |  | 2026-11-02 | [Apply](https://apply.workable.com/tecsys/j/D61D5FB9AB/apply) |
-| 🔥 NVIDIA | Math Libraries Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$86/hr | 2026-11-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449) |

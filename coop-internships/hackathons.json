@@ -210,6 +210,19 @@
     "source": "mlh"
   },
   {
+    "name": "QHacks",
+    "location": "Kingston, Ontario",
+    "url": "https://qhacks.io",
+    "starts_at": "2027-01-29T22:00:00Z",
+    "ends_at": "2027-01-31T20:00:00Z",
+    "deadline_at": "",
+    "deadline_kind": "",
+    "when": "JAN 29 - 31",
+    "status": "Upcoming",
+    "tier": "major",
+    "source": "mlh"
+  },
+  {
     "name": "HackBU",
     "location": "Vestal, NY",
     "url": "https://hackbu.org/",
@@ -244,32 +257,6 @@
     "deadline_at": "",
     "deadline_kind": "",
     "when": "FEB 05 - 07",
-    "status": "Upcoming",
-    "tier": "major",
-    "source": "mlh"
-  },
-  {
-    "name": "UGAHacks",
-    "location": "Athens , Georgia",
-    "url": "https://12.ugahacks.com/",
-    "starts_at": "2027-02-05T22:00:00Z",
-    "ends_at": "2027-02-07T20:30:00Z",
-    "deadline_at": "",
-    "deadline_kind": "",
-    "when": "FEB 05 - 07",
-    "status": "Upcoming",
-    "tier": "major",
-    "source": "mlh"
-  },
-  {
-    "name": "SpartaHack",
-    "location": "East Lansing, Michigan",
-    "url": "https://www.spartahack.com/",
-    "starts_at": "2027-02-06T01:11:11Z",
-    "ends_at": "2027-02-07T23:59:59Z",
-    "deadline_at": "",
-    "deadline_kind": "",
-    "when": "FEB 06 - 07",
     "status": "Upcoming",
     "tier": "major",
     "source": "mlh"
