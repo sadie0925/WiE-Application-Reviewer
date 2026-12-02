@@ -2,15 +2,17 @@ name: Co-op Sync Listings
 
 on:
   schedule:
-    # GitHub will not run a workflow every second. Five minutes is the
-    # shortest schedule it allows. Each run updates the boards if a new
-    # role or hackathon has shown up in the feeds since the last check.
+    # GitHub's own schedule is best-effort (in practice a few runs a day),
+    # so it is only a backup. The main trigger is cron-job.org, which calls
+    # the workflow_dispatch API every 10 minutes (see HANDOFF / README).
     - cron: "*/5 * * * *"
+  # Manual "Run workflow" button, and the API call cron-job.org makes.
   workflow_dispatch:
 
 concurrency:
   group: coop-sync-listings
-  cancel-in-progress: true
+  # A new run waits for the current one instead of cancelling it mid-save.
+  cancel-in-progress: false
 
 jobs:
   sync:
