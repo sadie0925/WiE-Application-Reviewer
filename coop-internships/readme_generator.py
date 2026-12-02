@@ -78,12 +78,13 @@ def _sort_key(listing: dict) -> tuple:
     )
 
 
-def _max_age_days() -> int:
+def _max_age_days(key: str = "max_age_days", default: int = 30) -> int:
+    """How long roles stay up, from config.json (internships: max_age_days, new grad: new_grad_max_age_days)."""
     path = Path(__file__).parent / "config.json"
     try:
-        return int(json.loads(path.read_text(encoding="utf-8")).get("max_age_days", 30))
+        return int(json.loads(path.read_text(encoding="utf-8")).get(key, default))
     except (OSError, ValueError, TypeError, json.JSONDecodeError):
-        return 30
+        return default
 
 
 def format_date(timestamp: int) -> str:
@@ -181,7 +182,7 @@ def _render_board(board: dict, listings: list[dict], now: str, max_age_days: int
     age_note = (
         f"removed when closed or after {max_age_days} days"
         if board.get("track") == "intern"
-        else "removed when closed or after 60 days"
+        else f"removed when closed or after {_max_age_days('new_grad_max_age_days', 60)} days"
     )
     lines = [
         f"# {board['title']}",
@@ -370,7 +371,7 @@ def update_readme(
         "",
         f"**{len(active)} open listings** · newest first · Updated {now}",
         "",
-        f"Internships are removed after **{max_age_days} days** and new-grad roles after **60 days**, "
+        f"Internships are removed after **{max_age_days} days** and new-grad roles after **{_max_age_days('new_grad_max_age_days', 60)} days**, "
         "or sooner if the posting closes. "
         "Roles open in both countries appear on both country pages.",
         "",
