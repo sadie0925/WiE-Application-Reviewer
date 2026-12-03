@@ -158,6 +158,19 @@
     "source": "mlh"
   },
   {
+    "name": "Boilermake XIV",
+    "location": "West Lafayette, Indiana",
+    "url": "https://boilermake.org/",
+    "starts_at": "2027-01-22T22:00:00Z",
+    "ends_at": "2027-01-24T21:00:00Z",
+    "deadline_at": "",
+    "deadline_kind": "",
+    "when": "JAN 22 - 24",
+    "status": "Upcoming",
+    "tier": "major",
+    "source": "mlh"
+  },
+  {
     "name": "Hoya Hacks",
     "location": "Washington, DC",
     "url": "https://www.hoyahacks.com/",
@@ -215,6 +228,19 @@
     "url": "https://qhacks.io",
     "starts_at": "2027-01-29T22:00:00Z",
     "ends_at": "2027-01-31T20:00:00Z",
+    "deadline_at": "",
+    "deadline_kind": "",
+    "when": "JAN 29 - 31",
+    "status": "Upcoming",
+    "tier": "major",
+    "source": "mlh"
+  },
+  {
+    "name": "HackHive",
+    "location": "Oshawa, Ontario",
+    "url": "https://www.hackhive.ca/",
+    "starts_at": "2027-01-29T23:30:00Z",
+    "ends_at": "2027-01-31T21:00:00Z",
     "deadline_at": "",
     "deadline_kind": "",
     "when": "JAN 29 - 31",
