@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**28 open** · newest first · removed when closed or after 30 days · Updated 2026-12-03 14:48 ET
+**27 open** · newest first · removed when closed or after 30 days · Updated 2026-12-04 05:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in Canada (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Canadian Tire | Business Analyst Student Intern - Months | Mississauga, ON, Canada | Winter/Spring 2027 |  | CA\$23–CA\$30/hr | 2026-12-02 | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743) |
 | Blue Robotics | Electronics Design Co-op | Victoria, BC, Canada | Summer 2027 |  | CA\$30/hr | 2026-12-02 | [Apply](https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c) |
 | WSP | Electrical Engineering Intern - Multiple Teams | Sherbrooke, QC, Canada |  |  | CA\$21.50–CA\$30.25/hr | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100185) |
 | Intercept | Product Co-op | Toronto, ON, Canada | Summer 2027 |  |  | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/48/) |
@@ -36,5 +37,3 @@ Other co-ops and internships in Canada (not software).
 | 🔥 NVIDIA | Product Management Space Compute MBA Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-11-08 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628) |
 | Qualcomm | Digital Design Engineer Intern - Interim Engineering Intern - Systems | Toronto, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-06 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722005254) |
 | Equitable Bank | Product Management Intern - Digital Banking | Toronto, ON, Canada | Winter/Spring 2027 |  |  | 2026-11-04 | [Apply](https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1/apply) |
-| Kabam | Operations Product Manager Co-op | Vancouver, BC, Canada | Winter/Spring 2027 |  | CA\$20–CA\$25/hr | 2026-11-03 | [Apply](https://jobs.lever.co/kabam/3c37f284-4ba4-4f74-93f7-d224b910e5c9/apply) |
-| Xanadu | Photonics Test Engineer Intern | Toronto, ON, Canada |  |  | CA\$40–CA\$45/hr | 2026-11-03 | [Apply](https://xanadu.careers.hibob.com/jobs/fa179125-845b-4a10-a648-75c1cc20bda4) |
