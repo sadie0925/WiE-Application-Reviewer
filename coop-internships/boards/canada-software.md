@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**73 open** · newest first · removed when closed or after 30 days · Updated 2026-12-04 05:02 ET
+**74 open** · newest first · removed when closed or after 30 days · Updated 2026-12-04 13:52 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,11 +10,11 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Hammond Power Solutions | HRIS & Data Analytics Co-op | Guelph, ON, Canada | Winter/Spring 2027 |  | CA\$22.50/hr | 2026-12-04 | [Apply](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63) |
 | 4AG Robotics | Multidisciplinary Data Analyst Co-op | British Columbia, Canada, Salmon Arm, BC, Canada | Winter/Spring 2027 |  | CA\$25–CA\$31/hr | 2026-12-03 | [Apply](https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc) |
 | 4AG Robotics | Robotics Software Co-op | Salmon Arm, BC, Canada | Winter/Spring 2027 |  | CA\$25–CA\$31/hr | 2026-12-03 | [Apply](https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077) |
 | 🔥 Huawei | Researcher Intern - Physical AI | Montreal, QC, Canada |  |  | CA\$50–CA\$74/hr | 2026-12-03 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) |
 | Qualcomm | AI/ML Research Intern - Autonomous Agents | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-12-02 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696) |
-| Blackberry | Open Source Software Developer Co-op | Ottawa, ON, Canada |  |  | CA\$21–CA\$28/hr | 2026-12-02 | [Apply](https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260370) |
 | Harris Computer | Stagiaire agent de soutien en informatique Intern | Rimouski, QC, Canada |  |  |  | 2026-12-02 | [Apply](https://harriscomputer.wd3.myworkdayjobs.com/1/job/Office---Rimouski---SCF/Stagiaire-agent-de-soutien-en-informatique_R0475158) |
 | Manulife Financial | Business Intelligence Analyst Co-op | Waterloo, ON, Canada |  |  | CA\$26–CA\$37/hr | 2026-12-02 | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126) |
 | Twin Labs | Research Engineer Intern - Core Platform | Remote in Åland Islands |  |  |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) |
@@ -77,6 +77,7 @@ Software, data, and AI co-ops and internships in Canada.
 | 🔥 Huawei | Researcher Intern - Embodied AI | Edmonton, AB, Canada |  |  | CA\$50–CA\$74/hr | 2026-11-12 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-3) |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | Summer 2027 |  |  | 2026-11-09 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677) |
 | Qualcomm | Firmware Engineering Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-09 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722038614) |
+| Blackberry | Marketing Data & AI Analyst Intern | Waterloo, ON, Canada | Winter/Spring 2027 |  | CA\$19–CA\$24/hr | 2026-11-08 | [Apply](https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327) |
 | Brave | Software Engineer Intern | Remote in Canada | Fall 2026 |  | CA\$35/hr | 2026-11-06 | [Apply](https://job-boards.greenhouse.io/brave/jobs/8360001) |
 | DataRobot | Software Design Engineer Intern | Boston, MA, Seattle, WA (+1) |  |  |  | 2026-11-05 | [Apply](https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764) |
 | Qualcomm | Driver and Tools Developer Intern - Telemetry Firmware | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-05 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721989047) |
