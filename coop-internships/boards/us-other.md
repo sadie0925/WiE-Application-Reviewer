@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**270 open** · newest first · removed when closed or after 30 days · Updated 2026-12-04 20:27 ET
+**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-05 04:29 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 TerraPower | Operations Technical Data Intern | Everett, WA | Summer 2027 | US citizenship | \$23.15–\$52.85/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
 | Saab | Systems Engineering Co-op | East Syracuse, NY | Summer 2027 | US citizenship | \$20.27–\$22.30/hr | 2026-12-04 | [Apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1) |
 | Xometry | Marketing Analytics Intern | Lexington, KY, North Bethesda, MD | Summer 2027 | US work auth | \$20/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
 | Ambiq | Verification Engineer Intern | Austin, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009) |
@@ -273,10 +274,3 @@ Other co-ops and internships in the United States (not software).
 | GlobalFoundries | Device Engineer Intern - Silicon Photonics | Malta, NY | Summer 2027 |  | \$20–\$40/hr | 2026-11-05 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604264) |
 | REGENT | Energy Storage System Intern | North Kingstown, RI | Summer 2026 |  |  | 2026-11-05 | [Apply](https://jobs.ashbyhq.com/regent/ddde6e0f-38ba-4e95-abff-eceb8a79a4d3/application?embed=true) |
 | DwyerOmega | Sensors Engineer Intern | Westerville, OH | Summer 2027 | No sponsorship | \$22–\$30/hr | 2026-11-05 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640964) |
-| General Dynamics Mission Systems | Engineer Intern - Infrastructure Hardware/Network | Pittsfield, MA |  | US citizenship, No sponsorship | \$22–\$29.25/hr | 2026-11-05 | [Apply](https://careers-gdms.icims.com/jobs/75025/job?mobile=true&needsRedirect=false) |
-| Peraton | Social Media & Marketing Analyst Intern | San Diego, CA | Summer 2027 | US citizenship, No sponsorship | \$22–\$25/hr | 2026-11-05 | [Apply](https://careers-peraton.icims.com/jobs/171546/job?mobile=true&needsRedirect=false) |
-| Peraton | Electrical Engineer Intern | Topeka, KS | Summer 2027 | US clearance, US citizenship, No sponsorship | \$24.50/hr | 2026-11-05 | [Apply](https://careers-peraton.icims.com/jobs/172055/job?mobile=true&needsRedirect=false) |
-| Texas Instruments | Digital Design Verification Engineer Intern | Santa Clara, CA |  | No sponsorship, US work auth |  | 2026-11-04 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019665) |
-| Texas Instruments | Analog Design Verification Engineer Intern | Santa Clara, CA |  |  |  | 2026-11-04 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019663) |
-| Texas Instruments | Analog IC Design Engineer Intern | Santa Clara, CA |  |  |  | 2026-11-04 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019660) |
-| 🔥 Meta | Hardware Systems Architecture Intern - Performance & Workload Analysis | Redmond, WA |  |  | \$39–\$69/hr | 2026-11-04 | [Apply](https://www.metacareers.com/jobs/1296272445973940) |

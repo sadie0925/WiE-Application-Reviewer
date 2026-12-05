@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**745 open** · newest first · removed when closed or after 30 days · Updated 2026-12-04 20:27 ET
+**732 open** · newest first · removed when closed or after 30 days · Updated 2026-12-05 04:29 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Starfish Space | Software Engineer Intern | Tukwila, WA | Summer 2027 | US citizenship, US person, No sponsorship | \$30–\$35/hr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
 | Honeywell | Full Stack Data Engineer Co-op | Atlanta, GA |  |  |  | 2026-12-04 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301) |
 | Honeywell | Data Engineer Intern - Data Engineering | Atlanta, GA |  |  |  | 2026-12-04 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289) |
 | Texas Instruments | Magnetics Systems Engineer Intern | Santa Clara, CA |  |  |  | 2026-12-04 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327) |
@@ -31,6 +32,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-04 | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) |
 | Chick-fil-A | Digital Transformation and Technology Software Engineer Intern - Summer 2027 | Atlanta, GA | Summer 2027 |  |  | 2026-12-04 | [Apply](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us) |
 | 🔥 Tesla | Software Engineer Intern - Robotaxi | Austin, TX | Summer 2027 |  |  | 2026-12-03 | [Apply](https://www.tesla.com/careers/search/job/291830) |
+| Applied Materials | Product Line Management Intern | Santa Clara, CA | Summer 2027 |  |  | 2026-12-03 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872) |
 | ASML | Repair and Reuse Database Intern | San Diego, CA |  |  |  | 2026-12-03 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614) |
 | Bloom Nutrition | Influencer Marketing Data Analyst Intern | Austin, TX | Winter/Spring 2027 |  |  | 2026-12-03 | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429) |
 | Bloomberg Industry Group | Engineering Intern - News Automation | Arlington County, Arlington, VA |  |  |  | 2026-12-03 | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017) |
@@ -49,6 +51,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Rescale | Agentic AI Solutions Intern | Remote in USA | Winter/Spring 2027 | US person, US work auth | \$41.73/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true) |
 | Rescale | Software Engineer Intern - AI | Remote in USA |  | US person, US work auth | \$48.45/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application?embed=true) |
 | Skanska | Data Intern | Charlotte, NC |  |  |  | 2026-12-03 | [Apply](https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false) |
+| 🔥 Snap | Research Intern | Bellevue, WA | Summer 2027 |  | \$51.92–\$57.69/hr | 2026-12-03 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689) |
 | Sunday Robotics | Robotics Systems Engineer Intern | Redwood City, CA | Winter/Spring 2027 |  | \$35/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true) |
 | T-Mobile | Software Engineer Intern | Atlanta, GA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-03 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169) |
 | T-Mobile | Software Engineering AI & Data Intelligence Intern | Bellevue, WA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-03 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
@@ -727,7 +730,6 @@ Software, data, and AI co-ops and internships in the United States.
 | S&P Global | Managed Data Services Intern - Ilevel - GP Mds | Dallas, TX | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-11-05 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--iLevel---GP-MDS_332651-1) |
 | Samsung | AI Data Analyst Intern | Plano, TX |  | No sponsorship |  | 2026-11-05 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Samsung-Care-AI-Data-Analytic-Intern_R121971-1) |
 | 🔥 Shield AI | Perception Software Engineering Intern - Hardware Test - Software Engineering | Seattle, WA | Summer 2027 |  | \$35–\$75/hr | 2026-11-05 | [Apply](https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true) |
-| Trimble | AI Automation Intern | Dayton, OH, Westminster, CO |  |  | \$25.43–\$38.17/hr | 2026-11-05 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/AI-Automation-Intern_R58148) |
 | TTM Technologies | Software Engineer Intern | Syracuse, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23–\$36/hr | 2026-11-05 | [Apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253) |
 | United Parcel Service | Summer Engineer Intern | Middleburg Heights, OH | Summer | US citizenship |  | 2026-11-05 | [Apply](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---MIDDLEBURG-HEIGHTS-OHMID/XMLNAME-2027-Summer-Engineering-Intern---Cleveland-OH_R26039950) |
 | Vizient | Intern Revenue Intelligence - Revenue Intelligence | Centennial, CO, Chicago, IL (+1) | Summer 2027 |  | \$25/hr | 2026-11-05 | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Revenue-Intelligence_36048R-1) |
@@ -740,18 +742,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Johns Hopkins Applied Physics Laboratory | Maritime Software Development Intern - Maritime Software Development - Ocean Systems and Engineering | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-11-05 | [Apply](https://careers.jhuapl.edu/jobs/60820?icims=1&lang=en-us) |
 | PPL | AI Governance & Automation Intern | Louisville, KY, Providence, RI (+1) | Summer 2027 |  |  | 2026-11-05 | [Apply](https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us) |
 | Hearst | Software Engineer Intern | Carmel, IN |  |  | \$20–\$22/hr | 2026-11-05 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466334009) |
-| Liberty Mutual | Analyst Development Intern | Boston, MA, Seattle, WA (+1) | Summer 2027 | No sponsorship, US work auth | \$23.50–\$27/hr | 2026-11-05 | [Apply](https://campus-libertymutual.icims.com/jobs/122764/job?mobile=true&needsRedirect=false) |
-| Blackhawk Network Holdings | Technology Intern | Coppell, TX | Summer 2027 |  | \$25–\$35/hr | 2026-11-05 | [Apply](https://careers-blackhawknetwork.icims.com/jobs/26866/job?mobile=true&needsRedirect=false) |
-| IDeaS | Software Developer Intern | Bloomington, MN |  | No sponsorship, US work auth |  | 2026-11-05 | [Apply](https://ideas-sas.icims.com/jobs/42665/job?mobile=true&needsRedirect=false) |
-| Novelis | Automotive Engineering Co-op | Kennesaw, GA | Summer 2027 |  |  | 2026-11-05 | [Apply](https://careers-novelis.icims.com/jobs/53836/job?mobile=true&needsRedirect=false) |
-| Peraton | Cyber Research Intern | West Lafayette, IN, Basking Ridge, Bernards, NJ (+2) | Summer 2027 | US citizenship, No sponsorship | \$25/hr | 2026-11-05 | [Apply](https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false) |
-| 🔥 PayPal | Machine Learning Engineer Intern | San Jose, CA | Summer 2027 | No sponsorship, US work auth | \$50–\$59/hr | 2026-11-04 | [Apply](https://paypal.eightfold.ai/careers/job/274922983149) |
-| 🔥 PayPal | Data Scientist Intern | San Jose, CA | Summer 2027 | No sponsorship, US work auth | \$32–\$55/hr | 2026-11-04 | [Apply](https://paypal.eightfold.ai/careers/job/274922982821) |
-| 🔥 PayPal | Mobile Engineer Intern | Austin, TX, San Jose, CA (+3) | Summer 2027 | No sponsorship, US work auth | \$27–\$55/hr | 2026-11-04 | [Apply](https://paypal.eightfold.ai/careers/job/274922982818) |
-| 🔥 PayPal | Software Engineer Intern | Austin, TX, San Jose, CA (+3) | Summer 2027 | No sponsorship, US work auth | \$27–\$55/hr | 2026-11-04 | [Apply](https://paypal.eightfold.ai/careers/job/274922982814) |
-| 🔥 Meta | Research Scientist Intern - Generative AI & Computational Photography | Redmond, WA |  |  | \$44–\$73/hr | 2026-11-04 | [Apply](https://www.metacareers.com/jobs/2862704290847533) |
-| 🔥 Meta | Research Scientist Intern - Monetization Ranking & AI Foundations | Menlo Park, CA, Sunnyvale, CA |  |  | \$44–\$73/hr | 2026-11-04 | [Apply](https://www.metacareers.com/jobs/1920724172670221) |
-| 🔥 Meta | ASIC EDA Infrastructure Engineer Intern | Sunnyvale, CA |  |  | \$38–\$69/hr | 2026-11-04 | [Apply](https://www.metacareers.com/jobs/1883872846321140) |
-| 🔥 Meta | Research Scientist Intern - Spatial Reasoning & Localization | Boston, MA, Redmond, WA |  |  | \$44–\$73/hr | 2026-11-04 | [Apply](https://www.metacareers.com/jobs/1218542847568705) |
-| John Deere | Product Engineering Student Intern - Product Engineering | Urbandale, IA |  | No sponsorship | \$15–\$40/hr | 2026-11-04 | [Apply](https://johndeere.eightfold.ai/careers/job/137483675893) |
-| Berkshire Hathaway Energy | Renewable Generation Performance Intern | Des Moines, IA | Summer 2027 |  | \$23–\$29/hr | 2026-11-04 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006008) |
