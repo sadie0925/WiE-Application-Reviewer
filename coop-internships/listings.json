@@ -1,5 +1,1056 @@
 [
   {
+    "id": "57fb29f0-9d9b-4f8b-9b8c-fd720f83679a",
+    "company_name": "Honeywell",
+    "company_url": "https://simplify.jobs/c/Honeywell",
+    "title": "Full Stack Data Engineer Co-op",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796428629,
+    "date_updated": 1796428849,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "4eaf54ce-974c-4b66-bd79-a8cec622049c",
+    "company_name": "Honeywell",
+    "company_url": "https://simplify.jobs/c/Honeywell",
+    "title": "Data Engineer Intern - Data Engineering",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796428628,
+    "date_updated": 1796428848,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "2f3d6073-f309-4fdb-9856-2d6401ad7f2c",
+    "company_name": "Hammond Power Solutions",
+    "company_url": "https://simplify.jobs/c/Hammond-Power-Solutions",
+    "title": "Software Developer – AI Co-op",
+    "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6",
+    "locations": [
+      "Guelph, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796428252,
+    "date_updated": 1796428311,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "fab37e54-4d7a-4b10-b7ee-b9c4d1a22424",
+    "company_name": "Hammond Power Solutions",
+    "company_url": "https://simplify.jobs/c/Hammond-Power-Solutions",
+    "title": "Simulation Platform Developer Co-op",
+    "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5",
+    "locations": [
+      "Guelph, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796428251,
+    "date_updated": 1796428264,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$23/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "9a0917ba-9e36-48af-9ee3-a77523dac5df",
+    "company_name": "Texas Instruments",
+    "company_url": "https://simplify.jobs/c/Texas-Instruments",
+    "title": "Magnetics Systems Engineer Intern",
+    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796428104,
+    "date_updated": 1796428279,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "c71018e3-39e1-4373-aca4-021438ff3b22",
+    "company_name": "Kawartha Dairy",
+    "company_url": "https://simplify.jobs/c/Kawartha-Dairy",
+    "title": "Sales Analytics Student Intern - Sales Strategy & Business Analytics",
+    "url": "https://kawartha.bamboohr.com/careers/694/",
+    "locations": [
+      "Kawartha Lakes, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796427673,
+    "date_updated": 1796427759,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "Canada work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "e55aaa90-b753-4297-92ee-e5b2204a1c52",
+    "company_name": "Saab",
+    "company_url": "https://simplify.jobs/c/Saab",
+    "title": "Systems Engineering Co-op",
+    "url": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1",
+    "locations": [
+      "East Syracuse, NY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796426981,
+    "date_updated": 1796427014,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$20.27–$22.30/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Hardware Systems Integration"
+    ]
+  },
+  {
+    "id": "d1770926-9ba9-4784-ae99-9765ea1edbb4",
+    "company_name": "Global Lending Services",
+    "company_url": "https://simplify.jobs/c/Global-Lending-Services",
+    "title": "Data Developer",
+    "url": "https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply",
+    "locations": [
+      "Greenville, SC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796426797,
+    "date_updated": 1796426824,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "50d57005-a641-4086-83a9-eb863993571d",
+    "company_name": "McKinstry",
+    "company_url": "https://simplify.jobs/c/McKinstry",
+    "title": "AI Intern",
+    "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796426657,
+    "date_updated": 1796426824,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$26/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "c9d27c80-dd80-4ceb-9270-c5a733dfbfeb",
+    "company_name": "McKinstry",
+    "company_url": "https://simplify.jobs/c/McKinstry",
+    "title": "AI Software Development Intern",
+    "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796426657,
+    "date_updated": 1796426824,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$26/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "6ffa1b67-1310-4d22-ac83-ad835ddadd12",
+    "company_name": "Microsoft",
+    "company_url": "https://simplify.jobs/c/Microsoft",
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113844",
+    "locations": [
+      "Annapolis Junction, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796426477,
+    "date_updated": 1796426679,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$41–$88/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "4ddd3857-d361-49d5-8681-942b34a1fbb4",
+    "company_name": "Amazon",
+    "company_url": "https://simplify.jobs/c/Amazon",
+    "title": "Software Development Engineer - AWS Neuron Graph Compiler",
+    "url": "https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
+    "locations": [
+      "Cupertino, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796425818,
+    "date_updated": 1796425924,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$71/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
+  },
+  {
+    "id": "e48f9440-9bcc-4b3a-8972-a54fc764bbc1",
+    "company_name": "Tesla",
+    "company_url": "https://simplify.jobs/c/Tesla",
+    "title": "Service Engineer Intern - Product Support Engineer - Service Engineering",
+    "url": "https://www.tesla.com/careers/search/job/292179",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796425565,
+    "date_updated": 1796425782,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "5d78fec5-505e-45bf-9cfd-a4487d68b865",
+    "company_name": "North Carolina's Electric Cooperatives",
+    "company_url": "https://simplify.jobs/c/North-Carolinas-Electric-Cooperatives",
+    "title": "Data Analyst Intern",
+    "url": "https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354",
+    "locations": [
+      "Raleigh, NC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796425409,
+    "date_updated": 1796425565,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "1a6786b0-124e-4cef-8339-bfc1223a65e7",
+    "company_name": "Johns Hopkins Applied Physics Laboratory",
+    "company_url": "https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory",
+    "title": "AI Engineer",
+    "url": "https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us",
+    "locations": [
+      "Laurel, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796424420,
+    "date_updated": 1796425752,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$48–$118/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "718f24a3-ca6d-488a-b40a-15dfb8673aae",
+    "company_name": "Tactile Medical",
+    "company_url": "https://simplify.jobs/c/Tactile-Medical",
+    "title": "Salesforce Software Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796423443,
+    "date_updated": 1796427726,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$24/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "f7c9ba99-ad33-4268-93de-ed319273a136",
+    "company_name": "Tactile Medical",
+    "company_url": "https://simplify.jobs/c/Tactile-Medical",
+    "title": "Digital Firmware Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796422719,
+    "date_updated": 1796427726,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$24/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "06de1bf6-78c0-46b5-9402-d1729c994fa2",
+    "company_name": "TerraPower",
+    "company_url": "https://simplify.jobs/c/TerraPower",
+    "title": "Digital Twin Developer Intern",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796421579,
+    "date_updated": 1796428814,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23.15–$40.22/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "b3ddfe2a-6c3c-4af3-a41f-84b7188f6f29",
+    "company_name": "TerraPower",
+    "company_url": "https://simplify.jobs/c/TerraPower",
+    "title": "AI Developer Intern - Finance",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796420948,
+    "date_updated": 1796428814,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23.15–$40.22/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "66afd4ab-a475-440c-aac5-f0942d381b46",
+    "company_name": "TerraPower",
+    "company_url": "https://simplify.jobs/c/TerraPower",
+    "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
+    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796419292,
+    "date_updated": 1796428814,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23.15–$40.22/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "2931db29-2799-41b1-bf8f-144ebf3ea046",
+    "company_name": "Tactile Medical",
+    "company_url": "https://simplify.jobs/c/Tactile-Medical",
+    "title": "Data Analytics Intern - Enablement",
+    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796418942,
+    "date_updated": 1796427757,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$24/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "86fdf543-5691-4cd8-b5fb-b0a1703cb0d9",
+    "company_name": "Xometry",
+    "company_url": "https://simplify.jobs/c/Xometry",
+    "title": "Marketing Analytics Intern",
+    "url": "https://job-boards.greenhouse.io/xometry/jobs/5317432007",
+    "locations": [
+      "Lexington, KY",
+      "North Bethesda, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796416065,
+    "date_updated": 1796428814,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$20/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "f13352d4-3dbc-4fe3-96c7-d318271fd3c1",
+    "company_name": "Auburn University",
+    "company_url": "https://simplify.jobs/c/Auburn-University",
+    "title": "Student Web Assistant Intern",
+    "url": "https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us",
+    "locations": [
+      "Auburn, AL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796414700,
+    "date_updated": 1796425820,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$12/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "c161d14b-1b79-4769-b991-4a635b9c442d",
+    "company_name": "Affirm",
+    "company_url": "https://simplify.jobs/c/Affirm",
+    "title": "Software Engineer 1 - Backend",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222698003",
+    "locations": [
+      "Remote in Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796412167,
+    "date_updated": 1796427032,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "CA$49–CA$73/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "c73832c2-dbf3-49aa-b1df-463ac0f69338",
+    "company_name": "Affirm",
+    "company_url": "https://simplify.jobs/c/Affirm",
+    "title": "Software Engineer 1 - Backend",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796412166,
+    "date_updated": 1796427035,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$55–$87/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "8bbd5dc8-0979-4d2b-8b70-56118b3207a3",
+    "company_name": "Mead & Hunt",
+    "company_url": "https://simplify.jobs/c/Mead-And-Hunt",
+    "title": "Junior Automation & AI Solutions Developer",
+    "url": "https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us",
+    "locations": [
+      "Milwaukee, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796410260,
+    "date_updated": 1796427370,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "46269850-88b4-4389-9530-03cb698df1dc",
+    "company_name": "DLH",
+    "company_url": "https://simplify.jobs/c/DLH",
+    "title": "AI & Technology Support Intern",
+    "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796408233,
+    "date_updated": 1796426824,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Certificate"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$25–$38/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "d97fdebd-ff83-49bc-be7c-ef097c4ef136",
+    "company_name": "Johns Hopkins Applied Physics Laboratory",
+    "company_url": "https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory",
+    "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
+    "url": "https://careers.jhuapl.edu/jobs/61308?icims=1&lang=en-us",
+    "locations": [
+      "Laurel, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796406300,
+    "date_updated": 1796425801,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.60–$47.95/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "f529b5df-4567-4deb-9583-3f13c03dd7f8",
+    "company_name": "Huawei",
+    "company_url": "https://simplify.jobs/c/Huawei-Tech",
+    "title": "Engineer Intern - Research",
+    "url": "https://huaweicanada.recruitee.com/o/intern-engineer-research",
+    "locations": [
+      "Markham, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796403738,
+    "date_updated": 1796428528,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$28–$50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Research",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "780a421e-85a2-42ff-b5dd-2ce7fea25aea",
+    "company_name": "Ambiq",
+    "company_url": "https://simplify.jobs/c/Ambiq",
+    "title": "Verification Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009",
+    "locations": [
+      "Austin, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796403123,
+    "date_updated": 1796427224,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
     "id": "dd1d239c-34c0-4547-acfd-78670f862c08",
     "company_name": "Ralliant",
     "company_url": "https://simplify.jobs/c/Ralliant",
@@ -70,6 +1121,41 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "3dae7c70-da42-46cf-b5cd-6111792c080c",
+    "company_name": "Integration Innovation (i3)",
+    "company_url": "https://simplify.jobs/c/I3",
+    "title": "Software Engineering Intern",
+    "url": "https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796398380,
+    "date_updated": 1796426688,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
       "Software Engineering"
     ]
   },
@@ -173,6 +1259,38 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "7154abf7-9403-4b4f-b702-044e3be867da",
+    "company_name": "H-E-B",
+    "company_url": "https://simplify.jobs/c/H-E-B",
+    "title": "Software Engineer 1",
+    "url": "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Austin, TX",
+      "San Antonio, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796364000,
+    "date_updated": 1796426327,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
       "Software Engineering"
     ]
   },
@@ -346,6 +1464,74 @@
     ]
   },
   {
+    "id": "13b3dca0-cc47-4910-95b4-b967d46c65c3",
+    "company_name": "Applied Materials",
+    "company_url": "https://simplify.jobs/c/Applied-Materials",
+    "title": "Software Engineer New Grad - BS/MS Degree",
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428104,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$50–$69/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "42828f60-4e94-49ac-9c56-a0d2ef5bbfe7",
+    "company_name": "Applied Materials",
+    "company_url": "https://simplify.jobs/c/Applied-Materials",
+    "title": "Systems Engineering Intern - Optics",
+    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428105,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
     "id": "ef61d0e9-01f8-4c6d-a590-f6bac4200599",
     "company_name": "ASML",
     "company_url": "https://simplify.jobs/c/ASML",
@@ -384,6 +1570,111 @@
     ]
   },
   {
+    "id": "6b8f7fe8-83f8-43d3-9fb5-f7c096675149",
+    "company_name": "ASML",
+    "company_url": "https://simplify.jobs/c/ASML",
+    "title": "Repair and Reuse Database Intern",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796426329,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "aca13a01-cf3c-4158-9d58-e0af668359c9",
+    "company_name": "Bank of Montreal",
+    "company_url": "https://simplify.jobs/c/BMO",
+    "title": "Workforce Analyst Co-op Intern",
+    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Workforce-Analyst--Winter-2027--Co-op-Internship----8-Months_R260031954",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428511,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$19–$38/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "d870bf46-b550-4296-97f7-f1c6388a3ad4",
+    "company_name": "Bloom Nutrition",
+    "company_url": "https://simplify.jobs/c/Bloom-Nutrition",
+    "title": "Influencer Marketing Data Analyst Intern",
+    "url": "https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429",
+    "locations": [
+      "Austin, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796425924,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "ea7f063a-652f-4ce4-bfa5-dfaaebcbf1f0",
     "company_name": "Bloomberg Industry Group",
     "company_url": "https://simplify.jobs/c/Bloomberg-Industry-Group",
@@ -414,6 +1705,107 @@
     "detail_desc_terms": "",
     "functions": [
       "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "04a4f0d1-c8c7-4288-90dc-3f6d303f44bc",
+    "company_name": "Booz Allen",
+    "company_url": "https://simplify.jobs/c/Booz-Allen",
+    "title": "Software Developer",
+    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/Software-Developer_R0254804",
+    "locations": [
+      "Arlington County, Arlington, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796426282,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$25–$52/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "8c1e487e-6864-42e4-bc7e-31354ddd43a4",
+    "company_name": "CACI",
+    "company_url": "https://simplify.jobs/c/CACI",
+    "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+    "url": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800",
+    "locations": [
+      "Houston, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796426108,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$31–$61/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "d7b5011c-3918-4460-a79e-e9a7d83d949a",
+    "company_name": "CACI",
+    "company_url": "https://simplify.jobs/c/CACI",
+    "title": "Systems/Software Engineer - Interface Development",
+    "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796426108,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$28–$56/hr",
+    "detail_auth": [
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
       "Software Engineering"
     ]
   },
@@ -496,6 +1888,533 @@
     ]
   },
   {
+    "id": "000a3aae-8aed-4224-9d84-d8e642e92b34",
+    "company_name": "Crane Co.",
+    "company_url": "https://simplify.jobs/c/Crane-Co",
+    "title": "Software Engineer Intern",
+    "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036",
+    "locations": [
+      "Lynnwood, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796427211,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$26–$31/hr",
+    "detail_auth": [
+      "US work auth",
+      "US person"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "4d5e8fe5-0c60-403c-9925-d819eab7129b",
+    "company_name": "Draper",
+    "company_url": "https://simplify.jobs/c/Draper",
+    "title": "Machine Intelligence Intern",
+    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212",
+    "locations": [
+      "Cambridge, MA",
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428449,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20–$45/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
+    "id": "1bfa7089-c40d-47eb-9d3b-26036b03d2c0",
+    "company_name": "First Financial Bank",
+    "company_url": "https://simplify.jobs/c/First-Financial-Bank",
+    "title": "Advanced Analytics & Product Delivery Intern",
+    "url": "https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796426871,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "ad9c8ead-a3f6-4eaf-81ab-43f550379e7b",
+    "company_name": "General Motors",
+    "company_url": "https://simplify.jobs/c/General-Motors",
+    "title": "Software Engineer AV HIL Platform and Services – Early Career",
+    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796427903,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$57–$73/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "72af3309-5d59-49ab-85b3-78fd0a27b5bf",
+    "company_name": "Jones Lang LaSalle",
+    "company_url": "https://simplify.jobs/c/Jones-Lang-LaSalle",
+    "title": "Data Analytics Intern",
+    "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796426176,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "be8dfc7e-49c9-4812-9edf-56c8f000bcb2",
+    "company_name": "Leidos",
+    "company_url": "https://simplify.jobs/c/Leidos",
+    "title": "Software Developer - EO/IR System Algorithm Development",
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428522,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$28–$50/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Computer Vision",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "d3be1e3b-4ca8-4269-9fb3-84792dcb76e2",
+    "company_name": "Littelfuse",
+    "company_url": "https://simplify.jobs/c/Littelfuse",
+    "title": "Engineering Intern - Industrial Fuses",
+    "url": "https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129",
+    "locations": [
+      "Champaign, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428506,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "4b96d5e9-4098-4b5c-9f9b-5a5cd8edd152",
+    "company_name": "Littelfuse",
+    "company_url": "https://simplify.jobs/c/Littelfuse",
+    "title": "Engineering Intern - Industrial Fuses",
+    "url": "https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129-1",
+    "locations": [
+      "Champaign, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796427784,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "693a5e35-7838-4182-8279-b68c6b1d4762",
+    "company_name": "NCR Voyix",
+    "company_url": "https://simplify.jobs/c/NCR-Voyix",
+    "title": "Software Engineer Intern",
+    "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428264,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "f29ad5c1-7ba3-4ef5-8641-9a8f9376305a",
+    "company_name": "Nike",
+    "company_url": "https://simplify.jobs/c/Nike",
+    "title": "Software Engineer 1 - CP&I",
+    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392",
+    "locations": [
+      "Beaverton, OR"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796427760,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "86fe6940-f296-4dc1-a921-65985edf985c",
+    "company_name": "OCLC",
+    "company_url": "https://simplify.jobs/c/OCLC",
+    "title": "Software Engineer Intern",
+    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982",
+    "locations": [
+      "Dublin, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428293,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "1901651a-186e-4dc7-9923-16657d8f70de",
+    "company_name": "OCLC",
+    "company_url": "https://simplify.jobs/c/OCLC",
+    "title": "Test Engineer Intern",
+    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980",
+    "locations": [
+      "Dublin, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428264,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "8e2cbe53-f1e9-40ac-b13e-5525a58c8eb8",
+    "company_name": "Parsons",
+    "company_url": "https://simplify.jobs/c/Parsons",
+    "title": "Computer Engineering Intern",
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428681,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.93–$40.14/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "c7579e78-6287-4eb5-83d1-2fc8dcb2519e",
+    "company_name": "Parsons",
+    "company_url": "https://simplify.jobs/c/Parsons",
+    "title": "Data Science Intern",
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428622,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.93–$40.14/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "cabe2b00-9374-4614-b8b4-b94d56ea38b6",
+    "company_name": "RaceTrac",
+    "company_url": "https://simplify.jobs/c/RaceTrac",
+    "title": "Data Governance Intern",
+    "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428699,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "716385b0-344e-48ec-90cc-ca93c0fd3f35",
     "company_name": "REGENT",
     "company_url": "https://simplify.jobs/c/REGENT",
@@ -525,6 +2444,119 @@
     "functions": [
       "Product Management",
       "Product"
+    ]
+  },
+  {
+    "id": "0feea282-5624-4bf3-8f10-5263e077bd59",
+    "company_name": "Rescale",
+    "company_url": "https://simplify.jobs/c/Rescale",
+    "title": "Agentic AI Solutions Intern",
+    "url": "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796427579,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$41.73/hr",
+    "detail_auth": [
+      "US work auth",
+      "US person"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "701f1b3d-ae3f-4501-b25e-8f2e1520863c",
+    "company_name": "Rescale",
+    "company_url": "https://simplify.jobs/c/Rescale",
+    "title": "Software Engineer Intern - AI",
+    "url": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application?embed=true",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796427581,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$48.45/hr",
+    "detail_auth": [
+      "US work auth",
+      "US person"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "08b77727-ec34-4ef2-84fb-becb7b69ef11",
+    "company_name": "Rivian and Volkswagen Group Technologies",
+    "company_url": "https://simplify.jobs/c/Rivian-And-Volkswagen-Group-Technologies",
+    "title": "Mechanical Lab Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796427726,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$45–$51/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
     ]
   },
   {
@@ -560,6 +2592,38 @@
     "functions": [
       "Full-Stack Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "77b437d8-3651-45a8-87be-06c97a7cf843",
+    "company_name": "Skanska",
+    "company_url": "https://simplify.jobs/c/Skanska",
+    "title": "Data Intern",
+    "url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428982,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
     ]
   },
   {
@@ -599,6 +2663,196 @@
       "Hardware Validation & Testing",
       "Hardware Engineering",
       "Hardware Systems Integration"
+    ]
+  },
+  {
+    "id": "68e52937-1caf-43ac-914a-cb537094b82a",
+    "company_name": "T-Mobile",
+    "company_url": "https://simplify.jobs/c/T-Mobile",
+    "title": "Software Engineer Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796429039,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$27–$50/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "b3ab30a1-a798-4bfe-a142-e67222dc89b9",
+    "company_name": "T-Mobile",
+    "company_url": "https://simplify.jobs/c/T-Mobile",
+    "title": "Software Engineering AI & Data Intelligence Intern",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796429038,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$27–$50/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "12c9cbe7-cfc0-4977-abc5-d1db7163857b",
+    "company_name": "Teza Technologies",
+    "company_url": "https://simplify.jobs/c/Teza-Technologies",
+    "title": "Quantitative Research Intern",
+    "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true",
+    "locations": [
+      "Austin, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796426839,
+    "category": "Quant",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Quantitative Research",
+      "Quantitative Finance"
+    ]
+  },
+  {
+    "id": "4abe913c-5aad-4235-8bd4-15ae51ff9496",
+    "company_name": "University Corporation for Atmospheric Research",
+    "company_url": "https://simplify.jobs/c/National-Center-For-Atmospheric-Research",
+    "title": "Student Intern",
+    "url": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1",
+    "locations": [
+      "Remote in USA",
+      "Boulder, CO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796428102,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23.41–$28.32/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": true,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "6b40d21a-c1fb-40c7-867b-c093208634df",
+    "company_name": "US Foods",
+    "company_url": "https://simplify.jobs/c/US-Foods",
+    "title": "Application Developer Intern",
+    "url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447",
+    "locations": [
+      "Rosemont, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796426513,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
     ]
   },
   {
@@ -2212,45 +4466,6 @@
     "functions": [
       "Full-Stack Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "56078e96-cea7-4dc4-a285-c79e13e91786",
-    "company_name": "GE Appliances",
-    "company_url": "https://simplify.jobs/c/GE-Appliances",
-    "title": "AI Lab Co-op: Synthetic Crowds & AI for Insights",
-    "url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474",
-    "locations": [
-      "Louisville, KY"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796256000,
-    "date_updated": 1796341163,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "AI & Machine Learning",
-      "Natural Language Processing & LLMs"
     ]
   },
   {
@@ -3930,39 +6145,6 @@
     ]
   },
   {
-    "id": "fc0ea2ce-b818-47a7-af19-eeb426077d5a",
-    "company_name": "Honeywell Aerospace",
-    "company_url": "https://simplify.jobs/c/Honeywell-Aerospace",
-    "title": "Software Engineer 1",
-    "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/129960",
-    "locations": [
-      "Minneapolis, MN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796255695,
-    "date_updated": 1796255850,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$37–$44/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship",
-      "US person"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "30f970e3-d807-44e8-9c02-6e0c2f6865e8",
     "company_name": "Emerson Electric",
     "company_url": "https://simplify.jobs/c/Emerson-Electric",
@@ -4788,44 +6970,6 @@
     "functions": [
       "Full-Stack Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "be4234b3-9857-49bd-957f-8dbf4ba0ee68",
-    "company_name": "PrizePicks",
-    "company_url": "https://simplify.jobs/c/PrizePicks",
-    "title": "Data Science Intern",
-    "url": "https://prizepicks.com/position?gh_jid=8209421003",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796233263,
-    "date_updated": 1796256212,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$30/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship",
-      "Work auth required"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
     ]
   },
   {
@@ -9469,6 +11613,44 @@
     ]
   },
   {
+    "id": "7c45a350-47ac-49d8-a0df-c58b8c558049",
+    "company_name": "Leidos",
+    "company_url": "https://simplify.jobs/c/Leidos",
+    "title": "Aviation Software Engineer Intern",
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796083200,
+    "date_updated": 1796169133,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23–$42/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "bbbe97d9-51f2-448e-9a51-5bfbedf138d2",
     "company_name": "Lennox International",
     "company_url": "https://simplify.jobs/c/Lennox-International",
@@ -13051,41 +15233,6 @@
     ]
   },
   {
-    "id": "b3f9a6f8-30fd-40f3-8980-0d58e1596b88",
-    "company_name": "Veradigm",
-    "company_url": "https://simplify.jobs/c/Veradigm",
-    "title": "Associate Software Engineer",
-    "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Associate-Software-Engineer_JR11219",
-    "locations": [
-      "Raleigh, NC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795996800,
-    "date_updated": 1796082488,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "Canada work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "8d74a4e0-6d9b-40bf-b64e-16d6d5ecc516",
     "company_name": "Micron Technology",
     "company_url": "https://simplify.jobs/c/Micron-Technology",
@@ -13191,43 +15338,6 @@
     "functions": [
       "Full-Stack Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "3e7d83ee-5381-4ad9-85cf-b2a3250d9452",
-    "company_name": "Water for Good",
-    "company_url": "https://simplify.jobs/c/Water-For-Good",
-    "title": "Impact Assessment and Reporting Intern",
-    "url": "https://waterforgood.bamboohr.com/careers/175/",
-    "locations": [
-      "Bentonville, AR"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795907620,
-    "date_updated": 1795907702,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Spring 2026"
-    ],
-    "program": "cs",
-    "detail_pay": "$14/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Spring 2026"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
     ]
   },
   {
@@ -15320,6 +17430,37 @@
     ]
   },
   {
+    "id": "b4da1054-8bb0-4994-ab28-a7d8190f5116",
+    "company_name": "TikTok",
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "title": "Backend Software Engineer - Data Lifecycle Management",
+    "url": "https://lifeattiktok.com/search/7710030288165996805",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795590887,
+    "date_updated": 1795590901,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$62–$152/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "6d9381cc-2655-4404-851d-efb28660dba7",
     "company_name": "Harvard Companies",
     "company_url": "https://simplify.jobs/c/Harvard-Companies",
@@ -17252,6 +19393,46 @@
     ]
   },
   {
+    "id": "5c4ff4e4-2ba8-4244-9b38-08135d57623f",
+    "company_name": "Johns Hopkins Applied Physics Laboratory",
+    "company_url": "https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory",
+    "title": "Robotics Intern",
+    "url": "https://careers.jhuapl.edu/jobs/61013?icims=1&lang=en-us",
+    "locations": [
+      "Laurel, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795552080,
+    "date_updated": 1795563568,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.60–$47.95/hr",
+    "detail_auth": [
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Robotics & Autonomous Systems",
+      "AI & Machine Learning"
+    ]
+  },
+  {
     "id": "23a7d465-f7ca-4589-9a09-1a20194f2d12",
     "company_name": "PatientPoint",
     "company_url": "https://simplify.jobs/c/PatientPoint",
@@ -17643,6 +19824,37 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "0b03f09e-f8ed-4344-8984-f9e750cc2440",
+    "company_name": "Microsoft",
+    "company_url": "https://simplify.jobs/c/Microsoft",
+    "title": "Software Engineer-Securing AI",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795488684,
+    "date_updated": 1795488879,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$41–$88/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
       "Software Engineering"
     ]
   },
@@ -21936,37 +24148,6 @@
     ]
   },
   {
-    "id": "f7351fa7-b0be-4ecd-bf79-70ccb33ac7f7",
-    "company_name": "Diversified Services Network",
-    "company_url": "https://simplify.jobs/c/Diversified-Services-Network",
-    "title": "Embedded Software Engineer",
-    "url": "https://apply.workable.com/dsn/j/AAF21352DA/apply",
-    "locations": [
-      "Mossville, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795217488,
-    "date_updated": 1795217627,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$36–$38/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "8f9ede0f-ede0-4049-a56f-6c782a042260",
     "company_name": "Ardurra",
     "company_url": "https://simplify.jobs/c/Ardurra",
@@ -23911,6 +26092,35 @@
     ]
   },
   {
+    "id": "bb4df03f-cdf9-493c-8743-3f139dc83df3",
+    "company_name": "Zscaler",
+    "company_url": "https://simplify.jobs/c/Zscaler",
+    "title": "Software Development Engineer",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795196320,
+    "date_updated": 1795218665,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$49–$70/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "d652a6ec-f5ba-492d-8d33-a78eec19f57a",
     "company_name": "Further",
     "company_url": "https://simplify.jobs/c/Further",
@@ -24316,6 +26526,42 @@
     "functions": [
       "AI Research",
       "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "36697ae4-2c1a-4649-82f5-c13159e97aad",
+    "company_name": "AON3D",
+    "company_url": "https://simplify.jobs/c/AON3D",
+    "title": "Software Developer Intern",
+    "url": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009",
+    "locations": [
+      "Montreal, QC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795181407,
+    "date_updated": 1795187523,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "Winter/Spring 2027",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
     ]
   },
   {
@@ -32846,72 +35092,6 @@
     ]
   },
   {
-    "id": "ef2faf73-e6f3-42de-9c9d-4b35b6fdb91f",
-    "company_name": "Invitation Homes",
-    "company_url": "https://simplify.jobs/c/Invitation-Homes",
-    "title": "Software Engineer Intern",
-    "url": "https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Dallas-TX--HQ/Intern-Software-Engineering_R5984",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794873600,
-    "date_updated": 1794969738,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2026"
-    ],
-    "program": "cs",
-    "detail_pay": "$17.90–$31.03/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "eb73aa5b-7e0b-476a-9743-38e423cae3f3",
-    "company_name": "Lean TECHniques",
-    "company_url": "https://simplify.jobs/c/Lean-TECHniques",
-    "title": "Software Engineer Intern",
-    "url": "https://jobs.ashbyhq.com/leantechniques/c89ba377-fab3-4246-a0cf-9d954cf4c862/application?embed=true",
-    "locations": [
-      "Johnston, IA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794873600,
-    "date_updated": 1794957056,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "2d4366bb-aa7e-4018-877a-29d631e3f8b6",
     "company_name": "Lumentum",
     "company_url": "https://simplify.jobs/c/Lumentum",
@@ -35948,6 +38128,40 @@
     ]
   },
   {
+    "id": "8f47d73c-faa0-4332-89e2-eebc74191786",
+    "company_name": "TikTok",
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "title": "Machine Learning Engineer Intern",
+    "url": "https://lifeattiktok.com/search/7698822572474583301",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794537318,
+    "date_updated": 1794537364,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$45/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
     "id": "c19f991b-a267-4d9d-8095-0fa77d80b438",
     "company_name": "Avanade",
     "company_url": "https://simplify.jobs/c/Avanade",
@@ -38119,6 +40333,46 @@
     ]
   },
   {
+    "id": "94b49ba1-6d5b-4127-b0e4-d5d20509a4a9",
+    "company_name": "TMX Group",
+    "company_url": "https://simplify.jobs/c/TMX-Group",
+    "title": "AI Engineer Intern",
+    "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794441600,
+    "date_updated": 1794526962,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$25–CA$28/hr",
+    "detail_auth": [
+      "Canada work auth",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "e7b2c1b2-7217-412f-a15b-4ec2479d0620",
     "company_name": "Vishay Intertechnology",
     "company_url": "https://simplify.jobs/c/Vishay-Intertechnology",
@@ -39331,6 +41585,40 @@
     "functions": [
       "Data Engineering",
       "Data & Analytics"
+    ]
+  },
+  {
+    "id": "35deb214-2c24-48d6-997e-01fca6eab130",
+    "company_name": "TikTok",
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "title": "Machine Learning Engineer Intern",
+    "url": "https://lifeattiktok.com/search/7706693387932633397",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794365508,
+    "date_updated": 1794365649,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$45/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Research",
+      "AI & Machine Learning"
     ]
   },
   {
@@ -43607,6 +45895,38 @@
     ]
   },
   {
+    "id": "3646873a-8686-46f7-9475-cebfe98ac4ff",
+    "company_name": "Kensington",
+    "company_url": "https://simplify.jobs/c/Kensington",
+    "title": "BI/Data Analyst Intern",
+    "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5289223007",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794235776,
+    "date_updated": 1794239102,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "59115402-528d-4ed0-88ac-a288197885d8",
     "company_name": "Haskell",
     "company_url": "https://simplify.jobs/c/Haskell",
@@ -43787,40 +46107,6 @@
     "functions": [
       "Product Management",
       "Product"
-    ]
-  },
-  {
-    "id": "e2e8b457-9143-4eb9-84fb-e69c9e851644",
-    "company_name": "Blackberry",
-    "company_url": "https://simplify.jobs/c/BlackBerry",
-    "title": "Marketing Data & AI Analyst Intern",
-    "url": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327",
-    "locations": [
-      "Waterloo, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794182400,
-    "date_updated": 1794266149,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$19–$24/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
     ]
   },
   {
@@ -44971,6 +47257,42 @@
     ]
   },
   {
+    "id": "f303399c-a772-4484-a337-6a409adfe1bf",
+    "company_name": "TikTok",
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "title": "GEO Content Product Manager Intern",
+    "url": "https://lifeattiktok.com/search/7696000178264361269",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794017714,
+    "date_updated": 1794017715,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$35/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
     "id": "8c8362c9-f137-4db2-bae1-421d4b24b60c",
     "company_name": "Tesla",
     "company_url": "https://simplify.jobs/c/Tesla",
@@ -45828,6 +48150,40 @@
     "functions": [
       "Backend Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "2416143a-d182-47ca-9121-739744610d0a",
+    "company_name": "TikTok",
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "title": "POI Content Product Manager Intern",
+    "url": "https://lifeattiktok.com/search/7696000179569854725",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793961294,
+    "date_updated": 1793961362,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$35/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
     ]
   },
   {
@@ -48284,724 +50640,6 @@
     ]
   },
   {
-    "id": "5007bf51-0f41-454c-9a44-5031a3f369ab",
-    "company_name": "CrowdStrike",
-    "company_url": "https://simplify.jobs/c/Crowdstrike",
-    "title": "Sales Data Analytics Intern",
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sales-Data-Analytics-Intern_R30801",
-    "locations": [
-      "Arlington County, Arlington, VA",
-      "Sunnyvale, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1793921424,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$20–$25/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
-    "id": "3cf86e15-c45a-4a95-b5cf-55e5af0e518a",
-    "company_name": "Eversource Energy",
-    "company_url": "https://simplify.jobs/c/Eversource-Energy",
-    "title": "Electric Operations Intern",
-    "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Dorchester-MA/XMLNAME-2027-Summer--Electric-Operations-Intern--MA-_R-032507",
-    "locations": [
-      "Dorchester, Boston, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1793921518,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "d1a00b5b-0da8-4b04-9e89-3f259a701ce6",
-    "company_name": "Markel Group",
-    "company_url": "https://simplify.jobs/c/Markel-Group",
-    "title": "AI Automation Intern",
-    "url": "https://markelcorp.wd5.myworkdayjobs.com/GlobalCareers/job/Woodland-Hills-CA/Markel-AI-Automation-Intern_R0024277",
-    "locations": [
-      "Woodland Hills, LA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1793892002,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$24–$28.50/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "8adab7d9-0cd2-4e50-92c4-f9b5d27db3f8",
-    "company_name": "PayPal",
-    "company_url": "https://simplify.jobs/c/PayPal",
-    "title": "Data Scientist Intern",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1795917961,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$32–$55/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Fall 2027, Summer 2027",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "6ddc96e7-7a03-45dd-8835-d381761c26d0",
-    "company_name": "PayPal",
-    "company_url": "https://simplify.jobs/c/PayPal",
-    "title": "Machine Learning Engineer Intern",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1795917961,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$50–$59/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Fall 2027, Summer 2027",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "243281e3-c7a9-42b8-a213-52ebfb710113",
-    "company_name": "PayPal",
-    "company_url": "https://simplify.jobs/c/PayPal",
-    "title": "Mobile Engineer Intern",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583",
-    "locations": [
-      "Austin, TX",
-      "San Jose, CA",
-      "Chicago, IL",
-      "Omaha, NE",
-      "Scottsdale, AZ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1795917961,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$27–$55/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Fall 2027, Summer 2027",
-    "functions": [
-      "Mobile Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "078a0d59-f760-49ed-85e4-bee8ad39b32e",
-    "company_name": "PayPal",
-    "company_url": "https://simplify.jobs/c/PayPal",
-    "title": "Software Engineer Intern",
-    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586",
-    "locations": [
-      "Austin, TX",
-      "San Jose, CA",
-      "Chicago, IL",
-      "Omaha, NE",
-      "Scottsdale, AZ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1795917961,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$27–$55/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Fall 2027, Summer 2027",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "e054f986-9fc6-4a2e-92d0-a140b7061c7d",
-    "company_name": "RTX",
-    "company_url": "https://simplify.jobs/c/RTX",
-    "title": "Systems Engineering Co-op",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Systems-Engineering-Spring-2027-Co-op--Richardson--TX--Onsite-_01886216",
-    "locations": [
-      "Richardson, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1793920231,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering",
-      "Hardware Systems Integration"
-    ]
-  },
-  {
-    "id": "10be2e60-c579-4804-8665-b9ea32e009ab",
-    "company_name": "Shield AI",
-    "company_url": "https://simplify.jobs/c/Shield-AI",
-    "title": "Software Engineer Intern Co-op",
-    "url": "https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2/application?embed=true",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1794362907,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$35–$95/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "c5e5858a-87d2-49ff-91f2-2ce7702e9047",
-    "company_name": "SOTI",
-    "company_url": "https://simplify.jobs/c/SOTI",
-    "title": "Software Developer Intern",
-    "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650",
-    "locations": [
-      "Mississauga, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1793921257,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Mobile Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "7941d394-3940-47ba-87f3-7c472aecb76f",
-    "company_name": "Trinzic",
-    "company_url": "https://simplify.jobs/c/Trinzic",
-    "title": "Defense & Intel Computer Science Intern",
-    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Computer-Science-Internship_R3001231-1",
-    "locations": [
-      "Orlando, FL",
-      "King of Prussia, PA",
-      "Colorado Springs, CO",
-      "Lexington, MA",
-      "Chantilly, VA",
-      "Ann Arbor, MI",
-      "Lexington Park, MD",
-      "Beavercreek, OH",
-      "Huntsville, AL",
-      "Kihei, HI",
-      "El Segundo, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1795825428,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$18–$35/hr",
-    "detail_auth": [
-      "US clearance"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
-    "id": "6b0a90b1-57a3-4c6a-b21d-2ee3bd40fcf1",
-    "company_name": "Trinzic",
-    "company_url": "https://simplify.jobs/c/Trinzic",
-    "title": "Defense & Intel Electrical Engineer Intern - Defense & Intel",
-    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Electrical-or-Computer-Engineering-Internship_R3001233",
-    "locations": [
-      "Orlando, FL",
-      "King of Prussia, PA",
-      "Colorado Springs, CO",
-      "Lexington, MA",
-      "Chantilly, VA",
-      "Ann Arbor, MI",
-      "Lexington Park, MD",
-      "Beavercreek, OH",
-      "Huntsville, AL",
-      "Kihei, HI",
-      "El Segundo, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1795825428,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$18–$35/hr",
-    "detail_auth": [
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "cc3eb44f-cec2-458d-ba80-caed446ec1ac",
-    "company_name": "Trinzic",
-    "company_url": "https://simplify.jobs/c/Trinzic",
-    "title": "Defense & Intel Software Engineer Intern",
-    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Software-Engineering-Internship_R3001235",
-    "locations": [
-      "Orlando, FL",
-      "King of Prussia, PA",
-      "Colorado Springs, CO",
-      "Lexington, MA",
-      "Chantilly, VA",
-      "Ann Arbor, MI",
-      "Lexington Park, MD",
-      "Beavercreek, OH",
-      "Huntsville, AL",
-      "Kihei, HI",
-      "El Segundo, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1795825428,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$18–$35/hr",
-    "detail_auth": [
-      "US work auth",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "e4251f03-b220-46b4-af8d-e74915f6ef3b",
-    "company_name": "Uhaul",
-    "company_url": "https://simplify.jobs/c/Uhaul",
-    "title": "Rates & Distribution Intern",
-    "url": "https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Rates---Distribution-Spring-Intern_R259043",
-    "locations": [
-      "Phoenix, AZ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1793950595,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$17/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship",
-      "Work auth required"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "30f3d124-8689-4553-8520-4e6bfee3b9a6",
-    "company_name": "Uline",
-    "company_url": "https://simplify.jobs/c/Uline",
-    "title": "Marketing Intern",
-    "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Marketing-Internship---Summer-2027_R268946",
-    "locations": [
-      "Waukegan, IL",
-      "Milwaukee, WI",
-      "Glenview, IL",
-      "Pleasant Prairie, WI",
-      "Kenosha, WI"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1793878228,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
-    "id": "e1429183-8700-4ba3-819a-ec28f19d89d1",
-    "company_name": "Vizient",
-    "company_url": "https://simplify.jobs/c/Vizient",
-    "title": "Product Operations Intern",
-    "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations_36065R",
-    "locations": [
-      "Irving, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1793920729,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$25/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
-    "id": "705854bc-0870-471f-b49a-bbdfccfc4987",
-    "company_name": "Vizient",
-    "company_url": "https://simplify.jobs/c/Vizient",
-    "title": "Product Operations Internship - Metrics & Reporting",
-    "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations-Metrics---Reporting_36053R-1",
-    "locations": [
-      "Irving, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1793920730,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$25/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
-    "id": "3a5fba26-c533-4cdd-980e-4c56406cc608",
-    "company_name": "Voya Financial",
-    "company_url": "https://simplify.jobs/c/VoyaFinancial",
-    "title": "Summer Student Intern - Risk Analytics and Reporting",
-    "url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Risk-Analytics-and-Reporting_JR0033364",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793836800,
-    "date_updated": 1796082506,
-    "category": "Quant",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$23/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Quantitative Finance",
-      "Quantitative Risk"
-    ]
-  },
-  {
     "id": "6e720c48-39c8-40f5-94d9-e77b402c9808",
     "company_name": "Twitch",
     "company_url": "https://simplify.jobs/c/Twitch",
@@ -49061,115 +50699,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "82f54e51-864a-4797-b7f5-d35f173af418",
-    "company_name": "SharkNinja",
-    "company_url": "https://simplify.jobs/c/SharkNinja",
-    "title": "Product Development Co-op",
-    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006",
-    "locations": [
-      "Needham, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793829827,
-    "date_updated": 1793844798,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$28–$34/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
-    "id": "3bb4fff0-d717-4d88-8569-a649bc5534b3",
-    "company_name": "IMC Trading",
-    "company_url": "https://simplify.jobs/c/IMC-Trading",
-    "title": "Research Analyst Intern",
-    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823946101",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793821192,
-    "date_updated": 1793846525,
-    "category": "Quant",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$79/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Quantitative Research",
-      "Quantitative Finance"
-    ]
-  },
-  {
-    "id": "b1426836-12a4-4ad5-8a7f-bea74b0446eb",
-    "company_name": "Constellation Energy",
-    "company_url": "https://simplify.jobs/c/Constellation-Energy",
-    "title": "Renewable Energy Intern",
-    "url": "https://jobs.constellationenergy.com/jobs/141851?icims=1&lang=en-us",
-    "locations": [
-      "Houston, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793820420,
-    "date_updated": 1793869134,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Frontend Engineering",
       "Software Engineering"
     ]
   },
@@ -51332,36 +52861,6 @@
     ]
   },
   {
-    "id": "f62e793a-1644-4b8d-a76d-ed67face4722",
-    "company_name": "Planview",
-    "company_url": "https://simplify.jobs/c/Planview",
-    "title": "Software Engineer 1",
-    "url": "https://careers.planview.com/jobs/5182?icims=1",
-    "locations": [
-      "Vancouver, BC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793053740,
-    "date_updated": 1793063413,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "CA$36–CA$48/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "78b74232-2ab0-40bd-9b72-9d83e067a67a",
     "company_name": "Bcore",
     "company_url": "https://simplify.jobs/c/Bcore",
@@ -53439,6 +54938,38 @@
     ]
   },
   {
+    "id": "c440c071-0612-4db0-b149-50dcb1876b45",
+    "company_name": "TikTok",
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "title": "Software Engineer Graduate - Data Ecosystem - 2027 Start",
+    "url": "https://lifeattiktok.com/search/7685769994391832837",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1792017648,
+    "date_updated": 1792017732,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$62–$152/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "fa84b6b2-1b89-404d-b27b-e521b6a1c732",
     "company_name": "CLEAR",
     "company_url": "https://simplify.jobs/c/CLEAR",
@@ -53993,6 +55524,68 @@
     ]
   },
   {
+    "id": "9f92b24f-ac56-4f00-9aa8-355eb21841bd",
+    "company_name": "TikTok",
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "title": "Machine Learning Engineer Graduate - Conversational AI",
+    "url": "https://lifeattiktok.com/search/7670685495206857013",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1791584202,
+    "date_updated": 1791584462,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$58–$117/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
+    "id": "40476e00-e6a1-484f-9b0e-f965b658d768",
+    "company_name": "TikTok",
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "title": "Machine Learning Engineer Graduate - Conversational AI",
+    "url": "https://lifeattiktok.com/search/7670686314588801333",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1791584201,
+    "date_updated": 1791584462,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$62–$152/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
     "id": "06fc68bb-527a-4611-b8ca-117c9305d842",
     "company_name": "Stifel",
     "company_url": "https://simplify.jobs/c/Stifel",
@@ -54317,6 +55910,70 @@
     ]
   },
   {
+    "id": "8dc8094b-3378-4b61-b2e0-e96ca5a69fc5",
+    "company_name": "TikTok",
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "title": "Machine Learning Engineer Graduate - E-Commerce User Growth",
+    "url": "https://lifeattiktok.com/search/7694353236283935029",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1791497917,
+    "date_updated": 1791498062,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$58–$117/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "e2182c1b-5804-476c-b3e7-fd9a76bfa949",
+    "company_name": "TikTok",
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "title": "Machine Learning Engineer New Grad - E-Commerce User Growth",
+    "url": "https://lifeattiktok.com/search/7694352871949682997",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1791497917,
+    "date_updated": 1791498589,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$62–$152/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
     "id": "6cca9f29-dddd-40cc-98b3-41798c45a1d2",
     "company_name": "Star Catcher",
     "company_url": "https://simplify.jobs/c/Star-Catcher",
@@ -54349,6 +56006,38 @@
     "functions": [
       "Embedded Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "edc4278f-b222-4879-adc6-0a1a97a007a6",
+    "company_name": "TikTok",
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "title": "Machine Learning Engineer Graduate - E-Commerce Knowledge Graph",
+    "url": "https://lifeattiktok.com/search/7694054165508557109",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1791422026,
+    "date_updated": 1791422281,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$58–$117/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
     ]
   },
   {
@@ -54998,233 +56687,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "d3ea3d3e-5e55-495e-912d-ee8f42c44a60",
-    "company_name": "AeroVironment",
-    "company_url": "https://simplify.jobs/c/AeroVironment",
-    "title": "Software Engineer 1 (Embedded)",
-    "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineer--EMB--I_9054",
-    "locations": [
-      "Moorpark, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791244800,
-    "date_updated": 1791325195,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$35–$59/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship",
-      "US person"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "6e1bbe95-8042-4358-809b-38088ef4297b",
-    "company_name": "RTX",
-    "company_url": "https://simplify.jobs/c/RTX",
-    "title": "Software Test Engineer 2",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Test-Engineer-II_01880024",
-    "locations": [
-      "Tucson, AZ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791244800,
-    "date_updated": 1792768431,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$33–$63/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Desktop Application Development",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "58a29872-deec-4a7e-8a5a-237b34edd4af",
-    "company_name": "Constant Contact",
-    "company_url": "https://simplify.jobs/c/Constant-Contact",
-    "title": "Software Engineering Development Program",
-    "url": "https://job-boards.greenhouse.io/constantcontact/jobs/8212432",
-    "locations": [
-      "Waltham, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791240984,
-    "date_updated": 1791241021,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$43–$50/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "96e1951b-5f22-4c47-8da1-269eee7486fa",
-    "company_name": "ID.me",
-    "company_url": "https://simplify.jobs/c/IDme",
-    "title": "Software Development Engineer 2 New Grad - Life Hub - Super App",
-    "url": "https://job-boards.greenhouse.io/idme/jobs/8011095003",
-    "locations": [
-      "Mountain View, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791238953,
-    "date_updated": 1791240302,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$59–$75/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "b4cff1e7-a4d8-4e21-b22d-f5f5dd9e020f",
-    "company_name": "Konrad Group",
-    "company_url": "https://simplify.jobs/c/Konrad-Group",
-    "title": "Mobile Developer Entry Level",
-    "url": "https://boards.greenhouse.io/embed/job_app?token=7976082003",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791238371,
-    "date_updated": 1791239342,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$41–$46/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Mobile Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "eba32eeb-b7a1-4b27-b3c2-1fdaa04d3bd9",
-    "company_name": "Atlassian",
-    "company_url": "https://simplify.jobs/c/Atlassian",
-    "title": "Data Engineer New Grad",
-    "url": "https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791237839,
-    "date_updated": 1791238100,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$50–$78/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "6c4161c2-957e-42b2-b760-2d2ad98ab8b2",
-    "company_name": "Barrios",
-    "company_url": "https://simplify.jobs/c/Barrios",
-    "title": "Software Developer 1 - Applications and Data",
-    "url": "https://careers-barrios.icims.com/jobs/2903/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Houston, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791237833,
-    "date_updated": 1791238144,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US citizenship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
       "Software Engineering"
     ]
   }

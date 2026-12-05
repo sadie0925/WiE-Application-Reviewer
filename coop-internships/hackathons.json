@@ -15,19 +15,6 @@
     "organizer": "UW Data Science Club"
   },
   {
-    "name": "Hack Cats",
-    "location": "Manhattan, Kansas",
-    "url": "https://hackkstate.tech/",
-    "starts_at": "2026-12-04T22:00:00Z",
-    "ends_at": "2026-12-06T17:00:00Z",
-    "deadline_at": "",
-    "deadline_kind": "",
-    "when": "DEC 04 - 06",
-    "status": "Upcoming",
-    "tier": "major",
-    "source": "mlh"
-  },
-  {
     "name": "Hack Canada 2027",
     "location": "Toronto, Ontario",
     "url": "https://hackcanada.org",

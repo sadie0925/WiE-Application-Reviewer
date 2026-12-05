@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**74 open** · newest first · removed when closed or after 30 days · Updated 2026-12-04 13:52 ET
+**79 open** · newest first · removed when closed or after 30 days · Updated 2026-12-04 20:27 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,7 +10,11 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Hammond Power Solutions | Software Developer – AI Co-op | Guelph, ON, Canada | Winter/Spring 2027 |  | CA\$22.50/hr | 2026-12-04 | [Apply](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6) |
+| Hammond Power Solutions | Simulation Platform Developer Co-op | Guelph, ON, Canada | Winter/Spring 2027 |  | CA\$23/hr | 2026-12-04 | [Apply](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5) |
+| Huawei | Engineer Intern - Research | Markham, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-04 | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-research) |
 | Hammond Power Solutions | HRIS & Data Analytics Co-op | Guelph, ON, Canada | Winter/Spring 2027 |  | CA\$22.50/hr | 2026-12-04 | [Apply](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63) |
+| Bank of Montreal | Workforce Analyst Co-op Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$19–CA\$38/hr | 2026-12-03 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Workforce-Analyst--Winter-2027--Co-op-Internship----8-Months_R260031954) |
 | 4AG Robotics | Multidisciplinary Data Analyst Co-op | British Columbia, Canada, Salmon Arm, BC, Canada | Winter/Spring 2027 |  | CA\$25–CA\$31/hr | 2026-12-03 | [Apply](https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc) |
 | 4AG Robotics | Robotics Software Co-op | Salmon Arm, BC, Canada | Winter/Spring 2027 |  | CA\$25–CA\$31/hr | 2026-12-03 | [Apply](https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077) |
 | 🔥 Huawei | Researcher Intern - Physical AI | Montreal, QC, Canada |  |  | CA\$50–CA\$74/hr | 2026-12-03 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) |
@@ -58,6 +62,7 @@ Software, data, and AI co-ops and internships in Canada.
 | Method | Engineering Resident Intern | Remote in USA, Santa Clara, CA (+2) |  |  | \$20/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/method/jobs/8208724003) |
 | Flare | Software Developer Intern | Montreal, QC, Canada | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://flare.bamboohr.com/careers/29/) |
 | Huawei | Researcher Intern - Mathematical Foundations of Differentiable World Models | Ottawa, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-11-20 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models) |
+| AON3D | Software Developer Intern | Montreal, QC, Canada | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) |
 | Honeywell Aerospace | Artificial Intelligence Engineer Intern | Kanata, Ottawa, ON, Canada |  | Canadian citizen/PR | CA\$24.04–CA\$28.12/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878) |
 | Mackenzie Investments | AI Program Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$24–CA\$25/hr | 2026-11-19 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6446/job?mobile=true&needsRedirect=false) |
 | EUNA Solutions | Associate AI-Enablement Developer Co-op | Oakville, ON, Canada | Winter/Spring 2027 |  | CA\$25–CA\$35/hr | 2026-11-19 | [Apply](https://euna.bamboohr.com/careers/822/) |
@@ -75,12 +80,12 @@ Software, data, and AI co-ops and internships in Canada.
 | W.W. Grainger | Customer Experience Intern | Thornhill, Vaughan, ON, Canada | Summer 2027 |  | CA\$25/hr | 2026-11-13 | [Apply](https://jobs.grainger.com/Canada/job/THORNHILL-GCAN-Customer-Experience-Intern-ON-L3T-7W8/1450621700/?ats=successfactors) |
 | Avanade | Data Engineering Intern | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$25/hr | 2026-11-12 | [Apply](https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Winter-Internship---Canada-2027_R00371984) |
 | 🔥 Huawei | Researcher Intern - Embodied AI | Edmonton, AB, Canada |  |  | CA\$50–CA\$74/hr | 2026-11-12 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-3) |
+| TMX Group | AI Engineer Intern | Toronto, ON, Canada | Winter/Spring 2027 | Canada work auth | CA\$25–CA\$28/hr | 2026-11-11 | [Apply](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680) |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | Summer 2027 |  |  | 2026-11-09 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677) |
 | Qualcomm | Firmware Engineering Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-09 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722038614) |
-| Blackberry | Marketing Data & AI Analyst Intern | Waterloo, ON, Canada | Winter/Spring 2027 |  | CA\$19–CA\$24/hr | 2026-11-08 | [Apply](https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327) |
+| Kensington | BI/Data Analyst Intern | Toronto, ON, Canada |  |  | CA\$20/hr | 2026-11-09 | [Apply](https://job-boards.greenhouse.io/kensingtontours/jobs/5289223007) |
 | Brave | Software Engineer Intern | Remote in Canada | Fall 2026 |  | CA\$35/hr | 2026-11-06 | [Apply](https://job-boards.greenhouse.io/brave/jobs/8360001) |
 | DataRobot | Software Design Engineer Intern | Boston, MA, Seattle, WA (+1) |  |  |  | 2026-11-05 | [Apply](https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764) |
 | Qualcomm | Driver and Tools Developer Intern - Telemetry Firmware | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-05 | [Apply](https://qualcomm.eightfold.ai/careers/job/446721989047) |
 | Acumatica | Developer Intern | Montreal, QC, Canada | Winter/Spring 2026 |  |  | 2026-11-05 | [Apply](https://jobs.smartrecruiters.com/Acumatica/744000159911799) |
 | DataVisor | Software Engineer Intern | Remote in Canada | Winter/Spring 2027 |  | CA\$19/hr | 2026-11-04 | [Apply](https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/apply) |
-| SOTI | Software Developer Intern | Mississauga, ON, Canada | Summer 2027 |  |  | 2026-11-04 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650) |

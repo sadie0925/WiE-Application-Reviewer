@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**268 open** · newest first · removed when closed or after 30 days · Updated 2026-12-04 13:52 ET
+**270 open** · newest first · removed when closed or after 30 days · Updated 2026-12-04 20:27 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,10 +10,17 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Saab | Systems Engineering Co-op | East Syracuse, NY | Summer 2027 | US citizenship | \$20.27–\$22.30/hr | 2026-12-04 | [Apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1) |
+| Xometry | Marketing Analytics Intern | Lexington, KY, North Bethesda, MD | Summer 2027 | US work auth | \$20/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
+| Ambiq | Verification Engineer Intern | Austin, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009) |
 | 🔥 Toyota Research Institute | Robotics Intern - Research Transfer and Operations | Los Altos, CA |  |  | \$45–\$70/hr | 2026-12-03 | [Apply](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply) |
 | CHIRP Robotics | Hardware Intern - Electrical - Embedded Systems | Torrance, CA |  | US citizenship, No sponsorship | \$14.42–\$28.85/hr | 2026-12-03 | [Apply](https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply) |
+| Applied Materials | Systems Engineering Intern - Optics | Santa Clara, CA | Summer 2027 |  |  | 2026-12-03 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) |
 | ASML | Electrical Connectivity Design Engineering Intern - Electronics Development | Wilton, CT | Summer 2027 | US work auth | \$18–\$48/hr | 2026-12-03 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209) |
+| Littelfuse | Engineering Intern - Industrial Fuses | Champaign, IL |  |  |  | 2026-12-03 | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129) |
+| Littelfuse | Engineering Intern - Industrial Fuses | Champaign, IL |  |  |  | 2026-12-03 | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129-1) |
 | REGENT | Product Strategy Intern | North Kingstown, RI |  |  |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1/application?embed=true) |
+| 🔥 Rivian and Volkswagen Group Technologies | Mechanical Lab Engineering Intern | Palo Alto, CA | Fall 2027, Summer 2027 |  | \$45–\$51/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true) |
 | Honeywell | Product Management Intern | Richardson, TX |  | US citizenship, No sponsorship | \$20–\$45/hr | 2026-12-03 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) |
 | Texas Instruments | Product/Test Engineer Intern - Atd | Dallas, TX |  | No sponsorship, US work auth |  | 2026-12-03 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016) |
 | Schneider Electric | Product & Marketing Intern | Boston, MA, Nashville, TN | Summer 2027 | No sponsorship, US work auth | \$23–\$35.50/hr | 2026-12-03 | [Apply](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) |
@@ -254,10 +261,12 @@ Other co-ops and internships in the United States (not software).
 | Schweitzer Engineering Laboratories | Hardware Engineer Intern | Pullman, WA |  |  | \$24.25–\$33/hr | 2026-11-08 | [Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2026-24373-1) |
 | 🔥 Skydio | Systems Engineering Intern | San Mateo, CA |  | US work auth | \$47–\$70/hr | 2026-11-08 | [Apply](https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a/application?embed=true) |
 | Viavi Solutions | Digital Hardware Engineer Intern | Lenexa, KS |  | US citizenship, US person, No sponsorship |  | 2026-11-08 | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Lenexa-KS-USA/Digital-Hardware-Engineering-Intern_260005289-1) |
+| 🔥 TikTok | GEO Content Product Manager Intern | San Jose, CA | Winter/Spring 2027 |  | \$35/hr | 2026-11-06 | [Apply](https://lifeattiktok.com/search/7696000178264361269) |
 | Enovation Controls | Manufacturing Engineering Test Intern | Tulsa, OK | Summer 2027 |  | \$20–\$24/hr | 2026-11-06 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648371) |
 | Texas Instruments | Validation/Characterization Engineering Intern | Santa Clara, CA |  |  |  | 2026-11-06 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016393) |
 | Honeywell | Product Management Intern - MBA | Atlanta, GA | Summer 2027 | No sponsorship, US work auth | \$20–\$42/hr | 2026-11-06 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159658) |
 | L3Harris Technologies | Electrical Engineering Intern | Salt Lake City, UT |  |  |  | 2026-11-06 | [Apply](https://jobs.l3harris.com/job/Salt-Lake-City-Electrical-Engineering-Intern-(Salt-Lake-City,-UT)-UT-84116/1448712800/?ats=successfactors) |
+| 🔥 TikTok | POI Content Product Manager Intern | San Jose, CA | Summer 2027 |  | \$35/hr | 2026-11-06 | [Apply](https://lifeattiktok.com/search/7696000179569854725) |
 | DwyerOmega | Product Management Intern - Pressure & Force | Michigan City, IN, Sunbury, OH | Summer 2027 | No sponsorship | \$22–\$30/hr | 2026-11-05 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645741) |
 | Zoox | Hardware Engineer Intern - Vehicle Systems | Foster City, CA | Summer 2027 |  | \$37.50–\$49.04/hr | 2026-11-05 | [Apply](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b/apply) |
 | Analog Devices | Design Evaluation Engineering Intern | San Jose, CA, United States |  | US citizenship | \$25–\$46/hr | 2026-11-05 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Design-Evaluation-Engineering-Intern_R267479) |
@@ -271,10 +280,3 @@ Other co-ops and internships in the United States (not software).
 | Texas Instruments | Analog Design Verification Engineer Intern | Santa Clara, CA |  |  |  | 2026-11-04 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019663) |
 | Texas Instruments | Analog IC Design Engineer Intern | Santa Clara, CA |  |  |  | 2026-11-04 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019660) |
 | 🔥 Meta | Hardware Systems Architecture Intern - Performance & Workload Analysis | Redmond, WA |  |  | \$39–\$69/hr | 2026-11-04 | [Apply](https://www.metacareers.com/jobs/1296272445973940) |
-| Eversource Energy | Electric Operations Intern | Dorchester, Boston, MA | Summer 2027 | No sponsorship, US work auth |  | 2026-11-04 | [Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Dorchester-MA/XMLNAME-2027-Summer--Electric-Operations-Intern--MA-_R-032507) |
-| RTX | Systems Engineering Co-op | Richardson, TX | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship |  | 2026-11-04 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Systems-Engineering-Spring-2027-Co-op--Richardson--TX--Onsite-_01886216) |
-| Trinzic | Defense & Intel Electrical Engineer Intern - Defense & Intel | Orlando, FL, King of Prussia, PA (+9) | Summer 2027 | US clearance, No sponsorship | \$18–\$35/hr | 2026-11-04 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Electrical-or-Computer-Engineering-Internship_R3001233) |
-| Uline | Marketing Intern | Waukegan, IL, Milwaukee, WI (+3) | Summer 2027 |  |  | 2026-11-04 | [Apply](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Marketing-Internship---Summer-2027_R268946) |
-| Vizient | Product Operations Intern | Irving, TX | Summer 2027 |  | \$25/hr | 2026-11-04 | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations_36065R) |
-| Vizient | Product Operations Internship - Metrics & Reporting | Irving, TX | Summer 2027 |  | \$25/hr | 2026-11-04 | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations-Metrics---Reporting_36053R-1) |
-| SharkNinja | Product Development Co-op | Needham, MA | Winter/Spring 2027 |  | \$28–\$34/hr | 2026-11-04 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006) |

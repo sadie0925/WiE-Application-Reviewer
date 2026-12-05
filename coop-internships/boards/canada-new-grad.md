@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**47 open** · newest first · removed when closed or after 60 days · Updated 2026-12-04 13:52 ET
+**46 open** · newest first · removed when closed or after 60 days · Updated 2026-12-04 20:27 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Affirm | Software Engineer 1 - Backend | Remote in Canada |  |  | CA\$49–CA\$73/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 | Loblaw Companies | Data Engineer 1 | Brampton, ON, Canada |  |  | CA\$33–CA\$45/hr | 2026-12-02 | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/1-Presidents-Choice-Circle-Brampton-ON/Data-Engineer-I_R2000738179) |
 | Zebra Technologies | Software Developer 1 | Montreal, QC, Canada |  |  | CA\$32–CA\$48/hr | 2026-12-02 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225) |
 | 🔥 Intuit | Software Engineer 1 Mobile Developer - Native iOS | Toronto, ON, Canada |  |  | CA\$45–CA\$61/hr | 2026-12-01 | [Apply](https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704) |
@@ -44,7 +45,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | 🔥 Ciena | Routing/IP Software Engineer New Grad | Ottawa, ON, Canada |  |  | CA\$35–CA\$55/hr | 2026-10-27 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006) |
 | 🔥 Intuit | Software Developer 1 | Toronto, ON, Canada |  |  | CA\$45–CA\$61/hr | 2026-10-27 | [Apply](https://jobs.intuit.com/job/toronto/software-developer-1/27595/102521439744) |
 | 🔥 Didero | Forward Deployed Engineer | Toronto, ON, Canada |  |  | CA\$43–CA\$62/hr | 2026-10-26 | [Apply](https://jobs.ashbyhq.com/didero/02895105-d069-47cf-b1e2-be7d24909173/application?embed=true) |
-| Planview | Software Engineer 1 | Vancouver, BC, Canada |  |  | CA\$36–CA\$48/hr | 2026-10-26 | [Apply](https://careers.planview.com/jobs/5182?icims=1) |
 | 🔥 Amazon | Data Engineer Early Career | Toronto, ON, Canada |  |  | CA\$47/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10559101/data-engineer-early-career-2026-can) |
 | 🔥 Amazon | Software Development Engineer – Early Career | Vancouver, BC, Canada |  |  | CA\$57/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10583004/software-development-engineer-early-career-2027-can) |
 | Analog Devices | Associate Engineer - SDK and Tools Development | Vancouver, BC, Canada |  | US citizenship |  | 2026-10-22 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Vancouver/Associate-Engineer---SDK-and-Tools-Development_R266973-1) |
@@ -56,4 +56,3 @@ Software engineering new-grad and entry-level roles in Canada.
 | Wonderbrands | Fullstack Software Developer New Grad | Etobicoke, ON, Canada |  |  |  | 2026-10-18 | [Apply](https://careersen-wonderbrands.icims.com/jobs/27702/job?mobile=true&needsRedirect=false) |
 | 🔥 Quora | Machine Learning Engineer New Grad | Remote in USA, Remote in Canada |  |  | \$52–\$76/hr | 2026-10-15 | [Apply](https://jobs.ashbyhq.com/quora/40659fe7-545e-4b08-b6d7-2567b18b9ed3/application?embed=true) |
 | 🔥 Affirm | Software Engineer 1 - Fullstack - Search | Remote in Canada |  |  | CA\$49–CA\$73/hr | 2026-10-15 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8017342003) |
-| Konrad Group | Mobile Developer Entry Level | Toronto, ON, Canada |  |  | CA\$41–CA\$46/hr | 2026-10-05 | [Apply](https://boards.greenhouse.io/embed/job_app?token=7976082003) |

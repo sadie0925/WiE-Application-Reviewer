@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**27 open** · newest first · removed when closed or after 30 days · Updated 2026-12-04 13:52 ET
+**28 open** · newest first · removed when closed or after 30 days · Updated 2026-12-04 20:27 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in Canada (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Kawartha Dairy | Sales Analytics Student Intern - Sales Strategy & Business Analytics | Kawartha Lakes, ON, Canada | Summer 2027 | Canada work auth |  | 2026-12-04 | [Apply](https://kawartha.bamboohr.com/careers/694/) |
 | Canadian Tire | Business Analyst Student Intern - Months | Mississauga, ON, Canada | Winter/Spring 2027 |  | CA\$23–CA\$30/hr | 2026-12-02 | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743) |
 | Blue Robotics | Electronics Design Co-op | Victoria, BC, Canada | Summer 2027 |  | CA\$30/hr | 2026-12-02 | [Apply](https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c) |
 | WSP | Electrical Engineering Intern - Multiple Teams | Sherbrooke, QC, Canada |  |  | CA\$21.50–CA\$30.25/hr | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100185) |

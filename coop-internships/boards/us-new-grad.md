@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-04 13:52 ET
+**460 open** · newest first · removed when closed or after 60 days · Updated 2026-12-04 20:27 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,9 +10,23 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Global Lending Services | Data Developer | Greenville, SC |  | US work auth |  | 2026-12-04 | [Apply](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply) |
+| 🔥 Microsoft | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
+| 🔥 Amazon | Software Development Engineer - AWS Neuron Graph Compiler | Cupertino, CA |  |  | \$71/hr | 2026-12-04 | [Apply](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) |
+| 🔥 Johns Hopkins Applied Physics Laboratory | AI Engineer | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$48–\$118/hr | 2026-12-04 | [Apply](https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us) |
+| 🔥 Affirm | Software Engineer 1 - Backend | Remote in USA |  |  | \$55–\$87/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
+| Mead & Hunt | Junior Automation & AI Solutions Developer | Milwaukee, WI |  | No sponsorship |  | 2026-12-04 | [Apply](https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us) |
 | SimVentions | Software Developer 1 | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$36–\$46/hr | 2026-12-04 | [Apply](https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us) |
+| H-E-B | Software Engineer 1 | Austin, TX, San Antonio, TX |  |  |  | 2026-12-04 | [Apply](https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false) |
 | 🔥 Visa | Software Engineer - Oracle ERP - Junior level | Austin, TX |  |  | \$42–\$65/hr | 2026-12-03 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W) |
 | AbbVie | Associate Data Engineer 1 | Mettawa, IL |  |  | \$28–\$50/hr | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017239256) |
+| 🔥 Applied Materials | Software Engineer New Grad - BS/MS Degree | Santa Clara, CA |  |  | \$50–\$69/hr | 2026-12-03 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1) |
+| 🔥 Booz Allen | Software Developer | Arlington County, Arlington, VA |  | US clearance | \$25–\$52/hr | 2026-12-03 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/Software-Developer_R0254804) |
+| 🔥 CACI | Early Career NASA Spacecraft Flight Software Development Engineer | Houston, TX |  | US citizenship, No sponsorship | \$31–\$61/hr | 2026-12-03 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800) |
+| 🔥 CACI | Systems/Software Engineer - Interface Development | Remote in USA |  | US citizenship, No sponsorship | \$28–\$56/hr | 2026-12-03 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775) |
+| 🔥 General Motors | Software Engineer AV HIL Platform and Services – Early Career | Sunnyvale, CA |  |  | \$57–\$73/hr | 2026-12-03 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) |
+| Leidos | Software Developer - EO/IR System Algorithm Development | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$28–\$50/hr | 2026-12-03 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228) |
+| Nike | Software Engineer 1 - CP&I | Beaverton, OR |  |  |  | 2026-12-03 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392) |
 | SimVentions | Software Developer 1 | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$36–\$46/hr | 2026-12-03 | [Apply](https://careers-simventions.icims.com/jobs/1769/job?mobile=true&needsRedirect=false) |
 | 🔥 Visionist | Applied AI Engineer | Columbia, MD |  | US clearance, US citizenship, No sponsorship | \$48–\$65/hr | 2026-12-03 | [Apply](https://jobs.jobvite.com/visionist/job/ozWbBfw1?nl=1&nl=1&fr=false) |
 | 🔥 PayPal | Machine Learning Engineer - Machine Learning Engineering | San Jose, CA |  | No sponsorship | \$62–\$73/hr | 2026-12-03 | [Apply](https://paypal.eightfold.ai/careers/job/274923791064) |
@@ -32,7 +46,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  | Sponsors | \$35–\$53/hr | 2026-12-02 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780) |
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  | Sponsors | \$35–\$53/hr | 2026-12-02 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778) |
 | Cummins | Electronic Systems Engineer - Software | Columbus, IN |  |  |  | 2026-12-02 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434901) |
-| Honeywell Aerospace | Software Engineer 1 | Minneapolis, MN |  | US citizenship, US person, No sponsorship | \$37–\$44/hr | 2026-12-02 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/129960) |
 | Red Arch Solutions | Junior Software Engineer | Annapolis Junction, MD |  | US clearance, No sponsorship | \$43–\$50/hr | 2026-12-02 | [Apply](https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer) |
 | Marcus Thomas | Associate Data Engineer | Cleveland, OH |  | No sponsorship, US work auth | \$31–\$36/hr | 2026-12-02 | [Apply](https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92) |
 | Space Dynamics Laboratory | Software Engineer | Logan, UT |  | US clearance | \$34–\$50/hr | 2026-12-02 | [Apply](https://spacedynamicslaboratory.applytojob.com/apply/lyGLfHnIwb/Software-Engineer) |
@@ -89,7 +102,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Marvell | Software/Firmware Engineer – Early Career | Santa Clara, CA |  | US citizenship | \$45–\$68/hr | 2026-11-29 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2) |
 | Northrop Grumman | Associate Embedded Software Engineer | Roy, UT |  | US clearance, US citizenship, No sponsorship | \$32–\$48/hr | 2026-11-29 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1) |
 | Varsity Brands | Full Stack Developer | Farmers Branch, TX, Indianapolis, IN |  |  |  | 2026-11-29 | [Apply](https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/Full-Stack-Developer_JR114516) |
-| Veradigm | Associate Software Engineer | Raleigh, NC |  | No sponsorship, US work auth, Canada work auth |  | 2026-11-29 | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Associate-Software-Engineer_JR11219) |
 | Rivet Industries | Software Engineer New Grad - XR Team | Bellevue, WA |  | US clearance, US citizenship |  | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true) |
 | 🔥 HireHawk | Associate Software Engineer | Remote in USA |  |  | \$43–\$53/hr | 2026-11-27 | [Apply](https://apply.workable.com/hirehawk/j/E300AE4F78/apply) |
 | Synectic Solutions | Software Engineer 1 | Norco, CA |  | US clearance, US citizenship, No sponsorship | \$38.29–\$46.97/hr | 2026-11-26 | [Apply](https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I) |
@@ -101,6 +113,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Bluesight | Data Engineer | Remote in USA |  |  | \$53–\$62/hr | 2026-11-25 | [Apply](https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9/apply) |
 | 🔥 XPENG Motors | Software Engineer New Grad - Computing Platform | Santa Clara, CA |  |  | \$60–\$101/hr | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) |
 | 🔥 Vestwell | Associate Software Engineer | King of Prussia, PA, Austin, TX (+1) |  |  | \$46–\$53/hr | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/vestwell/jobs/8209363003) |
+| 🔥 TikTok | Backend Software Engineer - Data Lifecycle Management | San Jose, CA |  |  | \$62–\$152/hr | 2026-11-25 | [Apply](https://lifeattiktok.com/search/7710030288165996805) |
 | Metropolitan Transportation Authority | Application Developer Analyst Levels 1–2 | Jamaica, Queens, NY |  |  | \$27–\$43/hr | 2026-11-24 | [Apply](https://jobs.jobvite.com/metropolitantransportationauthority/job/oHP8AfwY?nl=1&nl=1&fr=false) |
 | 🔥 Veeva Systems | Associate Software Engineer New Grad | Raleigh, NC |  | No sponsorship, US work auth | \$54/hr | 2026-11-24 | [Apply](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f/apply) |
 | 🔥 Dell Technologies | Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement | Hopkinton, MA |  |  | \$44–\$57/hr | 2026-11-24 | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999) |
@@ -120,6 +133,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Garmin | Software Engineer 1 | Chandler, AZ |  |  |  | 2026-11-24 | [Apply](https://careers.garmin.com/jobs/19953?icims=1&lang=en-us) |
 | Datalab USA | Production Programmer – Entry Level SQL Developer | Germantown, MD |  | No sponsorship | \$31–\$36/hr | 2026-11-24 | [Apply](https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply) |
 | 🔥 Serko | Software Engineer 1 | Seattle, WA |  |  | \$43–\$53/hr | 2026-11-24 | [Apply](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) |
+| 🔥 Microsoft | Software Engineer-Securing AI | Redmond, WA |  |  | \$41–\$88/hr | 2026-11-23 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557073425) |
 | 🔥 X Development | AI/ML Engineer & Applied Researcher - Early Stage Projects | Mountain View, CA |  |  | \$71–\$106/hr | 2026-11-23 | [Apply](https://x.company/careers/8959513002?gh_jid=8959513002) |
 | Allegion | Software Systems Engineer | Indianapolis, IN, Denver, CO |  | No sponsorship, US work auth | \$38–\$50/hr | 2026-11-23 | [Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Software-Systems-Engineer---Indianapolis--IN-or-Denver--CO_JR38315) |
 | 🔥 Amentum | Software Engineer 1 | Hanover, MD |  |  | \$75–\$89/hr | 2026-11-23 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0176222) |
@@ -136,7 +150,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Phoenix Defense | Software Engineer 1 | United States |  | US clearance, US citizenship, No sponsorship |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/pho1004phox/JobBoard/acd90700-5979-43ba-b9f1-2d34847188e0/OpportunityDetail?opportunityId=887af972-6506-40d8-a121-db264168ce36) |
 | Miami HEAT | Front-End Web Developer | Miami, FL |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mia1004mhlp/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=8e02edd4-aa49-4769-87af-48efdcbc9984) |
 | 🔥 Milliman | AI Product Engineer | Brookfield, WI, Remote in USA |  | No sponsorship, US work auth | \$41–\$85/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=caa572e4-f514-48c0-80c6-620b7465a91e) |
-| Diversified Services Network | Embedded Software Engineer | Mossville, IL |  |  | \$36–\$38/hr | 2026-11-20 | [Apply](https://apply.workable.com/dsn/j/AAF21352DA/apply) |
 | USAble Life | Web Developer 1 or 2 | Remote in USA |  |  | \$30–\$46/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/USA1002USAL/JobBoard/003df104-d0d0-4233-8068-07ba35aacc79/OpportunityDetail?opportunityId=1699a66a-9f61-40ed-9973-aa7b91dd0306) |
 | AFL | Power BI Developer | Duncan, SC |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=c4051a9d-b490-4999-a395-f6f822be86d6) |
 | Williams International | Engineer Software/Controls - Rotation | Pontiac, MI |  | US clearance, US citizenship, No sponsorship |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=12e9e7e7-6a68-4e25-b4ca-f8da4542e4d0) |
@@ -148,6 +161,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Garmin | Software Engineer 1 | Salem, OR |  |  |  | 2026-11-20 | [Apply](https://careers.garmin.com/jobs/21486?icims=1&lang=en-us) |
 | Vertex Service Partners | Junior AI Engineer | Charlotte, NC |  |  |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009) |
 | 🔥 STR | Software Engineer | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$53–\$67/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727237006) |
+| 🔥 Zscaler | Software Development Engineer | Santa Clara, CA |  |  | \$49–\$70/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5283494007) |
 | Further | Analytics Developer New Grad | Cleveland, OH |  | No sponsorship | \$31–\$33/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002) |
 | Further | Entry-Level AI/Data Engineer | Cleveland, OH |  | No sponsorship | \$31–\$33/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002) |
 | Further | Entry Level Developer New Grad | Dallas, TX |  | No sponsorship | \$33–\$34/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002) |
@@ -402,6 +416,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 SirenOpt | Software Engineer - Early Career - C++ & Systems | San Leandro, CA |  |  | \$58–\$77/hr | 2026-10-14 | [Apply](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009) |
 | Micron Technology | Computer Engineer New Grad - Central Engineering | Boise, ID |  |  |  | 2026-10-14 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1) |
 | 🔥 Northrop Grumman | Software Engineer | McLean, VA, Dulles, VA |  | US clearance, US citizenship, No sponsorship | \$34–\$61/hr | 2026-10-14 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Software-Engineer-Dulles-VA_R10256306) |
+| 🔥 TikTok | Software Engineer Graduate - Data Ecosystem - 2027 Start | San Jose, CA |  |  | \$62–\$152/hr | 2026-10-14 | [Apply](https://lifeattiktok.com/search/7685769994391832837) |
 | 🔥 CLEAR | Software Development Engineer 1 | Austin, TX |  |  | \$50–\$60/hr | 2026-10-14 | [Apply](https://job-boards.greenhouse.io/clear/jobs/8241829) |
 | 🔥 Keysight Technologies | R&D Software Engineer - Electronic Measurement Systems | Colorado Springs, CO |  | US citizenship, No sponsorship | \$43–\$72/hr | 2026-10-14 | [Apply](https://jobs.keysight.com/jobs/55077?icims=1) |
 | 🔥 AeroVironment | Junior Software Engineer | Jessup, MD |  | US clearance, US citizenship, No sponsorship | \$40–\$72/hr | 2026-10-13 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Jessup-MD/Jr-Software-Engineer_9123-1) |
@@ -419,6 +434,8 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Vigil Labs | Founding Software Engineer | Palo Alto, CA |  | Sponsors | \$87–\$120/hr | 2026-10-09 | [Apply](https://simplify.jobs/p/bdc069d8-947d-4e4c-8a1c-78356f9b366f) |
 | Perr&Knight | Associate Programmer | Charlotte, NC |  |  | \$31–\$36/hr | 2026-10-09 | [Apply](https://jobs.lever.co/perrknight/b15ed1e0-a7f1-444a-8130-6047c4cbcf44/apply) |
 | 🔥 Akima | Associate Software Programmer | Frederick, MD |  | US clearance, No sponsorship | \$62–\$70/hr | 2026-10-09 | [Apply](https://careers.akima.com/jobs/26142?icims=1) |
+| 🔥 TikTok | Machine Learning Engineer Graduate - Conversational AI | Seattle, WA |  |  | \$58–\$117/hr | 2026-10-09 | [Apply](https://lifeattiktok.com/search/7670685495206857013) |
+| 🔥 TikTok | Machine Learning Engineer Graduate - Conversational AI | San Jose, CA |  |  | \$62–\$152/hr | 2026-10-09 | [Apply](https://lifeattiktok.com/search/7670686314588801333) |
 | Stifel | Developer – Credit Analytics | St. Louis, MO |  |  |  | 2026-10-09 | [Apply](https://careers-stifel.icims.com/jobs/10047/job?mobile=true&needsRedirect=false) |
 | Stifel | Developer Credit Analytics | St. Louis, MO |  |  |  | 2026-10-09 | [Apply](https://stifel.jibeapply.com/jobs/10047?icims=1) |
 | 🔥 Noblis | Software Developer - Multiple levels | Herndon, VA |  | US clearance, US citizenship, No sponsorship | \$36–\$56/hr | 2026-10-09 | [Apply](https://careers.noblis.org/jobs/27974?icims=1) |
@@ -429,7 +446,10 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Brain Corp | Embedded Software Engineer 1 - Firmware | San Diego, CA |  |  | \$60/hr | 2026-10-08 | [Apply](https://www.braincorp.com/open-positions?gh_jid=8879726002) |
 | Akima | Unity Game Developer | Huntsville, AL |  | US citizenship, No sponsorship |  | 2026-10-08 | [Apply](https://careers.akima.com/jobs/26095?icims=1) |
 | 🔥 Appian | Associate Product Engineer | McLean, VA |  |  | \$36–\$84/hr | 2026-10-08 | [Apply](https://job-boards.greenhouse.io/appian/jobs/8264454) |
+| 🔥 TikTok | Machine Learning Engineer Graduate - E-Commerce User Growth | Seattle, WA |  |  | \$58–\$117/hr | 2026-10-08 | [Apply](https://lifeattiktok.com/search/7694353236283935029) |
+| 🔥 TikTok | Machine Learning Engineer New Grad - E-Commerce User Growth | San Jose, CA |  |  | \$62–\$152/hr | 2026-10-08 | [Apply](https://lifeattiktok.com/search/7694352871949682997) |
 | Star Catcher | Software Engineer | Jacksonville, FL |  | US citizenship, US person, No sponsorship |  | 2026-10-08 | [Apply](https://job-boards.greenhouse.io/star-catcher/jobs/4438607009) |
+| 🔥 TikTok | Machine Learning Engineer Graduate - E-Commerce Knowledge Graph | Seattle, WA |  |  | \$58–\$117/hr | 2026-10-07 | [Apply](https://lifeattiktok.com/search/7694054165508557109) |
 | 🔥 Amentum | Software Engineer 1 | Hanover, MD |  | US clearance, No sponsorship | \$70–\$94/hr | 2026-10-07 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0171606) |
 | 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$40–\$77/hr | 2026-10-07 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1215626) |
 | 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$40–\$77/hr | 2026-10-07 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1215626-2) |
@@ -450,9 +470,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Mach Industries | Software Engineer New Grad - Software | Huntington Beach, CA |  | US citizenship, US person, No sponsorship | \$62–\$65/hr | 2026-10-06 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4401995009) |
 | 🔥 Mach Industries | Flight Software Engineer | Huntington Beach, CA |  | US citizenship, US person, No sponsorship | \$60–\$106/hr | 2026-10-06 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4385531009) |
 | 🔥 Mach Industries | Software Engineer New Grad | Huntington Beach, CA |  | US citizenship, US person, No sponsorship | \$62–\$65/hr | 2026-10-06 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4390274009) |
-| 🔥 AeroVironment | Software Engineer 1 (Embedded) | Moorpark, CA |  | US citizenship, US person | \$35–\$59/hr | 2026-10-05 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineer--EMB--I_9054) |
-| 🔥 RTX | Software Test Engineer 2 | Tucson, AZ |  | US clearance, US citizenship, No sponsorship | \$33–\$63/hr | 2026-10-05 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Test-Engineer-II_01880024) |
-| Constant Contact | Software Engineering Development Program | Waltham, MA |  |  | \$43–\$50/hr | 2026-10-05 | [Apply](https://job-boards.greenhouse.io/constantcontact/jobs/8212432) |
-| 🔥 ID.me | Software Development Engineer 2 New Grad - Life Hub - Super App | Mountain View, CA |  |  | \$59–\$75/hr | 2026-10-05 | [Apply](https://job-boards.greenhouse.io/idme/jobs/8011095003) |
-| 🔥 Atlassian | Data Engineer New Grad | Seattle, WA |  | No sponsorship, US work auth | \$50–\$78/hr | 2026-10-05 | [Apply](https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job) |
-| Barrios | Software Developer 1 - Applications and Data | Houston, TX |  | US citizenship, No sponsorship |  | 2026-10-05 | [Apply](https://careers-barrios.icims.com/jobs/2903/job?mobile=true&needsRedirect=false) |

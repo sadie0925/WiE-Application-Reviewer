@@ -2,7 +2,7 @@
 
 Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline** is when applications close (blank if the organizer hasn't posted one). Events are removed once applications close or the event starts.
 
-**22 upcoming** · 1 Waterloo · 21 other Canada/US · Updated 2026-12-04 13:52 ET
+**21 upcoming** · 1 Waterloo · 20 other Canada/US · Updated 2026-12-04 20:27 ET
 
 [All boards](../README.md)
 
@@ -16,7 +16,6 @@ Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline*
 
 | Event | Where | When | Deadline | Link |
 | ----- | ----- | ---- | -------- | ---- |
-| Hack Cats | Manhattan, Kansas | 2026-12-04 |  | [Open](https://hackkstate.tech/) |
 | Hack Canada 2027 | Toronto, Ontario | 2027-01-08 |  | [Open](https://hackcanada.org) |
 | SheHacks+ 11 | London, Ontario | 2027-01-08 |  | [Open](https://www.shehacks.ca/) |
 | DeltaHacks | Hamilton, Ontario | 2027-01-09 |  | [Open](https://www.deltahacks.com/) |
