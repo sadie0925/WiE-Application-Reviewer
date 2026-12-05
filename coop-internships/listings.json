@@ -37,6 +37,39 @@
     ]
   },
   {
+    "id": "d3b1b57b-fec7-4885-88e4-b966925bde6e",
+    "company_name": "Amentum",
+    "company_url": "https://simplify.jobs/c/Amentum",
+    "title": "C/C++ GUI Developer",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3",
+    "locations": [
+      "Houston, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796428800,
+    "date_updated": 1796469349,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$30/hr",
+    "detail_auth": [
+      "US citizenship"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Desktop Application Development",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "f19abac7-34db-421e-bbfb-6b4bf288fca8",
     "company_name": "Starfish Space",
     "company_url": "https://simplify.jobs/c/Starfish-Space",
@@ -3671,6 +3704,44 @@
     "detail_desc_terms": "",
     "functions": [
       "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "04c53469-2eb9-4dfa-9c39-559e2833adfd",
+    "company_name": "Tactile Medical",
+    "company_url": "https://simplify.jobs/c/Tactile-Medical",
+    "title": "Payer Relations Intern",
+    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796334814,
+    "date_updated": 1796461750,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$24/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data Analysis",
       "Data & Analytics"
     ]
   },
@@ -8449,79 +8520,6 @@
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "e98a6268-e32c-49e7-8c33-cf24465a9798",
-    "company_name": "Northrop Grumman",
-    "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-    "title": "Associate Software Engineer",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843",
-    "locations": [
-      "Palmdale, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796169600,
-    "date_updated": 1796253549,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$38–$57/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering",
-      "Systems Software Engineering"
-    ]
-  },
-  {
-    "id": "e4d5b49b-34d0-46d7-9e4a-94eef0443516",
-    "company_name": "Northrop Grumman",
-    "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-    "title": "Software Engineer Intern",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1",
-    "locations": [
-      "Chandler, AZ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796169600,
-    "date_updated": 1796253542,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$18.50–$41.50/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
@@ -40907,45 +40905,6 @@
     ]
   },
   {
-    "id": "54a75919-6e10-4a6a-8257-af5ebf85bf60",
-    "company_name": "NBCUniversal",
-    "company_url": "https://simplify.jobs/c/NBCUniversal",
-    "title": "Software Engineer Intern",
-    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000161179529",
-    "locations": [
-      "Universal City, LA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794437779,
-    "date_updated": 1794439292,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$30/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship",
-      "Work auth required"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "24b5352c-b4e7-4b78-9606-93d0612f5dba",
     "company_name": "Rubrik",
     "company_url": "https://simplify.jobs/c/Rubrik",
@@ -44751,38 +44710,6 @@
     ]
   },
   {
-    "id": "f8dff735-83eb-4c12-bafc-e9568cf30001",
-    "company_name": "Microsoft",
-    "company_url": "https://simplify.jobs/c/Microsoft",
-    "title": "Software Engineer",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053863",
-    "locations": [
-      "Redmond, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794267495,
-    "date_updated": 1794267618,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$41–$88/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "90b5d92f-64d7-4ce9-a653-023885a5846a",
     "company_name": "Meta",
     "company_url": "https://simplify.jobs/c/Meta",
@@ -45357,46 +45284,6 @@
     ]
   },
   {
-    "id": "7c550bda-63c1-4f24-a286-0415d6f94aa5",
-    "company_name": "DreamWorks Animation",
-    "company_url": "https://simplify.jobs/c/DreamWorks-Animation",
-    "title": "Media Tech: Data – AI & Machine Learning Intern",
-    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160649935",
-    "locations": [
-      "Universal City, LA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794239540,
-    "date_updated": 1794267028,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$43/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship",
-      "Work auth required"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
-    ]
-  },
-  {
     "id": "c6c7ce2d-57b9-45d9-9087-85b502f4c265",
     "company_name": "CesiumAstro",
     "company_url": "https://simplify.jobs/c/CesiumAstro",
@@ -45598,46 +45485,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "111a5ae2-cb1d-4c0a-9713-cddf5bff9aec",
-    "company_name": "DreamWorks Animation",
-    "company_url": "https://simplify.jobs/c/DreamWorks-Animation",
-    "title": "Studio Operations – Data Analytics Intern",
-    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160648109",
-    "locations": [
-      "Universal City, LA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794238457,
-    "date_updated": 1794267029,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$22/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship",
-      "Work auth required"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
     ]
   },
   {
@@ -49300,148 +49147,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "b92e58ab-ad7c-40c4-a4ae-bd50e1d9102a",
-    "company_name": "Acumatica",
-    "company_url": "https://simplify.jobs/c/Acumatica",
-    "title": "Developer Intern",
-    "url": "https://jobs.smartrecruiters.com/Acumatica/744000159911799",
-    "locations": [
-      "Montreal, QC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793894362,
-    "date_updated": 1793921757,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2026",
-      "Winter 2026"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2026"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "fb34d39d-d7ae-4289-8018-a66c81e94fb7",
-    "company_name": "Johns Hopkins Applied Physics Laboratory",
-    "company_url": "https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory",
-    "title": "Maritime Software Development Intern - Maritime Software Development - Ocean Systems and Engineering",
-    "url": "https://careers.jhuapl.edu/jobs/60820?icims=1&lang=en-us",
-    "locations": [
-      "Laurel, MD"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793894280,
-    "date_updated": 1793920096,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$22.60–$47.95/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "6a29b9bd-f17d-4d70-a24f-9a42fd1d6dce",
-    "company_name": "PPL",
-    "company_url": "https://simplify.jobs/c/PPL",
-    "title": "AI Governance & Automation Intern",
-    "url": "https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us",
-    "locations": [
-      "Louisville, KY",
-      "Providence, RI",
-      "Allentown, PA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793888160,
-    "date_updated": 1796169640,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "0b0847e3-8e6f-4274-951d-42862523b92d",
-    "company_name": "Hearst",
-    "company_url": "https://simplify.jobs/c/Hearst",
-    "title": "Software Engineer Intern",
-    "url": "https://job-boards.greenhouse.io/hearst/jobs/4466334009",
-    "locations": [
-      "Carmel, IN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793886733,
-    "date_updated": 1793891259,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$20–$22/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   },
@@ -55520,35 +55225,6 @@
     "functions": [
       "Software Engineering",
       "Systems Software Engineering"
-    ]
-  },
-  {
-    "id": "2ed8bb0c-78f4-4867-8153-c160ca581eaf",
-    "company_name": "Foundation Health",
-    "company_url": "https://simplify.jobs/c/Foundation-Health",
-    "title": "Software Engineer",
-    "url": "https://jobs.ashbyhq.com/foundationhealthcareers/cb0b5a3f-de52-40bd-b485-4f2b243bdee1/application?embed=true",
-    "locations": [
-      "Orlando, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791296856,
-    "date_updated": 1791297005,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
     ]
   }
 ]

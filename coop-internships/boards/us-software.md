@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**732 open** · newest first · removed when closed or after 30 days · Updated 2026-12-05 04:29 ET
+**726 open** · newest first · removed when closed or after 30 days · Updated 2026-12-05 13:20 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -70,6 +70,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Pacific Defense | Software Engineer Intern | Mukilteo, WA |  | US citizenship, No sponsorship | \$25–\$27/hr | 2026-12-03 | [Apply](https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply) |
 | Reyes Coca-Cola | Data Science Intern | Niles, IL | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-12-03 | [Apply](https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us) |
 | Reyes Coca-Cola | Data Science Intern | Irvine, CA | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-12-03 | [Apply](https://jobportal.reyescocacola.com/jobs/42963?icims=1&lang=en-us) |
+| Tactile Medical | Payer Relations Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009) |
 | Mill | Data Infrastructure Intern - Spring 2027 | San Bruno, CA | Winter/Spring 2027 | No sponsorship, US work auth | \$35–\$45/hr | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005) |
 | 🔥 CARIAD | Intern Engineer Intern - VLA Triage & Infrastructure Optimization | Mountain View, CA |  | US citizenship, No sponsorship | \$44.88–\$69/hr | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/cariadinc/jobs/5500796008) |
 | 🔥 CARIAD | Data Engineer Intern | Mountain View, CA |  | US citizenship, No sponsorship | \$44.88–\$69/hr | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/cariadinc/jobs/5500380008) |
@@ -138,7 +139,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Granite Construction | People Analytics Intern - Data Engineering | Watsonville, CA |  |  | \$25–\$30/hr | 2026-12-01 | [Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545) |
 | M&T Bank | Technology Intern | Buffalo, NY | Summer 2027 | No sponsorship | \$18–\$28/hr | 2026-12-01 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) |
 | Moog | Computer Science Intern - Data Analytics | Buffalo, NY | Winter/Spring 2027 | US work auth | \$23.50–\$31/hr | 2026-12-01 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766) |
-| Northrop Grumman | Software Engineer Intern | Chandler, AZ | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18.50–\$41.50/hr | 2026-12-01 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1) |
 | RaceTrac | Operation Data and Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) |
 | Raymond James Financial | Enterprise Data Office Summer Associate Intern | Pittsburgh, PA | Summer |  |  | 2026-12-01 | [Apply](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Enterprise-Data-Office-Summer-Associate---Pittsburgh--PA_R-0013980) |
 | Raymond James Financial | Technology Summer Associate Intern | Pittsburgh, PA | Summer |  |  | 2026-12-01 | [Apply](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Technology-Summer-Associate---Pittsburgh--PA_R-0013984) |
@@ -616,7 +616,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Bask Health | Backend Engineer Intern - Backend Engineering | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/98DB106D88/apply) |
 | Bask Health | Product Engineering Intern | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/1C108B16E2/apply) |
 | Bask Health | Software Engineer Intern | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/apply) |
-| NBCUniversal | Software Engineer Intern | Universal City, LA | Summer 2027 | No sponsorship, US work auth | \$30/hr | 2026-11-11 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000161179529) |
 | Woolpert | Aviation Modeling & Simulation Intern | San Rafael, CA, Berkeley, CA | Summer 2027 | No sponsorship, US work auth | \$23–\$27/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4430700009) |
 | TRC Companies | GIS Intern | Seattle, WA, Houston, TX (+4) | Summer 2027 |  | \$20–\$28/hr | 2026-11-11 | [Apply](https://careers.trccompanies.com/jobs/28698?icims=1&lang=en-us) |
 | The Marzetti Company | AI Solutions Intern - Human Resources | Columbus, OH | Summer 2027 |  |  | 2026-11-11 | [Apply](https://careers.marzetticompany.com/jobs/8128?icims=1&lang=en-us) |
@@ -680,10 +679,8 @@ Software, data, and AI co-ops and internships in the United States.
 | Biodesix | Data Analytics & Business Intelligence Intern | Louisville, CO | Summer 2027 |  | \$19–\$21/hr | 2026-11-09 | [Apply](https://www.biodesix.com/careers/current-openings?gh_jid=4485182009) |
 | Biodesix | Software Development Intern | Louisville, CO | Summer 2027 |  | \$19–\$21/hr | 2026-11-09 | [Apply](https://www.biodesix.com/careers/current-openings?gh_jid=4485410009) |
 | Biodesix | AI Research & Development Intern | Louisville, CO | Summer 2027 |  | \$19/hr | 2026-11-09 | [Apply](https://www.biodesix.com/careers/current-openings?gh_jid=4485306009) |
-| DreamWorks Animation | Media Tech: Data – AI & Machine Learning Intern | Universal City, LA | Summer 2027 | No sponsorship, US work auth | \$43/hr | 2026-11-09 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000160649935) |
 | CesiumAstro | Embedded Software Engineer Intern | Melbourne, FL | Summer 2027 | US citizenship |  | 2026-11-09 | [Apply](https://jobs.lever.co/CesiumAstro/e3abc815-107d-4206-8a83-dd02932e2361/apply) |
 | Enova | Analytics Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$33–\$35/hr | 2026-11-09 | [Apply](https://job-boards.greenhouse.io/enova/jobs/8366036) |
-| DreamWorks Animation | Studio Operations – Data Analytics Intern | Universal City, LA | Summer 2027 | No sponsorship, US work auth | \$22/hr | 2026-11-09 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000160648109) |
 | Trilogy Health Services | Information Systems Developer of AI and Automated Solutions Intern | Louisville, KY | Summer 2027 |  |  | 2026-11-09 | [Apply](https://jobs.trilogyhs.com/jobs/214624?icims=1&lang=en-us) |
 | Paccar | Data Analyst Intern | Chillicothe, OH |  |  |  | 2026-11-09 | [Apply](https://jobs.paccar.com/job/Chillicothe-Data-Analyst-Intern-OH-45601-8829/1455610233/?ats=successfactors) |
 | Haskell | AI Engineering Design Intern for Facility Design | Jacksonville, FL | Summer 2027 |  |  | 2026-11-09 | [Apply](https://haskell.jibeapply.com/jobs/7415?icims=1&lang=en-us) |
@@ -739,6 +736,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Esri | Software Engineer Intern | St. Louis, MO | Summer 2027 | US work auth | \$38–\$46/hr | 2026-11-05 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5286753007) |
 | V2X | AI Engineer Intern | Indianapolis, IN | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship |  | 2026-11-05 | [Apply](https://careers.gov2x.com/jobs/63948?icims=1&lang=en-us) |
 | V2X | AI Engineering Intern | Indianapolis, IN | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-11-05 | [Apply](https://careers.gov2x.com/jobs/63949?icims=1&lang=en-us) |
-| Johns Hopkins Applied Physics Laboratory | Maritime Software Development Intern - Maritime Software Development - Ocean Systems and Engineering | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-11-05 | [Apply](https://careers.jhuapl.edu/jobs/60820?icims=1&lang=en-us) |
-| PPL | AI Governance & Automation Intern | Louisville, KY, Providence, RI (+1) | Summer 2027 |  |  | 2026-11-05 | [Apply](https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us) |
-| Hearst | Software Engineer Intern | Carmel, IN |  |  | \$20–\$22/hr | 2026-11-05 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4466334009) |
