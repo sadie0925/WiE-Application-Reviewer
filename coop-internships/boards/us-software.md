@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**702 open** · newest first · removed when closed or after 30 days · Updated 2026-12-06 11:36 ET
+**697 open** · newest first · removed when closed or after 30 days · Updated 2026-12-06 17:55 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -47,7 +47,6 @@ Software, data, and AI co-ops and internships in the United States.
 | NCR Voyix | Software Engineer Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-03 | [Apply](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-03 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982) |
 | OCLC | Test Engineer Intern | Dublin, OH |  |  |  | 2026-12-03 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980) |
-| Parsons | Computer Engineering Intern | Remote in USA | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship | \$22.93–\$40.14/hr | 2026-12-03 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303) |
 | Parsons | Data Science Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.93–\$40.14/hr | 2026-12-03 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) |
 | RaceTrac | Data Governance Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-03 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
 | Rescale | Agentic AI Solutions Intern | Remote in USA | Winter/Spring 2027 | US person, US work auth | \$41.73/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true) |
@@ -661,7 +660,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Omnicom Group | Analytics Intern | Washington, DC |  |  | \$20/hr | 2026-11-09 | [Apply](https://interpublic.wd5.myworkdayjobs.com/omc/job/Washington-District-of-Columbia-United-States-of-America/Intern--Analytics_R16262) |
 | Parspec | Product Management Intern - Agentic AI | San Mateo, CA |  |  |  | 2026-11-09 | [Apply](https://jobs.ashbyhq.com/parspec/aa7b7f63-b31f-47fa-a711-b76d93028e56/application?embed=true) |
 | Pika | Applied AI Engineer Intern - Creative Experiences | Palo Alto, CA |  |  |  | 2026-11-09 | [Apply](https://jobs.ashbyhq.com/pika/b075e6fb-df01-4eac-9437-1c1db97ea881/application?embed=true) |
-| Rambus | Product Engineer Intern | San Jose, CA | Summer 2027 |  | \$25.80–\$47/hr | 2026-11-09 | [Apply](https://careers-rambus.icims.com/jobs/23119/job?mobile=true&needsRedirect=false) |
 | REGENT | Embedded Software Engineer Intern | North Kingstown, RI | Summer 2026 |  |  | 2026-11-09 | [Apply](https://jobs.ashbyhq.com/regent/9f25824f-486e-4d3a-b444-116b474619d7/application?embed=true) |
 | Samsung | 5G Network Intelligence and Automation Intern | Plano, TX |  | No sponsorship |  | 2026-11-09 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-Network-Intelligence-and-Automation-Intern_R121959) |
 | 🔥 Shield AI | Software Engineer Intern | San Diego, CA | Summer 2027 |  |  | 2026-11-09 | [Apply](https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a/application?embed=true) |
@@ -709,6 +707,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Meta | Research Scientist Intern - Robotics Foundation Models - Agentic RL | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-11-06 | [Apply](https://www.metacareers.com/jobs/1414987577372371) |
 | 🔥 Meta | Research Scientist Intern - Generative AI & 3D Generation | Burlingame, CA |  |  | \$44–\$73/hr | 2026-11-06 | [Apply](https://www.metacareers.com/jobs/1406087328180524) |
 | Parspec | Applied AI Engineer Intern | San Mateo, CA |  |  |  | 2026-11-06 | [Apply](https://jobs.ashbyhq.com/parspec/0a897c21-0df7-40ba-85f2-694bf6678504/application?embed=true) |
-| Republic Finance | React Developer Intern | Plano, TX |  |  |  | 2026-11-06 | [Apply](https://jobs.republicfinance.com/jobs/15411?icims=1&lang=en-us) |
-| Deeplocal | Creative Technology Intern | Pittsburgh, PA | Summer 2027 |  | \$29–\$37/hr | 2026-11-06 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) |
-| SharkNinja | Applied AI & Analytics Co-op | Miami, FL, Needham, MA | Winter/Spring 2027 |  | \$30–\$36/hr | 2026-11-06 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725275006) |

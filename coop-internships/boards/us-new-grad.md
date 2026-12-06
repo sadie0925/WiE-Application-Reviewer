@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**440 open** · newest first · removed when closed or after 60 days · Updated 2026-12-06 11:36 ET
+**436 open** · newest first · removed when closed or after 60 days · Updated 2026-12-06 17:55 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -446,7 +446,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | Mural | Forward Deployed Software Engineer | Denver, CO |  |  |  | 2026-10-07 | [Apply](https://jobs.ashbyhq.com/careers.mural/5a15f088-d06a-484a-9d87-79aa9e2ee3a1/application?embed=true) |
 | 🔥 R1 RCM | Software Engineer - ML Ops | United States |  |  | \$67–\$96/hr | 2026-10-07 | [Apply](https://r1rcm.wd1.myworkdayjobs.com/en-US/R1RCM/job/Remote-USA/Software-Engineer---ML-Ops--R37-_R260000007542) |
 | Simpson Strong-Tie | Associate Equipment Software Engineer New Grad | Fulton, MO |  |  | \$30–\$39/hr | 2026-10-07 | [Apply](https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/US---Fulton-MO-3100-Site-1/Equipment-Software-Engineer_R8127) |
-| 🔥 IXL Learning | Software Engineer New Grad | San Mateo, CA |  | Sponsors | \$53–\$65/hr | 2026-10-07 | [Apply](https://www.ixl.com/company/jobs?gh_jid=8862043002) |
-| 🔥 SpruceID | Full-Stack Software Engineer New Grad | Remote in USA |  | No sponsorship, US work auth | \$53–\$67/hr | 2026-10-07 | [Apply](https://jobs.ashbyhq.com/spruceid/3d182b7f-482e-45b2-8668-f04f0b5fda8e/application?embed=true) |
-| General Dynamics Mission Systems | Embedded Software Engineer Entry Level | Bloomington, MN |  | US clearance, US citizenship, No sponsorship | \$43/hr | 2026-10-07 | [Apply](https://careers-gdms.icims.com/jobs/75161/job?mobile=true&needsRedirect=false) |
-| 🔥 Graham Capital Management | Quantitative Trading and Research Operations Developer | Norwalk, CT |  |  | \$43–\$60/hr | 2026-10-07 | [Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4741577005) |

@@ -2,7 +2,7 @@
 
 Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline** is when applications close (blank if the organizer hasn't posted one). Events are removed once applications close or the event starts.
 
-**21 upcoming** · 1 Waterloo · 20 other Canada/US · Updated 2026-12-06 11:36 ET
+**22 upcoming** · 1 Waterloo · 21 other Canada/US · Updated 2026-12-06 17:55 ET
 
 [All boards](../README.md)
 
@@ -36,3 +36,4 @@ Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline*
 | HackHive | Oshawa, Ontario | 2027-01-29 |  | [Open](https://www.hackhive.ca/) |
 | HackBU | Vestal, NY | 2027-01-30 |  | [Open](https://hackbu.org/) |
 | Code for Change | Gainesville, Florida | 2027-01-30 |  | [Open](https://code-4-change.com/) |
+| Hack@Brown 2027 | Providence, RI | 2027-02-04 |  | [Open](https://hackatbrown.org/) |
