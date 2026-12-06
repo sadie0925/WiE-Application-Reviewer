@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-05 13:20 ET
+**260 open** · newest first · removed when closed or after 30 days · Updated 2026-12-05 19:14 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -270,7 +270,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 TikTok | POI Content Product Manager Intern | San Jose, CA | Summer 2027 |  | \$35/hr | 2026-11-06 | [Apply](https://lifeattiktok.com/search/7696000179569854725) |
 | DwyerOmega | Product Management Intern - Pressure & Force | Michigan City, IN, Sunbury, OH | Summer 2027 | No sponsorship | \$22–\$30/hr | 2026-11-05 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645741) |
 | Zoox | Hardware Engineer Intern - Vehicle Systems | Foster City, CA | Summer 2027 |  | \$37.50–\$49.04/hr | 2026-11-05 | [Apply](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b/apply) |
-| Analog Devices | Design Evaluation Engineering Intern | San Jose, CA, United States |  | US citizenship | \$25–\$46/hr | 2026-11-05 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Design-Evaluation-Engineering-Intern_R267479) |
-| GlobalFoundries | Device Engineer Intern - Silicon Photonics | Malta, NY | Summer 2027 |  | \$20–\$40/hr | 2026-11-05 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604264) |
-| REGENT | Energy Storage System Intern | North Kingstown, RI | Summer 2026 |  |  | 2026-11-05 | [Apply](https://jobs.ashbyhq.com/regent/ddde6e0f-38ba-4e95-abff-eceb8a79a4d3/application?embed=true) |
-| DwyerOmega | Sensors Engineer Intern | Westerville, OH | Summer 2027 | No sponsorship | \$22–\$30/hr | 2026-11-05 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640964) |

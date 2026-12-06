@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**448 open** · newest first · removed when closed or after 60 days · Updated 2026-12-05 13:20 ET
+**443 open** · newest first · removed when closed or after 60 days · Updated 2026-12-05 19:14 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -453,8 +453,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | General Dynamics Mission Systems | Embedded Software Engineer Entry Level | Bloomington, MN |  | US clearance, US citizenship, No sponsorship | \$43/hr | 2026-10-07 | [Apply](https://careers-gdms.icims.com/jobs/75161/job?mobile=true&needsRedirect=false) |
 | 🔥 Graham Capital Management | Quantitative Trading and Research Operations Developer | Norwalk, CT |  |  | \$43–\$60/hr | 2026-10-07 | [Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4741577005) |
 | Garmin | Software Engineer 1 - Web Applications | Olathe, KS |  |  |  | 2026-10-07 | [Apply](https://careers.garmin.com/jobs/20219?icims=1) |
-| 🔥 CACI | Entry Level C# Software Engineer | Virginia Beach, VA |  | US clearance, US citizenship, No sponsorship | \$28–\$56/hr | 2026-10-06 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Virginia-Beach-VA-US/Entry-Level-C--Software-Engineer_333249) |
-| 🔥 CACI | Web Application Developer – Early Career | Chantilly, VA, Reston, VA |  |  | \$30–\$62/hr | 2026-10-06 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Chantilly-VA-US/Web-Application-Developer---Early-Career_333158) |
-| 🔥 Sierra Space | Software Engineer 1 - Flight Software | Centennial, CO, Louisville, CO |  | US clearance, US citizenship, No sponsorship | \$40–\$56/hr | 2026-10-06 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/Software-Engineer-I---Flight-Software_R26391-1) |
-| 🔥 Sierra Space | Software Engineer 1 - Ground Software | Centennial, CO, Louisville, CO |  | US clearance, US citizenship, No sponsorship | \$40–\$56/hr | 2026-10-06 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/Software-Engineer-I---Ground-Software_R26393-1) |
-| 🔥 Pure Storage | Software Engineer New Grad | Santa Clara, CA |  |  | \$66–\$81/hr | 2026-10-06 | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8249851) |
