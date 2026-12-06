@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**260 open** · newest first · removed when closed or after 30 days · Updated 2026-12-05 19:14 ET
+**257 open** · newest first · removed when closed or after 30 days · Updated 2026-12-06 02:38 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -66,7 +66,6 @@ Other co-ops and internships in the United States (not software).
 | Trimble | Product Management Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$34.04/hr | 2026-11-30 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296) |
 | Trimble | Product Management Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$34.04/hr | 2026-11-30 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295) |
 | Veradigm | Product Management Intern | Raleigh, NC | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-11-30 | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) |
-| Verizon Communications | Marketing Technology Engineering Intern | Basking Ridge, Bernards, NJ | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-11-30 | [Apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284) |
 | Space Dynamics Laboratory | Quantum-Optical Technician Intern | Albuquerque, NM | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://spacedynamicslaboratory.applytojob.com/apply/3yNqiitYDB/QuantumOptical-Technician-Intern) |
 | Washington Nationals | Major League Operations Intern | Washington, DC | Summer 2027 | US work auth | \$18.40/hr | 2026-11-30 | [Apply](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72) |
 | 🔥 Meta | Research Scientist Intern - Optical Metrology | Redmond, WA |  |  |  | 2026-11-30 | [Apply](https://www.metacareers.com/jobs/1454731929468335) |
@@ -268,5 +267,3 @@ Other co-ops and internships in the United States (not software).
 | Honeywell | Product Management Intern - MBA | Atlanta, GA | Summer 2027 | No sponsorship, US work auth | \$20–\$42/hr | 2026-11-06 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159658) |
 | L3Harris Technologies | Electrical Engineering Intern | Salt Lake City, UT |  |  |  | 2026-11-06 | [Apply](https://jobs.l3harris.com/job/Salt-Lake-City-Electrical-Engineering-Intern-(Salt-Lake-City,-UT)-UT-84116/1448712800/?ats=successfactors) |
 | 🔥 TikTok | POI Content Product Manager Intern | San Jose, CA | Summer 2027 |  | \$35/hr | 2026-11-06 | [Apply](https://lifeattiktok.com/search/7696000179569854725) |
-| DwyerOmega | Product Management Intern - Pressure & Force | Michigan City, IN, Sunbury, OH | Summer 2027 | No sponsorship | \$22–\$30/hr | 2026-11-05 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4645741) |
-| Zoox | Hardware Engineer Intern - Vehicle Systems | Foster City, CA | Summer 2027 |  | \$37.50–\$49.04/hr | 2026-11-05 | [Apply](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b/apply) |

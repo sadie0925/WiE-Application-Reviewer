@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-05 19:14 ET
+**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-06 02:38 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -715,6 +715,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Tinder | iOS Engineer Intern | Palo Alto, CA | Summer 2027 |  | \$47/hr | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef/apply) |
 | Tinder | Machine Learning Engineer Intern | Palo Alto, CA | Summer 2027 |  | \$47/hr | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72/apply) |
 | Tinder | Backend Engineer Intern | Palo Alto, CA | Summer 2027 |  | \$47/hr | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply) |
-| ASM International | Product Intelligence Engineering Intern - AI/ML | Phoenix, AZ |  |  |  | 2026-11-05 | [Apply](https://www.asm.com/open-vacancies/?gh_jid=5029228101) |
-| 🔥 Zoox | Software Engineer Intern - Software Systems | Foster City, CA | Summer 2027 |  | \$37.50–\$54.81/hr | 2026-11-05 | [Apply](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20/apply) |
-| 🔥 Zoox | Software Engineer Intern - Software Platforms & Product | Foster City, CA | Summer 2027 |  | \$37.50–\$54.81/hr | 2026-11-05 | [Apply](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520/apply) |
