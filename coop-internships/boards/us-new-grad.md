@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**442 open** · newest first · removed when closed or after 60 days · Updated 2026-12-06 02:38 ET
+**440 open** · newest first · removed when closed or after 60 days · Updated 2026-12-06 11:36 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -130,7 +130,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Garmin | Software Engineer 1 | Chandler, AZ |  |  |  | 2026-11-24 | [Apply](https://careers.garmin.com/jobs/19953?icims=1&lang=en-us) |
 | Datalab USA | Production Programmer – Entry Level SQL Developer | Germantown, MD |  | No sponsorship | \$31–\$36/hr | 2026-11-24 | [Apply](https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply) |
 | 🔥 Serko | Software Engineer 1 | Seattle, WA |  |  | \$43–\$53/hr | 2026-11-24 | [Apply](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) |
-| 🔥 Microsoft | Software Engineer-Securing AI | Redmond, WA |  |  | \$41–\$88/hr | 2026-11-23 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557073425) |
 | 🔥 X Development | AI/ML Engineer & Applied Researcher - Early Stage Projects | Mountain View, CA |  |  | \$71–\$106/hr | 2026-11-23 | [Apply](https://x.company/careers/8959513002?gh_jid=8959513002) |
 | Allegion | Software Systems Engineer | Indianapolis, IN, Denver, CO |  | No sponsorship, US work auth | \$38–\$50/hr | 2026-11-23 | [Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Software-Systems-Engineer---Indianapolis--IN-or-Denver--CO_JR38315) |
 | 🔥 Amentum | Software Engineer 1 | Hanover, MD |  |  | \$75–\$89/hr | 2026-11-23 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0176222) |
@@ -451,4 +450,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 SpruceID | Full-Stack Software Engineer New Grad | Remote in USA |  | No sponsorship, US work auth | \$53–\$67/hr | 2026-10-07 | [Apply](https://jobs.ashbyhq.com/spruceid/3d182b7f-482e-45b2-8668-f04f0b5fda8e/application?embed=true) |
 | General Dynamics Mission Systems | Embedded Software Engineer Entry Level | Bloomington, MN |  | US clearance, US citizenship, No sponsorship | \$43/hr | 2026-10-07 | [Apply](https://careers-gdms.icims.com/jobs/75161/job?mobile=true&needsRedirect=false) |
 | 🔥 Graham Capital Management | Quantitative Trading and Research Operations Developer | Norwalk, CT |  |  | \$43–\$60/hr | 2026-10-07 | [Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4741577005) |
-| Garmin | Software Engineer 1 - Web Applications | Olathe, KS |  |  |  | 2026-10-07 | [Apply](https://careers.garmin.com/jobs/20219?icims=1) |

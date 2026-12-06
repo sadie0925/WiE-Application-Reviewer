@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-06 02:38 ET
+**702 open** · newest first · removed when closed or after 30 days · Updated 2026-12-06 11:36 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -712,6 +712,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Republic Finance | React Developer Intern | Plano, TX |  |  |  | 2026-11-06 | [Apply](https://jobs.republicfinance.com/jobs/15411?icims=1&lang=en-us) |
 | Deeplocal | Creative Technology Intern | Pittsburgh, PA | Summer 2027 |  | \$29–\$37/hr | 2026-11-06 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8360330) |
 | SharkNinja | Applied AI & Analytics Co-op | Miami, FL, Needham, MA | Winter/Spring 2027 |  | \$30–\$36/hr | 2026-11-06 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725275006) |
-| Tinder | iOS Engineer Intern | Palo Alto, CA | Summer 2027 |  | \$47/hr | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef/apply) |
-| Tinder | Machine Learning Engineer Intern | Palo Alto, CA | Summer 2027 |  | \$47/hr | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72/apply) |
-| Tinder | Backend Engineer Intern | Palo Alto, CA | Summer 2027 |  | \$47/hr | 2026-11-06 | [Apply](https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply) |
