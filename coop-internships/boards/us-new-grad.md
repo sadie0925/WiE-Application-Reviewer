@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**436 open** · newest first · removed when closed or after 60 days · Updated 2026-12-06 17:55 ET
+**431 open** · newest first · removed when closed or after 60 days · Updated 2026-12-06 22:53 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528) |
+| 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2) |
 | Amentum | C/C++ GUI Developer | Houston, TX |  | US citizenship | \$30/hr | 2026-12-04 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3) |
 | Global Lending Services | Data Developer | Greenville, SC |  | US work auth |  | 2026-12-04 | [Apply](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply) |
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
@@ -439,10 +441,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 TikTok | Machine Learning Engineer Graduate - E-Commerce User Growth | Seattle, WA |  |  | \$58–\$117/hr | 2026-10-08 | [Apply](https://lifeattiktok.com/search/7694353236283935029) |
 | 🔥 TikTok | Machine Learning Engineer New Grad - E-Commerce User Growth | San Jose, CA |  |  | \$62–\$152/hr | 2026-10-08 | [Apply](https://lifeattiktok.com/search/7694352871949682997) |
 | Star Catcher | Software Engineer | Jacksonville, FL |  | US citizenship, US person, No sponsorship |  | 2026-10-08 | [Apply](https://job-boards.greenhouse.io/star-catcher/jobs/4438607009) |
-| 🔥 TikTok | Machine Learning Engineer Graduate - E-Commerce Knowledge Graph | Seattle, WA |  |  | \$58–\$117/hr | 2026-10-07 | [Apply](https://lifeattiktok.com/search/7694054165508557109) |
-| 🔥 Amentum | Software Engineer 1 | Hanover, MD |  | US clearance, No sponsorship | \$70–\$94/hr | 2026-10-07 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0171606) |
-| 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$40–\$77/hr | 2026-10-07 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1215626) |
-| 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$40–\$77/hr | 2026-10-07 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1215626-2) |
-| Mural | Forward Deployed Software Engineer | Denver, CO |  |  |  | 2026-10-07 | [Apply](https://jobs.ashbyhq.com/careers.mural/5a15f088-d06a-484a-9d87-79aa9e2ee3a1/application?embed=true) |
-| 🔥 R1 RCM | Software Engineer - ML Ops | United States |  |  | \$67–\$96/hr | 2026-10-07 | [Apply](https://r1rcm.wd1.myworkdayjobs.com/en-US/R1RCM/job/Remote-USA/Software-Engineer---ML-Ops--R37-_R260000007542) |
-| Simpson Strong-Tie | Associate Equipment Software Engineer New Grad | Fulton, MO |  |  | \$30–\$39/hr | 2026-10-07 | [Apply](https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/US---Fulton-MO-3100-Site-1/Equipment-Software-Engineer_R8127) |

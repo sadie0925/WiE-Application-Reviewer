@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**697 open** · newest first · removed when closed or after 30 days · Updated 2026-12-06 17:55 ET
+**688 open** · newest first · removed when closed or after 30 days · Updated 2026-12-06 22:53 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -698,12 +698,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Zoetis Services | AI Assistant Development Intern | Parsippany-Troy Hills, NJ |  | No sponsorship, US work auth | \$16–\$40.30/hr | 2026-11-08 | [Apply](https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/AI-Assistant-Development-Intern_JR00022012-1) |
 | Samsung | ePro Business & Data Analyst Intern | Plano, TX |  | No sponsorship |  | 2026-11-07 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/ePro-Business---Data-Analyst-Intern_R121996) |
 | 🔥 Tesla | Software Engineer Intern - SI Reinforcement Learning | Palo Alto, CA | Summer 2027 |  |  | 2026-11-07 | [Apply](https://www.tesla.com/careers/search/job/289241) |
-| 🔥 Zoox | Data Scientist Intern | Boston, MA, Foster City, CA | Summer 2027 |  | \$37.50–\$54.81/hr | 2026-11-06 | [Apply](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97/apply) |
-| 🔥 Tesla | Software Engineer Intern - SI Reinforcement Learning | Palo Alto, CA | Winter/Spring 2027 |  |  | 2026-11-06 | [Apply](https://www.tesla.com/careers/search/job/289240) |
-| Enovation Controls | Embedded Machine Learning Engineer Intern | Tulsa, OK | Summer 2027 |  | \$20–\$24/hr | 2026-11-06 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646257) |
-| Enovation Controls | Manufacturing Software Engineer Intern | Tulsa, OK | Summer 2027 |  | \$20–\$24/hr | 2026-11-06 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648416) |
-| 🔥 Meta | Research Scientist Intern - Synthetic Data for Computer Use Agents | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-11-06 | [Apply](https://www.metacareers.com/jobs/1667187061776108) |
-| 🔥 Meta | Research Scientist Intern - AI Agents and Machine Learning | Menlo Park, CA, Sunnyvale, CA |  |  | \$44–\$73/hr | 2026-11-06 | [Apply](https://www.metacareers.com/jobs/1826604892017856) |
-| 🔥 Meta | Research Scientist Intern - Robotics Foundation Models - Agentic RL | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-11-06 | [Apply](https://www.metacareers.com/jobs/1414987577372371) |
-| 🔥 Meta | Research Scientist Intern - Generative AI & 3D Generation | Burlingame, CA |  |  | \$44–\$73/hr | 2026-11-06 | [Apply](https://www.metacareers.com/jobs/1406087328180524) |
-| Parspec | Applied AI Engineer Intern | San Mateo, CA |  |  |  | 2026-11-06 | [Apply](https://jobs.ashbyhq.com/parspec/0a897c21-0df7-40ba-85f2-694bf6678504/application?embed=true) |

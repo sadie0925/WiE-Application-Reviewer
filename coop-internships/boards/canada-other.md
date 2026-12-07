@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**27 open** · newest first · removed when closed or after 30 days · Updated 2026-12-06 17:55 ET
+**26 open** · newest first · removed when closed or after 30 days · Updated 2026-12-06 22:53 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -36,4 +36,3 @@ Other co-ops and internships in Canada (not software).
 | 🔥 NVIDIA | Performance Engineering Intern - Platform Performance and Power | Canada, Santa Clara, CA (+1) | Winter/Spring 2027 |  | \$20–\$71/hr | 2026-11-09 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541) |
 | Altera | FPGA Design Verification Intern | Toronto, ON, Canada |  | Canada work auth | CA\$46–CA\$48/hr | 2026-11-08 | [Apply](https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440) |
 | 🔥 NVIDIA | Product Management Space Compute MBA Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-11-08 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628) |
-| Qualcomm | Digital Design Engineer Intern - Interim Engineering Intern - Systems | Toronto, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-06 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722005254) |
