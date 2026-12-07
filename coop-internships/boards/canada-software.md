@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**73 open** · newest first · removed when closed or after 30 days · Updated 2026-12-06 22:53 ET
+**71 open** · newest first · removed when closed or after 30 days · Updated 2026-12-07 09:20 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -52,7 +52,6 @@ Software, data, and AI co-ops and internships in Canada.
 | KPMG | Junior Risk Analyst Intern | Toronto, ON, Canada, Victoria, BC, Canada (+12) |  |  | CA\$23–CA\$29/hr | 2026-11-24 | [Apply](https://careers.kpmg.ca/jobs/38148?icims=1&lang=en-us) |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada |  |  |  | 2026-11-23 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10735) |
 | Brave | Software Development Intern - Web3 Core | Remote in Canada | Winter/Spring 2026 |  | CA\$34.62/hr | 2026-11-23 | [Apply](https://job-boards.greenhouse.io/brave/jobs/8412532) |
-| Canadian Tire | Software Development Student Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$23–CA\$30/hr | 2026-11-22 | [Apply](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Software-Development-Student--4-Months----Winter-2027_JR168222) |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada |  |  |  | 2026-11-22 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10703-2) |
 | Pason Systems | Software Developer Intern - Datahub | Calgary, AB, Canada | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8) |
 | HME | Development Intern | St-Bruno-de-Montarville, QC, Canada |  |  |  | 2026-11-20 | [Apply](https://hmeukg.rec.pro.ukg.net/HME1500HMEN/JobBoard/616b8ff0-9933-405d-9892-26f121d3a657/OpportunityDetail?opportunityId=85e04b3e-3362-406f-8d3e-b46fe7b5590f) |
@@ -62,7 +61,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Method | Engineering Resident Intern | Remote in USA, Santa Clara, CA (+2) |  |  | \$20/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/method/jobs/8208724003) |
 | Flare | Software Developer Intern | Montreal, QC, Canada | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://flare.bamboohr.com/careers/29/) |
 | Huawei | Researcher Intern - Mathematical Foundations of Differentiable World Models | Ottawa, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-11-20 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models) |
-| AON3D | Software Developer Intern | Montreal, QC, Canada | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) |
 | Honeywell Aerospace | Artificial Intelligence Engineer Intern | Kanata, Ottawa, ON, Canada |  | Canadian citizen/PR | CA\$24.04–CA\$28.12/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878) |
 | Mackenzie Investments | AI Program Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$24–CA\$25/hr | 2026-11-19 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6446/job?mobile=true&needsRedirect=false) |
 | EUNA Solutions | Associate AI-Enablement Developer Co-op | Oakville, ON, Canada | Winter/Spring 2027 |  | CA\$25–CA\$35/hr | 2026-11-19 | [Apply](https://euna.bamboohr.com/careers/822/) |

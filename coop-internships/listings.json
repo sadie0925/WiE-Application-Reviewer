@@ -1,5 +1,107 @@
 [
   {
+    "id": "68caa801-ba48-4584-94dd-655e4aa29e97",
+    "company_name": "Microsoft",
+    "company_url": "https://simplify.jobs/c/Microsoft",
+    "title": "Software Engineer Intern - CoreAI",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796638611,
+    "date_updated": 1796638706,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$32.83–$70.67/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "a205b1c1-7868-488e-a537-af133025b629",
+    "company_name": "Microsoft",
+    "company_url": "https://simplify.jobs/c/Microsoft",
+    "title": "Software Engineering - CoreAI",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+    "locations": [
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796638609,
+    "date_updated": 1796638713,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$41–$88/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "87ff985c-6e87-4bc7-b8f0-37cd8fe33cff",
+    "company_name": "U.S. Bank",
+    "company_url": "https://simplify.jobs/c/US-Bank",
+    "title": "Mainframe Software Engineer Apprentice",
+    "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168",
+    "locations": [
+      "Hopkins, MN",
+      "St Paul, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796601600,
+    "date_updated": 1796629683,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Associate's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US citizenship",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "3aa5e0ec-86fc-4b98-8172-3e97fe27c59a",
     "company_name": "Philips",
     "company_url": "https://simplify.jobs/c/Philips",
@@ -100,6 +202,126 @@
     "functions": [
       "Backend Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "861a6ed1-bad9-4d89-bc7e-5e8c2022ddb1",
+    "company_name": "RTX",
+    "company_url": "https://simplify.jobs/c/RTX",
+    "title": "Engine Diagnostics Analytics and Data Engineer Intern",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
+    "locations": [
+      "East Hartford, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796515200,
+    "date_updated": 1796627419,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18–$39/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "7dc4ec01-5082-4ac8-a68a-fe8400ca9bae",
+    "company_name": "RTX",
+    "company_url": "https://simplify.jobs/c/RTX",
+    "title": "Statistics & Data Analytics Intern",
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
+    "locations": [
+      "East Hartford, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796515200,
+    "date_updated": 1796627347,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18–$39/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "d399c341-4a3c-4c0f-96e3-69859255bb3e",
+    "company_name": "Solventum",
+    "company_url": "https://simplify.jobs/c/Solventum",
+    "title": "Data Science Intern",
+    "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
+    "locations": [
+      "Eagan, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796515200,
+    "date_updated": 1796628241,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
     ]
   },
   {
@@ -1521,41 +1743,6 @@
     "functions": [
       "Data & Analytics",
       "Business Intelligence"
-    ]
-  },
-  {
-    "id": "954f9373-fd46-49bf-abea-1414344ef13f",
-    "company_name": "Chick-fil-A",
-    "company_url": "https://simplify.jobs/c/Chick-Fil-A",
-    "title": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
-    "url": "https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796397965,
-    "date_updated": 1796398036,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
     ]
   },
   {
@@ -3212,6 +3399,40 @@
     ],
     "detail_desc_terms": "",
     "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "01be2107-628e-452c-8aaa-2e2adf5e2556",
+    "company_name": "WOOD Consulting Services",
+    "company_url": "https://simplify.jobs/c/WOOD-Consulting-Services",
+    "title": "Software Engineer 0",
+    "url": "https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Fort Meade, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1796634596,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$48/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
       "Software Engineering"
     ]
   },
@@ -5766,46 +5987,6 @@
     "functions": [
       "Data Science",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "6ca248a0-0aef-43d6-b39a-2a3fef4b3775",
-    "company_name": "Northrop Grumman",
-    "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-    "title": "Computer Systems Analyst Intern",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887",
-    "locations": [
-      "Linthicum Heights, MD"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796256000,
-    "date_updated": 1796313983,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25.50–$38/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
     ]
   },
   {
@@ -9150,40 +9331,6 @@
     ]
   },
   {
-    "id": "b822ce2a-8262-4046-8ad3-28b3e0d6f89b",
-    "company_name": "RTX",
-    "company_url": "https://simplify.jobs/c/RTX",
-    "title": "Software Engineer 1",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376",
-    "locations": [
-      "Sterling, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796169600,
-    "date_updated": 1796253324,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$30–$58/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Desktop Application Development",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "bcd8fe66-ebf3-4099-a4fa-ffc9ac59f4ea",
     "company_name": "Shield AI",
     "company_url": "https://simplify.jobs/c/Shield-AI",
@@ -11154,36 +11301,6 @@
     ]
   },
   {
-    "id": "a5b0c457-adcc-42d8-8b16-785d591a20d3",
-    "company_name": "VAST Data",
-    "company_url": "https://simplify.jobs/c/VAST-Data",
-    "title": "Software Engineer New Grad",
-    "url": "https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261",
-    "locations": [
-      "Raleigh, NC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796083326,
-    "date_updated": 1796083430,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "1d17aeb3-b139-4c68-9f5b-78b5ba335c82",
     "company_name": "ASML",
     "company_url": "https://simplify.jobs/c/ASML",
@@ -12411,87 +12528,6 @@
     "functions": [
       "Backend Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "1189553f-8816-4c38-b8d2-37784403bb8f",
-    "company_name": "Sanofi",
-    "company_url": "https://simplify.jobs/c/Sanofi",
-    "title": "Manufacturing Science and Technology Intern",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
-    "locations": [
-      "Swiftwater, PA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796083200,
-    "date_updated": 1796168223,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$27–$40/hr",
-    "detail_auth": [
-      "US work auth",
-      "Citizen/PR only",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
-    "id": "acdde243-0f17-46cc-91ac-b5f567a5d43a",
-    "company_name": "Sanofi",
-    "company_url": "https://simplify.jobs/c/Sanofi",
-    "title": "Smart Factory Intern",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Smart-Factory-Swiftwater-PA_R2866242",
-    "locations": [
-      "Swiftwater, PA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796083200,
-    "date_updated": 1796168218,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$27–$40/hr",
-    "detail_auth": [
-      "US work auth",
-      "Citizen/PR only",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
     ]
   },
   {
@@ -14660,40 +14696,6 @@
     "functions": [
       "Data Analysis",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "fac17344-892e-416b-9858-51667e4d1936",
-    "company_name": "Northrop Grumman",
-    "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-    "title": "Associate Embedded Software Engineer",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1",
-    "locations": [
-      "Roy, UT"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795996800,
-    "date_updated": 1796081100,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$32–$48/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
     ]
   },
   {
@@ -21716,40 +21718,6 @@
     ]
   },
   {
-    "id": "ee4ffabb-44dc-4369-9e85-9b80cca54beb",
-    "company_name": "Canadian Tire",
-    "company_url": "https://simplify.jobs/c/Canadian-Tire",
-    "title": "Software Development Student Intern",
-    "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Software-Development-Student--4-Months----Winter-2027_JR168222",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795392000,
-    "date_updated": 1795827124,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "CA$23–CA$30/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "b32a528b-ad62-4c61-b574-1cc0e45d394b",
     "company_name": "Contoro",
     "company_url": "https://simplify.jobs/c/Contoro",
@@ -26569,42 +26537,6 @@
     ]
   },
   {
-    "id": "36697ae4-2c1a-4649-82f5-c13159e97aad",
-    "company_name": "AON3D",
-    "company_url": "https://simplify.jobs/c/AON3D",
-    "title": "Software Developer Intern",
-    "url": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009",
-    "locations": [
-      "Montreal, QC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795181407,
-    "date_updated": 1795187523,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "eec7def1-2dd9-4afc-b912-c52ea1034c4c",
     "company_name": "Avnan",
     "company_url": "https://simplify.jobs/c/Avnan",
@@ -28273,46 +28205,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "aa0bb621-9994-4c59-bf19-588c3ec268c6",
-    "company_name": "Advance Auto Parts",
-    "company_url": "https://simplify.jobs/c/Advance-Auto-Parts",
-    "title": "Data Science Intern",
-    "url": "https://advanceauto.wd5.myworkdayjobs.com/advanceexternalcareers/job/Raleigh-NC/Data-Science-Intern_R-0620261-1",
-    "locations": [
-      "Raleigh, NC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795132800,
-    "date_updated": 1795305976,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
     ]
   },
   {
@@ -30131,41 +30023,6 @@
     ]
   },
   {
-    "id": "f4212f95-684f-43bd-8587-e11bbb39b8eb",
-    "company_name": "Cadence Design Systems",
-    "company_url": "https://simplify.jobs/c/Cadence-Design-Systems",
-    "title": "Software Engineer Intern",
-    "url": "https://cadence.wd1.myworkdayjobs.com/University_Talent_Intern/job/BOSTON-02/Software-Engineering-Intern_R57179",
-    "locations": [
-      "Boston, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795046400,
-    "date_updated": 1795304000,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
-    ]
-  },
-  {
     "id": "2f9d52bb-ed7d-407a-b2db-ba4eaffe95b9",
     "company_name": "Cadence Design Systems",
     "company_url": "https://simplify.jobs/c/Cadence-Design-Systems",
@@ -30761,45 +30618,6 @@
       "Hardware Validation & Testing",
       "Hardware Engineering",
       "Hardware Systems Integration"
-    ]
-  },
-  {
-    "id": "6833143b-60fe-448d-82ed-097ea19d1645",
-    "company_name": "LabCorp",
-    "company_url": "https://simplify.jobs/c/LabCorp",
-    "title": "IT Product Owner Intern",
-    "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Intern---Product-Owner_2638059",
-    "locations": [
-      "Durham, NC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795046400,
-    "date_updated": 1795828729,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
-      "Product"
     ]
   },
   {
@@ -44441,42 +44259,6 @@
     ]
   },
   {
-    "id": "425703fe-ec4e-4fde-a447-2415ec7cdeac",
-    "company_name": "Rambus",
-    "company_url": "https://simplify.jobs/c/Rambus",
-    "title": "CAD Engineer Intern",
-    "url": "https://careers-rambus.icims.com/jobs/23121/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794268800,
-    "date_updated": 1794353803,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "$25.80–$47.80/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering",
-      "Silicon & ASIC Design"
-    ]
-  },
-  {
     "id": "b8fa57e0-dafa-4a48-ba9d-0c89fb6a1bda",
     "company_name": "REGENT",
     "company_url": "https://simplify.jobs/c/REGENT",
@@ -44644,42 +44426,6 @@
     "detail_seasons": [
       "Summer 2027"
     ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "50f373f0-86f6-4b75-bfae-95734aaa3f6e",
-    "company_name": "Trimble",
-    "company_url": "https://simplify.jobs/c/Trimble",
-    "title": "Software Engineer Intern",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---TN-Knoxville/Software-Engineering-Intern_R58120",
-    "locations": [
-      "Knoxville, TN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794268800,
-    "date_updated": 1794353489,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$21.39–$26.73/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
@@ -46408,45 +46154,6 @@
     ]
   },
   {
-    "id": "fd4ddbc3-2093-48b5-b364-7e8f72f0aa2d",
-    "company_name": "RTX",
-    "company_url": "https://simplify.jobs/c/RTX",
-    "title": "Systems Engineer Intern",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Systems-Engineering-Intern--Summer-2027---SAOC--Cedar-Rapids--IA--Onsite-_01886221",
-    "locations": [
-      "Cedar Rapids, IA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794182400,
-    "date_updated": 1794295473,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$18–$39/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering",
-      "Hardware Systems Integration"
-    ]
-  },
-  {
     "id": "705e5826-affc-452d-a27d-d5d1b43a091e",
     "company_name": "Ryan",
     "company_url": "https://simplify.jobs/c/Ryan",
@@ -47006,39 +46713,42 @@
     ]
   },
   {
-    "id": "60fd1301-4412-4891-b853-6eec26f242df",
-    "company_name": "Tesla",
-    "company_url": "https://simplify.jobs/c/Tesla",
-    "title": "Software Engineer Intern - SI Reinforcement Learning",
-    "url": "https://www.tesla.com/careers/search/job/289241",
+    "id": "e7b2cc70-862f-4045-bc00-627e408d80b1",
+    "company_name": "Amazon",
+    "company_url": "https://simplify.jobs/c/Amazon",
+    "title": "Systems Development Engineer - AWS Commerce Platform-ADC",
+    "url": "https://amazon.jobs/en/jobs/10598815/systems-development-engineer-aws-commerce-platform-adc",
     "locations": [
-      "Palo Alto, CA"
+      "Denver, CO"
     ],
     "active": true,
     "is_visible": true,
     "source": "simplify",
-    "date_posted": 1794049799,
-    "date_updated": 1794050015,
-    "category": "AI/ML/Data",
+    "date_posted": 1794008658,
+    "date_updated": 1794008702,
+    "category": "Software",
     "sponsorship": "Other",
     "degrees": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "MBA",
+      "PharmD",
+      "PhD",
+      "Associate's"
     ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
+    "track": "new_grad",
     "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
+    "detail_pay": "$48–$77/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
     ],
-    "detail_desc_terms": "Fall 2027",
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
     "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
+      "Backend Engineering",
+      "Software Engineering"
     ]
   },
   {
@@ -47878,6 +47588,37 @@
     "functions": [
       "AI Application Engineering",
       "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "0c74a352-4296-467a-9bcb-81c9ed7c8465",
+    "company_name": "Shield AI",
+    "company_url": "https://simplify.jobs/c/Shield-AI",
+    "title": "Engineer 1 New Grad - Software Integration",
+    "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true",
+    "locations": [
+      "Washington, DC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793750400,
+    "date_updated": 1794362890,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$40–$59/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
       "Software Engineering"
     ]
   },
@@ -49280,37 +49021,6 @@
     "track": "new_grad",
     "program": "cs",
     "detail_pay": "$69–$93/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "4c3c63fd-9eab-4478-bc80-4ee58d81be85",
-    "company_name": "Rubrik",
-    "company_url": "https://simplify.jobs/c/Rubrik",
-    "title": "Software Engineer - Entra ID",
-    "url": "https://www.rubrik.com/company/careers/departments/job.8267709?gh_jid=8267709",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793222239,
-    "date_updated": 1793225882,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$59–$89/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
