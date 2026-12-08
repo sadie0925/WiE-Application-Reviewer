@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**46 open** · newest first · removed when closed or after 60 days · Updated 2026-12-07 09:20 ET
+**48 open** · newest first · removed when closed or after 60 days · Updated 2026-12-07 22:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software engineering new-grad and entry-level roles in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Affirm | Software Engineer 1 - Backend - Edge Traffic | Remote in Canada |  |  | CA\$49–CA\$73/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
+| McKesson | Associate ServiceNow AI Developer | Mississauga, ON, Canada |  |  | CA\$27–CA\$36/hr | 2026-12-06 | [Apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Associate-ServiceNow-AI-Developer_JR0157779) |
+| McKesson | Associate ServiceNow AI Developer | Mississauga, ON, Canada |  |  | CA\$27–CA\$36/hr | 2026-12-06 | [Apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Associate-ServiceNow-AI-Developer_JR0157778) |
 | 🔥 Affirm | Software Engineer 1 - Backend | Remote in Canada |  |  | CA\$49–CA\$73/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 | Loblaw Companies | Data Engineer 1 | Brampton, ON, Canada |  |  | CA\$33–CA\$45/hr | 2026-12-02 | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/1-Presidents-Choice-Circle-Brampton-ON/Data-Engineer-I_R2000738179) |
 | Zebra Technologies | Software Developer 1 | Montreal, QC, Canada |  |  | CA\$32–CA\$48/hr | 2026-12-02 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225) |
@@ -48,7 +51,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | 🔥 Amazon | Data Engineer Early Career | Toronto, ON, Canada |  |  | CA\$47/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10559101/data-engineer-early-career-2026-can) |
 | 🔥 Amazon | Software Development Engineer – Early Career | Vancouver, BC, Canada |  |  | CA\$57/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10583004/software-development-engineer-early-career-2027-can) |
 | Analog Devices | Associate Engineer - SDK and Tools Development | Vancouver, BC, Canada |  | US citizenship |  | 2026-10-22 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Vancouver/Associate-Engineer---SDK-and-Tools-Development_R266973-1) |
-| Citi | Application Development Technology Analyst | Mississauga, ON, Canada |  | Canada work auth | CA\$32–CA\$45/hr | 2026-10-22 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Technology--Application-Development--Full-Time-Analyst--Mississauga--Canada--2027_261003395) |
 | DraftKings | Software Engineer | Remote in Canada |  |  |  | 2026-10-22 | [Apply](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Remote---Canada/Software-Engineer--December-2026-Grads-_JR15324) |
 | Aptiv | Associate Cloud Engineer | Kanata, Ottawa, ON, Canada |  |  | CA\$31–CA\$38/hr | 2026-10-21 | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Associate-Engineer---Cloud---CD1_J000701887) |
 | 🔥 Zurich Insurance | Machine Learning Engineer | Toronto, ON, Canada |  |  | CA\$44–CA\$73/hr | 2026-10-20 | [Apply](https://www.careers.zurich.com/job/Waterloo-Machine-Learning-Engineer-ON/1375404257/?ats=successfactors) |
