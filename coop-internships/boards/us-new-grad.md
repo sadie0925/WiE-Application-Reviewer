@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**431 open** · newest first · removed when closed or after 60 days · Updated 2026-12-07 22:40 ET
+**433 open** · newest first · removed when closed or after 60 days · Updated 2026-12-08 09:54 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| ION Group | Software Developer - 2027 Leadership Development Program | Houston, TX |  | No sponsorship, US work auth |  | 2026-12-08 | [Apply](https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply) |
+| 🔥 Dell Technologies | Software Engineer 1 | Hopkinton, MA |  |  | \$46–\$63/hr | 2026-12-08 | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772) |
 | 🔥 Grant PUD | Software Developer Engineer 1 | Ephrata, WA |  | US work auth | \$36–\$58/hr | 2026-12-07 | [Apply](https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338) |
 | 🔥 Apple | Home Energy Software Engineer | Cupertino, CA |  |  | \$72–\$133/hr | 2026-12-07 | [Apply](https://jobs.apple.com/en-us/details/200693245) |
 | 🔥 DHI Group | Associate Software Engineer | Des Moines, IA, Remote in USA (+1) |  |  | \$38–\$53/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
@@ -222,6 +224,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Redwire | Associate Avionics/Embedded Engineer | San Luis Obispo, CA |  | US person, US work auth | \$47–\$55/hr | 2026-11-17 | [Apply](https://jobs.jobvite.com/edgeautonomy-careers/job/oeX0Afwv?nl=1&nl=1&fr=false) |
 | 🔥 Wyetech | Cloud Software Engineer 1 | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$52.69–\$71.35/hr | 2026-11-17 | [Apply](https://wyetech.applytojob.com/apply/vH1nr4O9nO/Cloud-Software-Engineer-1) |
 | Wyetech | Software Engineer 0 | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$35.97–\$48.71/hr | 2026-11-17 | [Apply](https://wyetech.applytojob.com/apply/9N1fCIgQkv/SWE-0-Software-Engineer) |
+| 🔥 Relativity Space | Software Engineer 1 - Factory Platform | Long Beach, CA |  |  | \$55–\$83/hr | 2026-11-17 | [Apply](https://boards.greenhouse.io/relativity/jobs/8949325002) |
 | Mirantis | Software Engineer New Grad - Backend - Go | Raleigh, NC |  | US work auth |  | 2026-11-17 | [Apply](https://jobs.smartrecruiters.com/Mirantis/744000162186029) |
 | 🔥 ActioNet | Junior Developer | Rosslyn, Arlington, VA |  |  | \$67/hr | 2026-11-17 | [Apply](https://jobs.jobvite.com/actionet-review/job/ofYQzfwm?nl=1&nl=1&fr=false) |
 | 🔥 Red Alpha | Software Engineer Level 0 | Annapolis Junction, MD |  | US clearance, No sponsorship | \$41–\$72/hr | 2026-11-17 | [Apply](https://jobs.jobvite.com/redalpha/job/oNLpAfwh?nl=1&nl=1&fr=false) |
@@ -253,6 +256,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | CDK Global | Associate Database Engineer | Austin, TX |  | No sponsorship, US work auth | \$41–\$46/hr | 2026-11-11 | [Apply](https://cdk.wd1.myworkdayjobs.com/en-US/CDK/job/Austin-TX-USA/Associate-Database-Engineer_JR9386) |
 | 🔥 CDPHP | Software Engineer - ETL | Rochester, NY, De Witt, NY (+4) |  |  | \$29–\$85/hr | 2026-11-11 | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/Software-Engineer---ETL_JR104172) |
 | General Dynamics Mission Systems | Platform Services Software Engineer Entry Level | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$41–\$46/hr | 2026-11-11 | [Apply](https://careers-gdms.icims.com/jobs/80580/job?mobile=true&needsRedirect=false) |
+| 🔥 Leidos | Java Software Engineer | San Diego, CA |  | US clearance | \$34–\$62/hr | 2026-11-11 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Java-Software-Engineer_R-00196797) |
 | 🔥 ZettaSquared | Forward Engineer / AI Developer | Houston, TX |  | No sponsorship, US work auth | \$38–\$67/hr | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/zetta2/28a44d44-b138-476f-acda-65384f1623dc/application?embed=true) |
 | Bask Health | Junior Full Stack Engineer | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/DFC51193B4/apply) |
 | Bask Health | Junior Product Engineer - Interactive Experiences | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply) |
@@ -365,7 +369,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 SambaNova Systems | Runtime Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$94/hr | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004) |
 | 🔥 SambaNova Systems | Compiler Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$95/hr | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004) |
 | Fab2 | Computer Vision Software Engineer | Austin, TX |  | US work auth, Sponsors |  | 2026-10-26 | [Apply](https://jobs.ashbyhq.com/fab2/d9edb922-6cae-4e65-9b20-ba452f3e2edf/application?embed=true) |
-| 🔥 Microsoft | Software Engineer | Redmond, WA, Reston, VA |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-10-26 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557025694) |
 | General Dynamics Mission Systems | Software Engineer | Manassas, VA |  | US clearance, US citizenship, No sponsorship | \$37–\$41/hr | 2026-10-25 | [Apply](https://careers-gdms.icims.com/jobs/75277/job?mobile=true&needsRedirect=false) |
 | HNTB | Software Engineer 1 New Grad | Tampa, FL, Tallahassee, FL |  | No sponsorship |  | 2026-10-25 | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Tallahassee-FL/Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175) |
 | HNTB | Software Engineer 1 New Grad | Tampa, FL, Tallahassee, FL |  | No sponsorship |  | 2026-10-25 | [Apply](https://hntb.wd5.myworkdayjobs.com/hntb_careers/job/Tallahassee-FL/Returning-New-Grad-Software-Engineer-I--For-Current-Previous-HNTB-Interns-ONLY-_R-32175-1) |
@@ -440,4 +443,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Akima | Associate Software Programmer | Frederick, MD |  | US clearance, No sponsorship | \$62–\$70/hr | 2026-10-09 | [Apply](https://careers.akima.com/jobs/26142?icims=1) |
 | 🔥 TikTok | Machine Learning Engineer Graduate - Conversational AI | Seattle, WA |  |  | \$58–\$117/hr | 2026-10-09 | [Apply](https://lifeattiktok.com/search/7670685495206857013) |
 | 🔥 TikTok | Machine Learning Engineer Graduate - Conversational AI | San Jose, CA |  |  | \$62–\$152/hr | 2026-10-09 | [Apply](https://lifeattiktok.com/search/7670686314588801333) |
-| 🔥 Noblis | Software Developer - Multiple levels | Herndon, VA |  | US clearance, US citizenship, No sponsorship | \$36–\$56/hr | 2026-10-09 | [Apply](https://careers.noblis.org/jobs/27974?icims=1) |

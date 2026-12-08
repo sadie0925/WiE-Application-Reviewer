@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**272 open** · newest first · removed when closed or after 30 days · Updated 2026-12-07 22:40 ET
+**270 open** · newest first · removed when closed or after 30 days · Updated 2026-12-08 09:54 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -39,7 +39,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 TerraPower | Operations Technical Data Intern | Everett, WA | Summer 2027 | US citizenship | \$23.15–\$52.85/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
 | Saab | Systems Engineering Co-op | East Syracuse, NY | Summer 2027 | US citizenship | \$20.27–\$22.30/hr | 2026-12-04 | [Apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1) |
 | Xometry | Marketing Analytics Intern | Lexington, KY, North Bethesda, MD | Summer 2027 | US work auth | \$20/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
-| Ambiq | Verification Engineer Intern | Austin, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009) |
 | 🔥 Toyota Research Institute | Robotics Intern - Research Transfer and Operations | Los Altos, CA |  |  | \$45–\$70/hr | 2026-12-03 | [Apply](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply) |
 | CHIRP Robotics | Hardware Intern - Electrical - Embedded Systems | Torrance, CA |  | US citizenship, No sponsorship | \$14.42–\$28.85/hr | 2026-12-03 | [Apply](https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply) |
 | Applied Materials | Systems Engineering Intern - Optics | Santa Clara, CA | Summer 2027 |  |  | 2026-12-03 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) |
@@ -214,7 +213,6 @@ Other co-ops and internships in the United States (not software).
 | Impulse Space | Digital Design Engineering Intern - FPGA/ASIC | Redondo Beach, CA | Summer 2027 |  | \$34/hr | 2026-11-16 | [Apply](https://impulsespace.pinpointhq.com/en/postings/829256fd-cd06-4f0d-91c9-8bb59eaf6772?ats=pinpointhq) |
 | Integration Innovation (i3) | Embedded Systems Reverse Engineer Intern | Washington, DC | Summer 2027 | US clearance, US citizenship, No sponsorship | \$25–\$48/hr | 2026-11-16 | [Apply](https://i3-corps.jibeapply.com/jobs/5588?icims=1&lang=en-us) |
 | L.L.Bean | Marketing Analytics Intern | Freeport, ME | Summer 2027 |  |  | 2026-11-15 | [Apply](https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305) |
-| RTX | Advanced Effector Guidance Systems Electrical Engineer Intern | Tucson, AZ | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-11-15 | [Apply](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Advanced-Effector-Guidance-Systems-Electrical-Engineer-Intern--Summer-2027-_01870393-1) |
 | Samsung | Technical Product Management Intern - D2C Shopping Experiences - Mobile & Consumer Electronics | Mountain View, CA |  | No sponsorship, US work auth |  | 2026-11-15 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Technical-Product-Management-Intern---D2C-Shopping-Experiences--Mobile---Consumer-Electronics-_R122020) |
 | Southern States, LLC | Electrical Engineer Intern | Hampton, GA | Summer 2027 |  |  | 2026-11-15 | [Apply](https://southernstatesllc.applytojob.com/apply/NL0wxVo8tr/Summer-2027-Electrical-Engineering-Intern-SATD1) |
 | Fanatics | Product Management Intern | Seattle, WA | Summer 2027 |  | \$27/hr | 2026-11-15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009) |

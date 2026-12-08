@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**48 open** · newest first · removed when closed or after 60 days · Updated 2026-12-07 22:40 ET
+**47 open** · newest first · removed when closed or after 60 days · Updated 2026-12-08 09:54 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -15,7 +15,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | McKesson | Associate ServiceNow AI Developer | Mississauga, ON, Canada |  |  | CA\$27–CA\$36/hr | 2026-12-06 | [Apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Associate-ServiceNow-AI-Developer_JR0157778) |
 | 🔥 Affirm | Software Engineer 1 - Backend | Remote in Canada |  |  | CA\$49–CA\$73/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
 | Loblaw Companies | Data Engineer 1 | Brampton, ON, Canada |  |  | CA\$33–CA\$45/hr | 2026-12-02 | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/1-Presidents-Choice-Circle-Brampton-ON/Data-Engineer-I_R2000738179) |
-| Zebra Technologies | Software Developer 1 | Montreal, QC, Canada |  |  | CA\$32–CA\$48/hr | 2026-12-02 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225) |
 | 🔥 Intuit | Software Engineer 1 Mobile Developer - Native iOS | Toronto, ON, Canada |  |  | CA\$45–CA\$61/hr | 2026-12-01 | [Apply](https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704) |
 | Orion Digital | Junior Full Stack AI Engineer | Remote in Canada |  |  | CA\$31–CA\$41/hr | 2026-11-26 | [Apply](https://mogo.applytojob.com/apply/yLhCvCiypq/Junior-Full-Stack-AI-Engineer) |
 | WELLSTAR Technologies | Junior Software Developer | Remote in Canada |  |  | CA\$34–CA\$38/hr | 2026-11-25 | [Apply](https://wellhealthtechnologiescorp.applytojob.com/apply/URnVV0S4yQ/Junior-Software-Developer) |
