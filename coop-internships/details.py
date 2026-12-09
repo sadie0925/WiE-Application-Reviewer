@@ -165,6 +165,11 @@ PAGE_BUDGET = 400
 PAGE_WORKERS = 6
 PAGE_TIME_LIMIT = 90
 PAGE_RETRY_AFTER = 6 * 60 * 60
+# Bump when page reading changes, so every page is read again with the new logic.
+PAGE_VERSION = 2
+# Next.js sites (ByteDance, TikTok, ...) embed internal references like "$13" or "$L4"
+# in their page data. They are not money and must be removed before looking for pay.
+_NEXT_REF = re.compile(r'"\$[A-Za-z@]?[0-9a-fA-F]+"')
 _robots: dict[str, RobotFileParser] = {}
 _robots_lock = threading.Lock()
 
@@ -226,6 +231,8 @@ def _page_text(url: str) -> tuple[str, int]:
         .replace('\\"', '"')
     )
     raw = re.sub(r"<style[\s\S]*?</style>", " ", raw, flags=re.IGNORECASE)
+    if "__next_f" in raw:
+        raw = _NEXT_REF.sub('""', raw)
     return _plain_text(raw), 200
 
 
@@ -242,6 +249,7 @@ def _page_pay_one(listing: dict) -> tuple[str, dict]:
         "page_status": status,
         "page_pay": pay_from_text(text) if text else "",
         "page_tries": tries,
+        "page_v": PAGE_VERSION,
     }
 
 
@@ -249,7 +257,7 @@ def _page_needs_check(entry: dict, now: float) -> bool:
     if entry.get("error") or entry.get("missing"):
         return False
     checked = entry.get("page_checked")
-    if not checked:
+    if not checked or entry.get("page_v") != PAGE_VERSION:
         return True
     status = entry.get("page_status")
     # Temporary failures (timeouts, rate limits, 5xx): retried on the next runs, then every 6 hours.
@@ -266,7 +274,8 @@ def fetch_page_pay(listings: list[dict], cache: dict, budget: int = PAGE_BUDGET)
     for listing in sorted(listings, key=lambda item: -int(item.get("date_posted") or 0)):
         entry = cache.get(listing.get("id") or "")
         if entry and listing.get("url") and _page_needs_check(entry, now):
-            todo.append({**listing, "_page_tries": entry.get("page_tries") or 0})
+            stale = entry.get("page_v") != PAGE_VERSION
+            todo.append({**listing, "_page_tries": 0 if stale else entry.get("page_tries") or 0})
     todo = todo[:budget]
     if not todo:
         return 0
