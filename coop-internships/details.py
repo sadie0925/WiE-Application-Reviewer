@@ -21,7 +21,7 @@ from urllib.robotparser import RobotFileParser
 
 import requests
 
-from pay import pay_from_fields, pay_from_text
+from pay import pay_from_fields, pay_from_structured, pay_from_text
 from scrapers.filters import auth_labels_from_text, terms_from_description
 
 ROOT = Path(__file__).parent
@@ -32,7 +32,7 @@ TIMEOUT = 20
 PAGE_TIMEOUT = 15
 WORKERS = 8
 RETRY_FAILED_AFTER = 6 * 60 * 60
-CACHE_VERSION = 3
+CACHE_VERSION = 4
 
 # Simplify enums (checked against posting text).
 _SEASONS = {1: "Winter", 2: "Spring", 3: "Summer", 4: "Fall"}
@@ -53,12 +53,16 @@ def _plain_text(raw: str | None) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def _pay_label(posting: dict, text: str) -> str:
-    """Pay from Simplify's salary fields, else from the description text."""
-    return pay_from_fields(
+def _pay_label(posting: dict, text: str) -> tuple[str, str]:
+    """(pay, source): Simplify's salary fields, else the description text."""
+    fields = pay_from_fields(
         posting.get("min_salary"), posting.get("max_salary"),
         posting.get("salary_period"), posting.get("currency_type"),
-    ) or pay_from_text(text)
+    )
+    if fields:
+        return fields, "fields"
+    found = pay_from_text(text)
+    return found, ("text" if found else "")
 
 
 def extract(posting: dict) -> dict:
@@ -84,10 +88,12 @@ def extract(posting: dict) -> dict:
         if isinstance(item, (list, tuple)) and len(item) == 2 and item[0] in _SEASONS:
             seasons.append(f"{_SEASONS[item[0]]} {item[1]}")
 
+    pay, pay_src = _pay_label(posting, text)
     return {
         "v": CACHE_VERSION,
         "fetched": int(time.time()),
-        "pay": _pay_label(posting, text),
+        "pay": pay,
+        "pay_src": pay_src,
         "auth": auth,
         "sponsors_h1b": h1b,
         "seasons": seasons,
@@ -156,8 +162,8 @@ def fetch_missing(listings: list[dict], cache: dict, budget: int = 600) -> int:
 # Fallback: the company's own posting page
 # ---------------------------------------------------------------------------
 # Every posting's own Apply page is read once (not only when Simplify has no pay),
-# because Simplify's copy sometimes drops or garbles the pay section. Pay found on the
-# company's page wins over Simplify. robots.txt is respected; a site that refuses
+# because Simplify's copy sometimes drops or garbles the pay section. Which source wins
+# when they disagree is decided by best_pay() below. robots.txt is respected; a site that refuses
 # (401/403) is not asked again for that posting. Each run spends at most
 # PAGE_TIME_LIMIT seconds on this, newest postings first, so new jobs are never held up.
 
@@ -166,7 +172,7 @@ PAGE_WORKERS = 6
 PAGE_TIME_LIMIT = 90
 PAGE_RETRY_AFTER = 6 * 60 * 60
 # Bump when page reading changes, so every page is read again with the new logic.
-PAGE_VERSION = 2
+PAGE_VERSION = 3
 # Next.js sites (ByteDance, TikTok, ...) embed internal references like "$13" or "$L4"
 # in their page data. They are not money and must be removed before looking for pay.
 _NEXT_REF = re.compile(r'"\$[A-Za-z@]?[0-9a-fA-F]+"')
@@ -207,33 +213,60 @@ def _workday_api(url: str) -> str | None:
     return f"https://{parts.netloc}/wday/cxs/{tenant}/{path[0]}/{'/'.join(path[1:])}"
 
 
-def _page_text(url: str) -> tuple[str, int]:
+def _unescape_embedded(raw: str) -> str:
+    return (
+        raw.replace("\\u0024", "$")
+        .replace("\\u002F", "/")
+        .replace("\\u002f", "/")
+        .replace("\\/", "/")
+        .replace('\\"', '"')
+    )
+
+
+_SCRIPT = re.compile(r"<script\b[^>]*>([\s\S]*?)</script>", re.IGNORECASE)
+_NOT_SHOWN = re.compile(r"<(style|noscript|template|svg)\b[\s\S]*?</\1>", re.IGNORECASE)
+
+
+def _page_sources(url: str) -> tuple[dict[str, str], int]:
+    """The posting page split by how much to trust it, most reliable first:
+
+    structured  pay stored as data fields (schema.org baseSalary, ATS min/max objects)
+    visible     the text a reader sees (scripts and tag attributes removed)
+    embedded    text inside the page's scripts, for sites that draw the page with JavaScript
+    """
     api = _workday_api(url)
     target = api or url
     if not _allowed(target):
-        return "", -1
+        return {}, -1
     response = requests.get(
         target,
         headers={**HEADERS, "Accept": "application/json" if api else "text/html"},
         timeout=PAGE_TIMEOUT,
     )
     if response.status_code != 200:
-        return "", response.status_code
+        return {}, response.status_code
     if api:
         info = (response.json() or {}).get("jobPostingInfo") or {}
-        return _plain_text(info.get("jobDescription")), 200
-    # Many careers sites keep the description in embedded JSON, so scripts are kept.
-    raw = (
-        response.text.replace("\\u0024", "$")
-        .replace("\\u002F", "/")
-        .replace("\\u002f", "/")
-        .replace("\\/", "/")
-        .replace('\\"', '"')
-    )
-    raw = re.sub(r"<style[\s\S]*?</style>", " ", raw, flags=re.IGNORECASE)
+        return {"visible": _plain_text(info.get("jobDescription"))}, 200
+    raw = response.text
+    scripts = " ".join(_SCRIPT.findall(raw))
     if "__next_f" in raw:
-        raw = _NEXT_REF.sub('""', raw)
-    return _plain_text(raw), 200
+        scripts = _NEXT_REF.sub('""', scripts)
+    shown = _NOT_SHOWN.sub(" ", _SCRIPT.sub(" ", raw))
+    return {
+        "structured": _unescape_embedded(raw),
+        "visible": _plain_text(shown),
+        "embedded": _plain_text(_unescape_embedded(scripts)),
+    }, 200
+
+
+def _pay_from_sources(sources: dict[str, str]) -> tuple[str, str]:
+    for name, reader in (("structured", pay_from_structured), ("visible", pay_from_text), ("embedded", pay_from_text)):
+        text = sources.get(name)
+        found = reader(text) if text else ""
+        if found:
+            return found, name
+    return "", ""
 
 
 def _page_pay_one(listing: dict) -> tuple[str, dict]:
@@ -241,13 +274,15 @@ def _page_pay_one(listing: dict) -> tuple[str, dict]:
     now = int(time.time())
     tries = int(listing.get("_page_tries") or 0) + 1
     try:
-        text, status = _page_text(listing.get("url") or "")
+        sources, status = _page_sources(listing.get("url") or "")
     except (requests.RequestException, ValueError) as exc:
         return listing_id, {"page_checked": now, "page_status": f"error: {str(exc)[:80]}", "page_tries": tries}
+    page_pay, page_src = _pay_from_sources(sources)
     return listing_id, {
         "page_checked": now,
         "page_status": status,
-        "page_pay": pay_from_text(text) if text else "",
+        "page_pay": page_pay,
+        "page_src": page_src,
         "page_tries": tries,
         "page_v": PAGE_VERSION,
     }
@@ -295,18 +330,40 @@ def fetch_page_pay(listings: list[dict], cache: dict, budget: int = PAGE_BUDGET)
     return done
 
 
+# Which pay to trust when sources disagree (lower wins). Data fields and the text a
+# reader sees on the company's page beat Simplify; Simplify's own salary fields beat
+# text dug out of a page's scripts, which can hold stale or unrelated numbers.
+_PAY_RANK = {
+    "page:structured": 0,
+    "page:visible": 1,
+    "simplify:fields": 2,
+    "simplify:": 2.5,       # cached before sources were recorded
+    "page:embedded": 3,
+    "page:": 3,             # cached before sources were recorded
+    "simplify:text": 4,
+}
+
+
+def best_pay(entry: dict) -> str:
+    page_pay, simplify_pay = entry.get("page_pay") or "", entry.get("pay") or ""
+    if page_pay.startswith("$") and simplify_pay.startswith("CA$"):
+        # Canadian pages often write plain "$"; Simplify knows it is CAD.
+        page_pay = page_pay.replace("$", "CA$")
+    options = []
+    if page_pay:
+        options.append((_PAY_RANK.get("page:" + (entry.get("page_src") or ""), 3), page_pay))
+    if simplify_pay:
+        options.append((_PAY_RANK.get("simplify:" + (entry.get("pay_src") or ""), 2.5), simplify_pay))
+    return min(options)[1] if options else ""
+
+
 def apply_details(listings: list[dict], cache: dict) -> None:
     """Copy cached detail fields onto listings (no network)."""
     for listing in listings:
         entry = cache.get(listing.get("id") or "")
         if not entry or entry.get("error") or entry.get("missing"):
             continue
-        # The company's own page wins; Simplify is the fallback.
-        page_pay, simplify_pay = entry.get("page_pay") or "", entry.get("pay") or ""
-        if page_pay.startswith("$") and simplify_pay.startswith("CA$"):
-            # Canadian pages often write plain "$"; Simplify knows it is CAD.
-            page_pay = page_pay.replace("$", "CA$")
-        listing["detail_pay"] = page_pay or simplify_pay
+        listing["detail_pay"] = best_pay(entry)
         listing["detail_auth"] = list(entry.get("auth") or [])
         listing["detail_h1b"] = entry.get("sponsors_h1b")
         listing["detail_seasons"] = list(entry.get("seasons") or [])

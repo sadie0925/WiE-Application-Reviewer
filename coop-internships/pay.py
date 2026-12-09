@@ -72,6 +72,17 @@ _MAX_GAP = re.compile(r"max(?:imum)?|upper|high(?:est)?|to\b", re.I)
 
 # schema.org JobPosting salary, which many careers sites embed for search engines.
 _BASE_SALARY = re.compile(r'"baseSalary"\s*:\s*\{(?P<body>.{0,600}?)\}\s*\}', re.S)
+# Pay fields that applicant-tracking systems store as data, e.g. Greenhouse
+# {"min":"$60","max":"$60","currency_type":"USD"} or Lever
+# {"min":40,"max":45,"currency":"USD","interval":"per-hour-wage"}.
+_PAY_OBJECT = re.compile(r"\{[^{}]{0,4000}\}")
+_MIN_KEY = r'"(?:min|minimum|min_?value|minValue|min_salary|min_cents|minimum_amount)"'
+_MAX_KEY = r'"(?:max|maximum|max_?value|maxValue|max_salary|max_cents|maximum_amount)"'
+_KEY_NUMBER = r'\s*:\s*"?\s*(?:[A-Z]{0,3}\s?[$£€]\s?)?(\d[\d,]*(?:\.\d+)?(?:[eE]\+?\d+)?)'
+_CURRENCY_KEY = re.compile(r'"(?:currency|currency_type|currencyCode|currency_code)"\s*:\s*"([A-Za-z]{3})"')
+_INTERVAL_KEY = re.compile(r'"(?:interval|unit|unitText|period|pay_period|salary_period)"\s*:\s*"([^"]{1,40})"', re.I)
+# A real HTML tag (with any attributes, however long), not a stray "<".
+_TAG = re.compile(r"</?[a-zA-Z!][^<>]*>")
 
 
 def _symbol(raw: str) -> str:
@@ -179,13 +190,62 @@ def _structured_salary(text: str) -> str:
     return ""
 
 
+def _interval(raw: str) -> str:
+    raw = raw.lower()
+    for period, words in (("hr", ("hour",)), ("wk", ("week",)), ("mo", ("month",)), ("yr", ("year", "annual", "annum"))):
+        if any(word in raw for word in words):
+            return period
+    return ""
+
+
+def _pay_objects(text: str) -> str:
+    """Pay stored as data fields by the applicant-tracking system (min / max / currency).
+
+    A page can also carry pay data for other openings (e.g. a "more jobs" list), so this
+    is only trusted when every pay object on the page gives the same answer.
+    """
+    found = set()
+    for match in _PAY_OBJECT.finditer(text):
+        body = match.group(0)
+        currency = _CURRENCY_KEY.search(body)
+        low = re.search(_MIN_KEY + _KEY_NUMBER, body)
+        high = re.search(_MAX_KEY + _KEY_NUMBER, body)
+        if not (currency and (low or high)):
+            continue
+        cents = "_cents" in (low or high).group(0)
+        low_v = float((low or high).group(1).replace(",", ""))
+        high_v = float((high or low).group(1).replace(",", ""))
+        if cents:
+            low_v, high_v = low_v / 100, high_v / 100
+        interval = _INTERVAL_KEY.search(body)
+        period = (_interval(interval.group(1)) if interval else "") or _guess_period(low_v, high_v)
+        if period and _sane(low_v, high_v, period):
+            found.add(hourly_label(low_v, high_v, period, _SYMBOL.get(currency.group(1).upper(), "$")))
+    return found.pop() if len(found) == 1 else ""
+
+
+def _clean(text: str) -> str:
+    text = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), text)
+    return text.replace("\\/", "/").replace('\\"', '"').replace("&quot;", '"')
+
+
+def pay_from_structured(text: str) -> str:
+    """Pay from machine-readable fields only (schema.org baseSalary, ATS pay objects)."""
+    if not text:
+        return ""
+    text = _clean(text)
+    return _structured_salary(text) or _pay_objects(text)
+
+
 def pay_from_text(text: str) -> str:
     """Hourly pay label from posting text, or '' when no pay is stated."""
     if not text:
         return ""
     text = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), text)
     text = text.replace("\\/", "/").replace("\\n", " ").replace("&nbsp;", " ").replace("\u00a0", " ")
-    text = re.sub(r"<[^<>]{0,200}>", " ", text)
+    # Remove whole tags, attributes included: hidden attribute values (e.g. old pay
+    # pasted from a spreadsheet into data-* attributes) are not what readers see.
+    text = _TAG.sub(" ", text)
     text = re.sub(r"[ \t]{2,}", " ", text)
     text = _EU_NUMBER.sub(lambda m: m.group(1) + m.group(2).replace(".", ",") + ("." + m.group(3) if m.group(3) else ""), text)
     structured = _structured_salary(text)
@@ -203,7 +263,7 @@ def pay_from_text(text: str) -> str:
         if found[0] == "skip":
             index = found[1]
             continue
-        low, high, period, cur, next_index, end = found
+        low, high, period, cur, next_index, end, stated = found
         start = tokens[index]["start"]
         far = candidates and start - candidates[0][4] > 1500
         # Tiered pay listed together (by level, school year, or degree):
@@ -212,7 +272,7 @@ def pay_from_text(text: str) -> str:
             more = _amount_at(text, tokens, next_index, inherit=period)
             if more is None or more[0] == "skip":
                 break
-            m_low, m_high, m_period, m_cur, m_next, m_end = more
+            m_low, m_high, m_period, m_cur, m_next, m_end, _ = more
             if m_period != period or not _same_currency(m_cur, cur) or m_high > high * 3 or m_low < low / 3:
                 break
             low, high = min(low, m_low), max(high, m_high)
@@ -220,19 +280,19 @@ def pay_from_text(text: str) -> str:
         if far:
             # Far from the first stated pay: only a range that agrees with it counts.
             first_low = candidates[0][0]
-            if low != high and period == candidates[0][2] and low <= first_low <= high:
-                candidates.append((low, high, period, cur, start))
+            if stated and period == candidates[0][2] and low <= first_low <= high:
+                candidates.append((low, high, period, cur, start, stated))
                 break
             index = next_index
             continue
-        candidates.append((low, high, period, cur, start))
-        if low != high:
-            break  # a stated range is the answer
+        candidates.append((low, high, period, cur, start, stated))
+        if stated:
+            break  # a stated range (even "$60 - $60") is the answer
         index = next_index
     if not candidates:
         return ""
-    # Prefer the first range; otherwise the first single amount.
-    low, high, period, cur, _start = next((c for c in candidates if c[0] != c[1]), candidates[0])
+    # Prefer the first stated range; otherwise the first single amount.
+    low, high, period, cur, _start, _stated = next((c for c in candidates if c[5]), candidates[0])
     return hourly_label(low, high, period, cur)
 
 
@@ -261,7 +321,7 @@ def _amount_at(text: str, tokens: list[dict], index: int, inherit: str = ""):
         value = float(bare.group("num").replace(",", "") + (bare.group("dec") or ""))
         if bare.group("k") or (first["value"] >= 1000 and value < 1000 and re.search(r"[kK]", text[first["end"] - 1: first["end"]])):
             value *= 1000
-        if first["value"] < value <= first["value"] * 5:
+        if first["value"] <= value <= first["value"] * 5:
             high, end, paired = value, bare.end(), True
     if not paired and index + 1 < len(tokens):
         second = tokens[index + 1]
@@ -276,7 +336,7 @@ def _amount_at(text: str, tokens: list[dict], index: int, inherit: str = ""):
         )
         if joined and second.get("k") and not first.get("k") and first["value"] < 1000 <= second["value"]:
             low = high = first["value"] * 1000
-        if joined and _same_currency(second["cur"], first["cur"]) and low < second["value"] <= low * 5:
+        if joined and _same_currency(second["cur"], first["cur"]) and low <= second["value"] <= low * 5:
             high, end = second["value"], second["end"]
             next_index = index + 2
             paired = True
@@ -284,7 +344,8 @@ def _amount_at(text: str, tokens: list[dict], index: int, inherit: str = ""):
     if not period:
         if inherit and _guess_period(low, high) in {inherit, ""}:
             period = inherit
-        elif not _PAY_WORDS.search(before):
+        elif not _PAY_WORDS.search(text[max(0, first["start"] - (300 if paired else 120)): first["start"]]):
+            # A full range may sit under a heading further up ("compensation zones ... Zone 1 $60 - $60 USD").
             return None
         else:
             period = _guess_period(low, high)
@@ -297,7 +358,7 @@ def _amount_at(text: str, tokens: list[dict], index: int, inherit: str = ""):
             period = guess
         else:
             return ("skip", next_index) if paired else None
-    return low, high, period, first["cur"], next_index, end
+    return low, high, period, first["cur"], next_index, end, paired or low != high
 
 
 def pay_from_fields(low, high, period_code, currency: str | None) -> str:
@@ -350,6 +411,9 @@ if __name__ == "__main__":  # quick self-check
         "Full-Time Salary Range: $111,000 to $140.000 The salary range": "$53–$67/hr",
         "Salary: $75-$90k, commensurate with experience": "$36–$43/hr",
         "the base salary for this co-op role is $19 CAD per hour for 37.5 hours per week": "CA$19/hr",
+        "aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process. Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC) $60 - $60 USD Click here. " + '<p data-sheets-value="{&quot;2&quot;:&quot;US Zone 1: $24.65 - $29 per hour&quot;}">': "$60/hr",
+        "The hourly rate range for this position in the selected city is $45- $45. Benefits": "$45/hr",
+        "Annual base $50,000. Full range: $40,000 - $60,000 per year": "$19–$29/hr",
         "Starting Rate: $19.50/Hourly - 22.00/Hourly (Based on locale": "$19.50–$22/hr",
         '"compensationTierSummary":"$30 per hour" ' + "x" * 1600 + " What we offer $20-$30/hr Real ownership": "$20–$30/hr",
     }
