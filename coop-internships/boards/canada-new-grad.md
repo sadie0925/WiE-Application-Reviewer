@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**46 open** · newest first · removed when closed or after 60 days · Updated 2026-12-08 20:03 ET
+**45 open** · newest first · removed when closed or after 60 days · Updated 2026-12-09 07:37 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,7 +11,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | Amdocs | Graduate Software Engineer - Java/Linux | Brampton, ON, Canada |  |  |  | 2026-12-08 | [Apply](https://amdocs.eightfold.ai/careers/job/563431015331019) |
-| Amdocs | Graduate Software Engineer - Java - Linux | Brampton, ON, Canada |  |  |  | 2026-12-08 | [Apply](https://amdocs.eightfold.ai/careers/job/563431015330968) |
 | Intact | Rating Systems Programmer-Analyst 1 | Montreal, QC, Canada, Toronto, ON, Canada |  | No sponsorship, Canada work auth | CA\$33–CA\$41/hr | 2026-12-07 | [Apply](https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Montral-Quebec-CAN/Rating-Systems-Programmer-Analyst-I_R157111) |
 | 🔥 Affirm | Software Engineer 1 - Backend - Edge Traffic | Remote in Canada |  |  | CA\$49–CA\$73/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
 | McKesson | Associate ServiceNow AI Developer | Mississauga, ON, Canada |  |  | CA\$27–CA\$36/hr | 2026-12-06 | [Apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Associate-ServiceNow-AI-Developer_JR0157779) |
@@ -53,6 +52,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | DraftKings | Software Engineer | Remote in Canada |  |  |  | 2026-10-22 | [Apply](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Remote---Canada/Software-Engineer--December-2026-Grads-_JR15324) |
 | Aptiv | Associate Cloud Engineer | Kanata, Ottawa, ON, Canada |  |  | CA\$31–CA\$38/hr | 2026-10-21 | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Associate-Engineer---Cloud---CD1_J000701887) |
 | 🔥 Zurich Insurance | Machine Learning Engineer | Toronto, ON, Canada |  |  | CA\$44–CA\$73/hr | 2026-10-20 | [Apply](https://www.careers.zurich.com/job/Waterloo-Machine-Learning-Engineer-ON/1375404257/?ats=successfactors) |
-| 🔥 Quora | Full Stack Software Engineer New Grad | Remote in USA, Remote in Canada |  |  | \$47–\$69/hr | 2026-10-20 | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52/application?embed=true) |
+| 🔥 Quora | Full Stack Software Engineer New Grad | Remote in USA, Remote in Canada |  |  | \$47–\$67/hr | 2026-10-20 | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52/application?embed=true) |
 | Wonderbrands | Fullstack Software Developer New Grad | Etobicoke, ON, Canada |  |  |  | 2026-10-18 | [Apply](https://careersen-wonderbrands.icims.com/jobs/27702/job?mobile=true&needsRedirect=false) |
 | 🔥 Affirm | Software Engineer 1 - Fullstack - Search | Remote in Canada |  |  | CA\$49–CA\$73/hr | 2026-10-15 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8017342003) |
