@@ -2,7 +2,7 @@
 
 Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline** is when applications close (blank if the organizer hasn't posted one). Events are removed once applications close or the event starts.
 
-**22 upcoming** · 1 Waterloo · 21 other Canada/US · Updated 2026-12-08 09:54 ET
+**21 upcoming** · 1 Waterloo · 20 other Canada/US · Updated 2026-12-08 20:03 ET
 
 [All boards](../README.md)
 
@@ -30,8 +30,7 @@ Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline*
 | Boilermake XIV | West Lafayette, Indiana | 2027-01-22 |  | [Open](https://boilermake.org/) |
 | Hoya Hacks | Washington, DC | 2027-01-22 |  | [Open](https://www.hoyahacks.com/) |
 | TechNova | Waterloo, Ontario | 2027-01-22 |  | [Open](https://itstechnova.org/) |
-| Hackville 2027 | Oakville, Ontario | 2027-01-22 |  | [Open](https://hackville.io/) |
-| ElleHacks | Toronto, Ontario | 2027-01-29 |  | [Open](https://ellehacks.com/) |
+| ElleHacks | North York, Ontario | 2027-01-29 |  | [Open](https://ellehacks.com/) |
 | QHacks | Kingston, Ontario | 2027-01-29 |  | [Open](https://qhacks.io) |
 | HackHive | Oshawa, Ontario | 2027-01-29 |  | [Open](https://www.hackhive.ca/) |
 | HackBU | Vestal, NY | 2027-01-30 |  | [Open](https://hackbu.org/) |

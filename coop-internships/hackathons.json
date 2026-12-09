@@ -197,21 +197,8 @@
     "source": "mlh"
   },
   {
-    "name": "Hackville 2027",
-    "location": "Oakville, Ontario",
-    "url": "https://hackville.io/",
-    "starts_at": "2027-01-23T01:11:11Z",
-    "ends_at": "2027-01-24T23:59:59Z",
-    "deadline_at": "",
-    "deadline_kind": "",
-    "when": "JAN 23 - 24",
-    "status": "Upcoming",
-    "tier": "major",
-    "source": "mlh"
-  },
-  {
     "name": "ElleHacks",
-    "location": "Toronto, Ontario",
+    "location": "North York, Ontario",
     "url": "https://ellehacks.com/",
     "starts_at": "2027-01-29T20:30:00Z",
     "ends_at": "2027-01-31T19:00:00Z",
