@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**272 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 02:41 ET
+**273 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 03:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Northrop Grumman | Hardware Electronics Engineering Intern | Apopka, FL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18.50–\$41.50/hr | 2026-12-09 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120) |
 | Smartsheet | Product Management Intern - Vsactual Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
 | Skyworks | RISC-5 Processing Intern | United States | Summer 2027 |  | \$23–\$49/hr | 2026-12-09 | [Apply](https://careers.skyworksinc.com/job/San-Jose-RISC-V-Processing-Summer-Internship-(May-Aug-'27)-CA-95134/1457345000/?ats=successfactors) |
 | Skyworks | Systems Modeling Intern | United States | Summer 2027 |  | \$23–\$49/hr | 2026-12-09 | [Apply](https://careers.skyworksinc.com/job/San-Jose-Systems-Modeling-Summer-Internship-(May-Aug-'27)-CA-95134/1457345200/?ats=successfactors) |

@@ -3785,6 +3785,31 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"1e306da7-c943-41c5-a50a-ab98f3399d60": {
+"auth": [
+"US citizenship",
+"US clearance"
+],
+"desc_terms": "",
+"fetched": 1796890224,
+"functions": [
+"Hardware Engineering",
+"Board & Electronics Design"
+],
+"page_checked": 1796890224,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$18.50–$41.50/hr",
+"pay_src": "fields",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": false,
+"v": 4
+},
 "1e40d42b-78af-4ade-9855-6808a15b3996": {
 "auth": [
 "US work auth",
@@ -31886,7 +31911,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796889637,
+"page_checked": 1796890224,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
