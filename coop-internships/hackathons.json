@@ -236,6 +236,19 @@
     "source": "mlh"
   },
   {
+    "name": "TAMUhack 2027",
+    "location": "College Station, TX",
+    "url": "https://th27.tamuhack.org/",
+    "starts_at": "2027-01-30T14:00:00Z",
+    "ends_at": "2027-01-31T22:30:00Z",
+    "deadline_at": "",
+    "deadline_kind": "",
+    "when": "JAN 30 - 31",
+    "status": "Upcoming",
+    "tier": "major",
+    "source": "mlh"
+  },
+  {
     "name": "HackBU",
     "location": "Vestal, NY",
     "url": "https://hackbu.org/",

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**45 open** · newest first · removed when closed or after 60 days · Updated 2026-12-09 07:37 ET
+**48 open** · newest first · removed when closed or after 60 days · Updated 2026-12-09 22:35 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software engineering new-grad and entry-level roles in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| DFX5 | AI Engineer | Alberta, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/68/) |
+| DFX5 | AWS Developer Entry Level | Alberta, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/70/) |
+| TD Bank | Associate Software Engineer | Toronto, ON, Canada |  |  | CA\$29–CA\$40/hr | 2026-12-08 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1526649) |
 | Amdocs | Graduate Software Engineer - Java/Linux | Brampton, ON, Canada |  |  |  | 2026-12-08 | [Apply](https://amdocs.eightfold.ai/careers/job/563431015331019) |
 | Intact | Rating Systems Programmer-Analyst 1 | Montreal, QC, Canada, Toronto, ON, Canada |  | No sponsorship, Canada work auth | CA\$33–CA\$41/hr | 2026-12-07 | [Apply](https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Montral-Quebec-CAN/Rating-Systems-Programmer-Analyst-I_R157111) |
 | 🔥 Affirm | Software Engineer 1 - Backend - Edge Traffic | Remote in Canada |  |  | CA\$49–CA\$73/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |

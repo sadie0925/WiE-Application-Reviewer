@@ -2,7 +2,7 @@
 
 Fellowships, insight programs, and first- and second-year programs for software students. Removed once applications close. A blank cell means the company doesn't say.
 
-**3 open** · soonest deadline first · Updated 2026-12-09 07:37 ET
+**3 open** · soonest deadline first · Updated 2026-12-09 22:35 ET
 
 [All boards](../README.md)
 
