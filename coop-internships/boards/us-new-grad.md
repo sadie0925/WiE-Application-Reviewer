@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**451 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 10:41 ET
+**453 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Visionist | Applied AI Engineer | Columbia, MD |  | US clearance, US citizenship, No sponsorship | \$48–\$65/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/visionist/job/oGHbBfwT?nl=1&nl=1&fr=false) |
 | 🔥 Oracle | Application Software Engineer 1 | United States |  |  | \$29–\$64/hr | 2026-12-09 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) |
 | Sinclair | Associate Engineer - Software Development | Seattle, WA |  | No sponsorship | \$44/hr | 2026-12-09 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) |
 | Global Lending Services | Software Developer | Greenville, SC |  | US work auth |  | 2026-12-09 | [Apply](https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98/apply) |
@@ -277,6 +278,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 CDPHP | Software Engineer - ETL | Rochester, NY, De Witt, NY (+4) |  |  | \$29–\$85/hr | 2026-11-11 | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/Software-Engineer---ETL_JR104172) |
 | General Dynamics Mission Systems | Platform Services Software Engineer Entry Level | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$41–\$46/hr | 2026-11-11 | [Apply](https://careers-gdms.icims.com/jobs/80580/job?mobile=true&needsRedirect=false) |
 | 🔥 Leidos | Java Software Engineer | San Diego, CA |  | US clearance | \$34–\$62/hr | 2026-11-11 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Java-Software-Engineer_R-00196797) |
+| 🔥 RTX | Software Engineer 1 | Marlborough, MA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-11-11 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-I_01888972) |
 | ZettaSquared | Forward Engineer / AI Developer | Houston, TX |  | No sponsorship, US work auth | \$38–\$48/hr | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/zetta2/28a44d44-b138-476f-acda-65384f1623dc/application?embed=true) |
 | Bask Health | Junior Full Stack Engineer | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/DFC51193B4/apply) |
 | Bask Health | Junior Product Engineer - Interactive Experiences | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply) |

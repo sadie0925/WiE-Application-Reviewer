@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 10:41 ET
+**712 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,8 +10,12 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| ClearEdge | Software Engineer Intern - Artificial Intelligence/Machine Learning | Annapolis Junction, MD | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply) |
+| United Educators | Data Scientist Intern | Bethesda, MD |  |  | \$25/hr | 2026-12-10 | [Apply](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5323026007) |
 | 🔥 Nokia | Quantum Information Research Intern | New Providence, NJ | Summer 2027 |  | \$20.10–\$70.40/hr | 2026-12-10 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
 | UntilLabs | Robotics & Software Intern | United States | Winter/Spring 2027 |  | \$40–\$50/hr | 2026-12-09 | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) |
+| Draper | Software Engineering Intern | Cambridge, MA | Summer 2027 | US clearance | \$20–\$45/hr | 2026-12-09 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
+| Johnson Controls | Software Engineer Intern | Glendale, WI | Summer 2027 | US citizenship, No sponsorship | \$20–\$23.50/hr | 2026-12-09 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) |
 | Emerson Collective | Data Intern | Chicago, IL | Summer 2027 |  | \$25/hr | 2026-12-09 | [Apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
@@ -43,7 +47,6 @@ Software, data, and AI co-ops and internships in the United States.
 | EPRI | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | Summer 2027 | US work auth | \$16–\$36/hr | 2026-12-08 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
 | General Dynamics Mission Systems | Engineer Intern | Scottsdale, AZ |  | US citizenship, No sponsorship | \$29.25/hr | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/85035/job?mobile=true&needsRedirect=false) |
 | General Dynamics Mission Systems | Software Engineer Intern | Dedham, MA |  |  | \$27.50/hr | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/88962/job?mobile=true&needsRedirect=false) |
-| General Dynamics Mission Systems | Software Intern Engineer for Crypto and Cross Domain Solutions | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship |  | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/88302/job?mobile=true&needsRedirect=false) |
 | Goaly | Applied AI Engineer Intern | Palo Alto, CA | Summer 2027 | Sponsors |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true) |
 | 🔥 KLA | System Engineer Intern | Milpitas, CA |  |  | \$35–\$56/hr | 2026-12-08 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/System-Engineering-Intern_2642445-1) |
 | 🔥 KLA | System Engineer Intern | Milpitas, CA |  |  | \$35–\$56/hr | 2026-12-08 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445) |
@@ -226,6 +229,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Life Time | Machine Learning Intern | United States |  |  | \$14.25–\$17/hr | 2026-12-02 | [Apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181) |
 | Motorola Solutions | Data Scientist Intern | Schaumburg, IL | Summer 2027 | No sponsorship, US work auth | \$20.70–\$24.10/hr | 2026-12-02 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) |
 | 🔥 Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | Palo Alto, CA, Irvine, CA | Fall 2027, Summer 2027 |  | \$40–\$51/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true) |
+| RTX | Software Engineer Co-op | Remote in USA |  | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-02 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003) |
 | Waters | IT Intern - AI Center of Excellence | Milford, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false) |
 | Advanced Energy | Firmware Engineer Intern | Eden Prairie, MN | Winter/Spring 2027 |  | \$26–\$36/hr | 2026-12-02 | [Apply](https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors) |
 | Twin Labs | Research Engineer Intern - Core Platform | Remote in Åland Islands |  |  |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) |

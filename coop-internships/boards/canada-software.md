@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**69 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 10:41 ET
+**71 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -13,6 +13,8 @@ Software, data, and AI co-ops and internships in Canada.
 | Standard Aero | Data Analyst Intern | Winnipeg, MB, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) |
 | DFX5 | AI Engineer Intern | Toronto, ON, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/67/) |
 | DFX5 | AWS Developer Intern | Toronto, ON, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/69/) |
+| Capital One | Data Analytics Engineering Intern - Summer 2027 | Toronto, ON, Canada | Summer 2027 |  | CA\$28.21–CA\$43.59/hr | 2026-12-09 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) |
+| Royal Bank of Canada | Wealth Management Technology/Developer Intern | Toronto, ON, Canada, Vancouver, BC, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752) |
 | 🔥 Amazon | Robotics Software Development Engineer Intern | Toronto, ON, Canada |  |  | CA\$48/hr | 2026-12-09 | [Apply](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) |
 | Blackberry | Marketing AI & Automation Student Developer Intern | Waterloo, ON, Canada | Winter/Spring 2027 |  | CA\$19–CA\$24/hr | 2026-12-08 | [Apply](https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344) |
 | Motorola Solutions | Software Engineer Co-op | Gatineau, QC, Canada |  |  |  | 2026-12-08 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169) |
