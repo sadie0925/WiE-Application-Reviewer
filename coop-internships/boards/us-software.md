@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**715 open** · newest first · removed when closed or after 30 days · Updated 2026-12-09 22:35 ET
+**715 open** · newest first · removed when closed or after 30 days · Updated 2026-12-09 22:46 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -323,7 +323,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Keysight Technologies | Applied AI Intern - RAG & Agents | Santa Rosa, CA |  | US citizenship, US person, No sponsorship | \$27.93–\$37.86/hr | 2026-11-30 | [Apply](https://jobs.keysight.com/jobs/58554?icims=1&lang=en-us) |
 | Keysight Technologies | Signal Monitoring & Signal Intelligence Intern | Santa Rosa, CA |  | US citizenship, US person, No sponsorship | \$38.31–\$41.25/hr | 2026-11-30 | [Apply](https://jobs.keysight.com/jobs/59379?icims=1&lang=en-us) |
 | PatientPoint | Data Governance Engineer Intern | Cincinnati, OH |  |  |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) |
-| 🔥 Intuitive Surgical | AI/ML Engineer Intern | Sunnyvale, CA | Summer 2027 |  | \$42–\$65/hr | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164381059) |
+| 🔥 Intuitive Surgical | AI/ML Engineer Intern | Sunnyvale, CA | Summer 2027 |  | \$55–\$65/hr | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164381059) |
 | SPLC | Development Intern - Systems & Data Integrity | Atlanta, GA, Montgomery, AL | Summer 2027 |  | \$18.40/hr | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002) |
 | 🔥 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007) |
 | Garmin | Embedded Software Engineer Intern - Audio Products | Portland, OR |  |  |  | 2026-11-30 | [Apply](https://careers.garmin.com/jobs/19887?icims=1&lang=en-us) |
@@ -596,7 +596,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Falcomm | AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration | Atlanta, GA | Winter/Spring 2027 | US citizenship, US person |  | 2026-11-17 | [Apply](https://apply.workable.com/falcomm/j/64D0E86EFE/apply) |
 | Exowatt | Robotics & Physical AI Intern | Miami, FL | Winter/Spring 2027 |  |  | 2026-11-17 | [Apply](https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c/apply) |
 | Constellation Energy | IT Software Developer Intern | San Diego, CA | Summer 2027 | US work auth |  | 2026-11-17 | [Apply](https://jobs.constellationenergy.com/jobs/143150?icims=1&lang=en-us) |
-| 🔥 Anduril | Machine Learning Engineer Intern | Santa Ana, CA | Summer 2027 | US person | \$42–\$60/hr | 2026-11-17 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5274037007) |
+| 🔥 Anduril | Machine Learning Engineer Intern | Santa Ana, CA | Summer 2027 | US person, US work auth | \$42–\$60/hr | 2026-11-17 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5274037007) |
 | Attain Partners | Data Analytics Intern | McLean, VA | Summer 2027 | US clearance | \$17/hr | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/attainpartners/jobs/5485427008) |
 | Sedaro | Compiler Intern - Simulator | Arlington County, Arlington, VA |  | US citizenship, No sponsorship |  | 2026-11-17 | [Apply](https://sedarotech.bamboohr.com/careers/95/) |
 | Sedaro | Software Engineer Intern | Arlington County, Arlington, VA |  | US citizenship, No sponsorship |  | 2026-11-17 | [Apply](https://sedarotech.bamboohr.com/careers/97/) |
@@ -616,14 +616,14 @@ Software, data, and AI co-ops and internships in the United States.
 | T.D. Williamson | Software Engineer Intern | Tulsa, OK | Summer 2027 |  |  | 2026-11-16 | [Apply](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014) |
 | University of Texas at Austin | DSR Lab Data Student Assistant Intern | Austin, TX | Winter/Spring 2027 | US work auth | \$15/hr | 2026-11-16 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050038) |
 | Unum Group | IT Intern | Chattanooga, TN, Columbia, SC (+1) | Summer 2027 |  |  | 2026-11-16 | [Apply](http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795) |
-| 🔥 Toyota Research Institute | Robotics Intern - World Models - Multimodal Sensing | Cambridge, MA |  |  | \$40–\$58/hr | 2026-11-16 | [Apply](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3/apply) |
+| 🔥 Toyota Research Institute | Robotics Intern - World Models - Multimodal Sensing | Cambridge, MA |  |  | \$40–\$63/hr | 2026-11-16 | [Apply](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3/apply) |
 | bioMérieux | Machine Learning Co-op | Durham, NC | Winter/Spring 2027 | US work auth | \$22/hr | 2026-11-16 | [Apply](https://jobs.jobvite.com/biofiredx/job/ol94AfwS?nl=1&nl=1&fr=false) |
 | GM Financial | Software Engineer Intern | Irving, TX | Summer 2026 | No sponsorship |  | 2026-11-16 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261292) |
 | NeuroSpark | AI Hardware Optimization Engineer Intern | Santa Clara, CA |  |  |  | 2026-11-16 | [Apply](https://ats.rippling.com/neurospark/jobs/ef320ab6-de30-40f6-bfdf-ebe648838ac3) |
 | NeuroSpark | AI Inference & Training Framework Engineer Intern | Santa Clara, CA |  |  |  | 2026-11-16 | [Apply](https://ats.rippling.com/neurospark/jobs/349c061d-1b7b-4876-acf0-57f53c7263ea) |
-| Forterra | Software Engineer Intern | Winter Park, FL, Durham, NC (+3) |  | US clearance | \$30–\$40/hr | 2026-11-16 | [Apply](https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395) |
+| Forterra | Software Engineer Intern | Winter Park, FL, Durham, NC (+3) | Summer 2027 | US clearance | \$30–\$40/hr | 2026-11-16 | [Apply](https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395) |
 | Quest Analytics | Software Engineer Intern - C# - ASP.NET | Overland Park, KS | Summer 2027 | No sponsorship, US work auth |  | 2026-11-16 | [Apply](https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f/apply) |
-| 🔥 Meta | Research Scientist Intern - Intelligent Camera Systems | Redmond, WA |  |  | \$44–\$73/hr | 2026-11-16 | [Apply](https://www.metacareers.com/jobs/971210335715482) |
+| 🔥 Meta | Research Scientist Intern - Intelligent Camera Systems | Redmond, WA |  |  |  | 2026-11-16 | [Apply](https://www.metacareers.com/jobs/971210335715482) |
 | Minitab | Software Engineer Intern | State College, PA |  | No sponsorship, US work auth |  | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200708003) |
 | BGE | GIS Intern | Katy, TX |  |  |  | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5483695008) |
 | BGE | GIS Intern | Katy, TX |  | No sponsorship |  | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5483694008) |
@@ -651,7 +651,7 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Samsung | SSD Firmware Development Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003) |
 | Minitab | Research & Design Intern | State College, PA |  | No sponsorship, US work auth |  | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200707003) |
 | 🔥 Samsung | Compiler Engineer Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) |
-| 🔥 TikTok | Machine Learning Engineer Intern | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-11-12 | [Apply](https://lifeattiktok.com/search/7698822572474583301) |
+| 🔥 TikTok | Machine Learning Engineer Intern | San Jose, CA | Winter/Spring 2027 |  | \$45/hr | 2026-11-12 | [Apply](https://lifeattiktok.com/search/7698822572474583301) |
 | Blizzard Entertainment | Animation & Cinematic Tools Engineering Intern - Animation & Cinematic Tools Engineering | Irvine, CA | Summer 2027 |  | \$20–\$50/hr | 2026-11-12 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Animation---Cinematic-Tools-Engineering_R028350) |
 | Horizon3.ai | Research Intern - Adversarial Intelligence | Chicago, IL, West Lafayette, IN | Summer 2027 |  | \$40–\$50/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/horizon3ai/818f854b-f212-4817-8227-3b9e654d39a2/application?embed=true) |
 | Martin Marietta | Data Scientist Intern | Raleigh, NC |  |  |  | 2026-11-12 | [Apply](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Data-Scientist_JR024144-1) |
@@ -664,13 +664,13 @@ Software, data, and AI co-ops and internships in the United States.
 | Zoox | Firmware Engineer Intern - FW Core System Services | Seattle, WA, Foster City, CA (+1) |  |  | \$30/hr | 2026-11-12 | [Apply](https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68/apply) |
 | North Atlantic Industries | Embedded Software Engineer Intern | Bohemia, NY | Winter/Spring 2027 | US citizenship, US person, No sponsorship | \$17.50–\$27/hr | 2026-11-12 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663112) |
 | Muon Space | Software Engineer Intern - Information Systems | San Jose, CA | Summer 2027 | US citizenship, US person | \$40–\$50/hr | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5293973007) |
-| Auburn University | Student Machine Learning Engineer Intern | Auburn, AL |  |  | \$15–\$17.50/hr | 2026-11-12 | [Apply](https://jobs.auburn.edu/jobs/11612?icims=1&lang=en-us) |
+| Auburn University | Student Machine Learning Engineer Intern | Auburn, AL |  |  |  | 2026-11-12 | [Apply](https://jobs.auburn.edu/jobs/11612?icims=1&lang=en-us) |
 | Stratolaunch | Business Intelligence & Systems Analyst Intern | Mojave, CA | Summer 2027 | US citizenship, No sponsorship | \$25–\$28/hr | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5480612008) |
 | SharkNinja | Data Science Intern | Needham, MA | Summer 2027 |  | \$26–\$33/hr | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006) |
 | Bask Health | Creative Engineering Intern | Remote in USA |  |  |  | 2026-11-12 | [Apply](https://apply.workable.com/bask-health-1/j/24DD93E3BA/apply) |
 | Bask Health | Frontend Engineer Intern - Frontend Engineering | Remote in USA |  |  |  | 2026-11-12 | [Apply](https://apply.workable.com/bask-health-1/j/9C2964C7CD/apply) |
 | InsCipher | AI Product Intern | Pleasant Grove, UT |  |  | \$20/hr | 2026-11-11 | [Apply](https://ats.rippling.com/inscipher-careers/jobs/a79113bc-e11e-47a3-9d4e-8847e5ff4c9c) |
-| 🔥 Meta | Research Scientist Intern | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-11-11 | [Apply](https://www.metacareers.com/jobs/2690374264750493) |
+| 🔥 Meta | Research Scientist Intern | Menlo Park, CA |  |  |  | 2026-11-11 | [Apply](https://www.metacareers.com/jobs/2690374264750493) |
 | SK hynix | Embedded Software Engineer Intern | San Jose, CA | Winter/Spring 2027 |  | \$35–\$45/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4504499009) |
 | ASML | Data Scientist Intern | Wilton, CT | Summer 2027 | US work auth | \$18–\$48/hr | 2026-11-11 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462) |
 | 🔥 Atalanta | Software Engineer Intern | Washington, DC |  | US clearance, US citizenship, No sponsorship | \$48.08–\$72.12/hr | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/atalanta/52011b21-df9a-4304-81a9-005a79f55335/application?embed=true) |
@@ -684,11 +684,11 @@ Software, data, and AI co-ops and internships in the United States.
 | Rhoda AI | Research Intern | Mountain View, CA |  |  |  | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/rhoda-ai/20056166-79de-420b-8569-d0b15ee83599/application?embed=true) |
 | Vital Lyfe | Software Engineer Intern | Torrance, CA | Summer 2027 |  | \$30–\$33/hr | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942/application?embed=true) |
 | White Cap Supply Holdings | Product Data Management Intern | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://whitecap.wd1.myworkdayjobs.com/careers/job/Corporate-Intern---Product-Data-Management_WCJR-036650) |
-| 🔥 Toyota Research Institute | Future Product Innovation Research Intern - Human-AI Computational Design | Los Altos, CA |  |  | \$45–\$65/hr | 2026-11-11 | [Apply](https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2/apply) |
+| 🔥 Toyota Research Institute | Future Product Innovation Research Intern - Human-AI Computational Design | Los Altos, CA |  |  | \$45–\$70/hr | 2026-11-11 | [Apply](https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2/apply) |
 | Zotec Partners | Database Engineer Intern | Carmel, IN |  |  |  | 2026-11-11 | [Apply](https://zotecpartners.applytojob.com/apply/Yl1p7EmzZN/Database-Engineer-Intern) |
 | Zotec Partners | Software Engineer Intern | Carmel, IN |  |  |  | 2026-11-11 | [Apply](https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern) |
 | Zotec Partners | Software Engineer Intern - Rci | Carmel, IN |  |  |  | 2026-11-11 | [Apply](https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI) |
-| 🔥 Meta | Research Scientist Intern - LLM Memory and Skills | Seattle, WA, Bellevue, WA |  |  | \$44–\$73/hr | 2026-11-11 | [Apply](https://www.metacareers.com/jobs/1676116714093186) |
+| 🔥 Meta | Research Scientist Intern - LLM Memory and Skills | Seattle, WA, Bellevue, WA |  |  |  | 2026-11-11 | [Apply](https://www.metacareers.com/jobs/1676116714093186) |
 | Bask Health | Backend Engineer Intern - Backend Engineering | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/98DB106D88/apply) |
 | Bask Health | Product Engineering Intern | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/1C108B16E2/apply) |
 | Bask Health | Software Engineer Intern | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/apply) |
@@ -697,7 +697,7 @@ Software, data, and AI co-ops and internships in the United States.
 | The Marzetti Company | AI Solutions Intern - Human Resources | Columbus, OH | Summer 2027 |  |  | 2026-11-11 | [Apply](https://careers.marzetticompany.com/jobs/8128?icims=1&lang=en-us) |
 | 🔥 SHOPLINE | AI Skill Developer Intern | United States |  |  | \$200/hr | 2026-11-11 | [Apply](https://shopline.applytojob.com/apply/Ujgi4rGMS1/AI-Skill-Agent-Skill-Builder-Intern) |
 | 🔥 Riot Games | Data Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$53.41–\$69.28/hr | 2026-11-10 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) |
-| 🔥 TikTok | Machine Learning Engineer Intern | San Jose, CA |  |  | \$45/hr | 2026-11-10 | [Apply](https://lifeattiktok.com/search/7706693387932633397) |
+| 🔥 TikTok | Machine Learning Engineer Intern | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-11-10 | [Apply](https://lifeattiktok.com/search/7706693387932633397) |
 | Bask Health | AI Product Intern | Remote in USA |  |  |  | 2026-11-10 | [Apply](https://apply.workable.com/bask-health-1/j/9D7E69054E/apply) |
 | AeroVironment | Software Engineer Intern | Lawrence, KS | Summer 2026 | US citizenship, US person | \$31/hr | 2026-11-10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Lawrence-KS/Software-Engineering-Intern_9360) |
 | American Century Investments | Quantitative Intern | Santa Clara, CA |  | No sponsorship, US work auth |  | 2026-11-10 | [Apply](https://americancentury.wd5.myworkdayjobs.com/AmericanCenturyInvestments/job/Santa-Clara-California/Quantitative-Summer-Associate_R0005746) |
@@ -714,14 +714,14 @@ Software, data, and AI co-ops and internships in the United States.
 | Rockwell Automation | Software Developer/Engineering Intern | Mequon, WI |  | No sponsorship, US work auth | \$20–\$32/hr | 2026-11-10 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-2) |
 | Rockwell Automation | Software Developer/Engineering Intern | Mequon, WI |  | No sponsorship, US work auth | \$20–\$32/hr | 2026-11-10 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-1) |
 | RTX | Software Engineer Intern | Cedar Rapids, IA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-11-10 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineering-Intern--Summer-2027-_01888055) |
-| DwyerOmega | Applied AI Intern | Remote in USA | Summer 2027 |  | \$22–\$30/hr | 2026-11-10 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662) |
-| DwyerOmega | Applied AI Intern | Remote in USA | Winter/Spring 2027 |  | \$22–\$30/hr | 2026-11-10 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822) |
+| DwyerOmega | Applied AI Intern | Remote in USA | Summer 2027 |  |  | 2026-11-10 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662) |
+| DwyerOmega | Applied AI Intern | Remote in USA | Winter/Spring 2027 |  |  | 2026-11-10 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822) |
 | General Dynamics Information Technology | AI/ML Business Intelligence Development Intern | Bossier City, LA | Summer 2027 | US citizenship, No sponsorship | \$19.55–\$26.45/hr | 2026-11-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Business-Intelligence-Development-Internship_RQ228935) |
 | Paccar | Data Engineer Intern | Chillicothe, OH |  |  |  | 2026-11-10 | [Apply](https://jobs.paccar.com/job/Chillicothe-Data-Engineering-Intern-OH-45601-8829/1456138333/?ats=successfactors) |
 | Hunt Oil Company | Application Developer Intern | Dallas, TX | Summer 2027 |  |  | 2026-11-10 | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1104) |
-| 🔥 Meta | Research Intern - Neural Network Training and Hardware-Software Co-Design | Redmond, WA |  |  | \$42–\$73/hr | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/1560905132724186) |
-| 🔥 Meta | Research Scientist Intern - Foundation Model Optimization | Burlingame, CA, Menlo Park, CA (+1) |  |  | \$44–\$73/hr | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/997597222780035) |
+| 🔥 Meta | Research Intern - Neural Network Training and Hardware-Software Co-Design | Redmond, WA |  |  |  | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/1560905132724186) |
+| 🔥 Meta | Research Scientist Intern - Foundation Model Optimization | Burlingame, CA, Menlo Park, CA (+1) |  |  |  | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/997597222780035) |
 | WEP Clinical | IT Intern: AI & Transformation | Morrisville, NC |  |  |  | 2026-11-10 | [Apply](https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply) |
 | 🔥 Palantir | Software Engineer Intern - Connectivity Platform - Product | Denver, CO |  |  | \$60.58/hr | 2026-11-10 | [Apply](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e/apply) |
 | 🔥 Tesla | Mobile Application Developer Intern | Palo Alto, CA | Winter/Spring 2027 |  |  | 2026-11-10 | [Apply](https://www.tesla.com/careers/search/job/289480) |
-| 🔥 Meta | Research Scientist Intern - AI Core Machine Learning | Menlo Park, CA, Sunnyvale, CA |  |  | \$44–\$73/hr | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/2432079507324778) |
+| 🔥 Meta | Research Scientist Intern - AI Core Machine Learning | Menlo Park, CA, Sunnyvale, CA |  |  |  | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/2432079507324778) |

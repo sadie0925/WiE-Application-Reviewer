@@ -37,6 +37,36 @@
     ]
   },
   {
+    "id": "358a0331-c9a9-4924-9308-963a6a2eafed",
+    "company_name": "Oracle",
+    "company_url": "https://simplify.jobs/c/Oracle",
+    "title": "Application Software Engineer 1",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466",
+    "locations": [
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796871833,
+    "date_updated": 1796871962,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$29–$64/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "caf1cdbe-fa3a-4797-9d39-b49dc0059abc",
     "company_name": "Standard Aero",
     "company_url": "https://simplify.jobs/c/Standard-Aero",
@@ -21707,7 +21737,7 @@
       "Summer 2027"
     ],
     "program": "cs",
-    "detail_pay": "$42–$65/hr",
+    "detail_pay": "$55–$65/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [
@@ -40552,6 +40582,7 @@
     "program": "cs",
     "detail_pay": "$42–$60/hr",
     "detail_auth": [
+      "US work auth",
       "US person"
     ],
     "detail_h1b": null,
@@ -41809,6 +41840,39 @@
     ]
   },
   {
+    "id": "284ac87c-ab6f-47ec-9714-0671c5c7ccbc",
+    "company_name": "S&P Global",
+    "company_url": "https://simplify.jobs/c/SP-Global",
+    "title": "Associate AI Solutions & Enablement",
+    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Associate--AI-Solutions---Enablement_332351-1",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794873600,
+    "date_updated": 1795827551,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$41–$43/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "a2c45241-3c90-4ea6-8fe0-afb15cc64580",
     "company_name": "State Street",
     "company_url": "https://simplify.jobs/c/State-Street",
@@ -41976,7 +42040,7 @@
       "N/A"
     ],
     "program": "cs",
-    "detail_pay": "$40–$58/hr",
+    "detail_pay": "$40–$63/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -42311,7 +42375,9 @@
       "US clearance"
     ],
     "detail_h1b": null,
-    "detail_seasons": [],
+    "detail_seasons": [
+      "Summer 2027"
+    ],
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
@@ -42483,7 +42549,7 @@
       "N/A"
     ],
     "program": "other",
-    "detail_pay": "$44–$73/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -42514,7 +42580,7 @@
       "N/A"
     ],
     "program": "cs",
-    "detail_pay": "$44–$73/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -43698,7 +43764,7 @@
       "N/A"
     ],
     "program": "other",
-    "detail_pay": "$42–$73/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -43730,7 +43796,7 @@
       "N/A"
     ],
     "program": "other",
-    "detail_pay": "$42–$73/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -43913,7 +43979,9 @@
     "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
-    "detail_seasons": [],
+    "detail_seasons": [
+      "Summer 2027"
+    ],
     "detail_desc_terms": "",
     "functions": [
       "Product Management",
@@ -44124,7 +44192,9 @@
     "detail_pay": "$45/hr",
     "detail_auth": [],
     "detail_h1b": null,
-    "detail_seasons": [],
+    "detail_seasons": [
+      "Winter 2027"
+    ],
     "detail_desc_terms": "",
     "functions": [
       "Applied Machine Learning",
@@ -44205,6 +44275,39 @@
     ]
   },
   {
+    "id": "2012de0c-dde8-4f5e-bdc0-f7cf6130e697",
+    "company_name": "Everest",
+    "company_url": "https://simplify.jobs/c/Everest",
+    "title": "Information Technology Rotational Development Program",
+    "url": "https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2026-Underwriting-Rotational-Development-Program_R6900",
+    "locations": [
+      "Warren, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794528000,
+    "date_updated": 1794670773,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$36–$41/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "4ce259f3-c824-4b19-af9c-6d94c9730dcd",
     "company_name": "Fonds de solidarité FTQ",
     "company_url": "https://simplify.jobs/c/Fonds-De-Solidarite-FTQ",
@@ -44227,7 +44330,17 @@
     "terms": [
       "N/A"
     ],
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
   },
   {
     "id": "a43681bf-8c34-45b6-b4e2-2a15f57ba4a7",
@@ -44390,9 +44503,7 @@
     ],
     "program": "other",
     "detail_pay": "",
-    "detail_auth": [
-      "US work auth"
-    ],
+    "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
     "detail_desc_terms": "",
@@ -45127,7 +45238,7 @@
       "N/A"
     ],
     "program": "cs",
-    "detail_pay": "$15–$17.50/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -45198,7 +45309,7 @@
       "N/A"
     ],
     "program": "cs",
-    "detail_pay": "$50–$74/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -45486,7 +45597,7 @@
       "N/A"
     ],
     "program": "cs",
-    "detail_pay": "$44–$73/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -45760,8 +45871,8 @@
     ],
     "detail_desc_terms": "",
     "functions": [
-      "Quantitative Research",
-      "Quantitative Finance"
+      "Quantitative Finance",
+      "Quantitative Trading / Algorithm Development"
     ]
   },
   {
@@ -46320,7 +46431,7 @@
       "N/A"
     ],
     "program": "cs",
-    "detail_pay": "$45–$65/hr",
+    "detail_pay": "$45–$70/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -46447,7 +46558,7 @@
       "N/A"
     ],
     "program": "cs",
-    "detail_pay": "$44–$73/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -46859,7 +46970,7 @@
     ],
     "track": "new_grad",
     "program": "cs",
-    "detail_pay": "$43–$58/hr",
+    "detail_pay": "$50–$62/hr",
     "detail_auth": [
       "US citizenship",
       "No sponsorship"
@@ -47163,6 +47274,35 @@
     ]
   },
   {
+    "id": "828e0967-a10d-43b8-a626-6768e2d26833",
+    "company_name": "Sirion",
+    "company_url": "https://simplify.jobs/c/Sirion",
+    "title": "Junior AI Agent Builder",
+    "url": "https://job-boards.anz.greenhouse.io/sirionlabspteltd/jobs/4009600201",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794388487,
+    "date_updated": 1794394866,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "CA$29–CA$31/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "cc8216f4-5899-4120-a588-e19994b5c98a",
     "company_name": "SHOPLINE",
     "company_url": "https://simplify.jobs/c/SHOPLINE",
@@ -47216,7 +47356,7 @@
     ],
     "track": "new_grad",
     "program": "cs",
-    "detail_pay": "$62–$108/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -47294,10 +47434,12 @@
     "detail_pay": "$45/hr",
     "detail_auth": [],
     "detail_h1b": null,
-    "detail_seasons": [],
+    "detail_seasons": [
+      "Summer 2027"
+    ],
     "detail_desc_terms": "",
     "functions": [
-      "AI Research",
+      "Applied Machine Learning",
       "AI & Machine Learning"
     ]
   },
@@ -47371,6 +47513,34 @@
     "functions": [
       "Product Management",
       "Product"
+    ]
+  },
+  {
+    "id": "43b8e348-e9a9-41b1-9c10-5bc2b4d1cbce",
+    "company_name": "Bask Health",
+    "company_url": "https://simplify.jobs/c/Bask-Health",
+    "title": "Product Builder, Early Career",
+    "url": "https://apply.workable.com/bask-health-1/j/854A2D27D1/apply",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794362780,
+    "date_updated": 1794362982,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
     ]
   },
   {
@@ -48645,7 +48815,8 @@
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
-      "Software Engineering"
+      "Computer Vision",
+      "AI & Machine Learning"
     ]
   },
   {
@@ -48736,7 +48907,7 @@
       "Summer 2027"
     ],
     "program": "cs",
-    "detail_pay": "$22–$30/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [
@@ -48770,7 +48941,7 @@
       "Spring 2027"
     ],
     "program": "cs",
-    "detail_pay": "$22–$30/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [
@@ -48819,8 +48990,8 @@
     ],
     "detail_desc_terms": "",
     "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
+      "Applied Machine Learning",
+      "AI & Machine Learning"
     ]
   },
   {
@@ -49036,7 +49207,7 @@
       "N/A"
     ],
     "program": "cs",
-    "detail_pay": "$42–$73/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -49068,7 +49239,7 @@
       "N/A"
     ],
     "program": "other",
-    "detail_pay": "$42–$73/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -49102,7 +49273,7 @@
       "N/A"
     ],
     "program": "cs",
-    "detail_pay": "$44–$73/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -49516,7 +49687,7 @@
       "N/A"
     ],
     "program": "cs",
-    "detail_pay": "$44–$73/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -49554,6 +49725,99 @@
     "detail_desc_terms": "",
     "functions": [
       "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "0120e440-b745-4397-ba25-12ed4f87430c",
+    "company_name": "Salesforce",
+    "company_url": "https://simplify.jobs/c/Salesforce",
+    "title": "AI Labs Rotational Fellow",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794268800,
+    "date_updated": 1794352194,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$55–$71/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "c188f749-5cdc-4a4f-b434-fde546dd23ed",
+    "company_name": "Salesforce",
+    "company_url": "https://simplify.jobs/c/Salesforce",
+    "title": "AI Labs Rotational Fellow",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794268800,
+    "date_updated": 1794353465,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$55–$71/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "143a7f07-6964-47a5-a419-61a9237d26eb",
+    "company_name": "CWILL",
+    "company_url": "https://simplify.jobs/c/CWILL",
+    "title": "Order Tracking R&D Trainee - Multiple Teams",
+    "url": "https://apply.workable.com/cwill-us/j/F8335216DC/apply",
+    "locations": [
+      "Cary, NC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794268050,
+    "date_updated": 1794268086,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$53/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
       "Software Engineering"
     ]
   },
@@ -49609,7 +49873,7 @@
     ],
     "track": "new_grad",
     "program": "cs",
-    "detail_pay": "$77–$87/hr",
+    "detail_pay": "$58–$67/hr",
     "detail_auth": [
       "US clearance"
     ],
@@ -50304,6 +50568,7 @@
     "program": "cs",
     "detail_pay": "$62–$67/hr",
     "detail_auth": [
+      "US work auth",
       "US citizenship"
     ],
     "detail_h1b": false,
@@ -50791,7 +51056,6 @@
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
-      "AI Application Engineering",
       "Full-Stack Engineering",
       "Software Engineering"
     ]
@@ -50858,6 +51122,36 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "1c4ef7cb-dded-4a5a-b3ed-6d0089e22d5d",
+    "company_name": "Target",
+    "company_url": "https://simplify.jobs/c/Target",
+    "title": "Technology Leadership Program",
+    "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Technology-Leadership-Program---Hybrid--Starting-August-2027-_R0000402314",
+    "locations": [
+      "Brooklyn Park, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793750400,
+    "date_updated": 1793844724,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$35–$63/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
       "Software Engineering"
     ]
   },
@@ -51240,7 +51534,7 @@
     ],
     "track": "new_grad",
     "program": "cs",
-    "detail_pay": "$68–$127/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -51271,7 +51565,7 @@
     ],
     "track": "new_grad",
     "program": "cs",
-    "detail_pay": "$59–$103/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -51631,7 +51925,19 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$41–$88/hr",
+    "detail_auth": [
+      "US work auth",
+      "Citizen/PR only"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "857d7fbc-45a0-441d-8636-73d1d6f31989",
@@ -52217,7 +52523,7 @@
     ],
     "track": "new_grad",
     "program": "cs",
-    "detail_pay": "$72–$124/hr",
+    "detail_pay": "",
     "detail_auth": [
       "No sponsorship"
     ],
@@ -53238,7 +53544,7 @@
     ],
     "track": "new_grad",
     "program": "cs",
-    "detail_pay": "$62–$94/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -53333,7 +53639,7 @@
     ],
     "track": "new_grad",
     "program": "cs",
-    "detail_pay": "$55–$79/hr",
+    "detail_pay": "$55/hr",
     "detail_auth": [
       "No sponsorship"
     ],
@@ -53363,7 +53669,18 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$50/hr",
+    "detail_auth": [
+      "US work auth",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "38f6c73a-c860-438a-b2f5-f67b9e0e1d53",
@@ -53392,6 +53709,7 @@
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
+      "Embedded Engineering",
       "Software Engineering"
     ]
   },
@@ -53839,9 +54157,9 @@
     "program": "cs",
     "detail_pay": "$58–$72/hr",
     "detail_auth": [
+      "US work auth",
       "US citizenship",
-      "US clearance",
-      "US work auth"
+      "US clearance"
     ],
     "detail_h1b": false,
     "detail_seasons": [],
@@ -54227,7 +54545,18 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$37–$66/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "86c9474f-6e5a-412d-86b0-43966e80038a",
@@ -54566,13 +54895,78 @@
     "program": "cs",
     "detail_pay": "$48–$58/hr",
     "detail_auth": [
-      "US work auth"
+      "US work auth",
+      "No sponsorship"
     ],
     "detail_h1b": false,
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "6b243d6c-9248-4efd-92ec-e6d7427549d2",
+    "company_name": "CWILL",
+    "company_url": "https://simplify.jobs/c/CWILL",
+    "title": "AI Chat R&D Trainee - Multiple Teams",
+    "url": "https://apply.workable.com/cwill-us/j/116215D01E/apply",
+    "locations": [
+      "Cary, NC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1791929813,
+    "date_updated": 1791930169,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$53/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "f7775e58-bdb7-45d4-9756-f7a7ebfe0638",
+    "company_name": "CWILL",
+    "company_url": "https://simplify.jobs/c/CWILL",
+    "title": "AI SEO R&D Trainee - Multiple Teams",
+    "url": "https://apply.workable.com/cwill-us/j/82C35F8307/apply",
+    "locations": [
+      "Cary, NC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1791929813,
+    "date_updated": 1791930169,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$53/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },
@@ -54697,7 +55091,7 @@
     ],
     "track": "new_grad",
     "program": "cs",
-    "detail_pay": "$62–$108/hr",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -54705,6 +55099,41 @@
     "functions": [
       "Software Engineering",
       "Systems Software Engineering"
+    ]
+  },
+  {
+    "id": "2500e2f7-e88f-499d-aa0c-99fcc6697cb0",
+    "company_name": "AVEVA",
+    "company_url": "https://simplify.jobs/c/AVEVA",
+    "title": "Cloud Operations & Infrastructure Graduate",
+    "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Lake-Forest-California-United-States-of-America/Cloud-Operations---Infrastructure-Graduate---USA_R014948-2",
+    "locations": [
+      "Lake Forest, CA",
+      "Scottsdale, AZ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1791849600,
+    "date_updated": 1791929172,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$63/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
     ]
   },
   {
