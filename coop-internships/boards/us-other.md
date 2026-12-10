@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**271 open** · newest first · removed when closed or after 30 days · Updated 2026-12-09 22:51 ET
+**271 open** · newest first · removed when closed or after 30 days · Updated 2026-12-09 23:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -276,8 +276,8 @@ Other co-ops and internships in the United States (not software).
 | Altice USA | Product Management B2B Broadband Services Intern | Bethpage, NY | Winter/Spring 2027, Summer 2027 | No sponsorship | \$25/hr | 2026-11-10 | [Apply](https://www.optimumcareers.com/job/Bethpage-Intern-Product-Management-B2B-Broadband-Services-NY-11714/1449513100/?ats=successfactors) |
 | Altice USA | Product Management Customer Management App Intern | Bethpage, NY | Winter/Spring 2027, Summer 2027 | No sponsorship | \$25/hr | 2026-11-10 | [Apply](https://www.optimumcareers.com/job/Bethpage-Intern-Product-Management-Customer-Management-App-NY-11714/1449512200/?ats=successfactors) |
 | Texas Instruments | Product Marketing Engineer Intern - Marketing | Dallas, TX |  | No sponsorship |  | 2026-11-10 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019924) |
-| 🔥 Meta | Research Scientist Intern - Audio Systems | Sunnyvale, CA |  |  |  | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/1100150399514897) |
+| 🔥 Meta | Research Scientist Intern - Audio Systems | Sunnyvale, CA |  |  | \$42–\$73/hr | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/1100150399514897) |
 | Schneider Electric | Offer Management Intern | Florham Park, NJ | Summer 2027 | No sponsorship, US work auth | \$23–\$27.50/hr | 2026-11-10 | [Apply](https://se.jibeapply.com/jobs/141359?icims=1&lang=en-us) |
 | SharkNinja | Product Test Engineering Co-op | Needham, MA | Winter/Spring 2027 |  | \$28–\$34/hr | 2026-11-10 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726209006) |
-| Skyworks | Product Test Engineer Intern | United States | Summer 2027 |  | \$29–\$49/hr | 2026-11-10 | [Apply](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors) |
+| Skyworks | Product Test Engineer Intern | United States | Summer 2027 |  | \$23–\$49/hr | 2026-11-10 | [Apply](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors) |
 | Legrand | Product Management Intern | Syracuse, NY | Summer 2027 |  |  | 2026-11-10 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1837) |

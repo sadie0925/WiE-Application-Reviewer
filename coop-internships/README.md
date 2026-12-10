@@ -4,7 +4,7 @@ Co-op, internship, new-grad, and hackathon listings in the United States and Can
 
 <!-- LISTINGS:START -->
 
-**1577 open listings** · newest first · Updated 2026-12-09 22:51 ET
+**1577 open listings** · newest first · Updated 2026-12-09 23:01 ET
 
 Internships are removed after **30 days** and new-grad roles after **60 days**, or sooner if the posting closes. Roles open in both countries appear on both country pages.
 
