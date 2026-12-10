@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**454 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 12:51 ET
+**451 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -64,7 +64,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Astera Labs | Platform Software Diagnostics Engineer | San Jose, CA |  |  | \$67–\$77/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724097005) |
 | Third Wave Systems | Software Development Engineer | Eden Prairie, MN |  |  | \$34–\$50/hr | 2026-12-07 | [Apply](https://apply.workable.com/third-wave-systems/j/CA3B53B825/apply) |
 | 🔥 Microsoft | Software Engineering - CoreAI | United States | Summer 2027 |  | \$41–\$88/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114914) |
-| 🔥 CACI | Early Career Spacecraft Data Services Web Software Developer | Houston, TX |  | US citizenship, No sponsorship | \$31–\$61/hr | 2026-12-06 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816) |
 | Deluxe | Associate Data Engineer | Atlanta, GA |  |  |  | 2026-12-06 | [Apply](https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD) |
 | 🔥 Everfox | Software Engineer 1 | Richardson, TX |  | US citizenship, US person, Canadian citizen/PR | \$36–\$52/hr | 2026-12-06 | [Apply](https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763) |
 | 🔥 Machina Cognita Technologies | Junior Machine Learning Engineer | Carlsbad, CA |  |  | \$43–\$58/hr | 2026-12-06 | [Apply](https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true) |
@@ -117,7 +116,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 ByteDance | Software Engineer Graduate - Infrastructure Distributed Storage | San Jose, CA |  |  | \$62–\$152/hr | 2026-12-01 | [Apply](https://jobs.bytedance.com/en/position/7714132455716948277/detail) |
 | 🔥 Affirm | Software Engineer 1 - Fullstack - Disputes Platform | Remote in USA |  |  | \$55–\$87/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) |
 | Axos Bank | AI Automation Developer | San Diego, CA |  | US citizenship | \$30/hr | 2026-12-01 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/AI-Automation-Developer---JBATA_JR6053) |
-| General Dynamics Mission Systems | Software Engineer Entry Level | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$41–\$46/hr | 2026-12-01 | [Apply](https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false) |
 | 🔥 Niagara Bottling | Systems Development Engineer 1 | Diamond Bar, CA |  |  | \$40–\$59/hr | 2026-12-01 | [Apply](https://niagarawater.wd5.myworkdayjobs.com/niagara/job/Corp-Main---Diamond-Bar-CA/Systems-Development-Engineer-I_R57494) |
 | Nike | Software Engineer 1 - CP&I | Beaverton, OR |  |  |  | 2026-12-01 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300) |
 | 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-01 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189210) |
@@ -442,7 +440,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | M&T Bank | Technology Apprentice - Application Developer | Buffalo, NY |  |  | \$18–\$28/hr | 2026-10-15 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Apprentice---Application-Developer--ZDP-_R91349) |
 | 🔥 Northrop Grumman | Associate Software Engineer - Pathways | Dulles, VA |  | US clearance, US citizenship, No sponsorship | \$37–\$66/hr | 2026-10-15 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499) |
 | 🔥 Apple | Graphics Software Content Engineer | Orlando, FL |  |  |  | 2026-10-15 | [Apply](https://jobs.apple.com/en-us/details/200689345) |
-| 🔥 Affirm | Software Engineer 1 - Fullstack - Search | Remote in USA |  |  | \$55–\$87/hr | 2026-10-15 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8017340003) |
 | Arcfield | Software Engineer 1 | Rome, NY |  | US clearance | \$28–\$49/hr | 2026-10-15 | [Apply](https://careers.arcfield.com/jobs/8780?icims=1) |
 | 🔥 SirenOpt | Software Engineer - Early Career - C++ & Systems | San Leandro, CA |  |  | \$58–\$77/hr | 2026-10-14 | [Apply](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009) |
 | Micron Technology | Computer Engineer New Grad - Central Engineering | Boise, ID |  |  |  | 2026-10-14 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1) |

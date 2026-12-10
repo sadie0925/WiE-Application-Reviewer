@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**712 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 12:51 ET
+**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -64,7 +64,6 @@ Software, data, and AI co-ops and internships in the United States.
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-08 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003983) |
 | Persona AI | Data Collection Engineer Intern | Houston, TX | Fall 2027, Winter/Spring 2027, Summer 2027 |  |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true) |
 | Persona AI | Perception Engineer Intern | Houston, TX, Pensacola, FL | Fall 2027, Winter/Spring 2027, Summer 2027 |  |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true) |
-| QTS | Software Product Development Intern | Ashburn, VA | Summer 2027 | US citizenship, No sponsorship | \$19.50–\$29.82/hr | 2026-12-08 | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684) |
 | 🔥 Roche | RDS Sequencing Network Intern - Sequencing Software Chapter | Santa Clara, CA | Summer 2027 |  | \$28–\$52/hr | 2026-12-08 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253) |
 | Sanofi | Operational Excellence Digital Analytics Co-op | Framingham, MA | Summer 2027 | Citizen/PR only, No sponsorship, US work auth |  | 2026-12-08 | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) |
 | Stifel | Data Analyst Intern | St. Louis, MO | Summer 2027 |  |  | 2026-12-08 | [Apply](https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false) |
@@ -123,7 +122,6 @@ Software, data, and AI co-ops and internships in the United States.
 | University of Phoenix | Application Engineer Intern | Remote in USA | Summer 2027 |  | \$21.97–\$28.85/hr | 2026-12-07 | [Apply](https://uop.avature.net/careers/JobDetail/26100) |
 | Trace3 | Software Engineer Intern | Colorado Springs, CO |  | US clearance, US citizenship, No sponsorship | \$17–\$21/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) |
 | Nebo | Full Stack Engineer Intern | Atlanta, GA |  |  |  | 2026-12-07 | [Apply](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) |
-| Milliman | AI Product Engineer Intern - CMH Health | Remote in USA | Winter/Spring 2027 | No sponsorship, US work auth | \$21–\$46/hr | 2026-12-07 | [Apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143) |
 | 🔥 Meta | Embodied AI Intern - Advanced Manufacturing | Seattle, WA |  |  | \$39–\$69/hr | 2026-12-07 | [Apply](https://www.metacareers.com/jobs/1788979895518004) |
 | GM Financial | Robotic Process Automation Intern | Irving, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
 | AbbVie | RDQA External Partner Oversight Intern | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
@@ -341,7 +339,6 @@ Software, data, and AI co-ops and internships in the United States.
 | RaceTrac | Payment Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-29 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043) |
 | RaceTrac | Software Developer Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-29 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
 | Rochester Regional Health | Web Applications Co-op | Rochester, NY, Remote in USA |  |  | \$20/hr | 2026-11-29 | [Apply](https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333) |
-| RTX | Software Engineer Intern | El Segundo, CA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20–\$42/hr | 2026-11-29 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927) |
 | S&T Bank | Analytics Intern - Commercial Banking | United States | Summer 2027 |  | \$15–\$22.21/hr | 2026-11-29 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
 | S&T Bank | Analytics Intern - Consumer Banking | United States | Summer 2027 |  | \$15–\$22.21/hr | 2026-11-29 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
 | Signet Jewelers | AWS Developer Intern | Dallas, TX | Summer 2027 |  | \$18–\$19.50/hr | 2026-11-29 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1) |
@@ -609,7 +606,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Marvell | AI Infrastructure Engineer Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$34–\$68/hr | 2026-11-16 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829) |
 | McKesson | CMM Technology Intern | Columbus, OH | Summer 2027 | Citizen/PR only, No sponsorship | \$16.50–\$27.50/hr | 2026-11-16 | [Apply](https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-OH-Columbus/CMM-Technology-Intern---Summer-2027_JR0157549) |
 | Nelnet | Data Analytics Intern | Lincoln, NE |  |  |  | 2026-11-16 | [Apply](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367) |
-| Nelnet | IT Software Engineer Intern | Lincoln, NE | Summer 2027 |  | \$21–\$25/hr | 2026-11-16 | [Apply](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---IT-Software-Engineer--Summer-2027-_R23352) |
 | Nissan Global | Battery Modeling Intern | Santa Clara, CA | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-11-16 | [Apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/Battery-Modeling-Intern---Santa-Clara--CA---Spring-2027_R00216727) |
 | State Street | Software Engineer Intern | Quincy, MA | Winter/Spring 2027 |  | \$20–\$31.25/hr | 2026-11-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235) |
 | T.D. Williamson | Software Engineer Intern | Tulsa, OK | Summer 2027 |  |  | 2026-11-16 | [Apply](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014) |
