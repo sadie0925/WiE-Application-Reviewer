@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**443 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 17:11 ET
+**442 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 17:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -126,7 +126,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Meyer Distributing | Junior Full Stack Developer | Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129) |
 | Investure | Software Engineer - Generalist | Charlottesville, VA |  | No sponsorship | \$41–\$43/hr | 2026-11-30 | [Apply](https://investure.bamboohr.com/careers/85/) |
 | 🔥 ASML | Software Design Engineer | Wilton, CT |  | US work auth | \$39–\$72/hr | 2026-11-30 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Software-Design-Engineer_J-00357114) |
-| CAE | Avionics Software Engineer | Arlington, TX |  | US clearance, US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Avionics-Software-Engineer_124677) |
 | Coco Robotics | System Software Engineer | Palo Alto, CA, United States |  |  |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true) |
 | 🔥 FullStory | Data Engineer | Atlanta, GA |  |  | \$55–\$60/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/fullstory/90e5e445-c726-4a0a-95eb-6787ca809ce0/application?embed=true) |
 | PowerSchool Group | Associate Software Engineer | Plano, TX |  |  | \$28–\$44/hr | 2026-11-30 | [Apply](https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false) |

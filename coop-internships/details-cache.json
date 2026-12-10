@@ -11384,29 +11384,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"5591163d-22d3-4936-ab41-19da99ac1c1a": {
-"auth": [
-"US citizenship",
-"US clearance"
-],
-"desc_terms": "",
-"fetched": 1796819772,
-"functions": [
-"Embedded Engineering",
-"Software Engineering"
-],
-"page_checked": 1796873699,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
 "5596edef-07e6-4880-bd44-3054a5583d88": {
 "auth": [],
 "desc_terms": "",
@@ -19679,32 +19656,6 @@
 "pay": "",
 "pay_src": "",
 "seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
-"8eed318b-3677-40c8-8290-993734afa6f3": {
-"auth": [
-"US work auth",
-"US citizenship",
-"US person"
-],
-"desc_terms": "",
-"fetched": 1796873667,
-"functions": [
-"Embedded Engineering",
-"Software Engineering"
-],
-"page_checked": 1796873676,
-"page_pay": "$26–$28/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$26–$28/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
 "sponsors_h1b": false,
 "v": 4
 },
@@ -31173,7 +31124,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796941841,
+"page_checked": 1796942422,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",

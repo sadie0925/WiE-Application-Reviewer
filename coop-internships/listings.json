@@ -883,46 +883,6 @@
     ]
   },
   {
-    "id": "8eed318b-3677-40c8-8290-993734afa6f3",
-    "company_name": "nLIGHT",
-    "company_url": "https://simplify.jobs/c/NLIGHT",
-    "title": "Software Engineer Intern",
-    "url": "https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false",
-    "locations": [
-      "Camas, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796859028,
-    "date_updated": 1796859196,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$26–$28/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship",
-      "US person"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "f0ceeb3b-405e-4ed9-8c7f-8e7c65012d2e",
     "company_name": "Global Lending Services",
     "company_url": "https://simplify.jobs/c/Global-Lending-Services",
@@ -19321,40 +19281,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Frontend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "5591163d-22d3-4936-ab41-19da99ac1c1a",
-    "company_name": "CAE",
-    "company_url": "https://simplify.jobs/c/CAE",
-    "title": "Avionics Software Engineer",
-    "url": "https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Avionics-Software-Engineer_124677",
-    "locations": [
-      "Arlington, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796083200,
-    "date_updated": 1796167623,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
       "Software Engineering"
     ]
   },
