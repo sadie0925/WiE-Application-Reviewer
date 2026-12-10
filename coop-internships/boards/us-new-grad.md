@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**458 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 01:41 ET
+**457 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 02:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -117,7 +117,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Emerson Electric | Firmware Engineer | Shakopee, MN |  | No sponsorship, US work auth | \$38/hr | 2026-12-02 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014383) |
 | 🔥 Qualcomm | Software Engineer - Software Engineering | Santa Clara, CA |  | No sponsorship | \$54–\$82/hr | 2026-12-01 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722449905) |
 | 🔥 ByteDance | Software Engineer Graduate - Infrastructure Distributed Storage | San Jose, CA |  |  | \$62–\$152/hr | 2026-12-01 | [Apply](https://jobs.bytedance.com/en/position/7714132455716948277/detail) |
-| L3Harris Technologies | Associate Software Engineer | Palm Bay, FL |  |  |  | 2026-12-01 | [Apply](https://jobs.l3harris.com/job/Palm-Bay-Associate,-Software-Engineer-FL-32905/1455029600/?ats=successfactors) |
 | 🔥 Affirm | Software Engineer 1 - Fullstack - Disputes Platform | Remote in USA |  |  | \$55–\$87/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) |
 | Axos Bank | AI Automation Developer | San Diego, CA |  | US citizenship | \$30/hr | 2026-12-01 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/AI-Automation-Developer---JBATA_JR6053) |
 | General Dynamics Mission Systems | Software Engineer Entry Level | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$41–\$46/hr | 2026-12-01 | [Apply](https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false) |
