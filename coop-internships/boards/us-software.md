@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**696 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 17:41 ET
+**694 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -704,5 +704,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Hunt Oil Company | Application Developer Intern | Dallas, TX | Summer 2027 |  |  | 2026-11-10 | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1104) |
 | 🔥 Meta | Research Intern - Neural Network Training and Hardware-Software Co-Design | Redmond, WA |  |  | \$42–\$73/hr | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/1560905132724186) |
 | 🔥 Meta | Research Scientist Intern - Foundation Model Optimization | Burlingame, CA, Menlo Park, CA (+1) |  |  | \$44–\$73/hr | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/997597222780035) |
-| WEP Clinical | IT Intern: AI & Transformation | Morrisville, NC |  |  |  | 2026-11-10 | [Apply](https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply) |
-| 🔥 Palantir | Software Engineer Intern - Connectivity Platform - Product | Denver, CO |  |  | \$60.58/hr | 2026-11-10 | [Apply](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e/apply) |
