@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**271 open** · newest first · removed when closed or after 30 days · Updated 2026-12-09 22:46 ET
+**271 open** · newest first · removed when closed or after 30 days · Updated 2026-12-09 22:47 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -148,7 +148,7 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Lumentum | Sales Support and Market Analyst Intern | San Jose, CA | Summer 2026 | US work auth | \$23.75–\$54.30/hr | 2026-11-24 | [Apply](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Sales-Support-and-Market-Analyst_20261647) |
 | Nikkiso | Product Management Intern | Huntington Beach, CA |  |  | \$22/hr | 2026-11-24 | [Apply](https://careers-nikkiso.icims.com/jobs/4528/job?mobile=true&needsRedirect=false) |
 | 🔥 NVIDIA | Product Management MBA Intern - GenAI Data Strategy | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) |
-| 🔥 Meta | Battery Engineer Intern - Battery Systems Engineering | Sunnyvale, CA |  |  |  | 2026-11-24 | [Apply](https://www.metacareers.com/jobs/1165674205921515) |
+| 🔥 Meta | Battery Engineer Intern - Battery Systems Engineering | Sunnyvale, CA |  |  | \$39–\$69/hr | 2026-11-24 | [Apply](https://www.metacareers.com/jobs/1165674205921515) |
 | 🔥 Lightmatter | Design Verification Intern | Boston, MA | Summer 2027 | US work auth | \$50–\$55/hr | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008) |
 | 🔥 Lightmatter | Design Verification Intern | Mountain View, CA | Summer 2027 | US work auth | \$53–\$57/hr | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008) |
 | Indie | Camera Host Tools Intern | San Jose, CA |  |  |  | 2026-11-24 | [Apply](https://www.indie.inc/careers/job-opportunities/?gh_jid=5291418007) |
@@ -168,7 +168,7 @@ Other co-ops and internships in the United States (not software).
 | Micron Technology | DRAM Product Engineering Intern | Manassas, VA |  |  | \$34.89–\$46.52/hr | 2026-11-22 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/DRAM-PE-Intern_JR117440) |
 | Etched | Signal Integrity and Power Integrity Intern | San Jose, CA | Summer 2027 |  |  | 2026-11-20 | [Apply](https://jobs.ashbyhq.com/etched/45639738-0414-43e2-a5e7-b4acc928d62d/application?embed=true) |
 | 🔥 RosaicLabs | CPU Architecture & Performance Engineer Intern | Austin, TX, Santa Clara, CA |  |  | \$30–\$55/hr | 2026-11-20 | [Apply](https://jobs.lever.co/rosaiclabs/5c1436d6-6bb3-4978-8e3e-bdd103cbbcab/apply) |
-| Skyworks | Radio Frequency Application Co-op | Woburn, MA | Summer 2027 |  | \$29–\$49/hr | 2026-11-20 | [Apply](https://careers.skyworksinc.com/job/Woburn-RF-Application-SummerFall-Co-op-MA-01801/1452636200/?ats=successfactors) |
+| Skyworks | Radio Frequency Application Co-op | Woburn, MA | Summer 2027 |  | \$23–\$49/hr | 2026-11-20 | [Apply](https://careers.skyworksinc.com/job/Woburn-RF-Application-SummerFall-Co-op-MA-01801/1452636200/?ats=successfactors) |
 | Calamos Investments | IT Architecture & Sales Systems Intern | Naperville, IL |  |  | \$22/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=d9cbb719-b68a-42b7-b40d-d8bf44caec64) |
 | Würth Elektronik | Lab Test Engineer Intern | Plano, TX |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/wur1001wgna/JobBoard/e869ce68-a921-45eb-9467-2c7d2f5970a6/OpportunityDetail?opportunityId=2b9b8743-fa69-4c19-af25-d087061762ae) |
 | Jewelers Mutual Group | Product Intern | Neenah, WI | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=73e636fd-4bf6-45be-9b83-3f5d3a9315ea) |

@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**715 open** · newest first · removed when closed or after 30 days · Updated 2026-12-09 22:46 ET
+**715 open** · newest first · removed when closed or after 30 days · Updated 2026-12-09 22:47 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -396,10 +396,10 @@ Software, data, and AI co-ops and internships in the United States.
 | Waters | IT Digital Intern | Milford, MA | Summer 2027 |  |  | 2026-11-24 | [Apply](https://uscareers-waters.icims.com/jobs/30387/job?mobile=true&needsRedirect=false) |
 | Xona Space Systems | Software Engineer Intern - Engineering Productivity | Burlingame, CA |  | US clearance, US citizenship, Canadian citizen/PR | \$40–\$45/hr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab/application?embed=true) |
 | 🔥 CHAOS Industries | Hardware Systems Engineer Intern | El Segundo, CA | Summer 2027 |  | \$50–\$60/hr | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/chaosindustries/jobs/5306893007) |
-| 🔥 Meta | Research Scientist Intern - Machine Learning for Robust 3D Perception | Redmond, WA |  |  |  | 2026-11-24 | [Apply](https://www.metacareers.com/jobs/1482835147112669) |
+| 🔥 Meta | Research Scientist Intern - Machine Learning for Robust 3D Perception | Redmond, WA |  |  | \$44–\$73/hr | 2026-11-24 | [Apply](https://www.metacareers.com/jobs/1482835147112669) |
 | SambaNova Systems | Runtime Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-24 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004) |
 | WSP | Geographic Information Systems Science Intern | Denver, CO | Summer 2027 | US work auth | \$22.60–\$29.38/hr | 2026-11-24 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829) |
-| 🔥 Amazon | Front-End Engineer Intern | Seattle, WA, Chicago, IL (+1) | Fall 2027, Winter/Spring 2027, Summer 2027 | US work auth | \$50.47/hr | 2026-11-24 | [Apply](https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us) |
+| 🔥 Amazon | Front-End Engineer Intern | Seattle, WA, Chicago, IL (+1) | Fall 2027, Winter/Spring 2027, Summer 2027 | US work auth | \$50/hr | 2026-11-24 | [Apply](https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us) |
 | Johns Hopkins Applied Physics Laboratory | Artificial Intelligence and Complex Systems Intern | Laurel, MD | Summer 2027 | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-11-24 | [Apply](https://careers.jhuapl.edu/jobs/60935?icims=1&lang=en-us) |
 | Johns Hopkins Applied Physics Laboratory | Robotics Intern | Laurel, MD | Summer 2027 | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-11-24 | [Apply](https://careers.jhuapl.edu/jobs/61013?icims=1&lang=en-us) |
 | PatientPoint | Data Engineer Intern | Cincinnati, OH | Summer 2026 |  |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005) |
@@ -417,11 +417,11 @@ Software, data, and AI co-ops and internships in the United States.
 | United Parcel Service | Industrial Engineering Intern | United States | Winter/Spring 2027 | US citizenship, No sponsorship |  | 2026-11-23 | [Apply](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/XMLNAME-2027-Americas-Region-Industrial-Engineering-Spring-Intern_R26043805) |
 | Culver's | Business Analytics Intern | Prairie du Sac, WI | Summer 2027 |  | \$17/hr | 2026-11-23 | [Apply](https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79) |
 | Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | Summer 2027 |  | \$17.80–\$25.65/hr | 2026-11-23 | [Apply](https://careers.itw.com/global/en/job/JR11356) |
-| 🔥 Amazon | Software Development Engineer Intern - Artificial General Intelligence | Boston, MA, Seattle, WA (+2) | Summer 2027 |  | \$52.72–\$60.64/hr | 2026-11-23 | [Apply](https://amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027) |
+| 🔥 Amazon | Software Development Engineer Intern - Artificial General Intelligence | Boston, MA, Seattle, WA (+2) | Summer 2027 |  | \$53–\$61/hr | 2026-11-23 | [Apply](https://amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027) |
 | Blueprint AI (Mental Health) | Product Engineering Intern | Remote in USA |  |  | \$25/hr | 2026-11-23 | [Apply](https://apply.workable.com/blueprint-health/j/6C902886A5/apply) |
 | CornerStone Partners | AI and Automation Intern | Charlottesville, VA | Summer 2027 |  | \$23.63/hr | 2026-11-23 | [Apply](https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027) |
-| Capital Technology Group | Data Engineering and Data Science Intern | Silver Spring, MD | Summer 2026 | US citizenship, No sponsorship | \$20–\$22.50/hr | 2026-11-23 | [Apply](https://boards.greenhouse.io/capitaltg/jobs/5307074007) |
-| Capital Technology Group | Software Developer Intern | Silver Spring, MD | Summer 2026 | US citizenship, No sponsorship | \$20–\$22.50/hr | 2026-11-23 | [Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007) |
+| Capital Technology Group | Data Engineering and Data Science Intern | Silver Spring, MD | Summer 2026 | US citizenship, No sponsorship | \$20–\$22/hr | 2026-11-23 | [Apply](https://boards.greenhouse.io/capitaltg/jobs/5307074007) |
+| Capital Technology Group | Software Developer Intern | Silver Spring, MD | Summer 2026 | US citizenship, No sponsorship | \$20–\$22/hr | 2026-11-23 | [Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007) |
 | APEX Analytix | Software Engineer Intern - Platform Tooling | Greensboro, NC | Summer 2027 |  |  | 2026-11-23 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19) |
 | Red Bull | RBII Team Analysis Intern | Morristown, NJ | Winter/Spring 2027 |  |  | 2026-11-22 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163139439) |
 | ASML | AI Engineer Co-op Intern | San Jose, CA |  |  |  | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Co-Op--AI-Engineer_J-00358477) |
@@ -483,7 +483,7 @@ Software, data, and AI co-ops and internships in the United States.
 | SSR | GIS Intern | Nashville, TN |  |  |  | 2026-11-20 | [Apply](https://pickleball2995.rec.pro.ukg.net/smi1011ssri/JobBoard/6c2be1d2-d622-4447-ad94-13b6b3d9d57a/OpportunityDetail?opportunityId=2892cf81-2f87-4811-9cba-04287da0d2e2) |
 | Southwest Power Pool | Market Monitoring Intern | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=053a469a-5814-43e3-aff9-af40031df83d) |
 | Southwest Power Pool | Operations Developer Intern | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=51168e8a-cd42-4169-9c50-0019367a9d83) |
-| 🔥 Amazon | Design Technologist Intern | Seattle, WA, United States | Summer 2026 |  | \$40.95/hr | 2026-11-20 | [Apply](https://amazon.jobs/en/jobs/10610836/design-technologist-intern-fy2027-summer) |
+| 🔥 Amazon | Design Technologist Intern | Seattle, WA, United States | Summer 2026 |  | \$41/hr | 2026-11-20 | [Apply](https://amazon.jobs/en/jobs/10610836/design-technologist-intern-fy2027-summer) |
 | Baltimore Aircoil Company | HVAC Applications Engineer Intern | Jessup, MD |  |  | \$22–\$28/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/AMS1003AMSII/JobBoard/15976ef7-7f1f-4b2f-8a0c-0e0ac1193dd8/OpportunityDetail?opportunityId=e416d019-d6a5-41ea-bd1c-eb8bf31e4cf8) |
 | Jewelers Mutual Group | Behavioral Analytics Intern | Raleigh, NC | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=ee5ca626-0eea-4cb4-95ce-735ab0ebca6e) |
 | Ralliant | Software Design Engineer Intern | Beaverton, OR | Summer 2027 | US citizenship |  | 2026-11-20 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154) |
@@ -501,13 +501,13 @@ Software, data, and AI co-ops and internships in the United States.
 | GTI Energy | Data Science Intern | Des Plaines, IL | Summer 2027 | No sponsorship, US work auth | \$17–\$28/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/GAS1003/JobBoard/6eb19b1f-4963-9bbd-eff5-d321e7265519/OpportunityDetail?opportunityId=52b782dd-a1b7-4a41-8bde-a39d265fc776) |
 | John Deere | Data Analytics Student Intern - Data and Analytics | Des Moines, IA, Waterloo, IA (+1) |  | No sponsorship, US work auth | \$15–\$40/hr | 2026-11-20 | [Apply](https://johndeere.eightfold.ai/careers/job/137484575742) |
 | Modern Woodmen of America | Data Analyst Intern | Rock Island, IL | Summer 2026 | No sponsorship, US work auth | \$20/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mod1003mwa/JobBoard/8990acfc-04f3-d65f-0565-a772e1a0157b/OpportunityDetail?opportunityId=f691b9ac-4ef9-479c-8338-1b7294ee6da1) |
-| Garmin | Software Engineer Intern - Web/Mobile | Yarmouth, ME |  |  |  | 2026-11-20 | [Apply](https://careers.garmin.com/jobs/22650?icims=1&lang=en-us) |
+| Garmin | Software Engineer Intern - Web/Mobile | Yarmouth, ME |  |  | \$28–\$34/hr | 2026-11-20 | [Apply](https://careers.garmin.com/jobs/22650?icims=1&lang=en-us) |
 | Constellation Energy | Powerfolio Data Analyst Intern | Houston, TX | Summer 2027 |  |  | 2026-11-20 | [Apply](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) |
 | Method | Engineering Resident Intern | Remote in USA, Santa Clara, CA (+2) |  |  | \$20/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/method/jobs/8208724003) |
 | Resultant | Data & Analytics Consultant Intern | Indianapolis, IN | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://jobs.smartrecruiters.com/Resultant/744000162782371) |
 | 🔥 Lucid Motors | AI/ML Intern - Vehicle Infotainment - Summer 2027 | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-11-20 | [Apply](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
 | The SilverLogic | AI Engineer/Consultant Intern | Boca Raton, FL |  |  |  | 2026-11-20 | [Apply](https://silverlogic.bamboohr.com/careers/36/) |
-| Wurl | Data Engineer Intern | Remote in USA |  |  |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/wurljobs/jobs/4731130006) |
+| Wurl | Data Engineer Intern | Remote in USA |  |  | \$30/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/wurljobs/jobs/4731130006) |
 | Smule | Applied Research Scientist Intern | Salt Lake City, UT |  |  |  | 2026-11-20 | [Apply](https://smule.bamboohr.com/careers/29/) |
 | Smule | Machine Learning Engineer Intern | Salt Lake City, UT |  |  |  | 2026-11-20 | [Apply](https://smule.bamboohr.com/careers/31/) |
 | Smule | Research Engineer Intern | Salt Lake City, UT |  |  |  | 2026-11-20 | [Apply](https://smule.bamboohr.com/careers/30/) |
