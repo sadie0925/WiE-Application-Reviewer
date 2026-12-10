@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**453 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 11:11 ET
+**454 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 11:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -12,6 +12,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | 🔥 Visionist | Applied AI Engineer | Columbia, MD |  | US clearance, US citizenship, No sponsorship | \$48–\$65/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/visionist/job/oGHbBfwT?nl=1&nl=1&fr=false) |
 | 🔥 Oracle | Application Software Engineer 1 | United States |  |  | \$29–\$64/hr | 2026-12-09 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) |
+| 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-09 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189505) |
 | Sinclair | Associate Engineer - Software Development | Seattle, WA |  | No sponsorship | \$44/hr | 2026-12-09 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) |
 | Global Lending Services | Software Developer | Greenville, SC |  | US work auth |  | 2026-12-09 | [Apply](https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98/apply) |
 | 🔥 Amazon | Forward Deployed Engineer - AWS SDE Early Career | Boston, MA, Seattle, WA (+1) |  |  | \$62–\$71/hr | 2026-12-09 | [Apply](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) |

@@ -2037,11 +2037,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$32–$49/hr",
 "pay_src": "fields",
@@ -3861,11 +3861,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$16.83/hr",
 "pay_src": "fields",
@@ -4716,11 +4716,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$36–$43/hr",
 "pay_src": "fields",
@@ -4976,11 +4976,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$38–$63/hr",
 "pay_src": "fields",
@@ -5122,11 +5122,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -6445,11 +6445,11 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "CA$31–CA$38/hr",
 "pay_src": "fields",
@@ -11936,11 +11936,11 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -13825,11 +13825,11 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$31–$36/hr",
 "pay_src": "fields",
@@ -14068,11 +14068,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1796898640,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$40–$54/hr",
 "pay_src": "fields",
@@ -15567,11 +15567,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1796898640,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$40–$54/hr",
 "pay_src": "fields",
@@ -16665,11 +16665,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -16908,11 +16908,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$18–$28/hr",
 "pay_src": "fields",
@@ -17690,11 +17690,11 @@
 "functions": [
 "Hardware Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$66–$91/hr",
 "pay_src": "fields",
@@ -17914,11 +17914,11 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$29–$59/hr",
 "pay_src": "fields",
@@ -19906,6 +19906,27 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"8ca8b17a-1f16-4bea-830a-4c09ccc5e9da": {
+"auth": [
+"US clearance"
+],
+"desc_terms": "",
+"fetched": 1796920830,
+"functions": [
+"Software Engineering"
+],
+"page_checked": 1796920830,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$31–$54/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": false,
+"v": 4
+},
 "8ce107ef-76f8-4eb0-8088-c8fbdc876812": {
 "auth": [],
 "desc_terms": "",
@@ -21377,11 +21398,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$32–$49/hr",
 "pay_src": "fields",
@@ -22898,11 +22919,11 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1796898640,
+"page_checked": 1796920831,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$32–$48/hr",
 "pay_src": "fields",
@@ -23454,11 +23475,11 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -24878,11 +24899,11 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$51–$83/hr",
 "pay_src": "fields",
@@ -26098,11 +26119,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$37–$66/hr",
 "pay_src": "fields",
@@ -26706,11 +26727,11 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$33–$52/hr",
 "pay_src": "fields",
@@ -28159,6 +28180,27 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"c4157ca6-6683-4211-a89c-4017ce63e8bf": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1796920830,
+"functions": [
+"Software Engineering"
+],
+"page_checked": 1796920830,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
 "c4263ce2-8302-4a58-b30a-c784068653a1": {
 "auth": [],
 "desc_terms": "",
@@ -28187,11 +28229,11 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -30494,11 +30536,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1796898639,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$40–$72/hr",
 "pay_src": "fields",
@@ -31906,7 +31948,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796920228,
+"page_checked": 1796920830,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -33170,6 +33212,31 @@
 "sponsors_h1b": false,
 "v": 4
 },
+"e7df6d4d-65af-4769-b068-d4a55f8c9e65": {
+"auth": [
+"US citizenship",
+"US clearance"
+],
+"desc_terms": "",
+"fetched": 1796920830,
+"functions": [
+"Embedded Engineering",
+"Software Engineering"
+],
+"page_checked": 1796920830,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": false,
+"v": 4
+},
 "e7f13c8a-30d0-4e52-be93-affb13d42604": {
 "auth": [],
 "desc_terms": "",
@@ -34301,11 +34368,11 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1796898640,
+"page_checked": 1796920830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$60–$89/hr",
 "pay_src": "fields",
