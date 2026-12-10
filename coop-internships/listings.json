@@ -1,41 +1,5 @@
 [
   {
-    "id": "abb64ca5-8096-419c-b9de-0729219e105c",
-    "company_name": "ClearEdge",
-    "company_url": "https://simplify.jobs/c/ClearEdge",
-    "title": "Software Engineer Intern - Artificial Intelligence/Machine Learning",
-    "url": "https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply",
-    "locations": [
-      "Annapolis Junction, MD"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796917590,
-    "date_updated": 1796917717,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "9c2337d8-a56b-4b2f-bc32-c2dd2f03d08a",
     "company_name": "Visionist",
     "company_url": "https://simplify.jobs/c/Visionist",
@@ -25082,44 +25046,6 @@
     ]
   },
   {
-    "id": "98f1165f-bf4b-4417-bbc9-2922776a829d",
-    "company_name": "The Tech Interactive",
-    "company_url": "https://simplify.jobs/c/The-Tech-Interactive",
-    "title": "STEM Impact & Data Reporting Intern",
-    "url": "https://ats.rippling.com/the-tech/jobs/1681a3cc-c0d0-4161-8fcc-6edac78f0475",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795571326,
-    "date_updated": 1795571531,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027",
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$19/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027",
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
     "id": "0ac4d045-ae34-4b4e-a936-b96916afbe0a",
     "company_name": "Bandwidth",
     "company_url": "https://simplify.jobs/c/Bandwidth",
@@ -31165,39 +31091,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Data Management",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "8f9ede0f-ede0-4049-a56f-6c782a042260",
-    "company_name": "Ardurra",
-    "company_url": "https://simplify.jobs/c/Ardurra",
-    "title": "GIS/Environmental Intern",
-    "url": "https://recruiting.ultipro.com/KIN1006KEAI/JobBoard/8e199c52-6215-4abe-8c26-7a342cd4ff7e/OpportunityDetail?opportunityId=230f62c5-1c34-427f-b2ef-bbe218658fa6",
-    "locations": [
-      "Cherry Hill Township, NJ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795217465,
-    "date_updated": 1795217581,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$20–$25/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
       "Data & Analytics"
     ]
   },
@@ -49910,41 +49803,6 @@
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "a81edb52-97d8-4e8f-a9e2-eb16d6d46179",
-    "company_name": "Connecticut State Community College",
-    "company_url": "https://simplify.jobs/c/Connecticut-State-Community-College",
-    "title": "Web Developer",
-    "url": "https://ctstatecommunitycollege.applytojob.com/apply/eZ3iKftuW4/Web-Developer",
-    "locations": [
-      "Hartford, CT"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793921684,
-    "date_updated": 1793921762,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Associate's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$37.74/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship",
-      "Work auth required"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Frontend Engineering",
       "Software Engineering"
     ]
   },

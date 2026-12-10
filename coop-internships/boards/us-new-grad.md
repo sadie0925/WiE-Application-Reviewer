@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 13:41 ET
+**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 14:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -326,7 +326,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Prosync | Software Engineer 0/1 | Annapolis Junction, MD |  | US clearance, No sponsorship |  | 2026-11-06 | [Apply](https://apply.workable.com/prosync/j/6ECFBED6E7/apply) |
 | ASM International | Software Engineer – Early Career | Phoenix, AZ |  |  |  | 2026-11-06 | [Apply](https://www.asm.com/open-vacancies/?gh_jid=5019821101) |
 | 🔥 Chewy | Software Engineer 1 - Full Stack - Promotions | Boston, MA |  |  | \$47–\$77/hr | 2026-11-05 | [Apply](https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442) |
-| Connecticut State Community College | Web Developer | Hartford, CT |  | No sponsorship, US work auth | \$37.74/hr | 2026-11-05 | [Apply](https://ctstatecommunitycollege.applytojob.com/apply/eZ3iKftuW4/Web-Developer) |
 | 🔥 Amazon | Software Development Engineer – Early Career | Redmond, WA |  | US citizenship, No sponsorship | \$62/hr | 2026-11-05 | [Apply](https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us) |
 | 🔥 Amazon | Software Development Engineer – Early Career - Embedded Systems | Redmond, WA, Northridge, LA |  | US citizenship, No sponsorship | \$62–\$67/hr | 2026-11-05 | [Apply](https://amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us) |
 | 🔥 Ultima Genomics | Firmware Engineer 1 | Fremont, CA |  |  | \$46–\$55/hr | 2026-11-05 | [Apply](https://job-boards.greenhouse.io/ultimagenomics/jobs/6250742004) |
