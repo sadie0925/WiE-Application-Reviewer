@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**710 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 05:21 ET
+**707 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -38,7 +38,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Callaway Golf | Business Data Reporting and Analytics Intern | Carlsbad, CA | Summer 2027 | No sponsorship, US work auth | \$23–\$25/hr | 2026-12-08 | [Apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) |
 | Caterpillar | Corporate Intern - Autonomy & Intelligent Systems Engineering | Irving, TX, Tucson, AZ | Summer 2027 | No sponsorship | \$25–\$43/hr | 2026-12-08 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) |
 | Cerebras | System Engineer Intern | Sunnyvale, CA |  |  |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b/application?embed=true) |
-| Elevance Health | Undergraduate Clinical Analytics Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$28.18–\$40.25/hr | 2026-12-08 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/IL-CHICAGO-8600-W-BRYN-MAWR-AVE-10th--11th-FL/Undergraduate-Clinical-Analytics-Intern--Summer-2027_JR210774-2) |
 | EPRI | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | Summer 2027 | US work auth | \$16–\$36/hr | 2026-12-08 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
 | General Dynamics Mission Systems | Engineer Intern | Scottsdale, AZ |  | US citizenship, No sponsorship | \$29.25/hr | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/85035/job?mobile=true&needsRedirect=false) |
 | General Dynamics Mission Systems | Software Engineer Intern | Dedham, MA |  |  | \$27.50/hr | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/88962/job?mobile=true&needsRedirect=false) |
@@ -142,7 +141,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 KLA | AI and Machine Learning Engineering Intern - Multiple Teams | Milpitas, CA |  |  | \$37–\$58/hr | 2026-12-06 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389) |
 | 🔥 KLA | AI and Machine Learning Engineering Intern - Multiple Teams | Milpitas, CA |  |  | \$37–\$58/hr | 2026-12-06 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1) |
 | Northrop Grumman | AI and Data Analyst Intern | Falls Church, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$26.75–\$32.50/hr | 2026-12-06 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) |
-| OCLC | Security Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987) |
@@ -353,7 +351,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Total Quality Logistics | Software Development Intern | Cincinnati, OH | Summer 2027 | No sponsorship, US work auth | \$22/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19763) |
 | Total Quality Logistics | AI Product Intern | Cincinnati, OH | Summer 2027 | No sponsorship, US work auth | \$17/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) |
 | Total Quality Logistics | Data Science & Analytics Intern | Cincinnati, OH | Summer 2027 | No sponsorship | \$22/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19764) |
-| OpenSesame | Software Engineer Intern | Remote in USA | Summer 2027 |  | \$25/hr | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272) |
 | QuEra Computing | Photonics Data Engineer Intern - Data Management | Boston, MA | Winter/Spring 2027 |  |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
 | Veeva Systems | Software Engineer Intern | Pleasanton, CA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-11-25 | [Apply](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply) |
 | Veeva Systems | Software Engineer Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$35/hr | 2026-11-25 | [Apply](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply) |

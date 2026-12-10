@@ -2415,44 +2415,6 @@
     ]
   },
   {
-    "id": "3a904ab6-5044-4891-937d-13fd9a05a44a",
-    "company_name": "Elevance Health",
-    "company_url": "https://simplify.jobs/c/Elevance-Health",
-    "title": "Undergraduate Clinical Analytics Intern",
-    "url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/IL-CHICAGO-8600-W-BRYN-MAWR-AVE-10th--11th-FL/Undergraduate-Clinical-Analytics-Intern--Summer-2027_JR210774-2",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796774400,
-    "date_updated": 1796830229,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$28.18–$40.25/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "23ea0c88-6c4a-40e3-b961-b506a58cf873",
     "company_name": "EPRI",
     "company_url": "https://simplify.jobs/c/EPRI",
@@ -9598,42 +9560,6 @@
     ]
   },
   {
-    "id": "4725bf3c-2047-4c15-9136-1f116c2a7060",
-    "company_name": "OCLC",
-    "company_url": "https://simplify.jobs/c/OCLC",
-    "title": "Security Engineer Intern",
-    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992",
-    "locations": [
-      "Dublin, OH"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796601600,
-    "date_updated": 1796686034,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "e25f0ff0-93f0-4496-a1b9-21a761e1704e",
     "company_name": "OCLC",
     "company_url": "https://simplify.jobs/c/OCLC",
@@ -13120,41 +13046,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "ae63c6bd-790d-42b7-9fd8-6b2cadbcd42c",
-    "company_name": "4AG Robotics",
-    "company_url": "https://simplify.jobs/c/4AG-Robotics",
-    "title": "Multidisciplinary Data Analyst Co-op",
-    "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
-    "locations": [
-      "British Columbia, Canada",
-      "Salmon Arm, BC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796340396,
-    "date_updated": 1796340464,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25–$31/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
     ]
   },
   {
@@ -23945,39 +23836,6 @@
     "functions": [
       "Product Management",
       "Product"
-    ]
-  },
-  {
-    "id": "c4e37c25-c2af-42ad-a27a-13daa426ddf8",
-    "company_name": "OpenSesame",
-    "company_url": "https://simplify.jobs/c/OpenSesame",
-    "title": "Software Engineer Intern",
-    "url": "https://boards.greenhouse.io/opensesame/jobs/8418272",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795650391,
-    "date_updated": 1795659323,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
     ]
   },
   {
