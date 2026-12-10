@@ -31124,7 +31124,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796943026,
+"page_checked": 1796943633,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -32379,11 +32379,11 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796922033,
+"page_checked": 1796943633,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
