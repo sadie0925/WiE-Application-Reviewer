@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**709 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 06:41 ET
+**707 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 08:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -66,7 +66,6 @@ Software, data, and AI co-ops and internships in the United States.
 | FieldPulse | AI Product Manager Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-08 | [Apply](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
 | 🔥 Tesla | Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291577) |
 | L3Harris Technologies | Software/Cloud Engineer Intern | Melbourne, FL |  |  |  | 2026-12-08 | [Apply](https://jobs.l3harris.com/job/Melbourne-Intern,-SoftwareCloud-Engineer-FL-32919/1456927300/?ats=successfactors) |
-| Synopsys | DME Intern | Exton, PA | Summer 2027 | US citizenship, No sponsorship | \$27–\$33/hr | 2026-12-08 | [Apply](https://synopsys.avature.net/careers/JobDetail/19985) |
 | 🔥 Tesla | Product Support Engineer Intern - Service Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/292388) |
 | 🔥 Tesla | Firmware Engineer Intern - New Programs Engineering | Fremont, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291785) |
 | 🔥 Tesla | Automated Diagnostics Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/292511) |
@@ -226,7 +225,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Life Time | Machine Learning Intern | United States |  |  | \$14.25–\$17/hr | 2026-12-02 | [Apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181) |
 | Motorola Solutions | Data Scientist Intern | Schaumburg, IL | Summer 2027 | No sponsorship, US work auth | \$20.70–\$24.10/hr | 2026-12-02 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) |
 | 🔥 Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | Palo Alto, CA, Irvine, CA | Fall 2027, Summer 2027 |  | \$40–\$51/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true) |
-| RTX | Software Engineer Co-op | Remote in USA |  | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-02 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003) |
 | Waters | IT Intern - AI Center of Excellence | Milford, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false) |
 | Advanced Energy | Firmware Engineer Intern | Eden Prairie, MN | Winter/Spring 2027 |  | \$26–\$36/hr | 2026-12-02 | [Apply](https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors) |
 | Twin Labs | Research Engineer Intern - Core Platform | Remote in Åland Islands |  |  |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) |
