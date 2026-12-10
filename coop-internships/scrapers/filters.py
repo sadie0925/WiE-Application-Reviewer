@@ -390,7 +390,22 @@ _SWE_FUNCTIONS = {
     "Mobile Engineering",
     "Desktop Application Development",
     "Game Engineering",
+    "AI Application Engineering",
 }
+
+# Titles that name a different discipline. Used when the title alone doesn't say
+# "software" and the decision rests on Simplify's job function.
+_OTHER_DISCIPLINE = re.compile(
+    r"\b(hardware|electrical|mechanical|civil|chemical|manufacturing|mechatronics|"
+    r"structural|powertrain|asic|fpga|silicon|rf|optical|analyst|scientist|"
+    r"product\s+manager|project\s+manager|program\s+manager|consultant|designer|"
+    r"accountant|actuar\w*|underwriter|investment|banking|trader|quantitative|"
+    r"specialist|strategist|coordinator|support|cyber|security|research\w*)\b",
+    re.IGNORECASE,
+)
+# Simplify feed categories that can hold software roles with unusual titles
+# ("AI Builder", "Product Builder", "AI Labs Rotational Fellow").
+_SOFTWARE_CATEGORIES = {"software", "software engineering", "ai/ml/data"}
 
 
 def is_software_new_grad(listing: dict) -> bool:
@@ -400,15 +415,16 @@ def is_software_new_grad(listing: dict) -> bool:
         return False
     if SWE_TITLE_PATTERN.search(title):
         return True
+    # Any other title (e.g. "AI Builder - Emerging Talent"): trust the posting's own
+    # job function from Simplify, which is read from the full job description.
     functions = set(listing.get("functions") or [])
-    if (
-        _GENERIC_ENGINEER.search(title)
-        and not _NON_SWE_GENERIC.search(title)
-        and "Software Engineering" in functions
-        and functions & _SWE_FUNCTIONS
-    ):
-        return True
-    return False
+    if not functions & _SWE_FUNCTIONS:
+        return False
+    if _GENERIC_ENGINEER.search(title):
+        # "Engineer" titles with another qualifier ("Systems Engineer", "Field Engineer")
+        # are usually not software roles even when the posting mentions code.
+        return not _NON_SWE_GENERIC.search(title)
+    return not _OTHER_DISCIPLINE.search(title)
 
 
 def may_be_software_new_grad(listing: dict) -> bool:
@@ -418,7 +434,12 @@ def may_be_software_new_grad(listing: dict) -> bool:
         return False
     if SWE_TITLE_PATTERN.search(title):
         return True
-    return bool(_GENERIC_ENGINEER.search(title) and not _NON_SWE_GENERIC.search(title))
+    if _GENERIC_ENGINEER.search(title) and not _NON_SWE_GENERIC.search(title):
+        return True
+    # Unusual titles in Simplify's software / AI categories stay until the job
+    # function is known; is_software_new_grad makes the final call.
+    category = str(listing.get("category") or "").strip().lower()
+    return category in _SOFTWARE_CATEGORIES and not _OTHER_DISCIPLINE.search(title)
 
 
 # ---------------------------------------------------------------------------
