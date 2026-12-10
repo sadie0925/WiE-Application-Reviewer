@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**458 open** · newest first · removed when closed or after 60 days · Updated 2026-12-09 23:01 ET
+**458 open** · newest first · removed when closed or after 60 days · Updated 2026-12-09 23:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -415,7 +415,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Amazon | Robotics Embedded Software Development Engineer | North Reading, MA, Westborough, MA |  |  | \$62/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10522935/robotics-embedded-software-development-engineer) |
 | 🔥 Draper | Software Machine Learning Engineer - GNSS - Software Defined Radio | Cambridge, MA |  | US clearance | \$30–\$67/hr | 2026-10-21 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Mach-Learn-Engr--GNSS--Software-Defined-Radio-_JR003064) |
 | PeopleTec | Associate Data Integration & Software Specialist | Huntsville, AL |  | US clearance, US citizenship, No sponsorship |  | 2026-10-21 | [Apply](https://careers-peopletec.icims.com/jobs/5418/job?mobile=true&needsRedirect=false) |
-| 🔥 Apple | Software Engineer - SoC Level Validation Engineer | Austin, TX, Beaverton, OR (+3) |  |  |  | 2026-10-21 | [Apply](https://jobs.apple.com/en-us/details/200690790) |
+| 🔥 Apple | Software Engineer - SoC Level Validation Engineer | Austin, TX, Beaverton, OR (+3) |  |  | \$59–\$89/hr | 2026-10-21 | [Apply](https://jobs.apple.com/en-us/details/200690790) |
 | 🔥 Twitch | Software Engineer 1 | Seattle, WA |  |  | \$53–\$77/hr | 2026-10-21 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8906750002) |
 | 🔥 Graham Capital Management | Trading Technology Software Developer | Norwalk, CT |  |  | \$48–\$77/hr | 2026-10-21 | [Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4745292005) |
 | 🔥 Affirm | Analyst – Early Career - Full Stack | Remote in USA |  | No sponsorship | \$55/hr | 2026-10-21 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8039471003) |
@@ -460,7 +460,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 CWILL | R&D Trainee - Full-Stack Engineer - Backend | Cary, NC |  |  | \$38–\$53/hr | 2026-10-13 | [Apply](https://apply.workable.com/cwill-us/j/D6136D8314/apply) |
 | Cricut | Firmware Engineer | South Jordan, UT |  | No sponsorship, US work auth |  | 2026-10-13 | [Apply](https://jobs.smartrecruiters.com/Cricut/744000155306769) |
 | Sigma Defense | Software Engineer | Fairmont, WV |  | US clearance, US citizenship, No sponsorship | \$38–\$50/hr | 2026-10-13 | [Apply](https://apply.workable.com/sigmadefense/j/F207C966C1/apply) |
-| 🔥 Apple | OS Software Engineer - Evaluation | Cupertino, CA |  |  |  | 2026-10-12 | [Apply](https://jobs.apple.com/en-us/details/200688625) |
+| 🔥 Apple | OS Software Engineer - Evaluation | Cupertino, CA |  |  | \$62–\$108/hr | 2026-10-12 | [Apply](https://jobs.apple.com/en-us/details/200688625) |
 | 🔥 AVEVA | Cloud Operations & Infrastructure Graduate | Lake Forest, CA, Scottsdale, AZ |  | No sponsorship, US work auth | \$38–\$63/hr | 2026-10-12 | [Apply](https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Lake-Forest-California-United-States-of-America/Cloud-Operations---Infrastructure-Graduate---USA_R014948-2) |
 | 🔥 Boeing | Entry-Level Software Engineer Developer | Richardson, TX |  | US clearance, US citizenship, No sponsorship | \$40–\$54/hr | 2026-10-12 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1) |
 | 🔥 Boeing | Entry-Level Software Engineer Developer | Richardson, TX |  | US clearance, US citizenship, No sponsorship | \$40–\$54/hr | 2026-10-12 | [Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382) |
