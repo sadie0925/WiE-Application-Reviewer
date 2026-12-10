@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**692 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:21 ET
+**691 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -701,4 +701,3 @@ Software, data, and AI co-ops and internships in the United States.
 | DwyerOmega | Applied AI Intern | Remote in USA | Winter/Spring 2027 |  | \$22–\$30/hr | 2026-11-10 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822) |
 | General Dynamics Information Technology | AI/ML Business Intelligence Development Intern | Bossier City, LA | Summer 2027 | US citizenship, No sponsorship | \$19.55–\$26.45/hr | 2026-11-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Business-Intelligence-Development-Internship_RQ228935) |
 | Paccar | Data Engineer Intern | Chillicothe, OH |  |  |  | 2026-11-10 | [Apply](https://jobs.paccar.com/job/Chillicothe-Data-Engineering-Intern-OH-45601-8829/1456138333/?ats=successfactors) |
-| Hunt Oil Company | Application Developer Intern | Dallas, TX | Summer 2027 |  |  | 2026-11-10 | [Apply](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1104) |

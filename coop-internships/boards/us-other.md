@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**269 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:21 ET
+**267 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -277,5 +277,3 @@ Other co-ops and internships in the United States (not software).
 | Roche | Systems & Hardware Development Intern | Tucson, AZ | Summer 2027 |  | \$25–\$46/hr | 2026-11-10 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2) |
 | RTX | Electrical Components Engineer Intern | Tucson, AZ | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-11-10 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Electrical-Components-Engineer-Intern--Summer-2027---Onsite-_01888885) |
 | 🔥 Shield AI | Component Engineer Co-op | Seattle, WA | Summer 2027 |  |  | 2026-11-10 | [Apply](https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7/application?embed=true) |
-| Altice USA | Product Management Customer Management App Intern | Bethpage, NY | Winter/Spring 2027, Summer 2027 | No sponsorship | \$25/hr | 2026-11-10 | [Apply](https://www.optimumcareers.com/job/Bethpage-Intern-Product-Management-Customer-Management-App-NY-11714/1449512200/?ats=successfactors) |
-| Texas Instruments | Product Marketing Engineer Intern - Marketing | Dallas, TX |  | No sponsorship |  | 2026-11-10 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019924) |
