@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**714 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 11:41 ET
+**712 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 12:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -12,7 +12,6 @@ Software, data, and AI co-ops and internships in the United States.
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | ClearEdge | Software Engineer Intern - Artificial Intelligence/Machine Learning | Annapolis Junction, MD | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply) |
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |
-| United Educators | Data Scientist Intern | Bethesda, MD |  |  | \$25/hr | 2026-12-10 | [Apply](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5323026007) |
 | 🔥 Nokia | Quantum Information Research Intern | New Providence, NJ | Summer 2027 |  | \$20.10–\$70.40/hr | 2026-12-10 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
 | UntilLabs | Robotics & Software Intern | United States | Winter/Spring 2027 |  | \$40–\$50/hr | 2026-12-09 | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) |
 | Draper | Software Engineering Intern | Cambridge, MA | Summer 2027 | US clearance | \$20–\$45/hr | 2026-12-09 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
@@ -452,7 +451,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Shield AI | Software Engineering Intern | Dallas, TX | Summer 2027 |  | \$35–\$75/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/shield/f96617c2-a120-4b3b-844d-790fcda42503/application?embed=true) |
 | The Toro Company | Data Science Intern | Bloomington, MN | Summer 2027 | No sponsorship, US work auth | \$22–\$28/hr | 2026-11-22 | [Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932) |
 | University of Texas at Austin | Analytics Intern | Austin, TX |  | US work auth |  | 2026-11-22 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Analytics-Intern--Texas-Institute-for-Electronics_R_00050136) |
-| Cell Signaling Technology | Automation Intern | Danvers, MA, Beverly, MA | Summer 2027 |  | \$17–\$18/hr | 2026-11-22 | [Apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006) |
 | Neogen | Embedded Systems Engineer Intern | Oakdale, MN |  |  |  | 2026-11-22 | [Apply](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Oakdale/Software-or-Firmware-Engineer-Intern_REQ-11064) |
 | Vatic Outsourcing | Business Intelligence Analyst Intern | Marietta, GA |  | US clearance | \$15/hr | 2026-11-21 | [Apply](https://vaticoutsourcing.bamboohr.com/careers/152/) |
 | Kentucky Science and Technology Corporation | Data Management Intern | Lexington, KY | Winter/Spring 2026 |  | \$16.50–\$20.50/hr | 2026-11-21 | [Apply](https://thekentuckyscienceandtechnologycorporation.applytojob.com/apply/ISJX57K0S9/Data-Management-Intern) |

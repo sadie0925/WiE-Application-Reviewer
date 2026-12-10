@@ -105,38 +105,6 @@
     ]
   },
   {
-    "id": "098fcb93-bb70-44f6-83e3-91d27400f2a7",
-    "company_name": "United Educators",
-    "company_url": "https://simplify.jobs/c/United-Educators",
-    "title": "Data Scientist Intern",
-    "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5323026007",
-    "locations": [
-      "Bethesda, MD"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796910737,
-    "date_updated": 1796917144,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$25/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "f2bde32f-842d-4782-9dd7-eca0e954172b",
     "company_name": "Nokia",
     "company_url": "https://simplify.jobs/c/Nokia",
@@ -2470,43 +2438,6 @@
     "detail_h1b": false,
     "detail_seasons": [
       "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "161d2984-5481-469e-9fba-9cb7217d5181",
-    "company_name": "Blackberry",
-    "company_url": "https://simplify.jobs/c/BlackBerry",
-    "title": "Marketing AI & Automation Student Developer Intern",
-    "url": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344",
-    "locations": [
-      "Waterloo, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796774400,
-    "date_updated": 1796860289,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$19–$24/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
     ],
     "detail_desc_terms": "",
     "functions": [
@@ -24585,40 +24516,6 @@
     ]
   },
   {
-    "id": "026b15ba-a3cc-4242-906f-634ec0213871",
-    "company_name": "Zynga",
-    "company_url": "https://simplify.jobs/c/Zynga",
-    "title": "Product Management Intern",
-    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255474004",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795648204,
-    "date_updated": 1796083211,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "$32–$36/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
     "id": "a5c7cf18-e98f-4038-b97a-b2892fc5e469",
     "company_name": "Texas Instruments",
     "company_url": "https://simplify.jobs/c/Texas-Instruments",
@@ -30289,42 +30186,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "11944d5e-3511-4bc4-aaa8-6fb9baeb6f1f",
-    "company_name": "Cell Signaling Technology",
-    "company_url": "https://simplify.jobs/c/Cell-Signaling-Technology",
-    "title": "Automation Intern",
-    "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006",
-    "locations": [
-      "Danvers, MA",
-      "Beverly, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795389377,
-    "date_updated": 1796310573,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$17–$18/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   },
