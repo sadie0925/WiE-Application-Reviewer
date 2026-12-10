@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**714 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 01:11 ET
+**713 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -388,7 +388,6 @@ Software, data, and AI co-ops and internships in the United States.
 | KLA | Computational & Electromagnetics Intern | Ann Arbor, MI |  |  |  | 2026-11-24 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-2) |
 | KLA | Computational & Electromagnetics Intern | Ann Arbor, MI |  |  |  | 2026-11-24 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325) |
 | 🔥 NVIDIA | Accounting AI Solution Engineer Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$71/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
-| 🔥 NVIDIA | Developer Technology Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$86/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178) |
 | 🔥 NVIDIA | Finance AI Engineer Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$71/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131) |
 | State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-24 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) |
 | University of St. Thomas | Graduate Assistant for Data Analytics Intern - Center for Well-Being | St Paul, MN |  |  | \$19/hr | 2026-11-24 | [Apply](https://studentemployment-stthomas.icims.com/jobs/10464/job?mobile=true&needsRedirect=false) |
