@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**713 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 02:11 ET
+**712 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 02:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -722,4 +722,3 @@ Software, data, and AI co-ops and internships in the United States.
 | WEP Clinical | IT Intern: AI & Transformation | Morrisville, NC |  |  |  | 2026-11-10 | [Apply](https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply) |
 | 🔥 Palantir | Software Engineer Intern - Connectivity Platform - Product | Denver, CO |  |  | \$60.58/hr | 2026-11-10 | [Apply](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e/apply) |
 | 🔥 Tesla | Mobile Application Developer Intern | Palo Alto, CA | Winter/Spring 2027 |  |  | 2026-11-10 | [Apply](https://www.tesla.com/careers/search/job/289480) |
-| 🔥 Meta | Research Scientist Intern - AI Core Machine Learning | Menlo Park, CA, Sunnyvale, CA |  |  | \$44–\$73/hr | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/2432079507324778) |
