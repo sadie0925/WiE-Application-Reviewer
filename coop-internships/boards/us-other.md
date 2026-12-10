@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**271 open** · newest first · removed when closed or after 30 days · Updated 2026-12-09 22:47 ET
+**271 open** · newest first · removed when closed or after 30 days · Updated 2026-12-09 22:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -232,7 +232,7 @@ Other co-ops and internships in the United States (not software).
 | Bound | Product Management Intern | Ames, IA | Summer 2027 |  |  | 2026-11-16 | [Apply](https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316) |
 | Ralliant | Hardware Verification Engineer Co-op | Solon, OH | Summer 2027 |  |  | 2026-11-16 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491) |
 | Ralliant | Hardware Verification Engineer Co-op | Solon, OH | Winter/Spring 2027 |  |  | 2026-11-16 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10490) |
-| 🔥 Meta | Research Scientist Intern - Perception - Displays and Graphics | Sunnyvale, CA |  |  |  | 2026-11-16 | [Apply](https://www.metacareers.com/jobs/1500136678656794) |
+| 🔥 Meta | Research Scientist Intern - Perception - Displays and Graphics | Sunnyvale, CA |  |  | \$44–\$73/hr | 2026-11-16 | [Apply](https://www.metacareers.com/jobs/1500136678656794) |
 | Integration Innovation (i3) | Embedded Systems Reverse Engineer Intern | Washington, DC | Summer 2027 | US clearance, US citizenship, No sponsorship | \$25–\$48/hr | 2026-11-16 | [Apply](https://i3-corps.jibeapply.com/jobs/5588?icims=1&lang=en-us) |
 | Samsung | Technical Product Management Intern - D2C Shopping Experiences - Mobile & Consumer Electronics | Mountain View, CA |  | No sponsorship, US work auth |  | 2026-11-15 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Technical-Product-Management-Intern---D2C-Shopping-Experiences--Mobile---Consumer-Electronics-_R122020) |
 | Southern States, LLC | Electrical Engineer Intern | Hampton, GA | Summer 2027 |  |  | 2026-11-15 | [Apply](https://southernstatesllc.applytojob.com/apply/NL0wxVo8tr/Summer-2027-Electrical-Engineering-Intern-SATD1) |
@@ -240,17 +240,17 @@ Other co-ops and internships in the United States (not software).
 | Fanatics | Product Intern - Physical Trading Cards | Coppell, TX | Summer 2027 |  |  | 2026-11-15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009) |
 | 🔥 Tesla | Electrical Engineer Intern - High Speed Hardware Design | Palo Alto, CA | Winter/Spring 2027 |  |  | 2026-11-14 | [Apply](https://www.tesla.com/careers/search/job/289951) |
 | General Dynamics Mission Systems | Engineer Intern | Pittsfield, MA |  | US clearance, US citizenship, No sponsorship |  | 2026-11-13 | [Apply](https://careers-gdms.icims.com/jobs/75487/job?mobile=true&needsRedirect=false) |
-| 🔥 Meta | Research Scientist Intern - Diffractive Optics | Redmond, WA |  |  |  | 2026-11-13 | [Apply](https://www.metacareers.com/jobs/1158829233342350) |
-| 🔥 Meta | Research Scientist Intern - Materials Architecture & Device Integration | Redmond, WA |  |  |  | 2026-11-13 | [Apply](https://www.metacareers.com/jobs/1674297360998408) |
+| 🔥 Meta | Research Scientist Intern - Diffractive Optics | Redmond, WA |  |  | \$42–\$73/hr | 2026-11-13 | [Apply](https://www.metacareers.com/jobs/1158829233342350) |
+| 🔥 Meta | Research Scientist Intern - Materials Architecture & Device Integration | Redmond, WA |  |  | \$42–\$73/hr | 2026-11-13 | [Apply](https://www.metacareers.com/jobs/1674297360998408) |
 | Koch Industries | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-13 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197821) |
 | FieldPulse | Product Intern | Dallas, TX | Summer 2027 |  |  | 2026-11-13 | [Apply](https://ats.rippling.com/fieldpulse/jobs/c62a858b-8eea-47e8-b481-07b9363d509f) |
 | Texas Instruments | Product Engineering Failure Analysis Intern | Dallas, TX |  | No sponsorship, US work auth |  | 2026-11-13 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016015) |
 | Entegris | Associate Product Manager Intern | Chaska, MN | Summer 2027 | No sponsorship | \$20–\$30/hr | 2026-11-12 | [Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844) |
 | Micron Technology | Enterprise SSD Architecture Intern | Boise, ID |  |  |  | 2026-11-12 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Enterprise-SSD-Architecture_JR114108) |
 | Rambus | Mixed Signal EMIR Intern | Morrisville, NC | Summer 2026 |  |  | 2026-11-12 | [Apply](https://careers-rambus.icims.com/jobs/23124/job?mobile=true&needsRedirect=false) |
-| 🔥 Reliable Robotics | Avionics Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$50.48/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/f4073938-ccdb-46fb-aa65-6715981d27ee/application?embed=true) |
-| 🔥 Reliable Robotics | FPGA Design Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$61.54/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54/application?embed=true) |
-| 🔥 Reliable Robotics | Hardware Test Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$50.48/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e/application?embed=true) |
+| Reliable Robotics | Avionics Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$50/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/f4073938-ccdb-46fb-aa65-6715981d27ee/application?embed=true) |
+| 🔥 Reliable Robotics | FPGA Design Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$62/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54/application?embed=true) |
+| Reliable Robotics | Hardware Test Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$50/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e/application?embed=true) |
 | The Toro Company | CX and Customer Lifetime Value Intern - Operations Analyst | Bloomington, MN | Summer 2027 | No sponsorship, US work auth | \$20–\$29/hr | 2026-11-12 | [Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819) |
 | Watts Water | Product Management Co-op | Menomonee Falls, WI | Winter/Spring 2027, Summer 2027 |  |  | 2026-11-12 | [Apply](https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1) |
 | Lightmatter | Electrical Engineer Intern | Mountain View, CA | Summer 2027 | US work auth | \$43–\$47/hr | 2026-11-12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479814008) |
