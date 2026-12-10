@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**707 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 05:41 ET
+**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -351,6 +351,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Total Quality Logistics | Software Development Intern | Cincinnati, OH | Summer 2027 | No sponsorship, US work auth | \$22/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19763) |
 | Total Quality Logistics | AI Product Intern | Cincinnati, OH | Summer 2027 | No sponsorship, US work auth | \$17/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) |
 | Total Quality Logistics | Data Science & Analytics Intern | Cincinnati, OH | Summer 2027 | No sponsorship | \$22/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19764) |
+| OpenSesame | Software Engineer Intern | Remote in USA | Summer 2027 |  | \$25/hr | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272) |
 | QuEra Computing | Photonics Data Engineer Intern - Data Management | Boston, MA | Winter/Spring 2027 |  |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
 | Veeva Systems | Software Engineer Intern | Pleasanton, CA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-11-25 | [Apply](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply) |
 | Veeva Systems | Software Engineer Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$35/hr | 2026-11-25 | [Apply](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply) |

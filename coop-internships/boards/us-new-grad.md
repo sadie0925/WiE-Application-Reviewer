@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**455 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 05:41 ET
+**454 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -341,7 +341,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 RTX | Software Engineer 1 | Tewksbury, MA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-11-04 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I_01885871-1) |
 | 🔥 Twitch | Software Development Engineer 1 - Security Platform | Seattle, WA, Irvine, CA |  |  | \$53–\$89/hr | 2026-11-04 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8931345002) |
 | 🔥 Twitch | Software Development Engineer 1 - Security Platform | Seattle, WA |  |  | \$53–\$89/hr | 2026-11-04 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8931343002) |
-| 🔥 Keysight Technologies | R&D Software Engineer - Sampling Oscilloscope Applications - DevOps | Santa Rosa, CA |  | No sponsorship | \$61–\$100/hr | 2026-11-04 | [Apply](https://jobs.keysight.com/jobs/55298?icims=1) |
 | 🔥 Draper | Software Engineer 1 | Cambridge, MA |  | US clearance | \$40–\$106/hr | 2026-11-03 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Flight-Engr_JR003108) |
 | 🔥 endeavorai.com | Forward Deployed Engineer | Chicago, IL |  |  | \$67/hr | 2026-11-03 | [Apply](https://jobs.ashbyhq.com/endeavorai/00a6bb4f-fccb-4948-a2e9-71b736c2b0b4/application?embed=true) |
 | 🔥 Guidewire | Software Engineer | Exton, PA |  |  | \$41–\$79/hr | 2026-11-03 | [Apply](https://wd5.myworkdaysite.com/en-US/recruiting/guidewire/external/job/United-States---Exton-PA/Software-Engineer_JR_15373-1) |

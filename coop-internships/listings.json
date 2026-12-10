@@ -13049,6 +13049,41 @@
     ]
   },
   {
+    "id": "ae63c6bd-790d-42b7-9fd8-6b2cadbcd42c",
+    "company_name": "4AG Robotics",
+    "company_url": "https://simplify.jobs/c/4AG-Robotics",
+    "title": "Multidisciplinary Data Analyst Co-op",
+    "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+    "locations": [
+      "British Columbia, Canada",
+      "Salmon Arm, BC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796340396,
+    "date_updated": 1796340464,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25–$31/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "a1cce1e8-815e-4d33-b41d-d412ffd281b3",
     "company_name": "4AG Robotics",
     "company_url": "https://simplify.jobs/c/4AG-Robotics",
@@ -23836,6 +23871,39 @@
     "functions": [
       "Product Management",
       "Product"
+    ]
+  },
+  {
+    "id": "c4e37c25-c2af-42ad-a27a-13daa426ddf8",
+    "company_name": "OpenSesame",
+    "company_url": "https://simplify.jobs/c/OpenSesame",
+    "title": "Software Engineer Intern",
+    "url": "https://boards.greenhouse.io/opensesame/jobs/8418272",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795650391,
+    "date_updated": 1795659323,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
     ]
   },
   {
@@ -50517,40 +50585,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "d956f4c5-a366-4e0e-800d-bef8b734b9f2",
-    "company_name": "Keysight Technologies",
-    "company_url": "https://simplify.jobs/c/Keysight-Technologies-Inc",
-    "title": "R&D Software Engineer - Sampling Oscilloscope Applications - DevOps",
-    "url": "https://jobs.keysight.com/jobs/55298?icims=1",
-    "locations": [
-      "Santa Rosa, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793809680,
-    "date_updated": 1793844724,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$61–$100/hr",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Desktop Application Development",
       "Software Engineering"
     ]
   },
