@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 06:11 ET
+**709 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Nokia | Quantum Information Research Intern | New Providence, NJ | Summer 2027 |  | \$20.10–\$70.40/hr | 2026-12-10 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
 | UntilLabs | Robotics & Software Intern | United States | Winter/Spring 2027 |  | \$40–\$50/hr | 2026-12-09 | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) |
 | Emerson Collective | Data Intern | Chicago, IL | Summer 2027 |  | \$25/hr | 2026-12-09 | [Apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
 | nLIGHT | Software Engineer Intern | Camas, WA | Summer 2027 | US citizenship, US person, No sponsorship | \$26–\$28/hr | 2026-12-09 | [Apply](https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false) |
