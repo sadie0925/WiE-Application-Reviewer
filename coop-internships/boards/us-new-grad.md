@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**451 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 13:11 ET
+**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 13:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -124,7 +124,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 NewsBreak | Data Infrastructure Engineer New Grad | Mountain View, CA |  |  | \$65–\$77/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006) |
 | Resultant | Junior Data Engineer - Databricks | Indianapolis, IN |  |  |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Resultant/744000164646320) |
 | 🔥 Verkada | Embedded Software Engineer New Grad | San Mateo, CA |  | Sponsors | \$58–\$67/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) |
-| 🔥 Infleqtion | Associate Machine Learning Engineer | Chicago, IL |  | No sponsorship | \$39–\$55/hr | 2026-12-01 | [Apply](https://apply.workable.com/coldquanta/j/F1497F18F3/apply) |
 | Gruve | Junior Full Stack Developer | Remote in USA |  | US citizenship, No sponsorship | \$34–\$38/hr | 2026-12-01 | [Apply](https://gruve.ai/careers/?gh_jid=5496553008) |
 | Sparksoft | Junior Software Engineer | Columbia, MD |  |  | \$29–\$31/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007) |
 | Meyer Distributing | Junior Full Stack Developer | Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129) |

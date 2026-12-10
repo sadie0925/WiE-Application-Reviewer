@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 13:11 ET
+**706 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 13:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -205,7 +205,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Hyundai Motor Company | ADAS Software Engineer Intern | Superior Township, MI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-03 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors) |
 | Pacific Defense | Software Engineer Intern | Mukilteo, WA |  | US citizenship, No sponsorship | \$25–\$27/hr | 2026-12-03 | [Apply](https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply) |
 | Reyes Coca-Cola | Data Science Intern | Niles, IL | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-12-03 | [Apply](https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us) |
-| Reyes Coca-Cola | Data Science Intern | Irvine, CA | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-12-03 | [Apply](https://jobportal.reyescocacola.com/jobs/42963?icims=1&lang=en-us) |
 | Mill | Data Infrastructure Intern - Spring 2027 | San Bruno, CA | Winter/Spring 2027 | No sponsorship, US work auth | \$35–\$45/hr | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005) |
 | Solidigm | AI Software Engineer Intern | Longmont, CO |  |  | \$32/hr | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000165085689) |
 | First Citizens BancShares | Model Risk/Validation Intern - Model Risk Management/Validation | Raleigh, NC | Summer 2027 |  |  | 2026-12-03 | [Apply](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) |
@@ -236,7 +235,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Shamrock Foods Company | Data Science Intern - Workforce Intelligence | Phoenix, AZ | Summer 2027 |  |  | 2026-12-02 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df) |
 | Staples | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
 | Synopsys | R&D Intern - Hav | Sunnyvale, CA | Summer 2027 |  | \$38–\$41/hr | 2026-12-02 | [Apply](https://synopsys.avature.net/careers/JobDetail/19943) |
-| 7-Eleven | Customer Insights Intern | Irving, TX | Summer 2027 |  |  | 2026-12-02 | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025) |
 | Texas Instruments | Systems Engineer Intern - MEMS | Dallas, TX |  |  |  | 2026-12-02 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016337) |
 | 🔥 Tesla | CAE Engineer Intern - Drive Systems | Palo Alto, CA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291767) |
 | Podium | Software Engineer Intern | Lehi, UT | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
