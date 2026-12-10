@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**267 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:31 ET
+**268 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| ABB | Computer Engineering Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth | \$20–\$34/hr | 2026-12-09 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) |
 | Northrop Grumman | Hardware Electronics Engineering Intern | Apopka, FL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18.50–\$41.50/hr | 2026-12-09 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120) |
 | Radiance Technologies | Engineering Technician Co-op | Dayton, OH |  | US clearance, No sponsorship |  | 2026-12-09 | [Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Dayton-Office/Engineering-Technician-Co-op_HR102613) |
 | Smartsheet | Product Management Intern - Vsactual Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |

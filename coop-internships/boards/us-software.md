@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**691 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:31 ET
+**701 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,14 +10,26 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| John Deere | Student Data Science and Engineering Intern - Data Science and Engineering | Urbandale, IA, Ames, IA |  | No sponsorship | \$15–\$40/hr | 2026-12-10 | [Apply](https://johndeere.eightfold.ai/careers/job/137484901046) |
+| Southwest Power Pool | IT Corporate Applications Internship - Programmer/Developer | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) |
+| Atlantic Health System | Data Management Intern - Clinical Education | Morristown, NJ | Summer 2027 | US citizenship | \$18.50–\$28.88/hr | 2026-12-10 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35132) |
+| Legend Biotech | Master Data Management & Governance Intern | Raritan, NJ |  | US work auth |  | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762592005) |
+| Legend Biotech | Data Science, Omics Intern | Somerset County, NJ |  | US work auth |  | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) |
+| Smartsheet | Software Engineer Intern - Resource Management Team | Bellevue, WA | Summer 2027 | US work auth | \$40/hr | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
+| Rivian | Data Analytics Intern | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-10 | [Apply](https://careers.rivian.com/jobs/41266?icims=1&lang=en-us) |
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |
 | 🔥 Nokia | Quantum Information Research Intern | New Providence, NJ | Summer 2027 |  | \$20.10–\$70.40/hr | 2026-12-10 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
 | UntilLabs | Robotics & Software Intern | United States | Winter/Spring 2027 |  | \$40–\$50/hr | 2026-12-09 | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) |
 | Draper | Software Engineering Intern | Cambridge, MA | Summer 2027 | US clearance | \$20–\$45/hr | 2026-12-09 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
+| General Dynamics Information Technology | Artificial Intelligence/Machine Learning Intern - Defense Agencies | Falls Church, VA | Summer 2027 | US citizenship, No sponsorship | \$25.50–\$34.50/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3) |
+| General Dynamics Mission Systems | Systems Engineer Intern | Dedham, MA |  |  | \$27.50–\$30.70/hr | 2026-12-09 | [Apply](https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false) |
 | Johnson Controls | Software Engineer Intern | Glendale, WI | Summer 2027 | US citizenship, No sponsorship | \$20–\$23.50/hr | 2026-12-09 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) |
+| Menasha | Data Analyst Intern | Neenah, WI |  |  |  | 2026-12-09 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500) |
+| Menasha | Data Analytics Intern | Neenah, WI | Winter/Spring 2027, Summer 2027 |  |  | 2026-12-09 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535) |
 | Motorola Solutions | Embedded Software Intern | Schaumburg, IL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) |
+| RTX | Networking Research Engineer Intern | Cambridge, MA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20–\$42/hr | 2026-12-09 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546) |
 | Emerson Collective | Data Intern | Chicago, IL | Summer 2027 |  | \$25/hr | 2026-12-09 | [Apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
 | Westinghouse Electric Company | Summer Intern - Reporting & Analytics | Cranberry Township, PA | Summer |  | \$25.40–\$29/hr | 2026-12-09 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) |
 | Stifel | Data Analyst Intern - Summer 2027 | St. Louis, MO | Summer 2027 |  |  | 2026-12-09 | [Apply](https://stifel.jibeapply.com/jobs/11510?icims=1&lang=en-us) |
@@ -699,5 +711,3 @@ Software, data, and AI co-ops and internships in the United States.
 | RTX | Software Engineer Intern | Cedar Rapids, IA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-11-10 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineering-Intern--Summer-2027-_01888055) |
 | DwyerOmega | Applied AI Intern | Remote in USA | Summer 2027 |  | \$22–\$30/hr | 2026-11-10 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662) |
 | DwyerOmega | Applied AI Intern | Remote in USA | Winter/Spring 2027 |  | \$22–\$30/hr | 2026-11-10 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822) |
-| General Dynamics Information Technology | AI/ML Business Intelligence Development Intern | Bossier City, LA | Summer 2027 | US citizenship, No sponsorship | \$19.55–\$26.45/hr | 2026-11-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Business-Intelligence-Development-Internship_RQ228935) |
-| Paccar | Data Engineer Intern | Chillicothe, OH |  |  |  | 2026-11-10 | [Apply](https://jobs.paccar.com/job/Chillicothe-Data-Engineering-Intern-OH-45601-8829/1456138333/?ats=successfactors) |
