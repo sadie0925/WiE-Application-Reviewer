@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 14:51 ET
+**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -17,7 +17,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Global Lending Services | Software Developer | Greenville, SC |  | US work auth |  | 2026-12-09 | [Apply](https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98/apply) |
 | 🔥 Amazon | Forward Deployed Engineer - AWS SDE Early Career | Boston, MA, Seattle, WA (+1) |  |  | \$62–\$71/hr | 2026-12-09 | [Apply](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) |
 | 🔥 Amazon | Forward Deployed Engineer – Software Engineer Early Career | Seattle, WA, Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$62/hr | 2026-12-09 | [Apply](https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027) |
-| 🔥 Qualcomm | Machine Learning Engineer - Model Optimization & Quantization - Machine Learning Engineering | Santa Clara, CA |  |  | \$63–\$95/hr | 2026-12-09 | [Apply](https://qualcomm.eightfold.ai/careers/job/446720702341) |
 | L3Harris Technologies | Engineering Aide / Software Engineering | Orlando, FL |  | US clearance |  | 2026-12-09 | [Apply](https://jobs.l3harris.com/job/Orlando-Engineering-Aide-Software-Engineering-FL-32819/1457364600/?ats=successfactors) |
 | Intelliguard | Front-End Developer | Columbus, OH |  |  |  | 2026-12-09 | [Apply](https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb) |
 | Intelliguard | Full-Stack Software Engineer | Columbus, OH |  |  |  | 2026-12-09 | [Apply](https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c) |
@@ -453,7 +452,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 AVEVA | Cloud Operations & Infrastructure Graduate | Lake Forest, CA, Scottsdale, AZ |  | No sponsorship, US work auth | \$38–\$63/hr | 2026-10-12 | [Apply](https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Lake-Forest-California-United-States-of-America/Cloud-Operations---Infrastructure-Graduate---USA_R014948-2) |
 | 🔥 Boeing | Entry-Level Software Engineer Developer | Richardson, TX |  | US clearance, US citizenship, No sponsorship | \$40–\$54/hr | 2026-10-12 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1) |
 | 🔥 Boeing | Entry-Level Software Engineer Developer | Richardson, TX |  | US clearance, US citizenship, No sponsorship | \$40–\$54/hr | 2026-10-12 | [Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382) |
-| 🔥 Fiserv | Android Application Framework Developer - Device Engineering | Sunnyvale, CA |  | No sponsorship, US work auth | \$60–\$89/hr | 2026-10-12 | [Apply](https://fiserv.wd5.myworkdayjobs.com/ext/job/Sunnyvale-California/Android-AOSP-Device-Software-Engineer_R-10403880) |
 | KLA | Software Engineer 1 | Ann Arbor, MI |  |  | \$32–\$48/hr | 2026-10-12 | [Apply](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Engr--Software-1_2642057) |
 | 🔥 Thales | Graduate AI Engineer | Orlando, FL |  | No sponsorship, US work auth | \$42–\$69/hr | 2026-10-12 | [Apply](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Orlando/AI-Engineer---Graduate_R0341851-1) |
 | Brillio | Full Stack AI Engineer | Coppell, TX |  |  | \$36–\$43/hr | 2026-10-12 | [Apply](https://jobs.lever.co/brillio-2/3de75f8b-9ddc-4908-b67d-d6e91bafd9e2/apply) |

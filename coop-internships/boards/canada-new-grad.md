@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**48 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 14:51 ET
+**47 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -57,4 +57,3 @@ Software engineering new-grad and entry-level roles in Canada.
 | Aptiv | Associate Cloud Engineer | Kanata, Ottawa, ON, Canada |  |  | CA\$31–CA\$38/hr | 2026-10-21 | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Associate-Engineer---Cloud---CD1_J000701887) |
 | 🔥 Zurich Insurance | Machine Learning Engineer | Toronto, ON, Canada |  |  | CA\$44–CA\$73/hr | 2026-10-20 | [Apply](https://www.careers.zurich.com/job/Waterloo-Machine-Learning-Engineer-ON/1375404257/?ats=successfactors) |
 | 🔥 Quora | Full Stack Software Engineer New Grad | Remote in USA, Remote in Canada |  |  | \$47–\$67/hr | 2026-10-20 | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52/application?embed=true) |
-| Wonderbrands | Fullstack Software Developer New Grad | Etobicoke, ON, Canada |  |  |  | 2026-10-18 | [Apply](https://careersen-wonderbrands.icims.com/jobs/27702/job?mobile=true&needsRedirect=false) |

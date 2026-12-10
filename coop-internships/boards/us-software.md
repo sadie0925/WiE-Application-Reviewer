@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**702 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 14:51 ET
+**698 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -543,7 +543,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Publicis Groupe | Identity Analytics Intern | Chicago, IL | Summer 2027 |  | \$27/hr | 2026-11-19 | [Apply](https://careers.publicisgroupe.com/jobs/182970?icims=1&lang=en-us) |
 | Publicis Groupe | Identity Analytics Intern | Chicago, IL | Summer 2027 |  | \$27/hr | 2026-11-19 | [Apply](https://publicisgroupe.jibeapply.com/jobs/182970?icims=1&lang=en-us) |
 | 🔥 Amperity | Software Development Engineer Intern | Seattle, WA | Summer 2027 |  | \$55/hr | 2026-11-19 | [Apply](https://amperity.com/careers?gh_jid=8393990#openpositions) |
-| Space Dynamics Laboratory | Software Engineering Assistant Intern | Logan, UT |  | US clearance, US citizenship, No sponsorship |  | 2026-11-19 | [Apply](https://spacedynamicslaboratory.applytojob.com/apply/qi2jNoCwKX/Student-Software-Engineering-Assistant) |
 | 🔥 Meta | Research Scientist Intern - Physics-Grounded Multimodal Robot Learning | Redmond, WA |  |  | \$44–\$73/hr | 2026-11-18 | [Apply](https://www.metacareers.com/jobs/994911809842621) |
 | 🔥 Cadence Design Systems | Software Engineer Intern - Circuit Simulation infrastructure | San Jose, CA |  |  | \$31.63–\$58.75/hr | 2026-11-18 | [Apply](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254) |
 | 🔥 Cadence Design Systems | Software Engineer Intern - Circuit Simulation infrastructure | San Jose, CA |  |  | \$31.63–\$58.75/hr | 2026-11-18 | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1) |
@@ -556,7 +555,6 @@ Software, data, and AI co-ops and internships in the United States.
 | TransUnion | Data Science and Analytics Intern | Chicago, IL | Summer 2027 |  |  | 2026-11-18 | [Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450) |
 | Trimble | Workplace Experience Data and Automation Intern | Westminster, CO | Summer 2026 |  | \$22.69–\$34.04/hr | 2026-11-18 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1) |
 | Goldman Sachs | Summer Analyst Intern - Multiple Teams | Albany, NY | Summer |  | \$38–\$41/hr | 2026-11-18 | [Apply](https://higher.gs.com/roles/189373?type=students) |
-| 🔥 Mytra | Software Engineer Intern | Brisbane, CA |  |  | \$150/hr | 2026-11-18 | [Apply](https://ats.rippling.com/mytra/jobs/5e479468-c622-4d2b-8789-89fbc14f3292) |
 | 🔥 Samsung | SSD Firmware Engineer Intern | San Jose, CA | Summer 2026 |  | \$28–\$68/hr | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) |
 | Truveta | Software Engineer Intern | Seattle, WA | Winter/Spring 2027 | No sponsorship, US work auth | \$20/hr | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004) |
 | 🔥 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 | US person, US work auth | \$28–\$45/hr | 2026-11-18 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007) |
@@ -598,7 +596,6 @@ Software, data, and AI co-ops and internships in the United States.
 | General Dynamics Mission Systems | Systems Engineer Intern | Pittsfield, MA |  |  |  | 2026-11-16 | [Apply](https://careers-gdms.icims.com/jobs/80617/job?mobile=true&needsRedirect=false) |
 | 🔥 Lumentum | SW Developer Support Intern - Program Management Office | San Jose, CA |  | US work auth | \$23.75–\$54.30/hr | 2026-11-16 | [Apply](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729) |
 | 🔥 Marvell | AI Infrastructure Engineer Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$34–\$68/hr | 2026-11-16 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829) |
-| McKesson | CMM Technology Intern | Columbus, OH | Summer 2027 | Citizen/PR only, No sponsorship | \$16.50–\$27.50/hr | 2026-11-16 | [Apply](https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-OH-Columbus/CMM-Technology-Intern---Summer-2027_JR0157549) |
 | Nelnet | Data Analytics Intern | Lincoln, NE |  |  |  | 2026-11-16 | [Apply](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367) |
 | Nissan Global | Battery Modeling Intern | Santa Clara, CA | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-11-16 | [Apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/Battery-Modeling-Intern---Santa-Clara--CA---Spring-2027_R00216727) |
 | State Street | Software Engineer Intern | Quincy, MA | Winter/Spring 2027 |  | \$20–\$31.25/hr | 2026-11-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235) |
@@ -674,7 +671,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Vital Lyfe | Software Engineer Intern | Torrance, CA | Summer 2027 |  | \$30–\$33/hr | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942/application?embed=true) |
 | White Cap Supply Holdings | Product Data Management Intern | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://whitecap.wd1.myworkdayjobs.com/careers/job/Corporate-Intern---Product-Data-Management_WCJR-036650) |
 | 🔥 Toyota Research Institute | Future Product Innovation Research Intern - Human-AI Computational Design | Los Altos, CA |  |  | \$45–\$70/hr | 2026-11-11 | [Apply](https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2/apply) |
-| Zotec Partners | Database Engineer Intern | Carmel, IN |  |  |  | 2026-11-11 | [Apply](https://zotecpartners.applytojob.com/apply/Yl1p7EmzZN/Database-Engineer-Intern) |
 | Zotec Partners | Software Engineer Intern | Carmel, IN |  |  |  | 2026-11-11 | [Apply](https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern) |
 | Zotec Partners | Software Engineer Intern - Rci | Carmel, IN |  |  |  | 2026-11-11 | [Apply](https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI) |
 | 🔥 Meta | Research Scientist Intern - LLM Memory and Skills | Seattle, WA, Bellevue, WA |  |  | \$44–\$73/hr | 2026-11-11 | [Apply](https://www.metacareers.com/jobs/1676116714093186) |

@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**70 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 14:51 ET
+**69 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -33,7 +33,6 @@ Software, data, and AI co-ops and internships in Canada.
 | 4AG Robotics | Robotics Software Co-op | Salmon Arm, BC, Canada | Winter/Spring 2027 |  | CA\$25–CA\$31/hr | 2026-12-03 | [Apply](https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077) |
 | 🔥 Huawei | Researcher Intern - Physical AI | Montreal, QC, Canada |  |  | CA\$50–CA\$74/hr | 2026-12-03 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) |
 | Qualcomm | AI/ML Research Intern - Autonomous Agents | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-12-02 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696) |
-| Harris Computer | Stagiaire agent de soutien en informatique Intern | Rimouski, QC, Canada |  |  |  | 2026-12-02 | [Apply](https://harriscomputer.wd3.myworkdayjobs.com/1/job/Office---Rimouski---SCF/Stagiaire-agent-de-soutien-en-informatique_R0475158) |
 | Manulife Financial | Business Intelligence Analyst Co-op | Waterloo, ON, Canada | Summer 2027 |  | CA\$26–CA\$37/hr | 2026-12-02 | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126) |
 | Twin Labs | Research Engineer Intern - Core Platform | Remote in Åland Islands |  |  |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) |
 | Helcim | Software Intern | Calgary, AB, Canada | Summer 2027 |  |  | 2026-12-02 | [Apply](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314) |
