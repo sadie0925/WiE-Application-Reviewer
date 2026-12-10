@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**272 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 10:11 ET
+**271 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -281,4 +281,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Meta | Research Scientist Intern - Audio Systems | Sunnyvale, CA |  |  | \$42–\$73/hr | 2026-11-10 | [Apply](https://www.metacareers.com/jobs/1100150399514897) |
 | Schneider Electric | Offer Management Intern | Florham Park, NJ | Summer 2027 | No sponsorship, US work auth | \$23–\$27.50/hr | 2026-11-10 | [Apply](https://se.jibeapply.com/jobs/141359?icims=1&lang=en-us) |
 | SharkNinja | Product Test Engineering Co-op | Needham, MA | Winter/Spring 2027 |  | \$28–\$34/hr | 2026-11-10 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726209006) |
-| Skyworks | Product Test Engineer Intern | United States | Summer 2027 |  | \$23–\$49/hr | 2026-11-10 | [Apply](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors) |

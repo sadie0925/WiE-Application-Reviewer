@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**70 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 10:11 ET
+**69 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -18,7 +18,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Motorola Solutions | Software Engineer Co-op | Gatineau, QC, Canada |  |  |  | 2026-12-08 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169) |
 | Royal Bank of Canada | Data Analyst Intern - Personal Banking | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-08 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713) |
 | Validus Risk Management | Macro Strategies Intern Co-op | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$22–CA\$25/hr | 2026-12-08 | [Apply](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) |
-| Generac | Software Engineer Co-op | Toronto, ON, Canada |  |  |  | 2026-12-07 | [Apply](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063) |
 | 🔥 NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-12-07 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | 🔥 Huawei | Researcher Intern - Embodied AI | Montreal, QC, Canada |  |  | CA\$50–CA\$74/hr | 2026-12-07 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4) |
 | Cboe | Data Analyst Co-op Intern - Equities Execution Consulting | Toronto, ON, Canada | Winter/Spring 2027 | Canada work auth |  | 2026-12-06 | [Apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) |
