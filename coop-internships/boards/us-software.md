@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**698 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 15:51 ET
+**697 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 17:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -289,7 +289,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Centerstone | Bachelor Level Intern | Fort Myers, FL |  |  |  | 2026-11-30 | [Apply](https://centerstone.wd5.myworkdayjobs.com/centerstonecareers/job/Fort-Myers-Florida/Bachelor-Level-Intern_JR-030547) |
 | Constellation Brands | Data Governance Intern | Rochester, NY, Chicago, IL |  |  | \$19–\$32/hr | 2026-11-30 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Governance_R-41818) |
 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA |  | US person, US work auth | \$25–\$30/hr | 2026-11-30 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
-| Curtiss-Wright | Systems Engineer Intern | Idaho Falls, ID |  |  |  | 2026-11-30 | [Apply](https://curtisswright.wd1.myworkdayjobs.com/cw_external_career_site/job/US-ID-Idaho-Falls-Nuclear/Systems-Engineering-Intern_JR14355) |
 | Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern | Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) |
 | Grand Canyon Education | K12 Educational Development Intern - Data Analytics Student Worker | Phoenix, AZ |  |  |  | 2026-11-30 | [Apply](https://gcu.wd1.myworkdayjobs.com/GCEC/job/AZ-Phoenix/K12-Educational-Development---Data-Analytics-Student-Worker--NFWS-_R000069921-1) |
 | PricewaterhouseCoopers (PwC) | State and Local Tax Intern - Salt - Data Engineering | Houston, TX, Washington, DC (+3) | Summer 2027 | No sponsorship | \$29.25–\$48/hr | 2026-11-30 | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD) |

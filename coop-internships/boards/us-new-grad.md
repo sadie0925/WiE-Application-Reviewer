@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 15:51 ET
+**443 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 17:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -77,7 +77,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Amentum | C/C++ GUI Developer | Houston, TX |  | US citizenship | \$30/hr | 2026-12-04 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3) |
 | Global Lending Services | Data Developer | Greenville, SC |  | US work auth |  | 2026-12-04 | [Apply](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply) |
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
-| 🔥 Amazon | Software Development Engineer - AWS Neuron Graph Compiler | Cupertino, CA |  |  | \$71/hr | 2026-12-04 | [Apply](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) |
 | 🔥 Johns Hopkins Applied Physics Laboratory | AI Engineer | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$48–\$118/hr | 2026-12-04 | [Apply](https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us) |
 | 🔥 Affirm | Software Engineer 1 - Backend | Remote in USA |  |  | \$55–\$87/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 | AbbVie | Associate Data Engineer 1 | Mettawa, IL |  |  | \$28–\$50/hr | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017239256) |
@@ -96,7 +95,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 SpaceX | Software Engineer - Starlink Aviation | Redmond, WA |  | US citizenship, US person, No sponsorship | \$60–\$96/hr | 2026-12-02 | [Apply](https://boards.greenhouse.io/spacex/jobs/8968043002) |
 | BCBST | Associate Data Engineer 1 | Remote in USA |  | No sponsorship |  | 2026-12-02 | [Apply](https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187) |
 | Hottinger Brüel & Kjaer | Real-Time Software Engineer | Pompano Beach, FL |  | US citizenship, No sponsorship | \$41–\$46/hr | 2026-12-02 | [Apply](https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Pompano-Beach/RedHawk-Software-Engineer_19123) |
-| 🔥 NVIDIA | C++ Software Engineer New Grad - Chip Design Tools | United States |  |  | \$52–\$119/hr | 2026-12-02 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661) |
 | 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-02 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189257) |
 | 🔥 PayPal | Machine Learning Engineer | San Jose, CA |  | No sponsorship | \$62–\$73/hr | 2026-12-02 | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483) |
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  | Sponsors | \$35–\$53/hr | 2026-12-02 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780) |
