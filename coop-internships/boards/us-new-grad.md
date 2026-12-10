@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 14:11 ET
+**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -148,7 +148,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 HireHawk | Associate Software Engineer | Remote in USA |  |  | \$43–\$53/hr | 2026-11-27 | [Apply](https://apply.workable.com/hirehawk/j/E300AE4F78/apply) |
 | Synectic Solutions | Software Engineer 1 | Norco, CA |  | US clearance, US citizenship, No sponsorship | \$38.29–\$46.97/hr | 2026-11-26 | [Apply](https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I) |
 | CHEP | Software Developer - Applications | Santa Clara, CA |  |  |  | 2026-11-26 | [Apply](https://brambles.wd5.myworkdayjobs.com/en-US/Brambles_Careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540) |
-| 🔥 Marvell | Software/Firmware Engineer Early Career | Santa Clara, CA |  | US citizenship | \$45–\$68/hr | 2026-11-26 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933) |
 | 🔥 Scout AI | AI Engineer New Grad - AI/ML and Agent Harnessing | Sunnyvale, CA |  | US clearance, No sponsorship, US work auth | \$65–\$91/hr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true) |
 | 🔥 Scout AI | Software Engineer New Grad - Core Systems | Sunnyvale, CA |  | US clearance, No sponsorship, US work auth | \$65–\$91/hr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897/application?embed=true) |
 | 🔥 Bluesight | Data Engineer | Remote in USA |  |  | \$53–\$62/hr | 2026-11-25 | [Apply](https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9/apply) |
@@ -185,7 +184,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Calyx Containers | Junior Software Developer - Print & Packaging | West Valley City, UT |  |  |  | 2026-11-22 | [Apply](https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging) |
 | 🔥 Affirm | Software Engineer 1 - Backend - Streaming Infra | Remote in USA |  |  | \$55–\$87/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201469003) |
 | Merchants Insurance Group | Junior SQL Developer | Buffalo, NY |  |  | \$26–\$39/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mer1018mmic/JobBoard/1b36f9bd-51dd-d343-e324-b2b56c792814/OpportunityDetail?opportunityId=47ed54ca-64f0-4dd1-8ffd-c275f0cf58db) |
-| Phoenix Defense | Software Engineer 1 | United States |  | US clearance, US citizenship, No sponsorship |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/pho1004phox/JobBoard/acd90700-5979-43ba-b9f1-2d34847188e0/OpportunityDetail?opportunityId=887af972-6506-40d8-a121-db264168ce36) |
 | Miami HEAT | Front-End Web Developer | Miami, FL |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mia1004mhlp/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=8e02edd4-aa49-4769-87af-48efdcbc9984) |
 | 🔥 Milliman | AI Product Engineer | Brookfield, WI, Remote in USA |  | No sponsorship, US work auth | \$41–\$85/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=caa572e4-f514-48c0-80c6-620b7465a91e) |
 | USAble Life | Web Developer 1 or 2 | Remote in USA |  |  | \$30–\$46/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/USA1002USAL/JobBoard/003df104-d0d0-4233-8068-07ba35aacc79/OpportunityDetail?opportunityId=1699a66a-9f61-40ed-9973-aa7b91dd0306) |
