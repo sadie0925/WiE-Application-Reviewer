@@ -376,38 +376,6 @@
     ]
   },
   {
-    "id": "bf0c0391-2cad-4cfb-901a-6a77c643e8fa",
-    "company_name": "Halyard",
-    "company_url": "https://simplify.jobs/c/Halyard-Engineering",
-    "title": "AI Operator Co-op",
-    "url": "https://halyard.bamboohr.com/careers/171/",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796860060,
-    "date_updated": 1796860122,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "CA$20–CA$22/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "1c3549b4-fd19-45a3-8a51-a7f7e9fdee03",
     "company_name": "Skyworks",
     "company_url": "https://simplify.jobs/c/Skyworks",
@@ -11421,39 +11389,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "8bbd5dc8-0979-4d2b-8b70-56118b3207a3",
-    "company_name": "Mead & Hunt",
-    "company_url": "https://simplify.jobs/c/Mead-And-Hunt",
-    "title": "Junior Automation & AI Solutions Developer",
-    "url": "https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us",
-    "locations": [
-      "Milwaukee, WI"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796410260,
-    "date_updated": 1796427370,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
       "Software Engineering"
     ]
   },
@@ -49311,42 +49246,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "ad7a72cf-ccd7-4926-a711-e4ff9a6f8520",
-    "company_name": "Legrand",
-    "company_url": "https://simplify.jobs/c/Legrand",
-    "title": "Product Management Intern",
-    "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1837",
-    "locations": [
-      "Syracuse, NY"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794323315,
-    "date_updated": 1794323341,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Product Management",
-      "Product"
     ]
   },
   {
