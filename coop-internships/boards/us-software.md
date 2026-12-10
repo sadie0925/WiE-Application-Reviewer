@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**711 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 05:01 ET
+**711 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 05:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -183,7 +183,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Crane Co. | Software Engineer Intern | Lynnwood, WA | Summer 2027 | US person, US work auth | \$26–\$31/hr | 2026-12-03 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) |
 | Jones Lang LaSalle | Data Analytics Intern | Atlanta, GA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-03 | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-03 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982) |
-| OCLC | Test Engineer Intern | Dublin, OH |  |  |  | 2026-12-03 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980) |
 | Parsons | Data Science Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.93–\$40.14/hr | 2026-12-03 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) |
 | RaceTrac | Data Governance Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-03 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
 | Rescale | Agentic AI Solutions Intern | Remote in USA | Winter/Spring 2027 | US person, US work auth | \$41.73/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true) |
@@ -270,6 +269,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Shamrock Foods Company | Data Analytics Engineer Intern | Phoenix, AZ | Summer 2027 |  |  | 2026-12-01 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
 | Shamrock Foods Company | Produce Analytics Intern | Phoenix, AZ | Summer 2027 |  |  | 2026-12-01 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea) |
 | Keysight Technologies | Software Engineer Intern | Santa Rosa, CA |  | US citizenship, US person | \$38.31–\$41.25/hr | 2026-12-01 | [Apply](https://jobs.keysight.com/jobs/58488?icims=1&lang=en-us) |
+| OpenSesame | AI Intern | Remote in USA | Summer 2027 |  | \$20/hr | 2026-12-01 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8435502) |
 | Data Systems Analysts | Critical Infrastructure Protection Engineer Co-op | Charlottesville, VA |  | US clearance, US citizenship, No sponsorship | \$30–\$32/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/dsa-coop/jobs/5498454008) |
 | Solidigm | Competitive Intelligence Undergraduate Intern | Rancho Cordova, CA |  |  | \$32/hr | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164654760) |
 | Formlabs | Business Systems Engineer Intern | Somerville, MA | Summer 2027 |  | \$34–\$46/hr | 2026-12-01 | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) |

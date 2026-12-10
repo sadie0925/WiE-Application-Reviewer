@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**457 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 05:01 ET
+**455 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 05:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -39,7 +39,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 GRVTY | Junior Software Engineer | Sterling, VA, Denver, CO |  | US clearance, No sponsorship | \$55–\$75/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540894009) |
 | 🔥 Peraton | Software Engineer | Herndon, VA |  | US clearance, US citizenship, No sponsorship | \$32–\$51/hr | 2026-12-08 | [Apply](https://peraton.jibeapply.com/jobs/182597?icims=1&lang=en-us) |
 | ION Group | Software Developer - 2027 Leadership Development Program | Houston, TX |  | No sponsorship, US work auth |  | 2026-12-08 | [Apply](https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply) |
-| 🔥 Grant PUD | Software Developer Engineer 1 | Ephrata, WA |  | US work auth | \$36–\$58/hr | 2026-12-07 | [Apply](https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338) |
 | Finastra | Associate AI Engineer | Atlanta, GA |  |  |  | 2026-12-07 | [Apply](https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595) |
 | Iowa State University | Software Developer 1 | Ames, IA |  | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20304) |
 | Iowa State University | Software Developer 1 | Ames, IA |  | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20356) |
@@ -112,7 +111,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Tesla | Firmware Software Development Engineer - SI Hardware | Austin, TX |  |  |  | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291734) |
 | Air | Data Engineer | Pittsburgh, PA |  | US clearance, US citizenship, No sponsorship |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/air/jobs/4531343009) |
 | Garmin | Software Engineer 1 | Olathe, KS |  |  |  | 2026-12-02 | [Apply](https://careers.garmin.com/jobs/23237?icims=1&lang=en-us) |
-| 🔥 Kairos Power | Software Engineer - Modeling and Simulation | Alameda, CA |  |  | \$51–\$60/hr | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6240950004) |
 | 🔥 Microsoft | Software Engineer | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-02 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556972217) |
 | Emerson Electric | Firmware Engineer | Shakopee, MN |  | No sponsorship, US work auth | \$38/hr | 2026-12-02 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014383) |
 | 🔥 Qualcomm | Software Engineer - Software Engineering | Santa Clara, CA |  | No sponsorship | \$54–\$82/hr | 2026-12-01 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722449905) |

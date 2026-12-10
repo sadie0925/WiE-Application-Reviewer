@@ -5343,38 +5343,6 @@
     ]
   },
   {
-    "id": "4c89f10a-860e-47f2-9a1f-251053e69bc4",
-    "company_name": "Grant PUD",
-    "company_url": "https://simplify.jobs/c/GrantPUD",
-    "title": "Software Developer Engineer 1",
-    "url": "https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338",
-    "locations": [
-      "Ephrata, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796699031,
-    "date_updated": 1796699175,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$36–$58/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "98b5a9b6-9b3e-4e0a-9a9c-906ca759af1a",
     "company_name": "ByteDance",
     "company_url": "https://simplify.jobs/c/ByteDance",
@@ -12436,38 +12404,6 @@
     ]
   },
   {
-    "id": "1901651a-186e-4dc7-9923-16657d8f70de",
-    "company_name": "OCLC",
-    "company_url": "https://simplify.jobs/c/OCLC",
-    "title": "Test Engineer Intern",
-    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980",
-    "locations": [
-      "Dublin, OH"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796342400,
-    "date_updated": 1796428264,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "c7579e78-6287-4eb5-83d1-2fc8dcb2519e",
     "company_name": "Parsons",
     "company_url": "https://simplify.jobs/c/Parsons",
@@ -16237,37 +16173,6 @@
     ]
   },
   {
-    "id": "76c51192-5d58-458b-aa27-361dfcad42c8",
-    "company_name": "Kairos Power",
-    "company_url": "https://simplify.jobs/c/KairosPower",
-    "title": "Software Engineer - Modeling and Simulation",
-    "url": "https://job-boards.greenhouse.io/kairospower/jobs/6240950004",
-    "locations": [
-      "Alameda, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796230306,
-    "date_updated": 1796255282,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$51–$60/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "24830ae5-d3e8-4e6e-af07-57943b90c8ed",
     "company_name": "Langan Engineering & Environmental Services",
     "company_url": "https://simplify.jobs/c/Langan-Engineering-Environmental-Services",
@@ -18593,6 +18498,39 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "638e7655-ff1d-4621-b535-8296d99b0482",
+    "company_name": "OpenSesame",
+    "company_url": "https://simplify.jobs/c/OpenSesame",
+    "title": "AI Intern",
+    "url": "https://boards.greenhouse.io/opensesame/jobs/8435502",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796165202,
+    "date_updated": 1796896123,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning"
     ]
   },
   {
