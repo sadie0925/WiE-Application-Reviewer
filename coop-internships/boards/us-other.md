@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**271 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 02:31 ET
+**272 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 02:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -26,6 +26,7 @@ Other co-ops and internships in the United States (not software).
 | Constellation Brands | Sales Enablement Product Management Intern | Rochester, NY, Chicago, IL (+1) |  |  | \$19–\$32/hr | 2026-12-08 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Sales-Enablement-Product-Management_R-41858) |
 | Crane Co. | Systems Engineering Intern | Lynnwood, WA | Summer 2026 | US person, US work auth | \$26–\$31/hr | 2026-12-08 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033) |
 | Crane Co. | Test Engineer Intern | Lynnwood, WA | Summer 2027 | US person, US work auth | \$26–\$31/hr | 2026-12-08 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) |
+| Danaher | Hardware Engineer Intern | Irvine, CA |  |  |  | 2026-12-08 | [Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Hardware-Engineer-Intern_R1322349) |
 | Sallie Mae | College Intern - Product Management - Student Lending | Newark, DE | Summer 2027 |  |  | 2026-12-08 | [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) |
 | 🔥 Tesla | Systems Architecture Engineer Intern - LV Architecture | Palo Alto, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291573) |
 | 🔥 Tesla | Audio Electronic Design Engineer Intern | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291563) |

@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**712 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 02:31 ET
+**711 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 02:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -229,7 +229,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Motorola Solutions | Data Scientist Intern | Schaumburg, IL | Summer 2027 | No sponsorship, US work auth | \$20.70–\$24.10/hr | 2026-12-02 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) |
 | 🔥 Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | Palo Alto, CA, Irvine, CA | Fall 2027, Summer 2027 |  | \$40–\$51/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true) |
 | RTX | Software Engineer Co-op | Remote in USA |  | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-02 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003) |
-| T-Mobile | Data Science Intern | Frisco, TX, Overland Park, KS | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-02 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028) |
 | Waters | IT Intern - AI Center of Excellence | Milford, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false) |
 | Advanced Energy | Firmware Engineer Intern | Eden Prairie, MN | Winter/Spring 2027 |  | \$26–\$36/hr | 2026-12-02 | [Apply](https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors) |
 | Twin Labs | Research Engineer Intern - Core Platform | Remote in Åland Islands |  |  |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) |

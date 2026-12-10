@@ -14404,6 +14404,26 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"66d450d2-ffd0-458d-990b-a4e317c115b9": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1796888422,
+"functions": [
+"Hardware Validation & Testing",
+"Hardware Engineering"
+],
+"page_checked": 1796888422,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [],
+"sponsors_h1b": null,
+"v": 4
+},
 "675405b2-e4f7-4869-9ceb-4f75fd56f458": {
 "auth": [],
 "desc_terms": "",
@@ -15426,30 +15446,6 @@
 "pay": "",
 "pay_src": "",
 "seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
-"6ee86cce-994f-4bd6-84a4-30d100dce5fc": {
-"auth": [
-"US work auth"
-],
-"desc_terms": "",
-"fetched": 1796819770,
-"functions": [
-"Data Science",
-"Data & Analytics"
-],
-"page_checked": 1796874361,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 3,
-"page_v": 3,
-"pay": "$27–$50/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
 "sponsors_h1b": null,
 "v": 4
 },
@@ -31890,7 +31886,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796887828,
+"page_checked": 1796888422,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
