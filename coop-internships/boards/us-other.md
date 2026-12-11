@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**268 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:51 ET
+**260 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -270,11 +270,3 @@ Other co-ops and internships in the United States (not software).
 | Bask Health | Patient Experience Product Intern | Remote in USA |  |  |  | 2026-11-10 | [Apply](https://apply.workable.com/bask-health-1/j/90535FE8AA/apply) |
 | Bask Health | Product Management Intern | Remote in USA |  |  |  | 2026-11-10 | [Apply](https://apply.workable.com/bask-health-1/j/AAE5145A49/apply) |
 | Bask Health | Product Operations Intern | Remote in USA |  |  |  | 2026-11-10 | [Apply](https://apply.workable.com/bask-health-1/j/69C7B282BF/apply) |
-| Entrust | Electrical Engineer Co-op | Shakopee, MN |  |  | \$25/hr | 2026-11-10 | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Electrical-Engineer-Co-op_R004413) |
-| Hitachi | Component Engineering Intern | Pittsburgh, PA | Summer 2027 |  |  | 2026-11-10 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pittsburgh-Pennsylvania-United-States/Intern---Component-Engineering_R0149585) |
-| KLA | Electrical Engineer Intern | Ann Arbor, MI | Summer 2026 |  | \$27–\$48/hr | 2026-11-10 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-2) |
-| KLA | Electrical Engineer Intern | Ann Arbor, MI | Summer 2026 |  | \$27–\$48/hr | 2026-11-10 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897-1) |
-| KLA Corporation | Electrical Engineer Intern | Ann Arbor, MI | Summer 2026 |  | \$27–\$48/hr | 2026-11-10 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Electrical-Engineering-Intern_2642897) |
-| Roche | Systems & Hardware Development Intern | Tucson, AZ | Summer 2027 |  | \$25–\$46/hr | 2026-11-10 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2) |
-| RTX | Electrical Components Engineer Intern | Tucson, AZ | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-11-10 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Electrical-Components-Engineer-Intern--Summer-2027---Onsite-_01888885) |
-| 🔥 Shield AI | Component Engineer Co-op | Seattle, WA | Summer 2027 |  |  | 2026-11-10 | [Apply](https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7/application?embed=true) |

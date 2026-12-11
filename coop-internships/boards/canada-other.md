@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**22 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:51 ET
+**21 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -31,4 +31,3 @@ Other co-ops and internships in Canada (not software).
 | W.W. Grainger | GCAN Field Operations Analyst Intern | Thornhill, Vaughan, ON, Canada | Summer 2027 |  | CA\$25/hr | 2026-11-13 | [Apply](https://jobs.grainger.com/Canada/job/THORNHILL-GCAN-Field-Operations-Analyst-Intern-ON-L3T-7W8/1450732300/?ats=successfactors) |
 | W.W. Grainger | Field Operations Analyst Intern | Thornhill, Vaughan, ON, Canada | Summer 2025 |  |  | 2026-11-13 | [Apply](https://jobs.grainger.com/Canada/job/THORNHILL-Analyste-des-op%C3%A9rations-de-terrain-1-1-ON-L3T-7W8/1450732400/?ats=successfactors) |
 | Analog Devices | Product Engineer Intern - Product Development | Ottawa, ON, Canada | Summer 2027 | US citizenship |  | 2026-11-11 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Ottawa/Product-Engineering--Prod-Dev--Intern_R267447) |
-| Ciena | Layout Design Co-op | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$25–CA\$34/hr | 2026-11-10 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Layout-Design-Co-op--Winter-2027-_R032103) |

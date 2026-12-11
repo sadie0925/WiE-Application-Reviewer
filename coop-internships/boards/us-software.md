@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**699 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 18:51 ET
+**684 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -694,18 +694,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Riot Games | Data Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$53.41–\$69.28/hr | 2026-11-10 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) |
 | 🔥 TikTok | Machine Learning Engineer Intern | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-11-10 | [Apply](https://lifeattiktok.com/search/7706693387932633397) |
 | Bask Health | AI Product Intern | Remote in USA |  |  |  | 2026-11-10 | [Apply](https://apply.workable.com/bask-health-1/j/9D7E69054E/apply) |
-| AeroVironment | Software Engineer Intern | Lawrence, KS | Summer 2026 | US citizenship, US person | \$31/hr | 2026-11-10 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Lawrence-KS/Software-Engineering-Intern_9360) |
-| American Century Investments | Quantitative Intern | Santa Clara, CA |  | No sponsorship, US work auth |  | 2026-11-10 | [Apply](https://americancentury.wd5.myworkdayjobs.com/AmericanCenturyInvestments/job/Santa-Clara-California/Quantitative-Summer-Associate_R0005746) |
-| Bloom Energy | AI Solutions Engineer Intern | San Jose, CA | Summer 2026 | No sponsorship | \$36–\$50/hr | 2026-11-10 | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/AI-Solutions-Engineer-Intern_JR-25361) |
-| Bloom Energy | Data Science Intern | San Jose, CA | Summer 2026 | No sponsorship | \$36–\$50/hr | 2026-11-10 | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern_JR-25360) |
-| Bloom Energy | Data Science Intern | San Jose, CA | Summer 2026 | No sponsorship | \$36–\$50/hr | 2026-11-10 | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/RMCC-Data-Science-Intern_JR-25362) |
-| Bloom Energy | Remote Monitoring Control Center Systems Engineer Intern | San Jose, CA | Summer 2026 | No sponsorship | \$36–\$50/hr | 2026-11-10 | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/RMCC-Systems-Engineering-Intern_JR-25363) |
-| Bose | Digital Signal Processing Machine Learning Software Development Co-op | Framingham, MA | Fall 2026 | No sponsorship, US work auth | \$29–\$37.25/hr | 2026-11-10 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Digital-Signal-Processing-ML-Software-Development-Co-op_R29372) |
-| Dow Chemical Company | Infrastructure Mapping & Data Quality Co-op | Midland, MI |  | Citizen/PR only, No sponsorship, US work auth |  | 2026-11-10 | [Apply](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Local-College-Co-op--Infrastructure-Mapping---Data-Quality--Michigan-Operations-_R2069169) |
-| 🔥 Hewlett Packard Enterprise | Systems Architecture Research Associate Intern - Systems Architecture Lab | Milpitas, CA |  |  | \$43.27–\$93.15/hr | 2026-11-10 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Systems-Architecture-Lab-Research-Associate-Intern_1218728) |
-| PTC | Creo Core Geometry Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$28–\$33/hr | 2026-11-10 | [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Core-Geometry-Intern--Summer-2027-_JR112959) |
-| PTC | Creo Graphics Engineering Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$36/hr | 2026-11-10 | [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Graphics-Engineering-Intern--Summer-2027-_JR112970) |
-| REGENT | State Estimation Intern | North Kingstown, RI |  |  |  | 2026-11-10 | [Apply](https://jobs.ashbyhq.com/regent/8c76e568-34ce-49d0-ade8-fcc6bdf656cf/application?embed=true) |
-| Rockwell Automation | Software Developer/Engineering Intern | Mequon, WI |  | No sponsorship, US work auth | \$20–\$32/hr | 2026-11-10 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-2) |
-| Rockwell Automation | Software Developer/Engineering Intern | Mequon, WI |  | No sponsorship, US work auth | \$20–\$32/hr | 2026-11-10 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-1) |
-| RTX | Software Engineer Intern | Cedar Rapids, IA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-11-10 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-143--855-35Th-St-NE--BLDG-143/Software-Engineering-Intern--Summer-2027-_01888055) |
