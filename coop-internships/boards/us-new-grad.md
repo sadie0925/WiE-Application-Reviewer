@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 22:40 ET
+**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 23:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -124,7 +124,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Emerson Electric | Firmware Engineer | Shakopee, MN |  | No sponsorship, US work auth | \$38/hr | 2026-12-02 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014383) |
 | 🔥 Qualcomm | Software Engineer - Software Engineering | Santa Clara, CA |  | No sponsorship | \$54–\$82/hr | 2026-12-01 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722449905) |
 | 🔥 ByteDance | Software Engineer Graduate - Infrastructure Distributed Storage | San Jose, CA |  |  | \$62–\$152/hr | 2026-12-01 | [Apply](https://jobs.bytedance.com/en/position/7714132455716948277/detail) |
-| 🔥 Affirm | Software Engineer 1 - Fullstack - Disputes Platform | Remote in USA |  |  | \$55–\$87/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) |
 | Axos Bank | AI Automation Developer | San Diego, CA |  | US citizenship | \$30/hr | 2026-12-01 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/AI-Automation-Developer---JBATA_JR6053) |
 | 🔥 Niagara Bottling | Systems Development Engineer 1 | Diamond Bar, CA |  |  | \$40–\$59/hr | 2026-12-01 | [Apply](https://niagarawater.wd5.myworkdayjobs.com/niagara/job/Corp-Main---Diamond-Bar-CA/Systems-Development-Engineer-I_R57494) |
 | 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-01 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189210) |
@@ -212,7 +211,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Sante | AI Engineer | Austin, TX |  | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://workforcenow.adp.com/job?cid=6045a3c5-9cfb-4d71-9c06-80a911514305&jobId=274361596777_1) |
 | 🔥 Honeywell Aerospace | Software Engineer Recent Grad | United States |  | US citizenship, No sponsorship | \$46–\$59/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120265) |
 | 🔥 Honeywell Aerospace | Software Engineering New Grad | United States |  | No sponsorship, US work auth | \$46–\$59/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524) |
-| 🔥 Apple | AR/VR Software Engineer - Spatial System UI - Vision Products Software | Sunnyvale, CA, Boulder, CO |  |  | \$56–\$84/hr | 2026-11-20 | [Apply](https://jobs.apple.com/en-us/details/200696147) |
 | 🔥 Qualcomm | DSP Applications Software Engineer - ASICS Engineering | Austin, TX |  |  | \$49–\$73/hr | 2026-11-20 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722230518) |
 | Lattice Semiconductor | Junior BMC Firmware Engineer | Duluth, GA |  | US citizenship, No sponsorship |  | 2026-11-19 | [Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309) |
 | Toyota | Software Engineer | Plano, TX |  | No sponsorship, US work auth |  | 2026-11-19 | [Apply](https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Software-Engineer_10340846) |

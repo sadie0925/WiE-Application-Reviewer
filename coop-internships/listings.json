@@ -19113,37 +19113,6 @@
     ]
   },
   {
-    "id": "8ff01746-c1e3-4a0d-9864-652fd913adc7",
-    "company_name": "Affirm",
-    "company_url": "https://simplify.jobs/c/Affirm",
-    "title": "Software Engineer 1 - Fullstack - Disputes Platform",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796176413,
-    "date_updated": 1796177259,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$55–$87/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "7ce3f5a1-e2bc-4cfc-8a57-fb82fdc6e8fa",
     "company_name": "Klick",
     "company_url": "https://simplify.jobs/c/Klick",
@@ -32735,37 +32704,6 @@
     ]
   },
   {
-    "id": "fa86354f-1840-4ba4-bf14-30fe76413447",
-    "company_name": "Affirm",
-    "company_url": "https://simplify.jobs/c/Affirm",
-    "title": "Software Engineer 1 - Fullstack - Disputes Platform",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8196691003",
-    "locations": [
-      "Remote in Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795218634,
-    "date_updated": 1795230073,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "CA$49–CA$73/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "42470e9e-4775-417c-9438-d56977120c7e",
     "company_name": "TCOM",
     "company_url": "https://simplify.jobs/c/TCOM",
@@ -36663,38 +36601,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "b3468972-56ab-4076-a1ee-c523f1a719cd",
-    "company_name": "Apple",
-    "company_url": "https://simplify.jobs/c/Apple",
-    "title": "AR/VR Software Engineer - Spatial System UI - Vision Products Software",
-    "url": "https://jobs.apple.com/en-us/details/200696147",
-    "locations": [
-      "Sunnyvale, CA",
-      "Boulder, CO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795159460,
-    "date_updated": 1795159630,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$56–$84/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Frontend Engineering",
       "Software Engineering"
     ]
   },
@@ -46360,46 +46266,6 @@
     "functions": [
       "Hardware Engineering",
       "Silicon & ASIC Design"
-    ]
-  },
-  {
-    "id": "e0680df7-a073-469f-a88f-9dc69750ac8a",
-    "company_name": "Reliable Robotics",
-    "company_url": "https://simplify.jobs/c/Reliable-Robotics",
-    "title": "Avionics Intern",
-    "url": "https://jobs.ashbyhq.com/reliable-robotics/f4073938-ccdb-46fb-aa65-6715981d27ee/application?embed=true",
-    "locations": [
-      "Mountain View, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794528000,
-    "date_updated": 1794611706,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$50/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship",
-      "US person"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering",
-      "Board & Electronics Design"
     ]
   },
   {
