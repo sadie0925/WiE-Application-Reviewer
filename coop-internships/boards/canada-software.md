@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**84 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 10:41 ET
+**88 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,11 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Alayacare | Fullstack Developer Intern | Montreal, QC, Canada | Summer 2027 |  |  | 2026-12-11 | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) |
+| Huawei | Engineer Intern - ML Infrastructure | Waterloo, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-11 | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) |
+| Huawei | Engineer Intern - Inference Runtime | Waterloo, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-11 | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) |
+| Huawei | Engineer Intern - AI Evaluation | Waterloo, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-11 | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) |
+| Huawei | Engineer Intern - GPU Performance | Waterloo, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-11 | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) |
 | Dana | Electrical Design and Embedded Software Intern | Boucherville, QC, Canada |  |  |  | 2026-12-11 | [Apply](https://jobs.dana.com/job/Boucherville-Stagiaire-Design-%C3%89lectrique-et-Logiciel-embarqu%C3%A9-Qu%C3%A9b-Canada/1444676300/?ats=successfactors) |
 | Dana | Electrical Design and Embedded Software Engineer Intern | Boucherville, QC, Canada |  |  |  | 2026-12-11 | [Apply](https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors) |
 | Elk Valley Resources | Business Administration Co-op - Maintenance Excellence | Sparwood, BC, Canada | Summer 2027 |  | CA\$23.75–CA\$29.95/hr | 2026-12-10 | [Apply](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) |
@@ -81,7 +86,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Huawei | Researcher Intern - Mathematical Foundations of Differentiable World Models | Ottawa, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-11-20 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models) |
 | AON3D | Software Developer Intern | Montreal, QC, Canada | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) |
 | Honeywell Aerospace | Artificial Intelligence Engineer Intern | Kanata, Ottawa, ON, Canada |  | Canadian citizen/PR | CA\$24.04–CA\$28.12/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878) |
-| EUNA Solutions | Associate AI-Enablement Developer Co-op | Oakville, ON, Canada | Winter/Spring 2027 |  | CA\$25–CA\$35/hr | 2026-11-19 | [Apply](https://euna.bamboohr.com/careers/822/) |
 | Horizon Trading Solutions | Java Developer Intern | Montreal, QC, Canada |  |  |  | 2026-11-19 | [Apply](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101) |
 | Canadian Solar | Data Engineer Intern | Kitchener, ON, Canada |  |  | CA\$20–CA\$25/hr | 2026-11-18 | [Apply](https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603) |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | Summer 2027 |  | CA\$26.44/hr | 2026-11-18 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718) |

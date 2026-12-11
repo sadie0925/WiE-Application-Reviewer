@@ -1,5 +1,196 @@
 [
   {
+    "id": "57cd1391-688b-4573-80e7-d8644566e77f",
+    "company_name": "Zotec Partners",
+    "company_url": "https://simplify.jobs/c/Zotec-Partners",
+    "title": "Software Engineer 1",
+    "url": "https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I",
+    "locations": [
+      "Carmel, IN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797003743,
+    "date_updated": 1797003943,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "9c48e25c-0d99-4cd4-8cf7-e0652822540a",
+    "company_name": "Alayacare",
+    "company_url": "https://simplify.jobs/c/AlayaCare",
+    "title": "Fullstack Developer Intern",
+    "url": "https://alayacare.com/open-positions?gh_jid=8982651002",
+    "locations": [
+      "Montreal, QC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796998589,
+    "date_updated": 1797003957,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "aa64db80-cd77-47fd-aab6-aaa9e2c1f5f6",
+    "company_name": "Huawei",
+    "company_url": "https://simplify.jobs/c/Huawei-Tech",
+    "title": "Engineer Intern - ML Infrastructure",
+    "url": "https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure",
+    "locations": [
+      "Waterloo, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796997763,
+    "date_updated": 1797003103,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$28–$50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "8dd52ccb-e85f-4581-be99-8d272bc23c10",
+    "company_name": "Huawei",
+    "company_url": "https://simplify.jobs/c/Huawei-Tech",
+    "title": "Engineer Intern - Inference Runtime",
+    "url": "https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime",
+    "locations": [
+      "Waterloo, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796997736,
+    "date_updated": 1797003091,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$28–$50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "1d6c6f42-c605-4538-a877-4cbbea0649fb",
+    "company_name": "Huawei",
+    "company_url": "https://simplify.jobs/c/Huawei-Tech",
+    "title": "Engineer Intern - AI Evaluation",
+    "url": "https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation",
+    "locations": [
+      "Waterloo, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796997713,
+    "date_updated": 1797003101,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$28–$50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
+    "id": "73f23d91-6cec-42d3-be4d-2b78040edbac",
+    "company_name": "Huawei",
+    "company_url": "https://simplify.jobs/c/Huawei-Tech",
+    "title": "Engineer Intern - GPU Performance",
+    "url": "https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance",
+    "locations": [
+      "Waterloo, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796997685,
+    "date_updated": 1797003103,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$28–$50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
+  },
+  {
     "id": "87e9db48-70ac-4605-a49b-884ef8f3faab",
     "company_name": "Dana",
     "company_url": "https://simplify.jobs/c/Dana",
@@ -569,6 +760,41 @@
     ]
   },
   {
+    "id": "984eb8f6-f7e8-45b5-a7cc-40cf8f0d68cc",
+    "company_name": "Passive Logic",
+    "company_url": "https://simplify.jobs/c/Passive-Logic",
+    "title": "Embedded Systems Engineer Intern - Wireless Product",
+    "url": "https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor",
+    "locations": [
+      "Holladay, UT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796980276,
+    "date_updated": 1797004298,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "f644a733-2af7-4cd0-9f5d-a5c4cf759466",
     "company_name": "TikTok",
     "company_url": "https://simplify.jobs/c/TikTok",
@@ -961,6 +1187,44 @@
     "functions": [
       "AI Research",
       "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "e7e8da9f-9121-4252-b228-ed5715169dc6",
+    "company_name": "Elevance Health",
+    "company_url": "https://simplify.jobs/c/Elevance-Health",
+    "title": "Commercial Product Development Intern",
+    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796947200,
+    "date_updated": 1797003761,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Product Management",
+      "Product"
     ]
   },
   {
@@ -26397,6 +26661,37 @@
     ]
   },
   {
+    "id": "aa031ee1-e663-49f6-9e69-d617595a1032",
+    "company_name": "Dell Technologies",
+    "company_url": "https://simplify.jobs/c/Dell-Technologies",
+    "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
+    "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003",
+    "locations": [
+      "Hopkinton, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795651363,
+    "date_updated": 1795651388,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$44–$57/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "ce4b0306-3a42-44c1-8789-44f4d7ba9f45",
     "company_name": "Scout AI",
     "company_url": "https://simplify.jobs/c/Scout-AI",
@@ -28276,6 +28571,37 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "2565567e-75a7-4ed1-9ff8-0a0d63006997",
+    "company_name": "Dell Technologies",
+    "company_url": "https://simplify.jobs/c/Dell-Technologies",
+    "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
+    "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999",
+    "locations": [
+      "Hopkinton, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795567731,
+    "date_updated": 1795567880,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$44–$57/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
       "Software Engineering"
     ]
   },
@@ -32995,46 +33321,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "d8fa9795-d411-430a-b0a9-508801cbcd74",
-    "company_name": "Milliman",
-    "company_url": "https://simplify.jobs/c/Milliman",
-    "title": "AI Product Engineer Intern",
-    "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=4f353716-eb67-4f11-a274-efee2100be07",
-    "locations": [
-      "Brookfield, WI",
-      "Chicago, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795217975,
-    "date_updated": 1795218172,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
     ]
   },
   {
@@ -37882,42 +38168,6 @@
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "bf07fdd4-a43a-470b-afb8-5dde457d4650",
-    "company_name": "EUNA Solutions",
-    "company_url": "https://simplify.jobs/c/EUNA-Solutions",
-    "title": "Associate AI-Enablement Developer Co-op",
-    "url": "https://euna.bamboohr.com/careers/822/",
-    "locations": [
-      "Oakville, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795132287,
-    "date_updated": 1795132468,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25–$35/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
       "Software Engineering"
     ]
   },

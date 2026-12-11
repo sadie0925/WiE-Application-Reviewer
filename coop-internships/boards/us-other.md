@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 10:41 ET
+**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -15,6 +15,7 @@ Other co-ops and internships in the United States (not software).
 | Allianz | Digital Platforms Intern | Richmond, VA | Summer 2027 |  | \$24/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) |
 | 🔥 Amazon | ASIC Engineer Intern | Austin, TX, Redmond, WA (+2) | Summer 2027 | US citizenship, No sponsorship | \$53–\$68/hr | 2026-12-10 | [Apply](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) |
 | Ralliant | Silicon Photonics Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-10 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) |
+| Elevance Health | Commercial Product Development Intern | Atlanta, GA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) |
 | Hyundai Motor Company | Network/Electrical Validation Engineer Intern | Superior Township, MI | Summer 2027 | US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457637500/?ats=successfactors) |
 | Bosch Home Comfort | Motorsport Engineering Intern | Farmington Hills, MI |  | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166537239) |
 | ABB | Computer Engineering Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth | \$20–\$34/hr | 2026-12-09 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) |
