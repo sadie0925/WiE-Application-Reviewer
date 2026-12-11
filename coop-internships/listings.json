@@ -7390,38 +7390,6 @@
     ]
   },
   {
-    "id": "d8b78891-7b9c-42c0-a047-b0ef479204ef",
-    "company_name": "Motorola Solutions",
-    "company_url": "https://simplify.jobs/c/MotorolaSolutions",
-    "title": "Software Engineer Co-op",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169",
-    "locations": [
-      "Gatineau, QC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796774400,
-    "date_updated": 1796860262,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "7c373fdc-d1fa-4b6b-a1da-e05f92699bce",
     "company_name": "OCLC",
     "company_url": "https://simplify.jobs/c/OCLC",
@@ -7435,41 +7403,6 @@
     "source": "simplify",
     "date_posted": 1796774400,
     "date_updated": 1796830206,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "cf56ef1d-c691-4ccb-9064-d4b696addcfe",
-    "company_name": "OCLC",
-    "company_url": "https://simplify.jobs/c/OCLC",
-    "title": "Software Engineer Intern",
-    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003983",
-    "locations": [
-      "Dublin, OH"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796774400,
-    "date_updated": 1796857923,
     "category": "Software",
     "sponsorship": "Other",
     "degrees": [
@@ -46173,41 +46106,6 @@
     ]
   },
   {
-    "id": "e83b2b8a-4be2-4964-85be-319d2e951209",
-    "company_name": "Q2",
-    "company_url": "https://simplify.jobs/c/Q2Software",
-    "title": "Software Engineer",
-    "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-12953",
-    "locations": [
-      "Austin, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794528000,
-    "date_updated": 1794584161,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship",
-      "Work auth required"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "0ccce6ad-0520-4a27-a36c-88504e176980",
     "company_name": "Rambus",
     "company_url": "https://simplify.jobs/c/Rambus",
@@ -46761,45 +46659,6 @@
     "functions": [
       "Applied Machine Learning",
       "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "d3d5d456-9dea-4206-a7a1-3c53ec6ba1c4",
-    "company_name": "Stratolaunch",
-    "company_url": "https://simplify.jobs/c/Stratolaunch",
-    "title": "Business Intelligence & Systems Analyst Intern",
-    "url": "https://job-boards.greenhouse.io/stratolaunch/jobs/5480612008",
-    "locations": [
-      "Mojave, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794511116,
-    "date_updated": 1794526989,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25–$28/hr",
-    "detail_auth": [
-      "US citizenship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
     ]
   },
   {
