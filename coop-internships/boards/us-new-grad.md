@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**458 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 19:41 ET
+**456 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 20:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -194,7 +194,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Visa | Software Engineer - Agentic Developer | Denver, CO |  |  | \$42–\$65/hr | 2026-11-22 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W) |
 | WebAI | Junior Software Developer | Austin, TX |  |  |  | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true) |
 | Calyx Containers | Junior Software Developer - Print & Packaging | West Valley City, UT |  |  |  | 2026-11-22 | [Apply](https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging) |
-| 🔥 Affirm | Software Engineer 1 - Backend - Streaming Infra | Remote in USA |  |  | \$55–\$87/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201469003) |
 | Merchants Insurance Group | Junior SQL Developer | Buffalo, NY |  |  | \$26–\$39/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mer1018mmic/JobBoard/1b36f9bd-51dd-d343-e324-b2b56c792814/OpportunityDetail?opportunityId=47ed54ca-64f0-4dd1-8ffd-c275f0cf58db) |
 | Miami HEAT | Front-End Web Developer | Miami, FL |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mia1004mhlp/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=8e02edd4-aa49-4769-87af-48efdcbc9984) |
 | 🔥 Milliman | AI Product Engineer | Brookfield, WI, Remote in USA |  | No sponsorship, US work auth | \$41–\$85/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=caa572e4-f514-48c0-80c6-620b7465a91e) |
@@ -369,7 +368,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Apple | Cellular Power Optimization Software Engineer - Wireless Technologies & Ecosystems | San Diego, CA |  |  | \$59–\$103/hr | 2026-11-02 | [Apply](https://jobs.apple.com/en-us/details/200692907) |
 | Stuller | Data Engineer | Lafayette, LA |  | No sponsorship, US work auth |  | 2026-11-02 | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057248002&lang=en-US) |
 | 🔥 Verkada | Backend Software Engineer | San Mateo, CA |  | Sponsors | \$58–\$67/hr | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5280545007) |
-| 🔥 Truveta | Software Engineer - Data Fulfillment | Seattle, WA |  | No sponsorship, US work auth | \$53–\$70/hr | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/truveta/jobs/6240727004) |
 | 🔥 Integration Innovation (i3) | Junior Machine Learning Engineer | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$45–\$101/hr | 2026-11-02 | [Apply](https://i3-corps.jibeapply.com/jobs/5417?icims=1) |
 | 🔥 Pennsylvania State University | Software Engineer | Reston, VA |  | US clearance, US citizenship, No sponsorship | \$61–\$101/hr | 2026-11-01 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/Software-Engineer_REQ_0000083537-2) |
 | Brown & Brown Insurance | Junior HubSpot Developer | Plano, TX |  |  |  | 2026-10-31 | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Junior-HubSpot-Developer_R26_0000003694) |

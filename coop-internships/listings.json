@@ -32518,66 +32518,6 @@
     ]
   },
   {
-    "id": "0a654eeb-ff73-4b76-839e-172219e789e4",
-    "company_name": "Affirm",
-    "company_url": "https://simplify.jobs/c/Affirm",
-    "title": "Software Engineer 1 - Backend - Streaming Infra",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
-    "locations": [
-      "Remote in Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795223351,
-    "date_updated": 1795230079,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "CA$49–CA$73/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "1dcb493b-6303-4588-bbca-137c506354f5",
-    "company_name": "Affirm",
-    "company_url": "https://simplify.jobs/c/Affirm",
-    "title": "Software Engineer 1 - Backend - Streaming Infra",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795223349,
-    "date_updated": 1795230067,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$55–$87/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "612e81e2-c670-4480-bb34-d840b958320e",
     "company_name": "Acuity Insurance",
     "company_url": "https://simplify.jobs/c/Acuity-Insurance",
@@ -51937,41 +51877,6 @@
       "Sponsors"
     ],
     "detail_h1b": true,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "0a08202a-9ca0-4035-92b3-f5ad8cb3c2fc",
-    "company_name": "Truveta",
-    "company_url": "https://simplify.jobs/c/Truveta",
-    "title": "Software Engineer - Data Fulfillment",
-    "url": "https://job-boards.greenhouse.io/truveta/jobs/6240727004",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793639851,
-    "date_updated": 1793662077,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$53–$70/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
