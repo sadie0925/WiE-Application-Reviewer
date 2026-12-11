@@ -31648,7 +31648,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797012622,
+"page_checked": 1797013222,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -32754,28 +32754,6 @@
 "pay": "$35–$55/hr",
 "pay_src": "fields",
 "seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
-"e6a1b302-3109-4707-b887-f236b7fbb106": {
-"auth": [],
-"desc_terms": "Summer 2027",
-"fetched": 1796874353,
-"functions": [
-"Data Analysis",
-"Data & Analytics"
-],
-"page_checked": 1796875237,
-"page_pay": "$20–$28/hr",
-"page_src": "embedded",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$20–$28/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
 "sponsors_h1b": null,
 "v": 4
 },
