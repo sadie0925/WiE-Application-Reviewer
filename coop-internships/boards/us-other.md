@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**266 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 10:11 ET
+**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 10:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -275,4 +275,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | Summer 2027 | US work auth | \$53–\$57/hr | 2026-11-11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008) |
 | 🔥 Lightmatter | Analog Engineering Intern | Mountain View, CA | Summer 2027 |  | \$53–\$57/hr | 2026-11-11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008) |
 | MSA Safety | Electrical Engineering Technology Intern Co-op | Cranberry Township, PA | Summer 2027 |  |  | 2026-11-11 | [Apply](https://careers.msasafety.com/jobs/10392?icims=1&lang=en-us) |
-| APEX Analytix | Product Management Intern | Greensboro, NC | Summer 2027 |  |  | 2026-11-11 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/116e13fe-7202-45ba-a119-a81af4fcb4b9) |
