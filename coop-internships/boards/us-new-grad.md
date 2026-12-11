@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 08:51 ET
+**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 09:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -142,7 +142,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | PowerSchool Group | Associate Software Engineer | Plano, TX |  |  | \$28–\$44/hr | 2026-11-30 | [Apply](https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false) |
 | 🔥 Rolls-Royce | Test and Measurement Software Engineer | Indianapolis, IN |  | US citizenship, No sponsorship | \$32–\$52/hr | 2026-11-30 | [Apply](https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Indianapolis/Test-and-Measurement-Software-Engineer_JR6163350) |
 | 🔥 Scout AI | Software Engineer New Grad - Agent Harnessing | Sunnyvale, CA |  | US clearance, No sponsorship, US work auth | \$65–\$91/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true) |
-| Transamerica | Software Engineer - AI Assisted Engineering | Philadelphia, PA, Denver, CO (+1) |  | No sponsorship, US work auth | \$29–\$34/hr | 2026-11-30 | [Apply](https://transamerica.wd5.myworkdayjobs.com/US/job/Denver-Colorado/Software-Engineer---AI-Assisted-Engineering_R20063381) |
 | Varsity Brands | Full Stack Developer | Farmers Branch, TX, Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://careers.varsitybrands.com/global/en/job/JR114516) |
 | 🔥 Amazon | Software Developer Engineer | San Jose, CA |  |  |  | 2026-11-30 | [Apply](https://amazon.jobs/en/jobs/10616800/software-dev-engineer) |
 | 🔥 Booz Allen | Software Engineer | Rome, NY |  | US clearance | \$25–\$52/hr | 2026-11-29 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410) |
