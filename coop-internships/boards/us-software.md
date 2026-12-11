@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**712 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 06:41 ET
+**710 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 07:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -418,7 +418,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Bandwidth | Software Engineer Intern | Raleigh, NC | Summer 2027 |  |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414452) |
 | Bandwidth | Software Engineer Intern | Raleigh, NC | Summer 2027 |  |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414448) |
 | Advanced Energy | Firmware Engineer Intern | Fort Collins, CO | Winter/Spring 2027 |  | \$26–\$36/hr | 2026-11-24 | [Apply](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1453648400/?ats=successfactors) |
-| 🔥 ASML | Software Engineer Intern | San Diego, CA | Summer 2026 |  | \$18–\$56/hr | 2026-11-24 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00357859) |
 | First PREMIER Bank | IT Architecture Intern | Sioux Falls, SD |  |  |  | 2026-11-24 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547) |
 | Harvard Companies | AI Engineering Intern | Miami, FL |  |  | \$20/hr | 2026-11-24 | [Apply](https://corporate-harvard.icims.com/jobs/41029/job?mobile=true&needsRedirect=false) |
 | KLA | Computational & Electromagnetics Intern | Ann Arbor, MI |  |  |  | 2026-11-24 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-3) |
@@ -460,7 +459,6 @@ Software, data, and AI co-ops and internships in the United States.
 | APEX Analytix | Software Engineer Intern - Platform Tooling | Greensboro, NC | Summer 2027 |  |  | 2026-11-23 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19) |
 | Red Bull | RBII Team Analysis Intern | Morristown, NJ | Winter/Spring 2027 |  |  | 2026-11-22 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163139439) |
 | ASML | AI Engineer Co-op Intern | San Diego, CA |  |  |  | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--AI-Engineer_J-00358475) |
-| ASML | Data & AI Intern - Controls | San Diego, CA |  | US work auth |  | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Data---AI--Controls_J-00357861) |
 | Contoro | Robotics Software Engineer Intern - Autonomy - Automation | Austin, TX |  |  |  | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434/application?embed=true) |
 | Federal Home Loan Bank of Dallas | Digital Transformation Intern | Irving, TX | Summer 2027 |  |  | 2026-11-22 | [Apply](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/XMLNAME-2027-Summer-Digital-Transformation-Intern_REQ-457) |
 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern | Indianapolis, IN |  |  |  | 2026-11-22 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
