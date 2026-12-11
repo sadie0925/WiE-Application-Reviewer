@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 03:11 ET
+**707 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 03:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 TikTok | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | Summer 2027 |  | \$45–\$60/hr | 2026-12-11 | [Apply](https://lifeattiktok.com/search/7716921021072296245) |
+| BNSF Railway | Tech Intern | Remote in USA, Fort Worth, TX | Summer 2027 | No sponsorship, US work auth | \$38/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) |
 | BioMarin | Data Management Science Intern | Remote in USA | Summer 2027 |  | \$24–\$50/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) |
 | Hologic | Software Engineer Co-op | Marlborough, MA | Winter/Spring 2027 |  | \$26–\$28/hr | 2026-12-10 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) |
 | 🔥 Lucid Motors | ADAS Product Benchmarking & Analytics Intern | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-12-10 | [Apply](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) |

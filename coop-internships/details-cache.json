@@ -2086,6 +2086,28 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"0ec07291-13ab-4c54-9e72-6cd5860c6f55": {
+"auth": [
+"US work auth"
+],
+"desc_terms": "",
+"fetched": 1796978424,
+"functions": [
+"Full-Stack Engineering",
+"Software Engineering"
+],
+"page_checked": 1796978424,
+"page_pay": "$45–$84/hr",
+"page_src": "visible",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$45–$84/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": true,
+"v": 4
+},
 "0ed9b14b-d946-40fe-926b-ff516bc4841d": {
 "auth": [],
 "desc_terms": "",
@@ -29457,6 +29479,29 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"cfb124ef-fcaf-413e-9659-e14ec78a9ee1": {
+"auth": [
+"US work auth"
+],
+"desc_terms": "",
+"fetched": 1796978424,
+"functions": [
+"Software Engineering"
+],
+"page_checked": 1796978424,
+"page_pay": "$38/hr",
+"page_src": "visible",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$37.86/hr",
+"pay_src": "fields",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": false,
+"v": 4
+},
 "cfdccbd3-a69e-4b33-a025-344e263dac2d": {
 "auth": [],
 "desc_terms": "",
@@ -30635,6 +30680,27 @@
 "sponsors_h1b": false,
 "v": 4
 },
+"d6b55ea3-86a6-430d-8f1f-59f46396d32f": {
+"auth": [
+"US work auth"
+],
+"desc_terms": "",
+"fetched": 1796978424,
+"functions": [
+"Software Engineering"
+],
+"page_checked": 1796978424,
+"page_pay": "$50/hr",
+"page_src": "visible",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$50/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": false,
+"v": 4
+},
 "d6ba2e7d-f179-46f8-b164-3d947a449fc2": {
 "auth": [],
 "desc_terms": "",
@@ -31510,7 +31576,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796977834,
+"page_checked": 1796978424,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -35045,6 +35111,28 @@
 "page_tries": 7,
 "page_v": 3,
 "pay": "$20–$41/hr",
+"pay_src": "fields",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
+"f644a733-2af7-4cd0-9f5d-a5c4cf759466": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1796978424,
+"functions": [
+"Applied Machine Learning",
+"AI & Machine Learning"
+],
+"page_checked": 1796978424,
+"page_pay": "$45–$60/hr",
+"page_src": "visible",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$45–$60/hr",
 "pay_src": "fields",
 "seasons": [
 "Summer 2027"
