@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**45 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 09:41 ET
+**44 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 10:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -35,7 +35,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | Sony Pictures Imageworks | Associate Software Developer - Infrastructure | Montreal, QC, Canada |  |  |  | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/8207497003) |
 | Sony Pictures Imageworks | Associate Software Engineer | Vancouver, BC, Canada |  |  | CA\$32–CA\$43/hr | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/8207482003) |
 | Flexspring | AI Model Training and Deployment Developer New Grad | Montreal, QC, Canada |  |  |  | 2026-11-17 | [Apply](https://flexspring.bamboohr.com/careers/71/) |
-| Senstar | Machine Learning Developer | Waterloo, ON, Canada |  |  |  | 2026-11-17 | [Apply](https://senstar.bamboohr.com/careers/183/) |
 | Valsoft | AI Software Developer - Research & Development | Montreal, QC, Canada |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/valsoft-corp/j/EE42775BE3/apply) |
 | 🔥 Amazon | Software Developer Engineer | Toronto, ON, Canada |  |  | CA\$57/hr | 2026-11-11 | [Apply](https://amazon.jobs/en/jobs/10589122/software-dev-engineer) |
 | Sirion | Junior AI Agent Builder | Toronto, ON, Canada |  |  | CA\$29–CA\$31/hr | 2026-11-11 | [Apply](https://job-boards.anz.greenhouse.io/sirionlabspteltd/jobs/4009600201) |
