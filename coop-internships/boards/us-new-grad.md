@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 10:31 ET
+**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -16,6 +16,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 BNSF Railway | Product – Platform & Enterprise Full Stack Software Engineer | Remote in USA |  | US work auth, Sponsors | \$45–\$84/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors) |
 | BNSF Railway | Technology Trainee | Remote in USA |  | No sponsorship, US work auth | \$50/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Trainee-2027-(Remote-US)-US-76131/1428269800/?ats=successfactors) |
 | 🔥 Apple | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA |  |  | \$62–\$94/hr | 2026-12-10 | [Apply](https://jobs.apple.com/en-us/details/200698930) |
+| 🔥 Entrust | AI Software Developer 1 | Shakopee, MN |  |  | \$36–\$52/hr | 2026-12-10 | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509) |
 | Internet Brands | Associate AI Software Engineer | El Segundo, CA |  |  | \$29/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/internetbrands/job/oLz8AfwM?nl=1&nl=1&fr=false) |
 | 🔥 Mayo Clinic | Associate AI/ML Engineer | Rochester, MN |  |  | \$45–\$62/hr | 2026-12-10 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863) |
 | 🔥 Amazon | Software Development Engineer - Robotics Manipulation and Automation | Seattle, WA, North Reading, MA (+1) |  |  | \$62/hr | 2026-12-10 | [Apply](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) |
