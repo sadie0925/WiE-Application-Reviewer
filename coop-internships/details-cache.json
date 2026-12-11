@@ -11903,30 +11903,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"57e7d759-c401-447e-9555-e80a8eb1261f": {
-"auth": [
-"US work auth"
-],
-"desc_terms": "",
-"fetched": 1796874353,
-"functions": [
-"Hardware Engineering",
-"Silicon & ASIC Design"
-],
-"page_checked": 1796875237,
-"page_pay": "$53–$57/hr",
-"page_src": "structured",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$53–$57/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
 "57fb29f0-9d9b-4f8b-9b8c-fd720f83679a": {
 "auth": [
 "US work auth",
@@ -31648,7 +31624,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797013222,
+"page_checked": 1797013834,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
