@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**46 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 23:11 ET
+**45 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 01:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -31,7 +31,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | 🔥 Ciena | Embedded Software Engineer New Grad | Ottawa, ON, Canada |  |  | CA\$37–CA\$59/hr | 2026-11-23 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175) |
 | Gradient MSP | Junior Full Stack Developer | Remote in Canada |  |  |  | 2026-11-21 | [Apply](https://gradientmsp.bamboohr.com/careers/72/) |
 | Omnimed | ML Developer - Junior or Intermediate | Cookshire-Eaton, QC, Canada |  |  |  | 2026-11-20 | [Apply](https://omnimed.bamboohr.com/careers/73/) |
-| CDPQ | Developer - Digital Solutions and Analytics - Liquid Markets | Montreal, QC, Canada |  |  |  | 2026-11-18 | [Apply](https://cdpq.wd10.myworkdayjobs.com/CDPQ/job/Montreal/Analyste--Analytique---Marchs-boursiers_R05211) |
 | Arcadion | Junior AI Developer | Ottawa, ON, Canada |  |  |  | 2026-11-18 | [Apply](https://arcadion.bamboohr.com/careers/52/) |
 | Sony Pictures Imageworks | Associate Software Developer - Infrastructure | Montreal, QC, Canada |  |  |  | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/8207497003) |
 | Sony Pictures Imageworks | Associate Software Engineer | Vancouver, BC, Canada |  |  | CA\$32–CA\$43/hr | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/8207482003) |
