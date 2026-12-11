@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**693 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 18:21 ET
+**704 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,12 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 TikTok | AI Product Manager Intern | San Jose, CA | Summer 2027 |  | \$35/hr | 2026-12-11 | [Apply](https://lifeattiktok.com/search/7717548092419442949) |
+| 🔥 Lawrence Berkeley National Laboratory | Environmental Data Management Student Assistant Intern | Berkeley, CA | Winter/Spring 2027 | No sponsorship, US work auth | \$19.61–\$51.69/hr | 2026-12-11 | [Apply](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107993) |
+| Nokia | Optical Sensing Hardware Developer Co-op | New Providence, NJ | Summer 2027 |  | \$22.25–\$43.70/hr | 2026-12-11 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) |
+| APEX Analytix | Application Developer Intern | Greensboro, NC | Summer 2027 |  |  | 2026-12-11 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) |
+| 🔥 Atoms | AI Research Intern | Mountain View, CA |  |  | \$70/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982023002) |
+| Smartsheet | Software Engineer Intern - AI Experience Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
 | Mott MacDonald | GIS Intern | Charleston, WV | Summer 2027 | No sponsorship, US work auth |  | 2026-12-11 | [Apply](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors) |
 | Komatsu | Robotics Intern | Warrendale, PA |  |  |  | 2026-12-11 | [Apply](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) |
 | Allianz | AIM Hedging Analyst Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$31–\$35/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors) |
@@ -24,8 +30,16 @@ Software, data, and AI co-ops and internships in the United States.
 | BioMarin | Data Management Science Intern | Remote in USA | Summer 2027 |  | \$24–\$50/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) |
 | Hologic | Software Engineer Co-op | Marlborough, MA | Winter/Spring 2027 |  | \$26–\$28/hr | 2026-12-10 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) |
 | 🔥 Lucid Motors | ADAS Product Benchmarking & Analytics Intern | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-12-10 | [Apply](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) |
+| Barry-Wehmiller | Market Data and Product Value Intern | Green Bay, WI |  |  |  | 2026-12-10 | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) |
 | 🔥 Bose | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 |  | \$40–\$51.25/hr | 2026-12-10 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) |
+| KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) |
 | Northrop Grumman | Software Engineer Intern | Chantilly, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$21.50–\$39/hr | 2026-12-10 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870) |
+| Northrop Grumman | Software Engineer Intern | Melbourne, FL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18.50–\$41.50/hr | 2026-12-10 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952) |
+| Philadelphia Gas Works | Data Science Intern - Engineering Services | Philadelphia, PA | Summer 2027 |  | \$16–\$21/hr | 2026-12-10 | [Apply](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) |
+| T-Mobile | Fintech Platforms Software Engineer Intern | Frisco, TX | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-10 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594) |
+| T-Mobile | Software Engineer Intern | Overland Park, KS | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-10 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171) |
+| T-Mobile | Software Engineer Intern | Atlanta, GA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-10 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437) |
+| Veradigm | Software Development Intern | Raleigh, NC | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267) |
 | Hyundai Motor Company | ADAS Perception & Machine Learning Engineering Intern | Superior Township, MI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) |
 | Richmond National | Data Intern - IT Department | Glen Allen, VA | Summer 2027 |  | \$18/hr | 2026-12-10 | [Apply](https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship) |
 | Pacific Northwest National Laboratory | Post Bachelors Research Associate Intern - Embedded Systems Engineer | Richland, WA |  | US clearance, US citizenship, No sponsorship | \$27.50–\$35.77/hr | 2026-12-10 | [Apply](https://careers.pnnl.gov/jobs/12133?icims=1&lang=en-us) |
@@ -168,7 +182,6 @@ Software, data, and AI co-ops and internships in the United States.
 | University of Phoenix | Application Engineer Intern | Remote in USA | Summer 2027 |  | \$21.97–\$28.85/hr | 2026-12-07 | [Apply](https://uop.avature.net/careers/JobDetail/26100) |
 | Trace3 | Software Engineer Intern | Colorado Springs, CO |  | US clearance, US citizenship, No sponsorship | \$17–\$21/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) |
 | Nebo | Full Stack Engineer Intern | Atlanta, GA |  |  |  | 2026-12-07 | [Apply](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) |
-| 🔥 Meta | Embodied AI Intern - Advanced Manufacturing | Seattle, WA |  |  | \$39–\$69/hr | 2026-12-07 | [Apply](https://www.metacareers.com/jobs/1788979895518004) |
 | GM Financial | Robotic Process Automation Intern | Irving, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
 | AbbVie | RDQA External Partner Oversight Intern | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
 | RAVE Aerospace | Engineering Analytics Intern | Brea, CA |  |  | \$28–\$29/hr | 2026-12-07 | [Apply](https://apply.workable.com/raveaerospace/j/181611F66A/apply) |
@@ -701,5 +714,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Vital Lyfe | Software Engineer Intern | Torrance, CA | Summer 2027 |  | \$30–\$33/hr | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942/application?embed=true) |
 | White Cap Supply Holdings | Product Data Management Intern | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://whitecap.wd1.myworkdayjobs.com/careers/job/Corporate-Intern---Product-Data-Management_WCJR-036650) |
 | 🔥 Toyota Research Institute | Future Product Innovation Research Intern - Human-AI Computational Design | Los Altos, CA |  |  | \$45–\$70/hr | 2026-11-11 | [Apply](https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2/apply) |
-| Zotec Partners | Software Engineer Intern | Carmel, IN |  |  |  | 2026-11-11 | [Apply](https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern) |
-| Zotec Partners | Software Engineer Intern - Rci | Carmel, IN |  |  |  | 2026-11-11 | [Apply](https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI) |

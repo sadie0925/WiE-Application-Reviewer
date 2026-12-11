@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**86 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 18:21 ET
+**87 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -17,6 +17,7 @@ Software, data, and AI co-ops and internships in Canada.
 | Huawei | Engineer Intern - GPU Performance | Waterloo, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-11 | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) |
 | Dana | Electrical Design and Embedded Software Intern | Boucherville, QC, Canada |  |  |  | 2026-12-11 | [Apply](https://jobs.dana.com/job/Boucherville-Stagiaire-Design-%C3%89lectrique-et-Logiciel-embarqu%C3%A9-Qu%C3%A9b-Canada/1444676300/?ats=successfactors) |
 | Dana | Electrical Design and Embedded Software Engineer Intern | Boucherville, QC, Canada |  |  |  | 2026-12-11 | [Apply](https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors) |
+| Mastercard | Software Engineer Intern | Toronto, ON, Canada | Summer 2027 | Canada work auth |  | 2026-12-10 | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) |
 | Elk Valley Resources | Business Administration Co-op - Maintenance Excellence | Sparwood, BC, Canada | Summer 2027 |  | CA\$23.75–CA\$29.95/hr | 2026-12-10 | [Apply](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) |
 | Standard Aero | Data Analyst Intern | Winnipeg, MB, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) |
 | DFX5 | AI Engineer Intern | Toronto, ON, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/67/) |
