@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 19:01 ET
+**457 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,12 +10,23 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Internet Brands | Associate AI Software Engineer | El Segundo, CA |  |  | \$29/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/internetbrands/job/oLz8AfwM?nl=1&nl=1&fr=false) |
+| 🔥 Mayo Clinic | Associate AI/ML Engineer | Rochester, MN |  |  | \$45–\$62/hr | 2026-12-10 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863) |
+| 🔥 Amazon | Software Development Engineer - Robotics Manipulation and Automation | Seattle, WA, North Reading, MA (+1) |  |  | \$62/hr | 2026-12-10 | [Apply](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) |
+| 🔥 Gauntlet Networks | Quant Developer – Early Career | Remote in USA, Remote in Canada (+1) |  |  | \$58–\$72/hr | 2026-12-10 | [Apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) |
 | 🔥 Microsoft | Software Engineer - Engineering Operations | United States |  |  | \$41–\$88/hr | 2026-12-10 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113270) |
+| Ursa Major | Software Engineer - Additive Manufacturing | Youngstown, OH |  | US clearance, US citizenship, No sponsorship |  | 2026-12-10 | [Apply](https://ursamajor.com/careers/?gh_jid=4762627005) |
 | 🔥 Visionist | Applied AI Engineer | Columbia, MD |  | US clearance, US citizenship, No sponsorship | \$48–\$65/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/visionist/job/oGHbBfwT?nl=1&nl=1&fr=false) |
 | 🔥 Oracle | Application Software Engineer 1 | United States |  |  | \$29–\$64/hr | 2026-12-09 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) |
+| Accenture | Application Developer Springboot Java | Reston, VA |  | No sponsorship, US work auth | \$25–\$30/hr | 2026-12-09 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850) |
+| Amentum | Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer | Huntsville, AL |  | US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) |
+| 🔥 Broadview Federal Credit Union | AI Context Engineer | Albany, NY |  |  | \$40–\$51/hr | 2026-12-09 | [Apply](https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1) |
+| CAE | Avionics Software Engineer | Arlington, TX |  | US clearance, US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Avionics-Software-Engineer_124857) |
 | 🔥 Entrust | Software Developer 1 | Shakopee, MN |  |  | \$36–\$52/hr | 2026-12-09 | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517) |
 | General Dynamics Mission Systems | Software Engineer Entry Level for Crypto and Cross Domain Solutions | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$37–\$42/hr | 2026-12-09 | [Apply](https://careers-gdms.icims.com/jobs/89328/job?mobile=true&needsRedirect=false) |
+| Liberty University | Software Developer 1 | Remote in USA |  |  | \$34–\$41/hr | 2026-12-09 | [Apply](https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531) |
 | 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-09 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189505) |
+| 🔥 Topline Pro | Software Engineer - Associate | Boston, MA |  |  | \$43–\$62/hr | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b/application?embed=true) |
 | Sinclair | Associate Engineer - Software Development | Seattle, WA |  | No sponsorship | \$44/hr | 2026-12-09 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) |
 | Global Lending Services | Software Developer | Greenville, SC |  | US work auth |  | 2026-12-09 | [Apply](https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98/apply) |
 | 🔥 Amazon | Forward Deployed Engineer - AWS SDE Early Career | Boston, MA, Seattle, WA (+1) |  |  | \$62–\$71/hr | 2026-12-09 | [Apply](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) |
@@ -179,6 +190,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Wyetech | Computer Network Operations Analyst/Programmer 1 | Hanover, MD |  | US clearance, US citizenship, No sponsorship | \$68.35–\$98.09/hr | 2026-11-23 | [Apply](https://wyetech.applytojob.com/apply/I6yESx7fUy/CNO-AnalystProgrammer-1) |
 | Wyetech | Software Engineer Level 0 - Full Stack Development | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$35.97–\$48.71/hr | 2026-11-23 | [Apply](https://wyetech.applytojob.com/apply/xzmg4UGLyj/SWE-0-Software-Engineer) |
 | 🔥 CACI | AI/ML Engineer | Aurora, CO, King of Prussia, PA |  | US clearance, No sponsorship | \$28–\$56/hr | 2026-11-22 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/AI-ML-Engineer_335293) |
+| 🔥 Visa | Software Engineer - Agentic Developer | Denver, CO |  |  | \$42–\$65/hr | 2026-11-22 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W) |
 | WebAI | Junior Software Developer | Austin, TX |  |  |  | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true) |
 | Calyx Containers | Junior Software Developer - Print & Packaging | West Valley City, UT |  |  |  | 2026-11-22 | [Apply](https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging) |
 | 🔥 Affirm | Software Engineer 1 - Backend - Streaming Infra | Remote in USA |  |  | \$55–\$87/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201469003) |

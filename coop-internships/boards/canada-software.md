@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**69 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 19:01 ET
+**76 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,11 +10,18 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Elk Valley Resources | Business Administration Co-op - Maintenance Excellence | Sparwood, BC, Canada | Summer 2027 |  | CA\$23.75–CA\$29.95/hr | 2026-12-10 | [Apply](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) |
 | Standard Aero | Data Analyst Intern | Winnipeg, MB, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) |
 | DFX5 | AI Engineer Intern | Toronto, ON, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/67/) |
 | DFX5 | AWS Developer Intern | Toronto, ON, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/69/) |
 | Capital One | Data Analytics Engineering Intern - Summer 2027 | Toronto, ON, Canada | Summer 2027 |  | CA\$28.21–CA\$43.59/hr | 2026-12-09 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) |
 | Hitachi | Software Analyst Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$23–CA\$30/hr | 2026-12-09 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861) |
+| Mackenzie Investments | Data Engineer Intern - Pod Data Enablement | Toronto, ON, Canada | Summer 2027 |  | CA\$24–CA\$25/hr | 2026-12-09 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false) |
+| Mackenzie Investments | Data Science Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$24–CA\$25/hr | 2026-12-09 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false) |
+| Mackenzie Investments | Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering | Ontario, Canada | Summer 2027 |  | CA\$33–CA\$38/hr | 2026-12-09 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false) |
+| Mackenzie Investments | Summer Intern - Multiple Teams | Winnipeg, MB, Canada, Toronto, ON, Canada | Summer |  | CA\$24–CA\$25/hr | 2026-12-09 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false) |
+| Rockwell Automation | Robotics Integration & Development Co-op | Waterloo, ON, Canada | Winter/Spring 2027 | No sponsorship, Canada work auth | CA\$20–CA\$32/hr | 2026-12-09 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443) |
+| Rockwell Automation | Robotics Research Co-op - Computer Vision | Waterloo, ON, Canada | Summer 2027 | No sponsorship, US work auth | CA\$20–CA\$32/hr | 2026-12-09 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111) |
 | Royal Bank of Canada | Wealth Management Technology/Developer Intern | Toronto, ON, Canada, Vancouver, BC, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752) |
 | 🔥 Amazon | Robotics Software Development Engineer Intern | Toronto, ON, Canada |  |  | CA\$48/hr | 2026-12-09 | [Apply](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) |
 | Motorola Solutions | Software Engineer Co-op | Gatineau, QC, Canada |  |  |  | 2026-12-08 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169) |

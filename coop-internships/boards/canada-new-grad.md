@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**47 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 19:01 ET
+**49 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software engineering new-grad and entry-level roles in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Intuit | Full-Stack Software Developer 1 | Toronto, ON, Canada |  |  | CA\$45–CA\$61/hr | 2026-12-10 | [Apply](https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688) |
+| 🔥 Gauntlet Networks | Quant Developer – Early Career | Remote in USA, Remote in Canada (+1) |  |  | \$58–\$72/hr | 2026-12-10 | [Apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) |
 | DFX5 | AI Engineer | Alberta, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/68/) |
 | DFX5 | AWS Developer Entry Level | Alberta, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/70/) |
 | TD Bank | Associate Software Engineer | Toronto, ON, Canada |  |  | CA\$29–CA\$40/hr | 2026-12-08 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1526649) |
