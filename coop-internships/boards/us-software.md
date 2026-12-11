@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 01:11 ET
+**706 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -189,7 +189,6 @@ Software, data, and AI co-ops and internships in the United States.
 | PNC Financial Services | Data, Modeling, and Analytics Intern - Modeling | Tysons, VA, Pittsburgh, PA (+1) | Summer 2027 | No sponsorship | \$18–\$35/hr | 2026-12-06 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1) |
 | Proofpoint | Software Engineer Intern | Toronto, ON, Canada, Pittsburgh, PA (+1) | Summer 2027 |  |  | 2026-12-06 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) |
 | Underwriters Laboratories | Data Science Intern | Remote in USA | Summer 2027 |  |  | 2026-12-06 | [Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) |
-| Zebra Technologies | Firmware / Software Engineer Intern | Lincolnshire, IL | Summer 2027 | No sponsorship, US work auth | \$29–\$30/hr | 2026-12-06 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265) |
 | RTX | Engine Diagnostics Analytics and Data Engineer Intern | East Hartford, CT | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-05 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654) |
 | RTX | Statistics & Data Analytics Intern | East Hartford, CT | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-05 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) |
 | Solventum | Data Science Intern | Eagan, MN | Summer 2027 | No sponsorship, US work auth |  | 2026-12-05 | [Apply](https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929) |
@@ -227,7 +226,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Rescale | Software Engineer Intern - AI | Remote in USA |  | US citizenship, US person, No sponsorship | \$48.45/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application?embed=true) |
 | 🔥 Snap | Research Intern | Bellevue, WA | Summer 2027 |  | \$51.92–\$57.69/hr | 2026-12-03 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689) |
 | Sunday Robotics | Robotics Systems Engineer Intern | Redwood City, CA | Winter/Spring 2027 |  | \$35/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true) |
-| T-Mobile | Software Engineer Intern | Atlanta, GA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-03 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169) |
 | T-Mobile | Software Engineering AI & Data Intelligence Intern | Bellevue, WA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-03 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
 | Teza Technologies | Quantitative Research Intern | Austin, TX | Summer 2027 |  |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true) |
 | University Corporation for Atmospheric Research | Student Intern | Remote in USA, Boulder, CO | Summer 2027 | No sponsorship | \$23.41–\$28.32/hr | 2026-12-03 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) |

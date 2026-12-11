@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 01:11 ET
+**448 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -64,7 +64,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Northrop Grumman | Associate Software Systems Engineer / Software Systems Engineer | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$35–\$63/hr | 2026-12-07 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/XMLNAME-2027-Associate-Software-Systems-Engineer---Software-Systems-Engineer---Huntsville-AL_R10263338) |
 | 🔥 Peraton | Software Engineer Associate | Herndon, VA |  | US clearance, US citizenship, No sponsorship | \$32–\$51/hr | 2026-12-07 | [Apply](https://careers-peraton.icims.com/jobs/182597/job?mobile=true&needsRedirect=false) |
 | Persona AI | Machine Learning Engineer 1 | Houston, TX |  |  |  | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376/application?embed=true) |
-| 🔥 RTX | Software Engineer 1 | Cedar Rapids, IA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-12-07 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01874693) |
 | 🔥 RTX | Software Engineer 1 - Mission Systems | Fullerton, CA |  | US clearance, US citizenship, No sponsorship | \$30–\$58/hr | 2026-12-07 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685) |
 | 🔥 T-Mobile | Associate Software Engineer | Frisco, TX, Bellevue, WA |  | US work auth | \$32–\$58/hr | 2026-12-07 | [Apply](https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432) |
 | 🔥 Wolters Kluwer | AI Software Engineer | Babylon, NY |  |  | \$36–\$61/hr | 2026-12-07 | [Apply](https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Babylon-NY/AI-Software-Engineer_R0060906) |

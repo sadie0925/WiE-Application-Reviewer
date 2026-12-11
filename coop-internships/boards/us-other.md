@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 01:11 ET
+**263 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -233,7 +233,6 @@ Other co-ops and internships in the United States (not software).
 | KLA | Marketing Analyst Intern | Milpitas, CA |  |  | \$25–\$28/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Marketing-Analyst-Intern_2642982) |
 | KLA | Marketing Analyst Intern | Milpitas, CA |  |  | \$25–\$28/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Marketing-Analyst-Intern_2642982-1) |
 | Blount Fine Foods | Manufacturing Operations Analytics Intern | Fall River, MA |  |  | \$19–\$20/hr | 2026-11-17 | [Apply](https://jobs.jobvite.com/blountfinefoods/job/oBf3Afwd?nl=1&nl=1&fr=false) |
-| Lightmatter | Product & Test Engineering Intern | Mountain View, CA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-11-17 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474690008) |
 | Schneider Electric | Offer Management Intern | Boston, MA, Foxborough, MA | Summer 2026 |  | \$23–\$27.50/hr | 2026-11-17 | [Apply](https://se.jibeapply.com/jobs/141204?icims=1&lang=en-us) |
 | Deeplocal | Engineering Intern | Pittsburgh, PA | Summer 2027 |  | \$25–\$33/hr | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8395842) |
 | Rivian | ADAS HW Systems Validation Intern - ADAS HW Systems Validation | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-11-17 | [Apply](https://careers.rivian.com/jobs/36514?icims=1&lang=en-us) |
