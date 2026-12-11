@@ -54309,35 +54309,5 @@
       "AI Application Engineering",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "4f0098a5-8b39-4eb8-bced-1938179eed05",
-    "company_name": "Brillio",
-    "company_url": "https://simplify.jobs/c/Brillio",
-    "title": "Full Stack AI Engineer",
-    "url": "https://jobs.lever.co/brillio-2/3de75f8b-9ddc-4908-b67d-d6e91bafd9e2/apply",
-    "locations": [
-      "Coppell, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791843425,
-    "date_updated": 1791844471,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$36–$43/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
   }
 ]
