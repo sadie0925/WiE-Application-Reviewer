@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**448 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 08:11 ET
+**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 08:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -453,8 +453,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Sigma Defense | Software Engineer | Fairmont, WV |  | US clearance, US citizenship, No sponsorship | \$38–\$50/hr | 2026-10-13 | [Apply](https://apply.workable.com/sigmadefense/j/F207C966C1/apply) |
 | 🔥 Apple | OS Software Engineer - Evaluation | Cupertino, CA |  |  | \$62–\$108/hr | 2026-10-12 | [Apply](https://jobs.apple.com/en-us/details/200688625) |
 | 🔥 AVEVA | Cloud Operations & Infrastructure Graduate | Lake Forest, CA, Scottsdale, AZ |  | No sponsorship, US work auth | \$38–\$63/hr | 2026-10-12 | [Apply](https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Lake-Forest-California-United-States-of-America/Cloud-Operations---Infrastructure-Graduate---USA_R014948-2) |
-| 🔥 Boeing | Entry-Level Software Engineer Developer | Richardson, TX |  | US clearance, US citizenship, No sponsorship | \$40–\$54/hr | 2026-10-12 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1) |
-| 🔥 Boeing | Entry-Level Software Engineer Developer | Richardson, TX |  | US clearance, US citizenship, No sponsorship | \$40–\$54/hr | 2026-10-12 | [Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382) |
 | KLA | Software Engineer 1 | Ann Arbor, MI |  |  | \$32–\$48/hr | 2026-10-12 | [Apply](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Engr--Software-1_2642057) |
 | 🔥 Thales | Graduate AI Engineer | Orlando, FL |  | No sponsorship, US work auth | \$42–\$69/hr | 2026-10-12 | [Apply](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Orlando/AI-Engineer---Graduate_R0341851-1) |
 | Brillio | Full Stack AI Engineer | Coppell, TX |  |  | \$36–\$43/hr | 2026-10-12 | [Apply](https://jobs.lever.co/brillio-2/3de75f8b-9ddc-4908-b67d-d6e91bafd9e2/apply) |

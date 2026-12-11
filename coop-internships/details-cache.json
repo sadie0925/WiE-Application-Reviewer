@@ -13974,29 +13974,6 @@
 "sponsors_h1b": false,
 "v": 4
 },
-"650bf717-a770-4d9e-b59c-ffefc6f1e007": {
-"auth": [
-"US citizenship",
-"US clearance",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1796874357,
-"functions": [
-"Software Engineering"
-],
-"page_checked": 1796987426,
-"page_pay": "",
-"page_src": "",
-"page_status": 403,
-"page_tries": 8,
-"page_v": 3,
-"pay": "$40–$54/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
 "651cb369-091d-4f2a-a756-11b5f0d2cf24": {
 "auth": [
 "US work auth",
@@ -15358,29 +15335,6 @@
 "Summer 2027"
 ],
 "sponsors_h1b": null,
-"v": 4
-},
-"6fdafa9b-5cfa-42af-a06c-8507c8b2f10b": {
-"auth": [
-"US citizenship",
-"US clearance",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1796874357,
-"functions": [
-"Software Engineering"
-],
-"page_checked": 1796987426,
-"page_pay": "",
-"page_src": "",
-"page_status": 403,
-"page_tries": 8,
-"page_v": 3,
-"pay": "$40–$54/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": false,
 "v": 4
 },
 "6fe89392-cf17-4fd2-b646-77333af410ca": {
@@ -22910,29 +22864,6 @@
 "pay": "$25/hr",
 "pay_src": "fields",
 "seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
-"9eedabd2-5065-42a7-85b6-681f7d4d0dc9": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796873675,
-"functions": [
-"AI Application Engineering",
-"Software Engineering"
-],
-"page_checked": 1796985629,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 8,
-"page_v": 3,
-"pay": "$20–$31.25/hr",
-"pay_src": "fields",
-"seasons": [
-"Winter 2027",
-"Spring 2027"
-],
 "sponsors_h1b": null,
 "v": 4
 },
@@ -31703,7 +31634,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796995835,
+"page_checked": 1796996430,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -31712,26 +31643,6 @@
 "Summer 2027"
 ],
 "sponsors_h1b": false,
-"v": 4
-},
-"dde67f43-110e-4993-9e36-82631550eed4": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796873670,
-"functions": [
-"AI Application Engineering",
-"Software Engineering"
-],
-"page_checked": 1796896835,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 4,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
 "v": 4
 },
 "de0250e1-0963-49f6-91fa-1fa33cfe8528": {
