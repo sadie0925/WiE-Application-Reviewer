@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 03:41 ET
+**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -94,7 +94,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
 | 🔥 Johns Hopkins Applied Physics Laboratory | AI Engineer | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$48–\$118/hr | 2026-12-04 | [Apply](https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us) |
 | 🔥 Affirm | Software Engineer 1 - Backend | Remote in USA |  |  | \$55–\$87/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| AbbVie | Associate Data Engineer 1 | Mettawa, IL |  |  | \$28–\$50/hr | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017239256) |
 | 🔥 Applied Materials | Software Engineer New Grad - BS/MS Degree | Santa Clara, CA |  |  | \$50–\$69/hr | 2026-12-03 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1) |
 | 🔥 CACI | Early Career NASA Spacecraft Flight Software Development Engineer | Houston, TX |  | US citizenship, No sponsorship | \$31–\$61/hr | 2026-12-03 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800) |
 | 🔥 General Motors | Software Engineer AV HIL Platform and Services – Early Career | Sunnyvale, CA |  |  | \$57–\$73/hr | 2026-12-03 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) |
@@ -440,6 +439,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Arcfield | Software Engineer 1 | Rome, NY |  | US clearance | \$28–\$49/hr | 2026-10-15 | [Apply](https://careers.arcfield.com/jobs/8780?icims=1) |
 | 🔥 SirenOpt | Software Engineer - Early Career - C++ & Systems | San Leandro, CA |  |  | \$58–\$77/hr | 2026-10-14 | [Apply](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009) |
 | Micron Technology | Computer Engineer New Grad - Central Engineering | Boise, ID |  |  |  | 2026-10-14 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1) |
+| i360technologies | Oracle Analytics FDI Developer | Washington, DC |  | US citizenship, No sponsorship |  | 2026-10-14 | [Apply](https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009) |
 | 🔥 CLEAR | Software Development Engineer 1 | Austin, TX |  |  | \$50–\$60/hr | 2026-10-14 | [Apply](https://job-boards.greenhouse.io/clear/jobs/8241829) |
 | 🔥 Keysight Technologies | R&D Software Engineer - Electronic Measurement Systems | Colorado Springs, CO |  | US citizenship, No sponsorship | \$43–\$72/hr | 2026-10-14 | [Apply](https://jobs.keysight.com/jobs/55077?icims=1) |
 | 🔥 AeroVironment | Junior Software Engineer | Jessup, MD |  | US clearance, US citizenship, No sponsorship | \$40–\$72/hr | 2026-10-13 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Jessup-MD/Jr-Software-Engineer_9123-1) |

@@ -14678,37 +14678,6 @@
     ]
   },
   {
-    "id": "0f2e35aa-7623-4bce-a1f9-7cfb67397735",
-    "company_name": "AbbVie",
-    "company_url": "https://simplify.jobs/c/AbbVie",
-    "title": "Associate Data Engineer 1",
-    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017239256",
-    "locations": [
-      "Mettawa, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796353121,
-    "date_updated": 1796369428,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$28–$50/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "11dd9b32-ae9e-460c-958f-69deff33ee49",
     "company_name": "Tesla",
     "company_url": "https://simplify.jobs/c/Tesla",
@@ -54099,6 +54068,38 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "2331133d-deba-41ac-9bfc-8972ef00c147",
+    "company_name": "i360technologies",
+    "company_url": "https://simplify.jobs/c/I360technologies",
+    "title": "Oracle Analytics FDI Developer",
+    "url": "https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009",
+    "locations": [
+      "Washington, DC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1792019072,
+    "date_updated": 1793237586,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
     ]
   },
   {
