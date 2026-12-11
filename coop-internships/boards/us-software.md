@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**713 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 06:11 ET
+**712 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Mott MacDonald | GIS Intern | Charleston, WV | Summer 2027 | No sponsorship, US work auth |  | 2026-12-11 | [Apply](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors) |
 | Komatsu | Robotics Intern | Warrendale, PA |  |  |  | 2026-12-11 | [Apply](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) |
 | Allianz | AIM Hedging Analyst Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$31–\$35/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors) |
 | Allianz | Performance Analyst Intern | Richmond, VA | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors) |
@@ -39,6 +40,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Smartsheet | Software Engineer Intern - Resource Management Team | Bellevue, WA | Summer 2027 | US work auth | \$40/hr | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
 | Rivian | Data Analytics Intern | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-10 | [Apply](https://careers.rivian.com/jobs/41266?icims=1&lang=en-us) |
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |
+| Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us) |
 | 🔥 Nokia | Quantum Information Research Intern | New Providence, NJ | Summer 2027 |  | \$20.10–\$70.40/hr | 2026-12-10 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
 | UntilLabs | Robotics & Software Intern | United States | Winter/Spring 2027 |  | \$40–\$50/hr | 2026-12-09 | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) |
 | 🔥 Adobe | Design Engineer Intern | San Jose, CA | Summer 2027 |  | \$25–\$30/hr | 2026-12-09 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) |
@@ -235,7 +237,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Rescale | Software Engineer Intern - AI | Remote in USA |  | US citizenship, US person, No sponsorship | \$48.45/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application?embed=true) |
 | 🔥 Snap | Research Intern | Bellevue, WA | Summer 2027 |  | \$51.92–\$57.69/hr | 2026-12-03 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689) |
 | Sunday Robotics | Robotics Systems Engineer Intern | Redwood City, CA | Winter/Spring 2027 |  | \$35/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true) |
-| T-Mobile | Software Engineering AI & Data Intelligence Intern | Bellevue, WA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-03 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
 | Teza Technologies | Quantitative Research Intern | Austin, TX | Summer 2027 |  |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true) |
 | University Corporation for Atmospheric Research | Student Intern | Remote in USA, Boulder, CO | Summer 2027 | No sponsorship | \$23.41–\$28.32/hr | 2026-12-03 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) |
 | US Foods | Application Developer Intern | Rosemont, IL | Summer 2027 | No sponsorship |  | 2026-12-03 | [Apply](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447) |
@@ -418,7 +419,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Bandwidth | Software Engineer Intern | Raleigh, NC | Summer 2027 |  |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414448) |
 | Advanced Energy | Firmware Engineer Intern | Fort Collins, CO | Winter/Spring 2027 |  | \$26–\$36/hr | 2026-11-24 | [Apply](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1453648400/?ats=successfactors) |
 | 🔥 ASML | Software Engineer Intern | San Diego, CA | Summer 2026 |  | \$18–\$56/hr | 2026-11-24 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00357859) |
-| ASML | Timing and Energy Software Intern | San Diego, CA |  | US work auth | \$18–\$48/hr | 2026-11-24 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Software_J-00358478) |
 | First PREMIER Bank | IT Architecture Intern | Sioux Falls, SD |  |  |  | 2026-11-24 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547) |
 | Harvard Companies | AI Engineering Intern | Miami, FL |  |  | \$20/hr | 2026-11-24 | [Apply](https://corporate-harvard.icims.com/jobs/41029/job?mobile=true&needsRedirect=false) |
 | KLA | Computational & Electromagnetics Intern | Ann Arbor, MI |  |  |  | 2026-11-24 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-3) |
@@ -461,7 +461,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Red Bull | RBII Team Analysis Intern | Morristown, NJ | Winter/Spring 2027 |  |  | 2026-11-22 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163139439) |
 | ASML | AI Engineer Co-op Intern | San Diego, CA |  |  |  | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--AI-Engineer_J-00358475) |
 | ASML | Data & AI Intern - Controls | San Diego, CA |  | US work auth |  | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Data---AI--Controls_J-00357861) |
-| ASML | Diagnostics Engineer Intern | Hillsboro, OR | Summer 2026 | US citizenship, No sponsorship |  | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---Diagnostics-Engineer_J-00358468) |
 | Contoro | Robotics Software Engineer Intern - Autonomy - Automation | Austin, TX |  |  |  | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434/application?embed=true) |
 | Federal Home Loan Bank of Dallas | Digital Transformation Intern | Irving, TX | Summer 2027 |  |  | 2026-11-22 | [Apply](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/XMLNAME-2027-Summer-Digital-Transformation-Intern_REQ-457) |
 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern | Indianapolis, IN |  |  |  | 2026-11-22 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |
