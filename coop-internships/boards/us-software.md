@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**706 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 12:41 ET
+**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -34,7 +34,6 @@ Software, data, and AI co-ops and internships in the United States.
 | IDEMIA | Full Stack Software Engineer Intern | Eden Prairie, MN | Summer 2027 |  | \$25/hr | 2026-12-10 | [Apply](https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false) |
 | John Deere | Student Data Science and Engineering Intern - Data Science and Engineering | Urbandale, IA, Ames, IA |  | No sponsorship | \$15–\$40/hr | 2026-12-10 | [Apply](https://johndeere.eightfold.ai/careers/job/137484901046) |
 | Southwest Power Pool | IT Corporate Applications Internship - Programmer/Developer | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) |
-| Atlantic Health System | Data Management Intern - Clinical Education | Morristown, NJ | Summer 2027 | US citizenship | \$18.50–\$28.88/hr | 2026-12-10 | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35132) |
 | Tactile Medical | Integration Engineer Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) |
 | Bosch Home Comfort | AI Integration Intern | Albion, IN |  | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) |
 | Legend Biotech | Master Data Management & Governance Intern | Raritan, NJ |  | US work auth |  | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762592005) |

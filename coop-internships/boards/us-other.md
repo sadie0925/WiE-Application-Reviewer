@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**267 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 12:41 ET
+**266 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -276,4 +276,3 @@ Other co-ops and internships in the United States (not software).
 | Entegris | Product Management Intern | Colorado Springs, CO | Summer 2027 | No sponsorship | \$20–\$30/hr | 2026-11-11 | [Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838) |
 | Vizient | Contract Operations Intern - Analytics | Irving, TX | Summer 2027 |  | \$25/hr | 2026-11-11 | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Contract-Operations---Analytics_36238R-1) |
 | 🔥 Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | Summer 2027 | US work auth | \$53–\$57/hr | 2026-11-11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008) |
-| 🔥 Lightmatter | Analog Engineering Intern | Mountain View, CA | Summer 2027 |  | \$53–\$57/hr | 2026-11-11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008) |

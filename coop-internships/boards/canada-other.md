@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**22 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 12:41 ET
+**21 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -22,7 +22,6 @@ Other co-ops and internships in Canada (not software).
 | Intercept | Product Co-op | Toronto, ON, Canada | Summer 2027 |  |  | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/48/) |
 | 🔥 Bank of Montreal | Business Analyst Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-11-26 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3) |
 | 🔥 Bank of Montreal | Product Associate Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-11-26 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2) |
-| Zynga | Product Manager Intern | Toronto, ON, Canada |  |  | CA\$32–CA\$36/hr | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264895004) |
 | 🔥 NVIDIA | Product Management MBA Intern - GenAI Data Strategy | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) |
 | Method | Product Management Intern | Remote in USA, Santa Clara, CA (+2) | Summer 2027 |  | \$20/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/method/jobs/8207585003) |
 | Avnan | Electronics Engineering Technologist Co-op | Mississauga, ON, Canada | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://avnan.bamboohr.com/careers/125/) |

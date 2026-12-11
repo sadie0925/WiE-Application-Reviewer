@@ -4422,26 +4422,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"22ff0cf6-2339-47c9-8b16-a79a55fb0582": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796873669,
-"functions": [
-"Product Management",
-"Product"
-],
-"page_checked": 1796874367,
-"page_pay": "$32–$36/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$32–$36/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "2319d4da-2427-470b-8a60-d20b403641b7": {
 "auth": [
 "US work auth",
@@ -6370,31 +6350,6 @@
 "page_tries": 1,
 "page_v": 3,
 "pay": "$29–$49/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
-"300cfbb1-e6f0-4949-92fa-e869adb57056": {
-"auth": [
-"US work auth",
-"US citizenship"
-],
-"desc_terms": "Summer 2027",
-"fetched": 1796946029,
-"functions": [
-"Data Management",
-"Data & Analytics"
-],
-"page_checked": 1796946030,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$18.50–$28.88/hr",
 "pay_src": "fields",
 "seasons": [
 "Summer 2027"
@@ -10684,29 +10639,6 @@
 "seasons": [
 "Summer 2027"
 ],
-"sponsors_h1b": false,
-"v": 4
-},
-"4f4da8e1-5a8f-471d-a330-b79488dcccad": {
-"auth": [
-"US work auth",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1796819770,
-"functions": [
-"Embedded Engineering",
-"Software Engineering"
-],
-"page_checked": 1796873691,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$38/hr",
-"pay_src": "fields",
-"seasons": [],
 "sponsors_h1b": false,
 "v": 4
 },
@@ -28955,28 +28887,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"cb97248f-6ae3-4ec9-ad6e-72e4f688e819": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874353,
-"functions": [
-"Hardware Engineering",
-"Silicon & ASIC Design"
-],
-"page_checked": 1796875237,
-"page_pay": "$53–$57/hr",
-"page_src": "structured",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$53–$57/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
 "cba362ef-ddcb-4538-93b1-958804f255f3": {
 "auth": [
 "US citizenship"
@@ -31738,7 +31648,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797012034,
+"page_checked": 1797012622,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
