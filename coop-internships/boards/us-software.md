@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**697 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 17:21 ET
+**694 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -704,6 +704,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Zotec Partners | Software Engineer Intern | Carmel, IN |  |  |  | 2026-11-11 | [Apply](https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern) |
 | Zotec Partners | Software Engineer Intern - Rci | Carmel, IN |  |  |  | 2026-11-11 | [Apply](https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI) |
 | 🔥 Meta | Research Scientist Intern - LLM Memory and Skills | Seattle, WA, Bellevue, WA |  |  | \$44–\$73/hr | 2026-11-11 | [Apply](https://www.metacareers.com/jobs/1676116714093186) |
-| Bask Health | Backend Engineer Intern - Backend Engineering | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/98DB106D88/apply) |
-| Bask Health | Product Engineering Intern | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/1C108B16E2/apply) |
-| Bask Health | Software Engineer Intern | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/apply) |

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 17:21 ET
+**443 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -34,7 +34,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | General Dynamics Mission Systems | Software Engineer Entry Level for Crypto and Cross Domain Solutions | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$37–\$42/hr | 2026-12-09 | [Apply](https://careers-gdms.icims.com/jobs/89328/job?mobile=true&needsRedirect=false) |
 | Liberty University | Software Developer 1 | Remote in USA |  |  | \$34–\$41/hr | 2026-12-09 | [Apply](https://liberty.wd5.myworkdayjobs.com/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531) |
 | 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-09 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189505) |
-| 🔥 Topline Pro | Software Engineer - Associate | Boston, MA |  |  | \$43–\$62/hr | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b/application?embed=true) |
 | Sinclair | Associate Engineer - Software Development | Seattle, WA |  | No sponsorship | \$44/hr | 2026-12-09 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) |
 | Global Lending Services | Software Developer | Greenville, SC |  | US work auth |  | 2026-12-09 | [Apply](https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98/apply) |
 | 🔥 Amazon | Forward Deployed Engineer - AWS SDE Early Career | Boston, MA, Seattle, WA (+1) |  |  | \$62–\$71/hr | 2026-12-09 | [Apply](https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) |
@@ -381,7 +380,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 KLA | System Software Engineer - Distributed Computing | Milpitas, CA |  |  | \$55–\$94/hr | 2026-10-28 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Software-Engineer---Distributed-Computing_2642720) |
 | 🔥 KLA Corporation | System Software Engineer - Distributed Computing | Milpitas, CA |  |  | \$55–\$94/hr | 2026-10-28 | [Apply](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/System-Software-Engineer---Distributed-Computing_2642720-1) |
 | 🔥 TSC | Junior Software Engineer | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$39–\$56/hr | 2026-10-28 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896) |
-| 🔥 Amazon | Software Developer Engineer - Product Knowledge Store | Seattle, WA, United States |  |  | \$69–\$93/hr | 2026-10-28 | [Apply](https://amazon.jobs/en/jobs/10590471/software-dev-engineer-product-knowledge-store) |
 | 🔥 AMD | Distributed Systems Software Engineer - Collectives | Austin, TX, San Jose, CA |  | No sponsorship | \$72–\$124/hr | 2026-10-28 | [Apply](https://careers.amd.com/jobs/93894?icims=1) |
 | 🔥 Oxbridge Health | AI Engineer | Norwalk, CT |  |  | \$38–\$53/hr | 2026-10-28 | [Apply](https://ats.rippling.com/oxbridge-health/jobs/196c59b6-8360-4766-a205-f873a3d2c2f4) |
 | Emerson Electric | Software Engineer | Austin, TX |  |  |  | 2026-10-27 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013042) |

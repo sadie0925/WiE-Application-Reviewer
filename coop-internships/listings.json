@@ -4810,38 +4810,6 @@
     ]
   },
   {
-    "id": "4c847c3f-a754-4499-abd1-a0c6ece8013a",
-    "company_name": "Topline Pro",
-    "company_url": "https://simplify.jobs/c/ToplinePro",
-    "title": "Software Engineer - Associate",
-    "url": "https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b/application?embed=true",
-    "locations": [
-      "Boston, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796860800,
-    "date_updated": 1796946302,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$43–$62/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "747a490e-a9e2-4169-88b4-80abd4e7a87e",
     "company_name": "UMB",
     "company_url": "https://simplify.jobs/c/UMB",
@@ -38123,40 +38091,6 @@
     ]
   },
   {
-    "id": "2e7a7e4f-0095-41b4-bbda-747c6983d3b9",
-    "company_name": "Texas Instruments",
-    "company_url": "https://simplify.jobs/c/Texas-Instruments",
-    "title": "Analog Design Engineer Intern - Gan Device",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020327",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795129640,
-    "date_updated": 1795129796,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering",
-      "Silicon & ASIC Design"
-    ]
-  },
-  {
     "id": "4949198a-9f8d-4f14-95e0-a77b50812c7f",
     "company_name": "Ralliant",
     "company_url": "https://simplify.jobs/c/Ralliant",
@@ -47945,40 +47879,6 @@
     ]
   },
   {
-    "id": "a108ad1b-5f10-4f6c-ae91-95ca1c4d865e",
-    "company_name": "Bask Health",
-    "company_url": "https://simplify.jobs/c/Bask-Health",
-    "title": "Backend Engineer Intern - Backend Engineering",
-    "url": "https://apply.workable.com/bask-health-1/j/98DB106D88/apply",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794438468,
-    "date_updated": 1794438671,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "74d82beb-3517-4872-9c8b-d941ed96a360",
     "company_name": "Bask Health",
     "company_url": "https://simplify.jobs/c/Bask-Health",
@@ -48037,38 +47937,6 @@
     ]
   },
   {
-    "id": "60be7de4-e01f-4279-9e3b-cbba3d97c638",
-    "company_name": "Bask Health",
-    "company_url": "https://simplify.jobs/c/Bask-Health",
-    "title": "Product Engineering Intern",
-    "url": "https://apply.workable.com/bask-health-1/j/1C108B16E2/apply",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794438468,
-    "date_updated": 1794438548,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "f2780a21-a21c-43d2-97ce-2c496ab82c90",
     "company_name": "Bask Health",
     "company_url": "https://simplify.jobs/c/Bask-Health",
@@ -48086,38 +47954,6 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "9582c4ee-4d88-47d4-8b67-db20474e723a",
-    "company_name": "Bask Health",
-    "company_url": "https://simplify.jobs/c/Bask-Health",
-    "title": "Software Engineer Intern",
-    "url": "https://apply.workable.com/bask-health-1/j/E81C7F7D3B/apply",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794438468,
-    "date_updated": 1794438661,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
     "program": "cs",
     "detail_pay": "",
     "detail_auth": [],
@@ -51631,38 +51467,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "4b410012-08f3-48f8-8a2a-d71ca89a4191",
-    "company_name": "Amazon",
-    "company_url": "https://simplify.jobs/c/Amazon",
-    "title": "Software Developer Engineer - Product Knowledge Store",
-    "url": "https://amazon.jobs/en/jobs/10590471/software-dev-engineer-product-knowledge-store",
-    "locations": [
-      "Seattle, WA",
-      "United States"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793226272,
-    "date_updated": 1793226456,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$69–$93/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
       "Software Engineering"
     ]
   },
