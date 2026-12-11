@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**707 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 11:41 ET
+**706 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 12:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -401,7 +401,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Tombras | Data Science Intern | Knoxville, TN | Winter/Spring 2027 |  | \$18/hr | 2026-11-25 | [Apply](https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9) |
 | ManTech | C++ Developer Intern | Lexington Park, MD | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-11-25 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67268) |
 | 🔥 Tesla | Robotics Audio DSP Engineer Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://www.tesla.com/careers/search/job/291227) |
-| Zynga | Yield Analyst Intern | San Mateo, CA |  |  | \$32–\$40/hr | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255459004) |
 | Zynga | Ad Research & Measurement Intern | San Mateo, CA |  |  | \$32–\$38/hr | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6266006004) |
 | IXL Learning | Software Engineer Intern | San Mateo, CA | Summer 2026 |  | \$29–\$46/hr | 2026-11-25 | [Apply](https://www.ixl.com/company/jobs?gh_jid=8963039002) |
 | Veolia | Energy Management Co-op | Boston, MA |  |  | \$24/hr | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163751559) |

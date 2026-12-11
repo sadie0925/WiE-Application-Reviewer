@@ -27544,41 +27544,6 @@
     ]
   },
   {
-    "id": "07255f06-1e08-4a67-abbf-a8dac5a584c7",
-    "company_name": "Zynga",
-    "company_url": "https://simplify.jobs/c/Zynga",
-    "title": "Yield Analyst Intern",
-    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255459004",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795645544,
-    "date_updated": 1796083211,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$32–$40/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
     "id": "71855459-4bcb-456d-afed-5bd14dba5312",
     "company_name": "Zynga",
     "company_url": "https://simplify.jobs/c/Zynga",
@@ -51809,37 +51774,6 @@
     "functions": [
       "AI Application Engineering",
       "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "0405cce9-0d25-4dd2-b6ef-9cfe7bb03f89",
-    "company_name": "Mitel Networks",
-    "company_url": "https://simplify.jobs/c/Mitel-Networks",
-    "title": "Junior Full Stack Web Developer",
-    "url": "https://mitel.wd3.myworkdayjobs.com/mitelcareers/job/Ottawa/Junior-Full-Stack-Web-Developer_R013211",
-    "locations": [
-      "Ottawa, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793318400,
-    "date_updated": 1793398325,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Frontend Engineering",
       "Software Engineering"
     ]
   },
