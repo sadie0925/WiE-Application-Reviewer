@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**23 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 22:01 ET
+**22 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 22:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -13,7 +13,6 @@ Other co-ops and internships in Canada (not software).
 | Royal Bank of Canada | Technology & Operations Co-op - Technical Systems Analyst | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814) |
 | Royal Bank of Canada | Technology & Operations Intern | Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764) |
 | Marvell | Digital IC Design Intern Co-op - BS/MS | Ottawa, ON, Canada | Summer 2027 | US citizenship | CA\$32–CA\$43/hr | 2026-12-08 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648) |
-| Kepler Communications | FPGA Digital Design Engineer Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$29.75–CA\$39/hr | 2026-12-08 | [Apply](https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply) |
 | 🔥 NVIDIA | Product Management MBA Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-12-06 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) |
 | Saputo | Business Intelligence Analyst Intern - Finance & HR Solutions | Montreal, QC, Canada |  |  | CA\$21.90/hr | 2026-12-06 | [Apply](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Montral-QC/Intern--Business-Intelligence-Analyst-Finance---HR-Solutions_JR68380) |
 | Kawartha Dairy | Sales Analytics Student Intern - Sales Strategy & Business Analytics | Kawartha Lakes, ON, Canada | Summer 2027 | Canada work auth |  | 2026-12-04 | [Apply](https://kawartha.bamboohr.com/careers/694/) |

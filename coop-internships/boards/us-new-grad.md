@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**456 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 22:01 ET
+**453 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 22:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -114,7 +114,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 PayPal | Machine Learning Engineer | San Jose, CA |  | No sponsorship | \$62–\$73/hr | 2026-12-02 | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483) |
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  | Sponsors | \$35–\$53/hr | 2026-12-02 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780) |
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  | Sponsors | \$35–\$53/hr | 2026-12-02 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778) |
-| Cummins | Electronic Systems Engineer - Software | Columbus, IN |  |  |  | 2026-12-02 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434901) |
 | Red Arch Solutions | Junior Software Engineer | Annapolis Junction, MD |  | US clearance, No sponsorship | \$43–\$50/hr | 2026-12-02 | [Apply](https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer) |
 | Marcus Thomas | Associate Data Engineer | Cleveland, OH |  | No sponsorship, US work auth | \$31–\$36/hr | 2026-12-02 | [Apply](https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92) |
 | Space Dynamics Laboratory | Software Engineer | Logan, UT |  | US clearance | \$34–\$50/hr | 2026-12-02 | [Apply](https://spacedynamicslaboratory.applytojob.com/apply/lyGLfHnIwb/Software-Engineer) |
@@ -129,7 +128,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Affirm | Software Engineer 1 - Fullstack - Disputes Platform | Remote in USA |  |  | \$55–\$87/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) |
 | Axos Bank | AI Automation Developer | San Diego, CA |  | US citizenship | \$30/hr | 2026-12-01 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/AI-Automation-Developer---JBATA_JR6053) |
 | 🔥 Niagara Bottling | Systems Development Engineer 1 | Diamond Bar, CA |  |  | \$40–\$59/hr | 2026-12-01 | [Apply](https://niagarawater.wd5.myworkdayjobs.com/niagara/job/Corp-Main---Diamond-Bar-CA/Systems-Development-Engineer-I_R57494) |
-| Nike | Software Engineer 1 - CP&I | Beaverton, OR |  |  |  | 2026-12-01 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300) |
 | 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-01 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189210) |
 | 🔥 RTX | Associate Software Engineer 1 - CDS - Engine System Software | East Hartford, CT |  | US clearance, US citizenship | \$28–\$52/hr | 2026-12-01 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098) |
 | 🔥 ATA Engineering | Engineering Software Programmer | Lakewood, CO, Huntsville, AL (+1) |  | US citizenship, US person | \$41–\$60/hr | 2026-12-01 | [Apply](https://ataengineering.applytojob.com/apply/EvvzVh9qKF/Engineering-Software-Programmer) |
@@ -208,7 +206,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Garmin | Software Engineer 1 | Salem, OR |  |  |  | 2026-11-20 | [Apply](https://careers.garmin.com/jobs/21486?icims=1&lang=en-us) |
 | Vertex Service Partners | Junior AI Engineer | Charlotte, NC |  |  |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009) |
 | 🔥 STR | Software Engineer | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$53–\$67/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727237006) |
-| 🔥 Zscaler | Software Development Engineer | Santa Clara, CA |  |  | \$49–\$70/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5283494007) |
 | Further | Analytics Developer New Grad | Cleveland, OH |  | No sponsorship | \$31–\$33/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002) |
 | Further | Entry-Level AI/Data Engineer | Cleveland, OH |  | No sponsorship | \$31–\$33/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002) |
 | Further | Entry Level Developer New Grad | Dallas, TX |  | No sponsorship | \$33–\$34/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002) |

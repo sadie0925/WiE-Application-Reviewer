@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 22:01 ET
+**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 22:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| BioMarin | Data Management Science Intern | Remote in USA | Summer 2027 |  | \$24–\$50/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) |
 | Hologic | Software Engineer Co-op | Marlborough, MA | Winter/Spring 2027 |  | \$26–\$28/hr | 2026-12-10 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) |
 | 🔥 Lucid Motors | ADAS Product Benchmarking & Analytics Intern | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-12-10 | [Apply](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) |
 | Ascension | Data Science Intern | Remote in USA |  |  |  | 2026-12-10 | [Apply](https://jobs.ascension.org/us/en/job/38800) |
@@ -46,6 +47,7 @@ Software, data, and AI co-ops and internships in the United States.
 | General Dynamics Information Technology | Data Analytics Associate Internship | Chantilly, VA | Summer 2027 | US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857) |
 | General Dynamics Information Technology | Software Development Intern | Chantilly, VA | Summer 2027 | US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859) |
 | General Dynamics Mission Systems | Systems Engineer Intern | Dedham, MA |  |  | \$27.50–\$30.70/hr | 2026-12-09 | [Apply](https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false) |
+| Hewlett Packard Enterprise | Cloud Developer Intern | Sunnyvale, CA |  |  | \$35–\$46/hr | 2026-12-09 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074) |
 | Johnson Controls | Software Engineer Intern | Glendale, WI | Summer 2027 | US citizenship, No sponsorship | \$20–\$23.50/hr | 2026-12-09 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) |
@@ -235,7 +237,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Intact Insurance Specialty Solutions | Software Developer Intern | Quincy, MA | Winter/Spring 2026 |  | \$21–\$23/hr | 2026-12-03 | [Apply](https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a) |
 | Sonatype | Software Engineer Intern | Atlanta, GA | Summer 2027 | No sponsorship, US work auth | \$30/hr | 2026-12-03 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply) |
 | 🔥 Meta | Research Scientist Intern - Agentic Robot Policy | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-03 | [Apply](https://www.metacareers.com/jobs/2145755106044175) |
-| 🔥 Meta | Research Scientist Intern - Robotics Sim-to-Real Learning | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-03 | [Apply](https://www.metacareers.com/jobs/2080894872740181) |
 | Vertiv | Software Engineering Intern - Summer 2027 | Austin, TX | Summer 2027 |  |  | 2026-12-03 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087) |
 | Hyundai Motor Company | ADAS Software Engineer Intern | Superior Township, MI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-03 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors) |
 | Pacific Defense | Software Engineer Intern | Mukilteo, WA |  | US citizenship, No sponsorship | \$25–\$27/hr | 2026-12-03 | [Apply](https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply) |
@@ -717,4 +718,3 @@ Software, data, and AI co-ops and internships in the United States.
 | TRC Companies | GIS Intern | Seattle, WA, Houston, TX (+4) | Summer 2027 |  | \$20–\$28/hr | 2026-11-11 | [Apply](https://careers.trccompanies.com/jobs/28698?icims=1&lang=en-us) |
 | The Marzetti Company | AI Solutions Intern - Human Resources | Columbus, OH | Summer 2027 |  |  | 2026-11-11 | [Apply](https://careers.marzetticompany.com/jobs/8128?icims=1&lang=en-us) |
 | 🔥 SHOPLINE | AI Skill Developer Intern | United States |  |  | \$200/hr | 2026-11-11 | [Apply](https://shopline.applytojob.com/apply/Ujgi4rGMS1/AI-Skill-Agent-Skill-Builder-Intern) |
-| 🔥 Riot Games | Data Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$53.41–\$69.28/hr | 2026-11-10 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) |
