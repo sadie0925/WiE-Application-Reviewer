@@ -17129,11 +17129,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797000023,
+"page_checked": 1797021623,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$33.37–$75.96/hr",
 "pay_src": "fields",
@@ -31415,7 +31415,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797021025,
+"page_checked": 1797021623,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
