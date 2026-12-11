@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**709 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 21:41 ET
+**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 22:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -718,4 +718,3 @@ Software, data, and AI co-ops and internships in the United States.
 | The Marzetti Company | AI Solutions Intern - Human Resources | Columbus, OH | Summer 2027 |  |  | 2026-11-11 | [Apply](https://careers.marzetticompany.com/jobs/8128?icims=1&lang=en-us) |
 | 🔥 SHOPLINE | AI Skill Developer Intern | United States |  |  | \$200/hr | 2026-11-11 | [Apply](https://shopline.applytojob.com/apply/Ujgi4rGMS1/AI-Skill-Agent-Skill-Builder-Intern) |
 | 🔥 Riot Games | Data Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$53.41–\$69.28/hr | 2026-11-10 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) |
-| 🔥 TikTok | Machine Learning Engineer Intern | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-11-10 | [Apply](https://lifeattiktok.com/search/7706693387932633397) |
