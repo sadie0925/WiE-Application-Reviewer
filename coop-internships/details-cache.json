@@ -7113,26 +7113,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"36e6d23c-4ded-42d3-b2a4-30e860836348": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874353,
-"functions": [
-"AI Research",
-"AI & Machine Learning"
-],
-"page_checked": 1796875236,
-"page_pay": "$44–$73/hr",
-"page_src": "embedded",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "371f3fc2-df75-4478-a3c1-902ce972609f": {
 "auth": [],
 "desc_terms": "",
@@ -13463,11 +13443,11 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797009028,
+"page_checked": 1797031222,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 9,
+"page_tries": 10,
 "page_v": 3,
 "pay": "$31–$36/hr",
 "pay_src": "fields",
@@ -17368,11 +17348,11 @@
 "functions": [
 "Hardware Engineering"
 ],
-"page_checked": 1797009028,
+"page_checked": 1797031222,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 9,
+"page_tries": 10,
 "page_v": 3,
 "pay": "$66–$91/hr",
 "pay_src": "fields",
@@ -29971,11 +29951,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1797009028,
+"page_checked": 1797031222,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 9,
+"page_tries": 10,
 "page_v": 3,
 "pay": "$40–$72/hr",
 "pay_src": "fields",
@@ -31273,7 +31253,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797030627,
+"page_checked": 1797031222,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
