@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**267 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 21:11 ET
+**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -133,7 +133,6 @@ Other co-ops and internships in the United States (not software).
 | Trimble | Product Management Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$34.04/hr | 2026-11-30 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296) |
 | Trimble | Product Management Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$34.04/hr | 2026-11-30 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295) |
 | Veradigm | Product Management Intern | Raleigh, NC | Winter/Spring 2027 | No sponsorship, US work auth, Canada work auth |  | 2026-11-30 | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) |
-| Space Dynamics Laboratory | Quantum-Optical Technician Intern | Albuquerque, NM | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://spacedynamicslaboratory.applytojob.com/apply/3yNqiitYDB/QuantumOptical-Technician-Intern) |
 | Washington Nationals | Major League Operations Intern | Washington, DC | Summer 2027 | US work auth | \$18.40/hr | 2026-11-30 | [Apply](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72) |
 | 🔥 Meta | Research Scientist Intern - Optical Metrology | Redmond, WA |  |  |  | 2026-11-30 | [Apply](https://www.metacareers.com/jobs/1454731929468335) |
 | Paccar | Electrical Validation Engineering Intern | Mount Vernon, WA | Summer 2027 |  | \$25–\$30/hr | 2026-11-30 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors) |
@@ -173,7 +172,6 @@ Other co-ops and internships in the United States (not software).
 | Seasats | Electronics Engineering Intern | San Diego, CA | Winter/Spring 2027 | US citizenship, US person, No sponsorship | \$30/hr | 2026-11-23 | [Apply](https://seasats.breezy.hr/p/58eb0549bc6d/apply) |
 | L3Harris Technologies | Specialist, Integration/Test Engineering Intern | Greenville, TX |  | US clearance, No sponsorship |  | 2026-11-23 | [Apply](https://jobs.l3harris.com/job/Greenville-(DoD-SkillBridge),-Specialist,-IntegrationTest-Engineering-TX-75402/1452921700/?ats=successfactors) |
 | ASML | Electrical Engineer Intern | Wilton, CT | Summer 2027 | No sponsorship, US work auth | \$18–\$48/hr | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00358102) |
-| Badger Meter | Business Analyst Intern | Milwaukee, WI | Summer 2026 |  |  | 2026-11-22 | [Apply](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Business-Analytics-Intern_4677) |
 | Electric Power Engineers | Product Management Intern | Austin, TX | Summer 2026 |  | \$20–\$40/hr | 2026-11-22 | [Apply](https://careers-epeconsulting.icims.com/jobs/2449/job?mobile=true&needsRedirect=false) |
 | First Resonance | Product Management Intern | El Segundo, CA | Summer 2027 | US citizenship, US person | \$30–\$35/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741/application?embed=true) |
 | Illumio | Product Management Intern - Solution Economics | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$37/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101/application?embed=true) |

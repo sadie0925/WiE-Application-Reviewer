@@ -2322,6 +2322,28 @@
 "sponsors_h1b": false,
 "v": 4
 },
+"11dd9b32-ae9e-460c-958f-69deff33ee49": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1796956824,
+"functions": [
+"Full-Stack Engineering",
+"Software Engineering"
+],
+"page_checked": 1796956824,
+"page_pay": "",
+"page_src": "",
+"page_status": 403,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
 "11f4ffec-8602-40ac-b28a-7e926f238340": {
 "auth": [
 "US work auth"
@@ -3727,11 +3749,11 @@
 "Hardware Engineering",
 "Board & Electronics Design"
 ],
-"page_checked": 1796934629,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 5,
+"page_checked": 1796956824,
+"page_pay": "$18.50–$41.50/hr",
+"page_src": "visible",
+"page_status": 200,
+"page_tries": 6,
 "page_v": 3,
 "pay": "$18.50–$41.50/hr",
 "pay_src": "fields",
@@ -11891,6 +11913,28 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"5790dda3-bf43-4374-8285-0e489f257cc6": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1796956824,
+"functions": [
+"Embedded Engineering",
+"Software Engineering"
+],
+"page_checked": 1796956824,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$26–$28/hr",
+"pay_src": "fields",
+"seasons": [
+"Spring 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
 "57adff29-a237-40f3-ac3f-a81367ed791b": {
 "auth": [],
 "desc_terms": "",
@@ -15356,6 +15400,30 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"6fc6923a-dcf3-42fe-b3d5-da5f791dfacc": {
+"auth": [
+"US clearance"
+],
+"desc_terms": "",
+"fetched": 1796956824,
+"functions": [
+"Full-Stack Engineering",
+"Software Engineering"
+],
+"page_checked": 1796956824,
+"page_pay": "$25–$52/hr",
+"page_src": "visible",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$25.43–$51.92/hr",
+"pay_src": "fields",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
 "6fdafa9b-5cfa-42af-a06c-8507c8b2f10b": {
 "auth": [
 "US citizenship",
@@ -17462,53 +17530,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"7bba44fc-29f8-4cbe-8b36-2735184c82cf": {
-"auth": [
-"US work auth",
-"US citizenship"
-],
-"desc_terms": "Summer 2027",
-"fetched": 1796819769,
-"functions": [
-"Data Analysis",
-"Data & Analytics"
-],
-"page_checked": 1796940628,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 6,
-"page_v": 3,
-"pay": "$22–$25.50/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
-"7bbf679c-370e-4435-8b60-adfa50fe1611": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796873670,
-"functions": [
-"Data Analysis",
-"Data & Analytics"
-],
-"page_checked": 1796940633,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 6,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [
-"Summer 2026"
-],
-"sponsors_h1b": null,
-"v": 4
-},
 "7bea3e7f-e636-4538-a09d-41867842463f": {
 "auth": [
 "US work auth",
@@ -18052,30 +18073,6 @@
 "pay": "$43–$60/hr",
 "pay_src": "fields",
 "seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
-"807bc82d-e1c8-4e78-ad2d-2530a445bb5c": {
-"auth": [
-"US citizenship",
-"US clearance"
-],
-"desc_terms": "Winter/Spring 2027",
-"fetched": 1796819772,
-"functions": [
-"Hardware Engineering"
-],
-"page_checked": 1796874362,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [
-"Spring 2027"
-],
 "sponsors_h1b": false,
 "v": 4
 },
@@ -31926,7 +31923,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796956227,
+"page_checked": 1796956824,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -35425,6 +35422,30 @@
 "pay_src": "",
 "seasons": [],
 "sponsors_h1b": false,
+"v": 4
+},
+"f60e4df6-5518-4539-9d01-b5bd965bf2f6": {
+"auth": [
+"No sponsorship"
+],
+"desc_terms": "",
+"fetched": 1796956824,
+"functions": [
+"Data Analysis",
+"Data & Analytics"
+],
+"page_checked": 1796956824,
+"page_pay": "$53–$72/hr",
+"page_src": "visible",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$53–$72/hr",
+"pay_src": "fields",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": true,
 "v": 4
 },
 "f62f44db-1bc9-4f81-9a67-eb12d2f6a363": {
