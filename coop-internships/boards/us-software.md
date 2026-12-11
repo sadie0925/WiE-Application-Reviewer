@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 05:11 ET
+**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Atlas Copco Group | Applications Engineer Intern - AI | Houston, TX |  |  | \$22–\$26/hr | 2026-12-11 | [Apply](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors) |
+| Atlas Copco Group | Business Intelligence Intern | Rock Hill, SC |  |  | \$20–\$22/hr | 2026-12-11 | [Apply](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors) |
 | 🔥 TikTok | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | Summer 2027 |  | \$45–\$60/hr | 2026-12-11 | [Apply](https://lifeattiktok.com/search/7716921021072296245) |
 | BNSF Railway | Tech Intern | Remote in USA, Fort Worth, TX | Summer 2027 | No sponsorship, US work auth | \$38/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) |
 | BioMarin | Data Management Science Intern | Remote in USA | Summer 2027 |  | \$24–\$50/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) |
@@ -68,7 +70,6 @@ Software, data, and AI co-ops and internships in the United States.
 | International | Engineer Intern | Lisle, IL |  | US citizenship, No sponsorship | \$27–\$32/hr | 2026-12-09 | [Apply](https://careers.international.com/jobs/62132?icims=1&lang=en-us) |
 | Smartsheet | Software Engineer Intern - Agent Engineering | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
 | Post Holdings | Applied Analytics Intern | St. Louis, MO | Summer 2027 |  |  | 2026-12-09 | [Apply](https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us) |
-| M.C. Dean | Software Engineer Intern | Tysons, VA |  |  | \$18–\$28/hr | 2026-12-09 | [Apply](https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us) |
 | Forward Networks | Productivity Engineering Intern | Santa Clara, CA | Summer 2027 |  | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) |
 | Forward Networks | Software Engineer Intern - Java - Apps Team | Santa Clara, CA | Summer 2027 |  | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) |
 | Forward Networks | AI Engineering Intern | Santa Clara, CA | Summer 2027 |  | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) |
@@ -250,6 +251,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Draper | Systems Engineer Intern | Cambridge, MA | Summer 2027 |  | \$20–\$45/hr | 2026-12-02 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1) |
 | Environmental Defense Fund | Flood Resilience Intern | New Orleans, LA, Remote in USA | Summer 2027 |  | \$18/hr | 2026-12-02 | [Apply](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801) |
 | General Dynamics Information Technology | Technical Writer / Data Analytics Analyst Intern | Bossier City, LA | Summer 2027 | US citizenship, No sponsorship | \$18.22–\$24.15/hr | 2026-12-02 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170) |
+| General Dynamics Mission Systems | Data Engineering and Analytics Intern | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$29.25/hr | 2026-12-02 | [Apply](https://careers-gdms.icims.com/jobs/78113/job?mobile=true&needsRedirect=false) |
 | GlobalFoundries | Commercial Data & Insights Intern | Austin, TX, Santa Clara, CA | Summer 2027 |  | \$20–\$40/hr | 2026-12-02 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230) |
 | Jabil | Software Engineer Intern - Power Electronics | St. Petersburg, FL | Summer 2027 |  |  | 2026-12-02 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637) |
 | KLA | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1) |
@@ -614,6 +616,7 @@ Software, data, and AI co-ops and internships in the United States.
 | University of Texas at Austin | DSR Lab Data Student Assistant Intern | Austin, TX | Winter/Spring 2027 | US work auth | \$15/hr | 2026-11-17 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050078) |
 | 🔥 Toyota Research Institute | Robotics Intern - Agentic Robotics | Cambridge, MA |  |  | \$40–\$63/hr | 2026-11-17 | [Apply](https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49/apply) |
 | Texas Instruments | Analog IC Design Engineer Intern - AI/ML | Dallas, TX |  |  |  | 2026-11-17 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319) |
+| APEX Analytix | Product Management Intern - DevOps | Greensboro, NC | Summer 2027 |  |  | 2026-11-17 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164) |
 | Falcomm | AI/ML Software Engineer Graduate Intern - AI/CAD Integration | Atlanta, GA | Winter/Spring 2027 | US citizenship, US person, No sponsorship |  | 2026-11-17 | [Apply](https://apply.workable.com/falcomm/j/41F139E6F7/apply) |
 | Falcomm | AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration | Atlanta, GA | Winter/Spring 2027 | US citizenship, US person |  | 2026-11-17 | [Apply](https://apply.workable.com/falcomm/j/64D0E86EFE/apply) |
 | Exowatt | Robotics & Physical AI Intern | Miami, FL | Winter/Spring 2027 |  |  | 2026-11-17 | [Apply](https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c/apply) |
