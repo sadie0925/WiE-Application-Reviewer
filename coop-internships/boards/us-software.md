@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 02:11 ET
+**703 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 02:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -324,7 +324,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA |  | US person, US work auth | \$25–\$30/hr | 2026-11-30 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
 | Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern | Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) |
 | Grand Canyon Education | K12 Educational Development Intern - Data Analytics Student Worker | Phoenix, AZ |  |  |  | 2026-11-30 | [Apply](https://gcu.wd1.myworkdayjobs.com/GCEC/job/AZ-Phoenix/K12-Educational-Development---Data-Analytics-Student-Worker--NFWS-_R000069921-1) |
-| PricewaterhouseCoopers (PwC) | State and Local Tax Intern - Salt - Data Engineering | Houston, TX, Washington, DC (+3) | Summer 2027 | No sponsorship | \$29.25–\$48/hr | 2026-11-30 | [Apply](https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD) |
 | RaceTrac | Compliance Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169) |
 | RaceTrac | Data Science Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1) |
 | RaceTrac | Enterprise Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040) |
@@ -714,4 +713,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Woolpert | Aviation Modeling & Simulation Intern | San Rafael, CA, Berkeley, CA | Summer 2027 | No sponsorship, US work auth | \$23–\$27/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4430700009) |
 | TRC Companies | GIS Intern | Seattle, WA, Houston, TX (+4) | Summer 2027 |  | \$20–\$28/hr | 2026-11-11 | [Apply](https://careers.trccompanies.com/jobs/28698?icims=1&lang=en-us) |
 | The Marzetti Company | AI Solutions Intern - Human Resources | Columbus, OH | Summer 2027 |  |  | 2026-11-11 | [Apply](https://careers.marzetticompany.com/jobs/8128?icims=1&lang=en-us) |
-| 🔥 SHOPLINE | AI Skill Developer Intern | United States |  |  | \$200/hr | 2026-11-11 | [Apply](https://shopline.applytojob.com/apply/Ujgi4rGMS1/AI-Skill-Agent-Skill-Builder-Intern) |

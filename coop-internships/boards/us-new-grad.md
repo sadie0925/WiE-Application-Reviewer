@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 02:11 ET
+**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 02:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -167,7 +167,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | M&T Bank | Technology Development Program - Software Engineering - Identity & Risk Technology | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-24 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Identity---Risk-Technology-_R92451) |
 | 🔥 Parallel Web Systems | Early Career Software Engineer - Developer Experience | Palo Alto, CA |  | Sponsors | \$72–\$144/hr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c/application?embed=true) |
 | 🔥 Sonos | Junior Software Development Engineer - Web | Boston, MA, Seattle, WA |  | No sponsorship, US work auth | \$45–\$56/hr | 2026-11-24 | [Apply](https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912) |
-| Toyota | Software Engineer | Plano, TX |  | No sponsorship, US work auth |  | 2026-11-24 | [Apply](https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Software-Engineer_10332851) |
 | SAIC | Computer Programmer Level 1 | Oklahoma City, OK |  |  |  | 2026-11-24 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619464) |
 | 🔥 Amazon | Front-End Engineer | Seattle, WA |  |  | \$59/hr | 2026-11-24 | [Apply](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) |
 | 🔥 Rubrik | Software Engineer - Data Protection | Palo Alto, CA |  |  | \$63–\$95/hr | 2026-11-24 | [Apply](https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058) |
@@ -268,7 +267,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Fort Bend County | Web Developer - Web Development - Information Technology | Richmond, TX |  |  | \$25/hr | 2026-11-12 | [Apply](https://fortbendcountytx.wd5.myworkdayjobs.com/externalcareers/job/Richmond-TX/Temporary-Position---Web-Development---Information-Technology_JR1694-11-26) |
 | Q2 | Software Engineer | Austin, TX |  | No sponsorship, US work auth |  | 2026-11-12 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-12953) |
 | 🔥 Sierra Nevada Corporation | Software Engineer 1 | Lone Tree, CO |  | US clearance, US citizenship, No sponsorship | \$41–\$57/hr | 2026-11-12 | [Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292) |
-| L3Harris Technologies | Associate – Application Development | Melbourne, FL |  |  |  | 2026-11-12 | [Apply](https://jobs.l3harris.com/job/Melbourne-Associate,-Application-Development-FL-32919/1450263800/?ats=successfactors) |
 | 🔥 Johns Hopkins Applied Physics Laboratory | Mission Modeling, Simulation & Software Engineer New Grad | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$79/hr | 2026-11-12 | [Apply](https://careers.jhuapl.edu/jobs/60029?icims=1&lang=en-us) |
 | Bask Health | Frontend Engineer New Grad | Remote in USA |  |  |  | 2026-11-12 | [Apply](https://apply.workable.com/bask-health-1/j/95FB1074E4/apply) |
 | Bask Health | Junior Design Engineer | Remote in USA |  |  |  | 2026-11-12 | [Apply](https://apply.workable.com/bask-health-1/j/E8EA53DF48/apply) |

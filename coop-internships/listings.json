@@ -22279,45 +22279,6 @@
     ]
   },
   {
-    "id": "730cf9ce-5005-438e-925b-5b713dc4cbbe",
-    "company_name": "PricewaterhouseCoopers (PwC)",
-    "company_url": "https://simplify.jobs/c/PwC",
-    "title": "State and Local Tax Intern - Salt - Data Engineering",
-    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD",
-    "locations": [
-      "Houston, TX",
-      "Washington, DC",
-      "Dallas, TX",
-      "Rosemont, IL",
-      "Chicago, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796083200,
-    "date_updated": 1796166321,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$29.25–$48/hr",
-    "detail_auth": [],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "78b7575c-f47d-4b0c-aa57-ab67637fa11b",
     "company_name": "RaceTrac",
     "company_url": "https://simplify.jobs/c/RaceTrac",
@@ -28331,40 +28292,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "f5de8d35-3ebe-4a7b-9eac-bdc9b583dc88",
-    "company_name": "Toyota",
-    "company_url": "https://simplify.jobs/c/Toyota",
-    "title": "Software Engineer",
-    "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Software-Engineer_10332851",
-    "locations": [
-      "Plano, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795564800,
-    "date_updated": 1795753261,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
       "Software Engineering"
     ]
   },
@@ -46208,38 +46135,6 @@
     ]
   },
   {
-    "id": "f4ec82de-4ab6-4118-8c14-2c5068dbf3c2",
-    "company_name": "L3Harris Technologies",
-    "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
-    "title": "Associate – Application Development",
-    "url": "https://jobs.l3harris.com/job/Melbourne-Associate,-Application-Development-FL-32919/1450263800/?ats=successfactors",
-    "locations": [
-      "Melbourne, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794527520,
-    "date_updated": 1794527641,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Management",
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "9e4b5f94-6379-451c-bb60-f4b9e11ad685",
     "company_name": "Bask Health",
     "company_url": "https://simplify.jobs/c/Bask-Health",
@@ -48543,38 +48438,6 @@
     "track": "new_grad",
     "program": "cs",
     "detail_pay": "CA$29–CA$31/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "cc8216f4-5899-4120-a588-e19994b5c98a",
-    "company_name": "SHOPLINE",
-    "company_url": "https://simplify.jobs/c/SHOPLINE",
-    "title": "AI Skill Developer Intern",
-    "url": "https://shopline.applytojob.com/apply/Ujgi4rGMS1/AI-Skill-Agent-Skill-Builder-Intern",
-    "locations": [
-      "United States"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794382528,
-    "date_updated": 1794382611,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$200/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
