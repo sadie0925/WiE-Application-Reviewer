@@ -6096,40 +6096,6 @@
     ]
   },
   {
-    "id": "d5496c1c-f7c4-46a3-a49b-452d8c456483",
-    "company_name": "City of Philadelphia",
-    "company_url": "https://simplify.jobs/c/City-Of-Philadelphia",
-    "title": "H.O.M.E Optimization Intern",
-    "url": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166232267",
-    "locations": [
-      "Philadelphia, PA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796824858,
-    "date_updated": 1796831826,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$17.63/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "966cc1c0-ecc9-404e-8599-652f546489b8",
     "company_name": "ByteDance",
     "company_url": "https://simplify.jobs/c/ByteDance",
@@ -10502,38 +10468,6 @@
     "functions": [
       "Full-Stack Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "5669685c-45ca-4d8b-acd7-65645313f361",
-    "company_name": "Persona AI",
-    "company_url": "https://simplify.jobs/c/Persona-AI",
-    "title": "Machine Learning Engineer 1",
-    "url": "https://jobs.ashbyhq.com/persona.ai/1835440e-bd08-4c06-a0f5-4865017c7376/application?embed=true",
-    "locations": [
-      "Houston, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796688000,
-    "date_updated": 1796773903,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
     ]
   },
   {
@@ -27339,38 +27273,6 @@
     ]
   },
   {
-    "id": "51469e5d-cdff-4b21-8a0f-bf0e61001671",
-    "company_name": "Zynga",
-    "company_url": "https://simplify.jobs/c/Zynga",
-    "title": "Technical Art Intern",
-    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795648528,
-    "date_updated": 1796083211,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$29–$33/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Game Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "a5c7cf18-e98f-4038-b97a-b2892fc5e469",
     "company_name": "Texas Instruments",
     "company_url": "https://simplify.jobs/c/Texas-Instruments",
@@ -27433,40 +27335,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "71855459-4bcb-456d-afed-5bd14dba5312",
-    "company_name": "Zynga",
-    "company_url": "https://simplify.jobs/c/Zynga",
-    "title": "Ad Research & Measurement Intern",
-    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6266006004",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795645000,
-    "date_updated": 1796083211,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$32–$38/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
       "Data & Analytics"
     ]
   },
@@ -31053,45 +30921,6 @@
     "detail_h1b": false,
     "detail_seasons": [],
     "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "a6e7484a-77b3-4267-ac3d-8200ef4a75c1",
-    "company_name": "Amazon",
-    "company_url": "https://simplify.jobs/c/Amazon",
-    "title": "Software Development Engineer Intern - Artificial General Intelligence",
-    "url": "https://amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
-    "locations": [
-      "Boston, MA",
-      "Seattle, WA",
-      "Bellevue, WA",
-      "Sunnyvale, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795475472,
-    "date_updated": 1795475521,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$53–$61/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
     "functions": [
       "Backend Engineering",
       "Software Engineering"
@@ -37158,38 +36987,6 @@
     "functions": [
       "Applied Machine Learning",
       "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "b0cd14b7-c677-4221-b6fb-e7a8d7035eff",
-    "company_name": "Pathlabs",
-    "company_url": "https://simplify.jobs/c/Pathlabs",
-    "title": "Software and AI Engineer Intern",
-    "url": "https://pathlabs.applytojob.com/apply/qW73dwA0iS/Software-And-AI-Engineering-Intern",
-    "locations": [
-      "Missoula, MT"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795141335,
-    "date_updated": 1795141465,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
     ]
   },
   {
