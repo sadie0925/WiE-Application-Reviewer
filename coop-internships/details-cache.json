@@ -21655,25 +21655,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"977152bd-cbee-49b7-a443-15f847629765": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796873668,
-"functions": [
-"Software Engineering"
-],
-"page_checked": 1796940034,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 6,
-"page_v": 3,
-"pay": "CA$29–CA$40/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "9775f7b2-989f-4829-8ba4-4039b4334a4c": {
 "auth": [
 "US work auth",
@@ -24501,26 +24482,6 @@
 "page_src": "",
 "page_status": 200,
 "page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
-"ab519586-cca5-4beb-9801-f78a8ba360d9": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874352,
-"functions": [
-"Hardware Engineering",
-"Hardware Systems Integration"
-],
-"page_checked": 1796941842,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 6,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -31722,28 +31683,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"dd089ee3-a1d5-4c0f-9b14-80499c98b571": {
-"auth": [
-"US clearance"
-],
-"desc_terms": "",
-"fetched": 1796819770,
-"functions": [
-"Software Engineering",
-"Systems Software Engineering"
-],
-"page_checked": 1796940629,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 6,
-"page_v": 3,
-"pay": "$31–$54/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
 "dd1d239c-34c0-4547-acfd-78670f862c08": {
 "auth": [],
 "desc_terms": "",
@@ -31796,7 +31735,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796959827,
+"page_checked": 1796960421,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",

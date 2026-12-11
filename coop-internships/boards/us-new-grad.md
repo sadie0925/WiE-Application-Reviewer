@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**453 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 22:11 ET
+**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-10 22:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -110,7 +110,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 SpaceX | Software Engineer - Starlink Aviation | Redmond, WA |  | US citizenship, US person, No sponsorship | \$60–\$96/hr | 2026-12-02 | [Apply](https://boards.greenhouse.io/spacex/jobs/8968043002) |
 | BCBST | Associate Data Engineer 1 | Remote in USA |  | No sponsorship |  | 2026-12-02 | [Apply](https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187) |
 | Hottinger Brüel & Kjaer | Real-Time Software Engineer | Pompano Beach, FL |  | US citizenship, No sponsorship | \$41–\$46/hr | 2026-12-02 | [Apply](https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Pompano-Beach/RedHawk-Software-Engineer_19123) |
-| 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-02 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189257) |
 | 🔥 PayPal | Machine Learning Engineer | San Jose, CA |  | No sponsorship | \$62–\$73/hr | 2026-12-02 | [Apply](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483) |
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  | Sponsors | \$35–\$53/hr | 2026-12-02 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026780) |
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  | Sponsors | \$35–\$53/hr | 2026-12-02 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026778) |

@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**266 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 22:11 ET
+**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 22:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -260,7 +260,6 @@ Other co-ops and internships in the United States (not software).
 | FieldPulse | Product Intern | Dallas, TX | Summer 2027 |  |  | 2026-11-13 | [Apply](https://ats.rippling.com/fieldpulse/jobs/c62a858b-8eea-47e8-b481-07b9363d509f) |
 | Texas Instruments | Product Engineering Failure Analysis Intern | Dallas, TX |  | No sponsorship, US work auth |  | 2026-11-13 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016015) |
 | Entegris | Associate Product Manager Intern | Chaska, MN | Summer 2027 | No sponsorship | \$20–\$30/hr | 2026-11-12 | [Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844) |
-| Micron Technology | Enterprise SSD Architecture Intern | Boise, ID |  |  |  | 2026-11-12 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Enterprise-SSD-Architecture_JR114108) |
 | Rambus | Mixed Signal EMIR Intern | Morrisville, NC | Summer 2026 |  |  | 2026-11-12 | [Apply](https://careers-rambus.icims.com/jobs/23124/job?mobile=true&needsRedirect=false) |
 | Reliable Robotics | Avionics Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$50/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/f4073938-ccdb-46fb-aa65-6715981d27ee/application?embed=true) |
 | 🔥 Reliable Robotics | FPGA Design Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$62/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54/application?embed=true) |
