@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 20:41 ET
+**706 open** · newest first · removed when closed or after 30 days · Updated 2026-12-10 21:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -68,7 +68,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$23–\$33/hr | 2026-12-09 | [Apply](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) |
 | Schneider Electric | Firmware/Software Engineer Intern | Cedar Rapids, IA | Summer 2027 | No sponsorship, US work auth | \$23–\$47.50/hr | 2026-12-09 | [Apply](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us) |
 | City of Philadelphia | H.O.M.E Optimization Intern | Philadelphia, PA | Winter/Spring 2027 |  | \$17.63/hr | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166232267) |
-| Ascension | Technology Analyst Intern | Remote in USA |  |  |  | 2026-12-09 | [Apply](https://jobs.ascension.org/us/en/job/33927) |
 | Emerson Electric | Cloud Software Engineer Intern | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-09 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) |
 | American University | OMA Program Assistant Intern - Data - Student | Washington, DC | Winter/Spring 2027 |  | \$20/hr | 2026-12-08 | [Apply](https://american.wd1.myworkdayjobs.com/au/job/Main-Campus-Washington-DC/OMA-Program-Assistant--Data--Student-_R5273) |
 | AstraZeneca | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA | Summer 2027 | No sponsorship, US work auth | \$37–\$39/hr | 2026-12-08 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) |
@@ -717,4 +716,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 SHOPLINE | AI Skill Developer Intern | United States |  |  | \$200/hr | 2026-11-11 | [Apply](https://shopline.applytojob.com/apply/Ujgi4rGMS1/AI-Skill-Agent-Skill-Builder-Intern) |
 | 🔥 Riot Games | Data Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$53.41–\$69.28/hr | 2026-11-10 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) |
 | 🔥 TikTok | Machine Learning Engineer Intern | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-11-10 | [Apply](https://lifeattiktok.com/search/7706693387932633397) |
-| Bask Health | AI Product Intern | Remote in USA |  |  |  | 2026-11-10 | [Apply](https://apply.workable.com/bask-health-1/j/9D7E69054E/apply) |

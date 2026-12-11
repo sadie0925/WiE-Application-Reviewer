@@ -4208,26 +4208,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"21435415-ed4c-40c2-9b2f-16516ed2a96b": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874353,
-"functions": [
-"Product Management",
-"Product"
-],
-"page_checked": 1796875239,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "21437322-451b-43df-afba-eab4c8e9dde6": {
 "auth": [
 "US citizenship"
@@ -5218,26 +5198,6 @@
 "pay_src": "fields",
 "seasons": [],
 "sponsors_h1b": false,
-"v": 4
-},
-"28655a91-0db5-42b5-8be7-06e5f1b189cd": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796819763,
-"functions": [
-"Frontend Engineering",
-"Software Engineering"
-],
-"page_checked": 1796819774,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
 "v": 4
 },
 "2885cab8-f04b-4425-bf70-50b88834a367": {
@@ -8543,26 +8503,6 @@
 "pay_src": "fields",
 "seasons": [],
 "sponsors_h1b": false,
-"v": 4
-},
-"40151081-f06e-4823-8d53-15be2481f657": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874353,
-"functions": [
-"Product Management",
-"Product"
-],
-"page_checked": 1796875239,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
 "v": 4
 },
 "401c6d2e-5de6-4034-99b4-b255da76e85a": {
@@ -22812,26 +22752,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"9d5b1383-ff73-4c8f-b6f4-0197c46a6c9f": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874353,
-"functions": [
-"Product Management",
-"Product"
-],
-"page_checked": 1796875239,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "9d85e1dd-dd78-4128-9da0-f6f57c3ab6bf": {
 "auth": [
 "US clearance"
@@ -27972,26 +27892,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"c1b5b8bc-5c6a-4f51-b2ed-4274bda5ec69": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874353,
-"functions": [
-"Applied Machine Learning",
-"AI & Machine Learning"
-],
-"page_checked": 1796875239,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "c1b6a336-1f07-4e77-9682-cdb74fad5b71": {
 "auth": [
 "US work auth",
@@ -32026,7 +31926,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1796954433,
+"page_checked": 1796955024,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -35212,26 +35112,6 @@
 "Software Engineering"
 ],
 "page_checked": 1796875829,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
-"f3a25bd1-c74d-4b78-9c39-1b62e82ce6d1": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874353,
-"functions": [
-"Product Management",
-"Product"
-],
-"page_checked": 1796875239,
 "page_pay": "",
 "page_src": "",
 "page_status": 200,
