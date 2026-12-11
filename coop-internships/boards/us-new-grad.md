@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 05:41 ET
+**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Komatsu | Software Engineer | Franklin, PA |  |  |  | 2026-12-11 | [Apply](https://komatsu.jobs/job/Franklin-Software-Engineer-PA-16323/1455204800/?ats=successfactors) |
+| Allianz | TechSTART Associate | Minneapolis, MN |  |  | \$33/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Minneapolis-TechSTART-Associate-2027_3318-MN-55416/1433610833/?ats=successfactors) |
+| Sonova | Digital Signal Processing Engineer 1 | Valencia, Santa Clarita, CA |  |  | \$38–\$48/hr | 2026-12-11 | [Apply](https://jobs.sonova.com/job/Valencia-(CA)-Engineer,-Digital-Signal-Processing/1458610333/?ats=successfactors) |
 | 🔥 BNSF Railway | Product – Platform & Enterprise Full Stack Software Engineer | Remote in USA |  | US work auth, Sponsors | \$45–\$84/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors) |
 | BNSF Railway | Technology Trainee | Remote in USA |  | No sponsorship, US work auth | \$50/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Trainee-2027-(Remote-US)-US-76131/1428269800/?ats=successfactors) |
 | 🔥 Apple | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA |  |  | \$62–\$94/hr | 2026-12-10 | [Apply](https://jobs.apple.com/en-us/details/200698930) |
