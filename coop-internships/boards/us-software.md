@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**707 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 08:41 ET
+**706 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 08:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -716,4 +716,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Bask Health | Software Engineer Intern | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/E81C7F7D3B/apply) |
 | Woolpert | Aviation Modeling & Simulation Intern | San Rafael, CA, Berkeley, CA | Summer 2027 | No sponsorship, US work auth | \$23–\$27/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4430700009) |
 | TRC Companies | GIS Intern | Seattle, WA, Houston, TX (+4) | Summer 2027 |  | \$20–\$28/hr | 2026-11-11 | [Apply](https://careers.trccompanies.com/jobs/28698?icims=1&lang=en-us) |
-| The Marzetti Company | AI Solutions Intern - Human Resources | Columbus, OH | Summer 2027 |  |  | 2026-11-11 | [Apply](https://careers.marzetticompany.com/jobs/8128?icims=1&lang=en-us) |
