@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**263 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 17:51 ET
+**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 18:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -128,7 +128,7 @@ Other co-ops and internships in the United States (not software).
 | Revelyst | Marketing Analyst Intern | Irvine, CA | Summer 2027 |  | \$25/hr | 2026-12-01 | [Apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1) |
 | Rivet Industries | Hardware Engineer Intern | San Jose, CA, Bellevue, WA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$21/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true) |
 | 🔥 Shield AI | Electrical Engineering Co-op - Electrical Engineering - Hardware Test | Seattle, WA | Summer 2027 |  | \$35–\$65/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true) |
-| State Street | Liquidity Product Intern - Liquidity Product Team | Boston, MA | Summer 2027 |  | \$20–\$31.25/hr | 2026-12-01 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794) |
+| State Street | Liquidity Product Intern - Liquidity Product Team | Boston, MA | Summer 2027 |  | \$20–\$31/hr | 2026-12-01 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794) |
 | Sygaldry Technologies | Quantum Hardware Intern | Ann Arbor, MI | Summer 2027 | Sponsors |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true) |
 | Ralliant | Marketing Analyst Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |
 | Skyworks | Component Engineering Co-op | Irvine, CA | Fall 2027, Summer 2027 |  | \$23–\$49/hr | 2026-12-01 | [Apply](https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors) |
@@ -272,4 +272,3 @@ Other co-ops and internships in the United States (not software).
 | Reliable Robotics | Hardware Test Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$50/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e/application?embed=true) |
 | The Toro Company | CX and Customer Lifetime Value Intern - Operations Analyst | Bloomington, MN | Summer 2027 | No sponsorship, US work auth | \$20–\$29/hr | 2026-11-12 | [Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819) |
 | Watts Water | Product Management Co-op | Menomonee Falls, WI | Winter/Spring 2027, Summer 2027 |  |  | 2026-11-12 | [Apply](https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1) |
-| Lightmatter | Electrical Engineer Intern | Mountain View, CA | Summer 2027 | US work auth | \$43–\$47/hr | 2026-11-12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479814008) |

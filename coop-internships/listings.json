@@ -22811,7 +22811,7 @@
       "Summer 2027"
     ],
     "program": "other",
-    "detail_pay": "$20–$31.25/hr",
+    "detail_pay": "$20–$31/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [
@@ -48246,45 +48246,6 @@
     "functions": [
       "Full-Stack Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "daa09c11-0467-422f-9569-4d9ea490336c",
-    "company_name": "Lightmatter",
-    "company_url": "https://simplify.jobs/c/Lightmatter",
-    "title": "Electrical Engineer Intern",
-    "url": "https://boards.greenhouse.io/lightmatter/jobs/5479814008",
-    "locations": [
-      "Mountain View, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794524035,
-    "date_updated": 1795130310,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$43–$47/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering",
-      "Hardware Systems Integration"
     ]
   },
   {
