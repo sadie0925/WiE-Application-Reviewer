@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**442 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 19:01 ET
+**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,14 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Microsoft | Software Engineer | Annapolis Junction, MD, Redmond, WA (+1) |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-11 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557098591) |
+| 🔥 SpaceX | Software Engineer New Grad - Software | Hawthorne, CA |  | US clearance, US citizenship, No sponsorship | \$60–\$94/hr | 2026-12-11 | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002) |
+| DMC Engineering | Entry Level Software Engineer - University of Dayton | Seattle, WA, Chicago, IL |  | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008) |
+| DMC Engineering | Entry Level Software Engineer | Seattle, WA, Chicago, IL |  | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008) |
+| DMC Engineering | Entry Level Software Engineer | Seattle, WA, Chicago, IL |  | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008) |
+| DMC Engineering | Entry Level Software Engineer | Seattle, WA, Chicago, IL |  | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008) |
+| DMC Engineering | Entry Level Software Engineer - NC State Spring 2027 | United States | Winter/Spring 2027 | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008) |
+| DMC Engineering | Entry Level Software Engineer - Mines Spring 2027 | Seattle, WA, Chicago, IL | Winter/Spring 2027 | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008) |
 | Zotec Partners | Software Engineer 1 | Carmel, IN |  |  |  | 2026-12-11 | [Apply](https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I) |
 | Komatsu | Software Engineer | Franklin, PA |  |  |  | 2026-12-11 | [Apply](https://komatsu.jobs/job/Franklin-Software-Engineer-PA-16323/1455204800/?ats=successfactors) |
 | Allianz | TechSTART Associate | Minneapolis, MN |  |  | \$33/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Minneapolis-TechSTART-Associate-2027_3318-MN-55416/1433610833/?ats=successfactors) |
@@ -21,6 +29,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Entrust | AI Software Developer 1 | Shakopee, MN |  |  | \$36–\$52/hr | 2026-12-10 | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509) |
 | 🔥 St. Jude Children's Research Hospital | AI Scientific Computing Engineer | Memphis, TN |  |  | \$38–\$67/hr | 2026-12-10 | [Apply](https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1) |
 | University of Chicago | Software Engineer | Chicago, IL |  |  | \$31–\$40/hr | 2026-12-10 | [Apply](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052) |
+| University of Wisconsin-Madison | Data Engineer | Madison, WI |  | Citizen/PR only, No sponsorship, US work auth | \$26/hr | 2026-12-10 | [Apply](https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126) |
 | Internet Brands | Associate AI Software Engineer | El Segundo, CA |  |  | \$29/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/internetbrands/job/oLz8AfwM?nl=1&nl=1&fr=false) |
 | 🔥 Mayo Clinic | Associate AI/ML Engineer | Rochester, MN |  |  | \$45–\$62/hr | 2026-12-10 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863) |
 | 🔥 Amazon | Software Development Engineer - Robotics Manipulation and Automation | Seattle, WA, North Reading, MA (+1) |  |  | \$62/hr | 2026-12-10 | [Apply](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) |
@@ -335,7 +344,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Everwatch | Junior Software Engineer | Annapolis Junction, MD |  | US clearance, No sponsorship | \$50.48–\$55.29/hr | 2026-11-05 | [Apply](https://everwatch-everwatchsolutions.icims.com/jobs/3573/job?mobile=true&needsRedirect=false) |
 | 🔥 Amazon | Software Developer Engineer 1 - Security Platform | Seattle, WA, Irvine, CA |  |  | \$53–\$89/hr | 2026-11-04 | [Apply](https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform) |
 | 🔥 Keysight Technologies | Software Engineer-Semiconductor Technology - C#/.NET | Santa Rosa, CA |  | US citizenship, US person | \$61–\$65/hr | 2026-11-04 | [Apply](https://jobs.keysight.com/jobs/56448?icims=1) |
-| 🔥 RTX | Software Engineer 1 | Tewksbury, MA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-11-04 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I_01885871-1) |
 | 🔥 Twitch | Software Development Engineer 1 - Security Platform | Seattle, WA, Irvine, CA |  |  | \$53–\$89/hr | 2026-11-04 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8931345002) |
 | 🔥 Twitch | Software Development Engineer 1 - Security Platform | Seattle, WA |  |  | \$53–\$89/hr | 2026-11-04 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8931343002) |
 | 🔥 Draper | Software Engineer 1 | Cambridge, MA |  | US clearance | \$40–\$106/hr | 2026-11-03 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Flight-Engr_JR003108) |
