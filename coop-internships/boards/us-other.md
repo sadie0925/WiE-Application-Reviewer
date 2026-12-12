@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 17:21 ET
+**263 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 17:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -273,4 +273,3 @@ Other co-ops and internships in the United States (not software).
 | The Toro Company | CX and Customer Lifetime Value Intern - Operations Analyst | Bloomington, MN | Summer 2027 | No sponsorship, US work auth | \$20–\$29/hr | 2026-11-12 | [Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819) |
 | Watts Water | Product Management Co-op | Menomonee Falls, WI | Winter/Spring 2027, Summer 2027 |  |  | 2026-11-12 | [Apply](https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1) |
 | Lightmatter | Electrical Engineer Intern | Mountain View, CA | Summer 2027 | US work auth | \$43–\$47/hr | 2026-11-12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479814008) |
-| Lightmatter | Electrical Engineer Intern | Boston, MA | Summer 2027 |  | \$40–\$45/hr | 2026-11-12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473816008) |
