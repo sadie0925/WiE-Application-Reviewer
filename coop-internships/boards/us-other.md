@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 22:01 ET
+**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 22:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Tesla | Product Engineer Intern - Applications Engineering | Fremont, CA | Summer 2027 |  |  | 2026-12-11 | [Apply](https://www.tesla.com/careers/search/job/292724) |
 | Skyworks | Radio Frequency Integrated Circuit Design Co-op | Andover, MA | Summer 2027 |  | \$23–\$49/hr | 2026-12-11 | [Apply](https://careers.skyworksinc.com/job/Andover-RFIC-Design-6-month-SummerFall-Co-op-(June-'27-Dec-'27)-MA-01810/1458003300/?ats=successfactors) |
 | Synopsys | GPU-Accelerated Design Analysis & Verification Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-11 | [Apply](https://synopsys.avature.net/careers/JobDetail/20084) |
 | Komatsu | Hardware Intern | Warrendale, PA |  |  |  | 2026-12-11 | [Apply](https://komatsu.jobs/job/Warrendale-Hardware-Intern-PA-15086/1456395800/?ats=successfactors) |
