@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 20:11 ET
+**263 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 20:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -13,7 +13,6 @@ Other co-ops and internships in the United States (not software).
 | Skyworks | Radio Frequency Integrated Circuit Design Co-op | Andover, MA | Summer 2027 |  | \$23–\$49/hr | 2026-12-11 | [Apply](https://careers.skyworksinc.com/job/Andover-RFIC-Design-6-month-SummerFall-Co-op-(June-'27-Dec-'27)-MA-01810/1458003300/?ats=successfactors) |
 | Synopsys | GPU-Accelerated Design Analysis & Verification Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-11 | [Apply](https://synopsys.avature.net/careers/JobDetail/20084) |
 | Komatsu | Hardware Intern | Warrendale, PA |  |  |  | 2026-12-11 | [Apply](https://komatsu.jobs/job/Warrendale-Hardware-Intern-PA-15086/1456395800/?ats=successfactors) |
-| Allianz | Business Analyst Intern | Richmond, VA | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors) |
 | Allianz | Digital Platforms Intern | Richmond, VA | Summer 2027 |  | \$24/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) |
 | 🔥 Amazon | ASIC Engineer Intern | Austin, TX, Redmond, WA (+2) | Summer 2027 | US citizenship, No sponsorship | \$53–\$68/hr | 2026-12-10 | [Apply](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) |
 | Ralliant | Silicon Photonics Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-10 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) |
