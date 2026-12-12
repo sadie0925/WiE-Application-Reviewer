@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**701 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 18:11 ET
+**700 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 18:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -710,4 +710,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Valeo | Software Engineer Intern | Troy, MI |  |  |  | 2026-11-12 | [Apply](https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Troy-MI/Software-Engineer-Intern--Year-Round-_REQ2026081794) |
 | Bask Health | Machine Learning Engineer Intern | Remote in USA |  |  |  | 2026-11-12 | [Apply](https://apply.workable.com/bask-health-1/j/71AEBBCADE/apply) |
 | Zoox | Firmware Engineer Intern - FW Core System Services | Seattle, WA, Foster City, CA (+1) |  |  | \$30/hr | 2026-11-12 | [Apply](https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68/apply) |
-| North Atlantic Industries | Embedded Software Engineer Intern | Bohemia, NY | Winter/Spring 2027 | US citizenship, US person, No sponsorship | \$17.50–\$27/hr | 2026-11-12 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663112) |
