@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**700 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 18:21 ET
+**700 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 18:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Terranova | Controls/Robotics Intern | Berkeley, CA | Summer 2027 | US citizenship, No sponsorship | \$25–\$35/hr | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true) |
+| Terranova | Embedded Systems Engineer Intern - Summer 2027 | Berkeley, CA | Summer 2027 | US citizenship, No sponsorship | \$25–\$35/hr | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) |
 | 🔥 Meta | Research Scientist Intern - Machine Perception for Input and Interaction | Burlingame, CA, Redmond, WA (+1) |  |  | \$44–\$73/hr | 2026-12-11 | [Apply](https://www.metacareers.com/jobs/1129574636745960) |
 | Port Authority NY NJ | Summer Intern - Data Analysis & Performance Reporting | Jersey City, NJ | Summer |  | \$18.07–\$30.31/hr | 2026-12-11 | [Apply](https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false) |
 | 🔥 TikTok | AI Product Manager Intern | San Jose, CA | Summer 2027 |  | \$35/hr | 2026-12-11 | [Apply](https://lifeattiktok.com/search/7717548092419442949) |
@@ -708,5 +710,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Pennsylvania State University | Energy Savings Program Intern | University Park, State College, PA | Winter/Spring 2027, Summer 2027 |  | \$16/hr | 2026-11-12 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Energy-Savings-Program-Intern_REQ_0000084318-1) |
 | 🔥 Reliable Robotics | Flight Software Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$62/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed/application?embed=true) |
 | Valeo | Software Engineer Intern | Troy, MI |  |  |  | 2026-11-12 | [Apply](https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Troy-MI/Software-Engineer-Intern--Year-Round-_REQ2026081794) |
-| Bask Health | Machine Learning Engineer Intern | Remote in USA |  |  |  | 2026-11-12 | [Apply](https://apply.workable.com/bask-health-1/j/71AEBBCADE/apply) |
-| Zoox | Firmware Engineer Intern - FW Core System Services | Seattle, WA, Foster City, CA (+1) |  |  | \$30/hr | 2026-11-12 | [Apply](https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68/apply) |
