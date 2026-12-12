@@ -2402,11 +2402,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797055820,
+"page_checked": 1797077434,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$27–$50/hr",
 "pay_src": "fields",
@@ -7915,11 +7915,11 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1797055820,
+"page_checked": 1797077434,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$26–$41/hr",
 "pay_src": "fields",
@@ -14472,11 +14472,11 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797055820,
+"page_checked": 1797077434,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$26–$41/hr",
 "pay_src": "fields",
@@ -20295,11 +20295,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797055820,
+"page_checked": 1797077434,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$27–$50/hr",
 "pay_src": "fields",
@@ -21023,11 +21023,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797055820,
+"page_checked": 1797077434,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$27–$50/hr",
 "pay_src": "fields",
@@ -24539,31 +24539,6 @@
 "sponsors_h1b": false,
 "v": 4
 },
-"ac439b9e-f181-49b4-8c99-d03558039e49": {
-"auth": [
-"US citizenship",
-"US clearance"
-],
-"desc_terms": "",
-"fetched": 1796819766,
-"functions": [
-"Data Analysis",
-"Data & Analytics"
-],
-"page_checked": 1797072035,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 12,
-"page_v": 3,
-"pay": "$26.75–$32.50/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": false,
-"v": 4
-},
 "ad2ae893-8267-44ad-88ec-71a8778d1fa7": {
 "auth": [],
 "desc_terms": "",
@@ -24572,11 +24547,11 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1797055820,
+"page_checked": 1797077434,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -31708,7 +31683,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797076832,
+"page_checked": 1797077434,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
