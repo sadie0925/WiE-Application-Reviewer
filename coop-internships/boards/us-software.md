@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**704 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 09:20 ET
+**703 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 09:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -327,7 +327,6 @@ Software, data, and AI co-ops and internships in the United States.
 | General Dynamics Mission Systems | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC, Chantilly, VA (+2) |  | US clearance, US citizenship, No sponsorship | \$26.25–\$29.25/hr | 2026-12-01 | [Apply](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) |
 | Granite Construction | People Analytics Intern - Data Engineering | Watsonville, CA |  |  | \$25–\$30/hr | 2026-12-01 | [Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545) |
 | M&T Bank | Technology Intern | Buffalo, NY | Summer 2027 | No sponsorship | \$18–\$28/hr | 2026-12-01 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) |
-| Moog | Computer Science Intern - Data Analytics | Buffalo, NY | Winter/Spring 2027 | US work auth | \$23.50–\$31/hr | 2026-12-01 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766) |
 | RaceTrac | Operation Data and Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) |
 | 🔥 Rivian and Volkswagen Group Technologies | Software Engineer Intern - Applications - Infotainment & Mobile | Palo Alto, CA, Irvine, CA | Summer 2027 |  | \$40–\$51/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true) |
 | RTX | Engineer Intern - Agile Software Development | East Hartford, CT | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-01 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) |
