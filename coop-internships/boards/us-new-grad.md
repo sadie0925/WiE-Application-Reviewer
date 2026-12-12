@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-12 03:11 ET
+**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-12 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -318,7 +318,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Multi Media | Software Engineer 1/2 | Remote in USA |  |  | \$62–\$79/hr | 2026-11-09 | [Apply](https://apply.workable.com/multimediallc/j/24DBCDDF27/apply#jobs) |
 | 🔥 Salesforce | AI Labs Rotational Fellow | Seattle, WA |  |  | \$55–\$65/hr | 2026-11-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1) |
 | 🔥 Salesforce | AI Labs Rotational Fellow | Seattle, WA |  |  | \$55–\$65/hr | 2026-11-09 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643) |
-| 🔥 CWILL | Order Tracking R&D Trainee - Multiple Teams | Cary, NC |  |  | \$38–\$53/hr | 2026-11-09 | [Apply](https://apply.workable.com/cwill-us/j/F8335216DC/apply) |
 | D.R. Horton | Application Developer 1 | Arlington, TX |  |  |  | 2026-11-09 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605503) |
 | 🔥 Markon | Software Engineer Level 0 | Annapolis Junction, MD |  | US clearance, No sponsorship | \$58–\$67/hr | 2026-11-09 | [Apply](https://markonsolutions.jibeapply.com/jobs/8806?icims=1&lang=en-us) |
 | Planview | Software Engineer 1 | Austin, TX |  |  |  | 2026-11-09 | [Apply](https://careers.planview.com/jobs/5149?icims=1&lang=en-us) |
