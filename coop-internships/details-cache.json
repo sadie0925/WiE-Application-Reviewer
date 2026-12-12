@@ -14591,26 +14591,6 @@
 "sponsors_h1b": false,
 "v": 4
 },
-"6b8e3394-dd09-4734-be54-025c5d544c77": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874352,
-"functions": [
-"Frontend Engineering",
-"Software Engineering"
-],
-"page_checked": 1796875234,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "6b8f7fe8-83f8-43d3-9fb5-f7c096675149": {
 "auth": [],
 "desc_terms": "",
@@ -31847,7 +31827,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797059421,
+"page_checked": 1797060024,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -34350,26 +34330,6 @@
 "Software Engineering"
 ],
 "page_checked": 1796875249,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
-"ef469032-ac28-42a0-b8a3-09bac01d9a2b": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874352,
-"functions": [
-"Frontend Engineering",
-"Software Engineering"
-],
-"page_checked": 1796875234,
 "page_pay": "",
 "page_src": "",
 "page_status": 200,
