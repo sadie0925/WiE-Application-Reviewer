@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**20 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 19:11 ET
+**22 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Other co-ops and internships in Canada (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Royal Bank of Canada | Creditor Insurance Product Analyst Intern | Mississauga, ON, Canada | Summer 2027 |  |  | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) |
+| Royal Bank of Canada | Product Manager Intern - Product Delivery and Growth - Commercial Banking | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028) |
 | Royal Bank of Canada | Technology & Operations Co-op - Technical Systems Analyst | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814) |
 | Royal Bank of Canada | Technology & Operations Intern | Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764) |
 | Marvell | Digital IC Design Intern Co-op - BS/MS | Ottawa, ON, Canada | Summer 2027 | US citizenship | CA\$32–CA\$43/hr | 2026-12-08 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648) |

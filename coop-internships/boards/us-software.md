@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**713 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 19:11 ET
+**715 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -49,6 +49,7 @@ Software, data, and AI co-ops and internships in the United States.
 | General Dynamics Information Technology | Artificial Intelligence / Software Developer Intern | Sterling, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1) |
 | KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) |
 | KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-1) |
+| KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2) |
 | Motorola Solutions | Software Engineer Cybersecurity Services Intern | Salt Lake City, UT, Remote in USA (+4) | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-10 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1) |
 | Northrop Grumman | Software Engineer Intern | Chantilly, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$21.50–\$39/hr | 2026-12-10 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870) |
 | Northrop Grumman | Software Engineer Intern | Melbourne, FL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18.50–\$41.50/hr | 2026-12-10 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952) |
@@ -57,11 +58,13 @@ Software, data, and AI co-ops and internships in the United States.
 | T-Mobile | Fintech Platforms Software Engineer Intern | Frisco, TX | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-10 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594) |
 | T-Mobile | Software Engineer Intern | Overland Park, KS | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-10 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171) |
 | T-Mobile | Software Engineer Intern | Atlanta, GA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-10 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437) |
+| The Clearing House | Chips Tech Intern | Winston-Salem, NC | Summer 2027 |  | \$23–\$25/hr | 2026-12-10 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) |
+| The Clearing House | Data & AI Intern | Winston-Salem, NC | Summer 2027 |  | \$23–\$25/hr | 2026-12-10 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251) |
+| The Clearing House | Real-Time Payments Intern | Winston-Salem, NC | Summer 2027 |  |  | 2026-12-10 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259) |
 | Veradigm | Software Development Intern | Raleigh, NC | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267) |
 | Western Governors University | Software Product Intern | Salt Lake City, UT |  | No sponsorship, US work auth | \$29.32–\$43.99/hr | 2026-12-10 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) |
 | Zebra Technologies | Software Engineer Intern | Lincolnshire, IL | Summer 2027 | No sponsorship, US work auth | \$33–\$40.50/hr | 2026-12-10 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651) |
 | Hyundai Motor Company | ADAS Perception & Machine Learning Engineering Intern | Superior Township, MI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) |
-| Richmond National | Data Intern - IT Department | Glen Allen, VA | Summer 2027 |  | \$18/hr | 2026-12-10 | [Apply](https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship) |
 | Pacific Northwest National Laboratory | Post Bachelors Research Associate Intern - Embedded Systems Engineer | Richland, WA |  | US clearance, US citizenship, No sponsorship | \$27.50–\$35.77/hr | 2026-12-10 | [Apply](https://careers.pnnl.gov/jobs/12133?icims=1&lang=en-us) |
 | Synopsys | Hardware-Assisted Verification & Agentic AI Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://synopsys.avature.net/careers/JobDetail/20029) |
 | Texas Instruments | Analog IC Design Engineer Intern - AI/ML | Dallas, TX |  |  |  | 2026-12-10 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020320) |
@@ -458,7 +461,6 @@ Software, data, and AI co-ops and internships in the United States.
 | State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-11-24 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) |
 | University of St. Thomas | Graduate Assistant for Data Analytics Intern - Center for Well-Being | St Paul, MN |  |  | \$19/hr | 2026-11-24 | [Apply](https://studentemployment-stthomas.icims.com/jobs/10464/job?mobile=true&needsRedirect=false) |
 | Waters | IT Digital Intern | Milford, MA | Summer 2027 |  |  | 2026-11-24 | [Apply](https://uscareers-waters.icims.com/jobs/30387/job?mobile=true&needsRedirect=false) |
-| Xona Space Systems | Software Engineer Intern - Engineering Productivity | Burlingame, CA |  | US clearance, US citizenship, Canadian citizen/PR | \$40–\$45/hr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab/application?embed=true) |
 | 🔥 CHAOS Industries | Hardware Systems Engineer Intern | El Segundo, CA | Summer 2027 |  | \$50–\$60/hr | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/chaosindustries/jobs/5306893007) |
 | 🔥 Meta | Research Scientist Intern - Machine Learning for Robust 3D Perception | Redmond, WA |  |  | \$44–\$73/hr | 2026-11-24 | [Apply](https://www.metacareers.com/jobs/1482835147112669) |
 | SambaNova Systems | Runtime Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-24 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004) |

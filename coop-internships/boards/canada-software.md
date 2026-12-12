@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**89 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 19:11 ET
+**91 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -18,6 +18,8 @@ Software, data, and AI co-ops and internships in Canada.
 | Dana | Electrical Design and Embedded Software Intern | Boucherville, QC, Canada |  |  |  | 2026-12-11 | [Apply](https://jobs.dana.com/job/Boucherville-Stagiaire-Design-%C3%89lectrique-et-Logiciel-embarqu%C3%A9-Qu%C3%A9b-Canada/1444676300/?ats=successfactors) |
 | Dana | Electrical Design and Embedded Software Engineer Intern | Boucherville, QC, Canada |  |  |  | 2026-12-11 | [Apply](https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors) |
 | Mastercard | Software Engineer Intern | Toronto, ON, Canada | Summer 2027 | Canada work auth |  | 2026-12-10 | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) |
+| McGill University | IT Assistant C – Web Development Intern | Montreal, QC, Canada | Fall 2026 |  | CA\$19/hr | 2026-12-10 | [Apply](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Stewart-Biology-Bldg/IT-Assistant-C--Web-Development-Intern-_JR0000083960) |
+| Royal Bank of Canada | Data Analyst Intern - Commercial Banking | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011) |
 | University of Ottawa | Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA | Ottawa, ON, Canada |  | Citizen/PR only | CA\$17.95–CA\$30/hr | 2026-12-10 | [Apply](https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657) |
 | Elk Valley Resources | Business Administration Co-op - Maintenance Excellence | Sparwood, BC, Canada | Summer 2027 |  | CA\$23.75–CA\$29.95/hr | 2026-12-10 | [Apply](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) |
 | 🔥 Asana | Software Engineer Intern | Vancouver, BC, Canada | Summer 2027 |  | CA\$53/hr | 2026-12-10 | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
