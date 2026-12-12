@@ -24895,40 +24895,6 @@
     ]
   },
   {
-    "id": "c945e1d0-b092-4d74-a5fe-040b16ac7580",
-    "company_name": "Centerstone",
-    "company_url": "https://simplify.jobs/c/Centerstone",
-    "title": "Bachelor Level Intern",
-    "url": "https://centerstone.wd5.myworkdayjobs.com/centerstonecareers/job/Fort-Myers-Florida/Bachelor-Level-Intern_JR-030547",
-    "locations": [
-      "Fort Myers, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796083200,
-    "date_updated": 1796167623,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Incomplete"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "1bf9b594-7fb8-4d6c-8201-b81f412c08e0",
     "company_name": "Coco Robotics",
     "company_url": "https://simplify.jobs/c/Coco-Robotics",
@@ -54703,38 +54669,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "f7775e58-bdb7-45d4-9756-f7a7ebfe0638",
-    "company_name": "CWILL",
-    "company_url": "https://simplify.jobs/c/CWILL",
-    "title": "AI SEO R&D Trainee - Multiple Teams",
-    "url": "https://apply.workable.com/cwill-us/j/82C35F8307/apply",
-    "locations": [
-      "Cary, NC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791929813,
-    "date_updated": 1791930169,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$38–$53/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },

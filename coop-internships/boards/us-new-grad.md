@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**441 open** · newest first · removed when closed or after 60 days · Updated 2026-12-12 06:10 ET
+**440 open** · newest first · removed when closed or after 60 days · Updated 2026-12-12 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -447,7 +447,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 AeroVironment | Junior Software Engineer | Jessup, MD |  | US clearance, US citizenship, No sponsorship | \$40–\$72/hr | 2026-10-13 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Jessup-MD/Jr-Software-Engineer_9123-1) |
 | Avis Budget Group | Deployed Transformation Engineer New Grad | Parsippany-Troy Hills, NJ |  |  | \$31–\$36/hr | 2026-10-13 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---Deployed-Transformation-Engineer---Post-Grad-Opportunity_R0191172) |
 | 🔥 TP-Link Systems | Embedded Software Engineer | United States |  | No sponsorship, US work auth | \$48–\$58/hr | 2026-10-13 | [Apply](https://tplink.wd503.myworkdayjobs.com/External/job/US-10-Mauchly/XMLNAME-2026-Early-Career-Embedded-Software-Engineer_R26_0000000032) |
-| 🔥 CWILL | AI SEO R&D Trainee - Multiple Teams | Cary, NC |  |  | \$38–\$53/hr | 2026-10-13 | [Apply](https://apply.workable.com/cwill-us/j/82C35F8307/apply) |
 | 🔥 CWILL | R&D Trainee - Full-Stack Engineer - Backend | Cary, NC |  |  | \$38–\$53/hr | 2026-10-13 | [Apply](https://apply.workable.com/cwill-us/j/D6136D8314/apply) |
 | Cricut | Firmware Engineer | South Jordan, UT |  | No sponsorship, US work auth |  | 2026-10-13 | [Apply](https://jobs.smartrecruiters.com/Cricut/744000155306769) |
 | Sigma Defense | Software Engineer | Fairmont, WV |  | US clearance, US citizenship, No sponsorship | \$38–\$50/hr | 2026-10-13 | [Apply](https://apply.workable.com/sigmadefense/j/F207C966C1/apply) |
