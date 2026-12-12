@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-12 05:10 ET
+**443 open** · newest first · removed when closed or after 60 days · Updated 2026-12-12 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -89,7 +89,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 DHI Group | Associate Software Engineer | Des Moines, IA, Remote in USA (+1) |  |  | \$38–\$53/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
 | Nebo | Entry-Level Full Stack Engineering | Atlanta, GA |  |  |  | 2026-12-07 | [Apply](https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship) |
 | State of Montana | Software Developer | Helena, MT |  |  |  | 2026-12-07 | [Apply](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142998) |
-| 🔥 Pure Storage | Software Engineer - Hyperscale CI and Testfleet Support | Santa Clara, CA |  |  | \$72–\$108/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8442717) |
 | 🔥 SpaceX | Full Stack Software Engineer - Components - Software Tools | Hawthorne, CA |  | US citizenship, US person | \$60–\$94/hr | 2026-12-07 | [Apply](https://boards.greenhouse.io/spacex/jobs/8974631002) |
 | 🔥 Built Technologies | Software Engineer 1 - Internal Tooling | Nashville, TN |  |  | \$41–\$55/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/getbuilt/jobs/4761399005) |
 | 🔥 Astera Labs | Platform Software Diagnostics Engineer | San Jose, CA |  |  | \$67–\$77/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724097005) |
@@ -135,7 +134,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Tesla | Firmware Software Development Engineer - SI Hardware | Austin, TX |  |  |  | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291734) |
 | Air | Data Engineer | Pittsburgh, PA |  | US clearance, US citizenship, No sponsorship |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/air/jobs/4531343009) |
 | Garmin | Software Engineer 1 | Olathe, KS |  |  |  | 2026-12-02 | [Apply](https://careers.garmin.com/jobs/23237?icims=1&lang=en-us) |
-| 🔥 Microsoft | Software Engineer | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-02 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556972217) |
 | 🔥 Qualcomm | Software Engineer - Software Engineering | Santa Clara, CA |  | No sponsorship | \$54–\$82/hr | 2026-12-01 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722449905) |
 | 🔥 ByteDance | Software Engineer Graduate - Infrastructure Distributed Storage | San Jose, CA |  |  | \$62–\$152/hr | 2026-12-01 | [Apply](https://jobs.bytedance.com/en/position/7714132455716948277/detail) |
 | Axos Bank | AI Automation Developer | San Diego, CA |  | US citizenship | \$30/hr | 2026-12-01 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/AI-Automation-Developer---JBATA_JR6053) |
