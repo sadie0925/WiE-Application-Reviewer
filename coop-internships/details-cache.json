@@ -30100,26 +30100,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"d23e8795-f5a4-4ab6-ade3-fd8a3399594b": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874352,
-"functions": [
-"Product Management",
-"Product"
-],
-"page_checked": 1796875234,
-"page_pay": "$20/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$20/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "d263736b-e32b-4826-90b6-26e21a6d1a7d": {
 "auth": [],
 "desc_terms": "",
@@ -31865,7 +31845,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797043820,
+"page_checked": 1797044432,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
