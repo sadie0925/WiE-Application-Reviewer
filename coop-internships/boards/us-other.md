@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 00:41 ET
+**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 01:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -35,7 +35,6 @@ Other co-ops and internships in the United States (not software).
 | UMB | Data Product Management Intern | Kansas City, MO | Summer 2027 | No sponsorship, US work auth | \$16–\$24/hr | 2026-12-09 | [Apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) |
 | Zebra Technologies | Product Management Intern - Advanced Data Capture | Holtsville, NY | Summer 2027 | No sponsorship, US work auth | \$27–\$29/hr | 2026-12-09 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) |
 | Smartsheet | Product Management Intern - Vsactual Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
-| Skyworks | Systems Modeling Intern | United States | Summer 2027 |  | \$23–\$49/hr | 2026-12-09 | [Apply](https://careers.skyworksinc.com/job/San-Jose-Systems-Modeling-Summer-Internship-(May-Aug-'27)-CA-95134/1457345200/?ats=successfactors) |
 | 🔥 Meta | Research Scientist Intern - Display Optics & Photonics | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-09 | [Apply](https://www.metacareers.com/jobs/1816476056131136) |
 | 🔥 Meta | Research Scientist Intern - Image Sensor Design and Characterization | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-09 | [Apply](https://www.metacareers.com/jobs/2317716962106354) |
 | 🔥 Meta | Research Scientist Intern - Optical System Researcher | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-09 | [Apply](https://www.metacareers.com/jobs/1837238490757659) |
@@ -90,7 +89,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 NVIDIA | Product Management MBA Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-12-06 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) |
 | PNC Financial Services | Product Innovation Intern | Philadelphia, PA, Pittsburgh, PA | Summer 2027 | No sponsorship |  | 2026-12-06 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243716-1) |
 | Thermo Fisher Scientific | Research & Development Co-op - FIB Technologies Group | Hillsboro, OR |  |  |  | 2026-12-06 | [Apply](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Co-op--Research---Development_R-01366598-1) |
-| Philips | Service Operations Intern | Bedford, MA | Summer 2027 | No sponsorship, US work auth | \$26–\$30/hr | 2026-12-06 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710) |
 | Skyworks | Test Engineer Intern | United States |  |  | \$23–\$49/hr | 2026-12-04 | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors) |
 | 🔥 TerraPower | Operations Technical Data Intern | Everett, WA | Summer 2027 | US citizenship, No sponsorship | \$23.15–\$52.85/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
 | Saab | Systems Engineering Co-op | East Syracuse, NY | Summer 2027 | US citizenship | \$20.27–\$22.30/hr | 2026-12-04 | [Apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1) |

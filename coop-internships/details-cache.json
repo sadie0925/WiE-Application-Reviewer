@@ -2402,11 +2402,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797033632,
+"page_checked": 1797055820,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "page_v": 3,
 "pay": "$27–$50/hr",
 "pay_src": "fields",
@@ -6354,28 +6354,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"2ff4c042-63fa-4942-9c02-aea4aff84285": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796873667,
-"functions": [
-"Hardware Validation & Testing",
-"Hardware Engineering"
-],
-"page_checked": 1796873676,
-"page_pay": "$23–$49/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$29–$49/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
 "30183857-b7a3-4985-b6f2-d8db104f0ae1": {
 "auth": [
 "US citizenship"
@@ -7366,25 +7344,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"387fa771-46e8-46ba-9b66-984588f751d3": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796873667,
-"functions": [
-"AI & Machine Learning"
-],
-"page_checked": 1796983828,
-"page_pay": "$17.71–$25.28/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 8,
-"page_v": 3,
-"pay": "$17.71–$25.28/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "38f6c73a-c860-438a-b2f5-f67b9e0e1d53": {
 "auth": [],
 "desc_terms": "",
@@ -7686,31 +7645,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"3aa5e0ec-86fc-4b98-8172-3e97fe27c59a": {
-"auth": [
-"US work auth",
-"No sponsorship"
-],
-"desc_terms": "Summer 2027",
-"fetched": 1796819767,
-"functions": [
-"Data Science",
-"Data & Analytics"
-],
-"page_checked": 1796873687,
-"page_pay": "$26–$30/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 2,
-"page_v": 3,
-"pay": "$26–$30/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": false,
-"v": 4
-},
 "3aef27f1-81a0-4132-86e8-047f408b4c2c": {
 "auth": [],
 "desc_terms": "",
@@ -7908,26 +7842,6 @@
 "sponsors_h1b": false,
 "v": 4
 },
-"3c7a8890-4a68-4d74-aea1-3cf42ad70826": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796819773,
-"functions": [
-"Frontend Engineering",
-"Software Engineering"
-],
-"page_checked": 1796874627,
-"page_pay": "$20/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 3,
-"page_v": 3,
-"pay": "$20/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "3c7db22b-52a4-42bb-9a52-c6a049a6a76d": {
 "auth": [],
 "desc_terms": "",
@@ -7998,11 +7912,11 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1797033632,
+"page_checked": 1797055820,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "page_v": 3,
 "pay": "$26–$41/hr",
 "pay_src": "fields",
@@ -14575,11 +14489,11 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797033632,
+"page_checked": 1797055820,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "page_v": 3,
 "pay": "$26–$41/hr",
 "pay_src": "fields",
@@ -20458,11 +20372,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797033632,
+"page_checked": 1797055820,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "page_v": 3,
 "pay": "$27–$50/hr",
 "pay_src": "fields",
@@ -21186,11 +21100,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797033632,
+"page_checked": 1797055820,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "page_v": 3,
 "pay": "$27–$50/hr",
 "pay_src": "fields",
@@ -24735,11 +24649,11 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1797033632,
+"page_checked": 1797055820,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 3,
+"page_tries": 4,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -31933,7 +31847,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797055230,
+"page_checked": 1797055820,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
