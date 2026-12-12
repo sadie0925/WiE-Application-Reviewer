@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 05:41 ET
+**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 06:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -51,6 +51,7 @@ Other co-ops and internships in the United States (not software).
 | Crane Co. | Systems Engineering Intern | Lynnwood, WA | Summer 2026 | US person, US work auth | \$26–\$31/hr | 2026-12-08 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033) |
 | Crane Co. | Test Engineer Intern | Lynnwood, WA | Summer 2027 | US person, US work auth | \$26–\$31/hr | 2026-12-08 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) |
 | Danaher | Hardware Engineer Intern | Irvine, CA |  |  |  | 2026-12-08 | [Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Hardware-Engineer-Intern_R1322349) |
+| General Dynamics Mission Systems | Test Automation Engineering Intern | Scottsdale, AZ |  | US citizenship, No sponsorship | \$29.25/hr | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/88072/job?mobile=true&needsRedirect=false) |
 | Sallie Mae | College Intern - Product Management - Student Lending | Newark, DE | Summer 2027 |  |  | 2026-12-08 | [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) |
 | 🔥 Tesla | Systems Architecture Engineer Intern - LV Architecture | Palo Alto, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291573) |
 | 🔥 Tesla | Audio Electronic Design Engineer Intern | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291563) |
