@@ -54390,36 +54390,5 @@
       "Embedded Engineering",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "904e201b-5911-481f-9f12-18cde2146a70",
-    "company_name": "CWILL",
-    "company_url": "https://simplify.jobs/c/CWILL",
-    "title": "R&D Trainee - Full-Stack Engineer - Backend",
-    "url": "https://apply.workable.com/cwill-us/j/D6136D8314/apply",
-    "locations": [
-      "Cary, NC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791929813,
-    "date_updated": 1791930423,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$38–$53/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
   }
 ]
