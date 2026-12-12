@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**263 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 21:21 ET
+**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -17,6 +17,7 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Amazon | ASIC Engineer Intern | Austin, TX, Redmond, WA (+2) | Summer 2027 | US citizenship, No sponsorship | \$53–\$68/hr | 2026-12-10 | [Apply](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) |
 | Ralliant | Silicon Photonics Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-10 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) |
 | Analog Devices | Design Evaluation Engineer Intern | Wilmington, MA |  | US citizenship | \$22–\$41/hr | 2026-12-10 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483) |
+| Base Power | Hardware Engineer Intern | San Carlos, CA |  |  | \$32–\$38/hr | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true) |
 | Elevance Health | Commercial Product Development Intern | Atlanta, GA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) |
 | Torch Technologies | Electrical Engineer Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-10 | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2285) |
 | Torch Technologies | Electrical Engineer Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-10 | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2286) |

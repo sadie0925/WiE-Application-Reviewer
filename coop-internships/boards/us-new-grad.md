@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**444 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 21:21 ET
+**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-11 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Oracle | Software Engineer - Core Infrastructure | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) |
+| 🔥 Oracle | Software Engineer - Core Infrastructure Engineer | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971) |
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD, Redmond, WA (+1) |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-11 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557098591) |
 | 🔥 SpaceX | Software Engineer New Grad - Software | Hawthorne, CA |  | US clearance, US citizenship, No sponsorship | \$60–\$94/hr | 2026-12-11 | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002) |
 | Alarm.com | Software Engineer 1 – Android | Tysons, VA |  | No sponsorship | \$43–\$48/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/alarmcom/jobs/8958980002) |
@@ -161,7 +163,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Marvell | Software/Firmware Engineer – Early Career | Santa Clara, CA |  | US citizenship | \$45–\$68/hr | 2026-11-29 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2) |
 | Varsity Brands | Full Stack Developer | Farmers Branch, TX, Indianapolis, IN |  |  |  | 2026-11-29 | [Apply](https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/Full-Stack-Developer_JR114516) |
 | Rivet Industries | Software Engineer New Grad - XR Team | Bellevue, WA |  | US clearance, US citizenship, No sponsorship |  | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true) |
-| 🔥 HireHawk | Associate Software Engineer | Remote in USA |  |  | \$43–\$53/hr | 2026-11-27 | [Apply](https://apply.workable.com/hirehawk/j/E300AE4F78/apply) |
 | Synectic Solutions | Software Engineer 1 | Norco, CA |  | US clearance, US citizenship, No sponsorship | \$38.29–\$46.97/hr | 2026-11-26 | [Apply](https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I) |
 | CHEP | Software Developer - Applications | Santa Clara, CA |  |  |  | 2026-11-26 | [Apply](https://brambles.wd5.myworkdayjobs.com/en-US/Brambles_Careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540) |
 | 🔥 Dell Technologies | Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement | Hopkinton, MA |  |  | \$44–\$57/hr | 2026-11-25 | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003) |

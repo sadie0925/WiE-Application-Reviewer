@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**711 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 21:21 ET
+**712 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -47,6 +47,7 @@ Software, data, and AI co-ops and internships in the United States.
 | CarMax | Software Engineering & AI Intern | Richmond, VA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447) |
 | CarMax | Technology Intern | Atlanta, GA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466) |
 | General Dynamics Information Technology | Artificial Intelligence / Software Developer Intern | Sterling, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1) |
+| General Dynamics Information Technology | Artificial Intelligence/Machine Learning Associate Intern | Falls Church, VA | Summer 2026 | US citizenship, No sponsorship | \$25.50–\$34.50/hr | 2026-12-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2) |
 | KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) |
 | KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-1) |
 | KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2) |
@@ -216,7 +217,7 @@ Software, data, and AI co-ops and internships in the United States.
 | AeroVironment | Data Analytics and GenAI Intern | Albuquerque, NM | Summer 2027 | US citizenship, US person | \$31/hr | 2026-12-06 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) |
 | AeroVironment | Data Analytics and Generative AI Intern | Simi Valley, CA | Summer 2027 | US citizenship, US person | \$31/hr | 2026-12-06 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) |
 | ASML | Data Engineer Co-op Intern | San Diego, CA |  |  |  | 2026-12-06 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239) |
-| 🔥 Booz Allen | Quantum Computing Research Intern | Washington, DC | Summer 2027 | US clearance | \$33.37–\$75.96/hr | 2026-12-06 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254831) |
+| 🔥 Booz Allen | Quantum Computing Research Intern | Washington, DC | Summer 2027 | US clearance | \$33–\$76/hr | 2026-12-06 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254831) |
 | Bristol Myers Squibb | Agentic AI & Enterprise Workflow Automation Intern | Remote in USA, Princeton, NJ |  | No sponsorship, US work auth | \$21–\$45/hr | 2026-12-06 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336) |
 | Cooper Standard | AI & Digital Tools Intern - Fluids Product Development | Northville, MI | Summer 2027 |  |  | 2026-12-06 | [Apply](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594) |
 | Crane Co. | Software Engineer Intern | Saddle Brook, NJ |  |  | \$25/hr | 2026-12-06 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045) |

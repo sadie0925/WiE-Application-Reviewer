@@ -1,5 +1,63 @@
 [
   {
+    "id": "e660a39a-5321-40ed-b8e3-faaf848c2305",
+    "company_name": "Oracle",
+    "company_url": "https://simplify.jobs/c/Oracle",
+    "title": "Software Engineer - Core Infrastructure",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797041786,
+    "date_updated": 1797041882,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$34–$80/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "083d3c3d-2c2a-4b76-b862-7134e9c9a2f5",
+    "company_name": "Oracle",
+    "company_url": "https://simplify.jobs/c/Oracle",
+    "title": "Software Engineer - Core Infrastructure Engineer",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797041786,
+    "date_updated": 1797041882,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$34–$80/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "047d2096-16e3-4e21-a837-94dc793f495c",
     "company_name": "Meta",
     "company_url": "https://simplify.jobs/c/Meta",
@@ -2151,6 +2209,38 @@
     ]
   },
   {
+    "id": "aeaab060-7a4f-416c-b880-15a875365837",
+    "company_name": "Base Power",
+    "company_url": "https://simplify.jobs/c/Base-Power",
+    "title": "Hardware Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true",
+    "locations": [
+      "San Carlos, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796947200,
+    "date_updated": 1797042281,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$32–$38/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Hardware Systems Integration"
+    ]
+  },
+  {
     "id": "8b8f508d-e151-405f-aeb7-52b27a42f5b5",
     "company_name": "Bose",
     "company_url": "https://simplify.jobs/c/Bose",
@@ -2472,6 +2562,47 @@
     "functions": [
       "AI Application Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "e2d9331b-94d6-4d62-a797-0db5b3525e96",
+    "company_name": "General Dynamics Information Technology",
+    "company_url": "https://simplify.jobs/c/GDIT",
+    "title": "Artificial Intelligence/Machine Learning Associate Intern",
+    "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2",
+    "locations": [
+      "Falls Church, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796947200,
+    "date_updated": 1797041412,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "Associate's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2026"
+    ],
+    "program": "cs",
+    "detail_pay": "$25.50–$34.50/hr",
+    "detail_auth": [
+      "US citizenship",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2026"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
     ]
   },
   {
@@ -14311,7 +14442,7 @@
       "Summer 2027"
     ],
     "program": "cs",
-    "detail_pay": "$33.37–$75.96/hr",
+    "detail_pay": "$33–$76/hr",
     "detail_auth": [
       "US clearance"
     ],
@@ -28255,36 +28386,6 @@
     "detail_desc_terms": "",
     "functions": [
       "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "f41572e6-04cd-4d41-9f8e-e95b73b9724b",
-    "company_name": "HireHawk",
-    "company_url": "https://simplify.jobs/c/HireHawk",
-    "title": "Associate Software Engineer",
-    "url": "https://apply.workable.com/hirehawk/j/E300AE4F78/apply",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795820629,
-    "date_updated": 1795820766,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$43–$53/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   },
