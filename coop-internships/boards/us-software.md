@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**704 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 18:41 ET
+**691 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -701,16 +701,3 @@ Software, data, and AI co-ops and internships in the United States.
 | InsCipher | AI Product Intern | Pleasant Grove, UT |  |  | \$20/hr | 2026-11-11 | [Apply](https://ats.rippling.com/inscipher-careers/jobs/a79113bc-e11e-47a3-9d4e-8847e5ff4c9c) |
 | 🔥 Meta | Research Scientist Intern | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-11-11 | [Apply](https://www.metacareers.com/jobs/2690374264750493) |
 | SK hynix | Embedded Software Engineer Intern | San Jose, CA | Winter/Spring 2027 |  | \$35–\$45/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4504499009) |
-| ASML | Data Scientist Intern | Wilton, CT | Summer 2027 | US work auth | \$18–\$48/hr | 2026-11-11 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462) |
-| 🔥 Atalanta | Software Engineer Intern | Washington, DC |  | US clearance, US citizenship, No sponsorship | \$48–\$72/hr | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/atalanta/52011b21-df9a-4304-81a9-005a79f55335/application?embed=true) |
-| Cardinal Health | Technology Intern | Dublin, OH | Summer 2027 | No sponsorship, US work auth | \$25/hr | 2026-11-11 | [Apply](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/OH-Dublin-Cardinal-Place/Technology-Internship--Summer-2027-_20189610-1) |
-| Castleton Commodities International | Commodities Trading Summer Analyst Intern | Houston, TX, Stamford, CT | Summer |  |  | 2026-11-11 | [Apply](https://osv-cci.wd1.myworkdayjobs.com/en-US/CCICareers/job/Stamford/Commodities-Trading-Summer-Analyst-Internship-Program--Summer-2028-Internship-_R1417) |
-| Environmental Defense Fund | Consumer Energy Analytics Intern | Remote in USA, St. Petersburg, FL | Summer 2027 |  | \$18–\$20/hr | 2026-11-11 | [Apply](https://osv-edf.wd5.myworkdayjobs.com/Confidential/job/Remote---US-Home/Florida-Consumer-Energy-Analytics-Intern_REQ-002752) |
-| Eversource Energy | GIS Intern | Dorchester, Boston, MA | Summer 2027 | No sponsorship | \$21.20–\$32.30/hr | 2026-11-11 | [Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Dorchester-MA/XMLNAME-2027-Summer--GIS-Intern--MA-_R-032519) |
-| General Dynamics Mission Systems | Software/Systems Engineering Intern | Middletown, RI | Summer 2027 | US clearance, US citizenship, No sponsorship | \$27.30–\$30.70/hr | 2026-11-11 | [Apply](https://careers-gdms.icims.com/jobs/75808/job?mobile=true&needsRedirect=false) |
-| 🔥 Moderna | Investigator Site Budgets & Contracts Co-op - Data Integration & Reporting | Cambridge, MA |  | US person, Citizen/PR only, No sponsorship, US work auth | \$20–\$60/hr | 2026-11-11 | [Apply](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--Investigator-Site-Budgets---Contracts-and-Data-Integration---Reporting_R20170) |
-| Motorola Solutions | Systems Engineering Intern | Chicago, IL |  |  |  | 2026-11-11 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/North-America--NA--Systems-Engineering-Operations-Internship----2027_R70657) |
-| Rhoda AI | Research Intern | Mountain View, CA |  |  |  | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/rhoda-ai/20056166-79de-420b-8569-d0b15ee83599/application?embed=true) |
-| Vital Lyfe | Software Engineer Intern | Torrance, CA | Summer 2027 |  | \$30–\$33/hr | 2026-11-11 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942/application?embed=true) |
-| White Cap Supply Holdings | Product Data Management Intern | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://whitecap.wd1.myworkdayjobs.com/careers/job/Corporate-Intern---Product-Data-Management_WCJR-036650) |
-| 🔥 Toyota Research Institute | Future Product Innovation Research Intern - Human-AI Computational Design | Los Altos, CA |  |  | \$45–\$70/hr | 2026-11-11 | [Apply](https://jobs.lever.co/tri/ad346610-e4a6-4cd2-a357-11d731b136a2/apply) |
