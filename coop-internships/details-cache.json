@@ -30432,11 +30432,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1797027022,
+"page_checked": 1797048623,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$21.50–$39/hr",
 "pay_src": "fields",
@@ -30982,11 +30982,11 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797027022,
+"page_checked": 1797048623,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$36–$52/hr",
 "pay_src": "fields",
@@ -31955,7 +31955,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797048030,
+"page_checked": 1797048623,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
