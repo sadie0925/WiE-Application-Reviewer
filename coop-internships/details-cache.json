@@ -3469,28 +3469,6 @@
 "sponsors_h1b": false,
 "v": 4
 },
-"1c3549b4-fd19-45a3-8a51-a7f7e9fdee03": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796873667,
-"functions": [
-"Hardware Validation & Testing",
-"Hardware Engineering"
-],
-"page_checked": 1796873676,
-"page_pay": "$23–$49/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$29–$49/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
 "1c40cb3e-36ea-45e6-9a21-bf448515a35e": {
 "auth": [],
 "desc_terms": "",
@@ -31955,7 +31933,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797053438,
+"page_checked": 1797054023,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",

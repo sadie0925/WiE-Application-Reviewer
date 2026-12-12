@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 22:10 ET
+**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 00:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -35,7 +35,6 @@ Other co-ops and internships in the United States (not software).
 | UMB | Data Product Management Intern | Kansas City, MO | Summer 2027 | No sponsorship, US work auth | \$16–\$24/hr | 2026-12-09 | [Apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) |
 | Zebra Technologies | Product Management Intern - Advanced Data Capture | Holtsville, NY | Summer 2027 | No sponsorship, US work auth | \$27–\$29/hr | 2026-12-09 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) |
 | Smartsheet | Product Management Intern - Vsactual Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
-| Skyworks | RISC-5 Processing Intern | United States | Summer 2027 |  | \$23–\$49/hr | 2026-12-09 | [Apply](https://careers.skyworksinc.com/job/San-Jose-RISC-V-Processing-Summer-Internship-(May-Aug-'27)-CA-95134/1457345000/?ats=successfactors) |
 | Skyworks | Systems Modeling Intern | United States | Summer 2027 |  | \$23–\$49/hr | 2026-12-09 | [Apply](https://careers.skyworksinc.com/job/San-Jose-Systems-Modeling-Summer-Internship-(May-Aug-'27)-CA-95134/1457345200/?ats=successfactors) |
 | 🔥 Meta | Research Scientist Intern - Display Optics & Photonics | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-09 | [Apply](https://www.metacareers.com/jobs/1816476056131136) |
 | 🔥 Meta | Research Scientist Intern - Image Sensor Design and Characterization | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-09 | [Apply](https://www.metacareers.com/jobs/2317716962106354) |
