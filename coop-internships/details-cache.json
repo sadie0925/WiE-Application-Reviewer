@@ -638,6 +638,26 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"049ace6c-f930-479b-a844-8d35c940eda0": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1797046831,
+"functions": [
+"Hardware Validation & Testing",
+"Hardware Engineering"
+],
+"page_checked": 1797046831,
+"page_pay": "$59–$103/hr",
+"page_src": "embedded",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [],
+"sponsors_h1b": null,
+"v": 4
+},
 "04b4dbd1-b727-40f2-9ac5-7dd5fe47a411": {
 "auth": [],
 "desc_terms": "",
@@ -31935,7 +31955,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797046225,
+"page_checked": 1797046831,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
