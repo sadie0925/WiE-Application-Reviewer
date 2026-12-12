@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**708 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 02:21 ET
+**707 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 03:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -376,7 +376,6 @@ Software, data, and AI co-ops and internships in the United States.
 | RaceTrac | Fuels and Energy Data and AI Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038) |
 | RaceTrac | Retail Technologies Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
 | S&P Global | Summer Intern - Index Design | Dallas, TX | Summer | US work auth | \$20–\$25/hr | 2026-11-30 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) |
-| State of Nebraska | Data Intern | Lincoln, NE | Winter/Spring 2027 |  | \$7/hr | 2026-11-30 | [Apply](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Data-Internship--Spring-2027-_JR2026-00030841-1) |
 | State of Wisconsin Investment Board | Data Scientist Intern | Madison, WI | Summer 2027 |  |  | 2026-11-30 | [Apply](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331) |
 | State Street | Enterprise Risk Management – Interest Rate Risk Intern | Boston, MA | Summer 2027 |  | \$20–\$31.25/hr | 2026-11-30 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Interest-Rate-Risk-Internship---Summer-2027_R-801738) |
 | University of Virginia | Undergraduate / Graduate Research Assistant Intern - VR/AR Developer | Charlottesville, VA |  |  | \$18–\$25/hr | 2026-11-30 | [Apply](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451) |
