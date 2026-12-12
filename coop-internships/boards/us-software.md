@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**714 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 20:01 ET
+**712 open** · newest first · removed when closed or after 30 days · Updated 2026-12-11 20:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -83,7 +83,6 @@ Software, data, and AI co-ops and internships in the United States.
 | UntilLabs | Robotics & Software Intern | United States | Winter/Spring 2027 |  | \$40–\$50/hr | 2026-12-09 | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) |
 | 🔥 Adobe | Design Engineer Intern | San Jose, CA | Summer 2027 |  | \$25–\$30/hr | 2026-12-09 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) |
 | AeroVironment | Software Quality Assurance Engineering Intern | Melbourne, FL | Summer 2027 | US citizenship, US person | \$31/hr | 2026-12-09 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
-| Amentum | Software Programmer Intern | Tullahoma, TN |  | US citizenship, No sponsorship | \$20–\$36/hr | 2026-12-09 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TN-Tullahoma/Software-Programmer-Intern_R0177692) |
 | 🔥 Booz Allen | Systems Engineer Intern | Fort Walton Beach, FL | Summer 2027 | US clearance | \$25–\$52/hr | 2026-12-09 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053) |
 | CDPHP | College Intern - AI Engineering | Rochester, NY, De Witt, NY (+4) | Winter/Spring 2027 |  | \$18–\$20/hr | 2026-12-09 | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463) |
 | Dewberry | GIS Analyst Intern | Richmond, VA | Summer 2027 | No sponsorship, US work auth | \$18.75–\$29.75/hr | 2026-12-09 | [Apply](https://careers-dewberry.icims.com/jobs/19409/job?mobile=true&needsRedirect=false) |
@@ -92,7 +91,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Excellus BCBS | College Intern - AI Engineering | Rochester, NY, De Witt, NY (+4) | Winter/Spring 2027 |  | \$18–\$20/hr | 2026-12-09 | [Apply](https://lthc.wd1.myworkdayjobs.com/ExcellusBCBSCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2) |
 | FormFactor | Automation Software Engineer Intern | Livermore, CA | Summer 2027 |  | \$30.95–\$40.64/hr | 2026-12-09 | [Apply](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588) |
 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Associate Intern | Chantilly, VA | Summer 2027 | US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852) |
-| General Dynamics Information Technology | Artificial Intelligence/Machine Learning Intern - Defense Agencies | Falls Church, VA | Summer 2027 | US citizenship, No sponsorship | \$25.50–\$34.50/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3) |
 | General Dynamics Information Technology | Cloud Developer Intern | Falls Church, VA | Summer 2027 | US citizenship, No sponsorship | \$22.26–\$25.30/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3) |
 | General Dynamics Information Technology | Data Analytics Associate Internship | Chantilly, VA | Summer 2027 | US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857) |
 | General Dynamics Information Technology | Software Development Intern | Chantilly, VA | Summer 2027 | US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859) |
