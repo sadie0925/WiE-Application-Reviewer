@@ -54421,40 +54421,5 @@
       "Full-Stack Engineering",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "b345c207-0319-45e2-bdea-6947ec246a51",
-    "company_name": "Cricut",
-    "company_url": "https://simplify.jobs/c/Cricut",
-    "title": "Firmware Engineer",
-    "url": "https://jobs.smartrecruiters.com/Cricut/744000155306769",
-    "locations": [
-      "South Jordan, UT"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791929292,
-    "date_updated": 1791929356,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
   }
 ]
