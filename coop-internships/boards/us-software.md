@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 08:10 ET
+**704 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 09:20 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -714,4 +714,3 @@ Software, data, and AI co-ops and internships in the United States.
 | North Atlantic Industries | Embedded Software Engineer Intern | Bohemia, NY | Winter/Spring 2027 | US citizenship, US person, No sponsorship | \$17.50–\$27/hr | 2026-11-12 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663112) |
 | Muon Space | Software Engineer Intern - Information Systems | San Jose, CA | Summer 2027 | US citizenship, US person | \$40–\$50/hr | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5293973007) |
 | Auburn University | Student Machine Learning Engineer Intern | Auburn, AL |  |  | \$15–\$17.50/hr | 2026-11-12 | [Apply](https://jobs.auburn.edu/jobs/11612?icims=1&lang=en-us) |
-| SharkNinja | Data Science Intern | Needham, MA | Summer 2027 |  | \$26–\$33/hr | 2026-11-12 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006) |

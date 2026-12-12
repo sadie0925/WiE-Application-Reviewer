@@ -3141,28 +3141,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"1a0886f4-50a5-4cd9-b34a-19b40a719143": {
-"auth": [
-"US citizenship",
-"US clearance"
-],
-"desc_terms": "",
-"fetched": 1796874357,
-"functions": [
-"Software Engineering"
-],
-"page_checked": 1796875832,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$38–$50/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
 "1a34ae58-23ac-4106-80e0-584a2f02f5e2": {
 "auth": [],
 "desc_terms": "",
@@ -8151,28 +8129,6 @@
 "pay_src": "",
 "seasons": [],
 "sponsors_h1b": null,
-"v": 4
-},
-"3e119ceb-7d1f-4864-8562-8d26336e1d0b": {
-"auth": [
-"US work auth",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1796874357,
-"functions": [
-"Data & Analytics"
-],
-"page_checked": 1796875832,
-"page_pay": "$34–$43/hr",
-"page_src": "structured",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$34–$43/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": false,
 "v": 4
 },
 "3e30eb87-8049-4b60-b7a3-74e8da0f4e6a": {
@@ -31683,7 +31639,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797084621,
+"page_checked": 1797085221,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -32406,28 +32362,6 @@
 "page_v": 3,
 "pay": "",
 "pay_src": "",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
-"e3e929ab-e394-4415-9e80-2b0eba7fbeea": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874352,
-"functions": [
-"Data Science",
-"Data & Analytics"
-],
-"page_checked": 1796874661,
-"page_pay": "$26–$33/hr",
-"page_src": "structured",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$26–$33/hr",
-"pay_src": "fields",
 "seasons": [
 "Summer 2027"
 ],

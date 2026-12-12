@@ -48496,43 +48496,6 @@
     ]
   },
   {
-    "id": "e3e929ab-e394-4415-9e80-2b0eba7fbeea",
-    "company_name": "SharkNinja",
-    "company_url": "https://simplify.jobs/c/SharkNinja",
-    "title": "Data Science Intern",
-    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006",
-    "locations": [
-      "Needham, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794492772,
-    "date_updated": 1794496352,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$26–$33/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "d0ffdbce-6964-4f14-9040-25a5e9369505",
     "company_name": "Johns Hopkins Applied Physics Laboratory",
     "company_url": "https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory",
@@ -54663,39 +54626,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "1a0886f4-50a5-4cd9-b34a-19b40a719143",
-    "company_name": "Sigma Defense",
-    "company_url": "https://simplify.jobs/c/Sigma-Defense",
-    "title": "Software Engineer",
-    "url": "https://apply.workable.com/sigmadefense/j/F207C966C1/apply",
-    "locations": [
-      "Fairmont, WV"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1791901057,
-    "date_updated": 1791901081,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$38–$50/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   }
