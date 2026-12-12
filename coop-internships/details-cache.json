@@ -13587,11 +13587,11 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797031222,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 10,
+"page_checked": 1797052822,
+"page_pay": "$31–$36/hr",
+"page_src": "visible",
+"page_status": 200,
+"page_tries": 11,
 "page_v": 3,
 "pay": "$31–$36/hr",
 "pay_src": "fields",
@@ -17553,11 +17553,11 @@
 "functions": [
 "Hardware Engineering"
 ],
-"page_checked": 1797031222,
+"page_checked": 1797052822,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 10,
+"page_tries": 11,
 "page_v": 3,
 "pay": "$66–$91/hr",
 "pay_src": "fields",
@@ -30585,11 +30585,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1797031222,
+"page_checked": 1797052822,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 10,
+"page_tries": 11,
 "page_v": 3,
 "pay": "$40–$72/hr",
 "pay_src": "fields",
@@ -31955,7 +31955,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797052231,
+"page_checked": 1797052822,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
