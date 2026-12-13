@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**431 open** · newest first · removed when closed or after 60 days · Updated 2026-12-13 06:11 ET
+**430 open** · newest first · removed when closed or after 60 days · Updated 2026-12-13 08:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -28,7 +28,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 BNSF Railway | Product – Platform & Enterprise Full Stack Software Engineer | Remote in USA |  | US work auth, Sponsors | \$45–\$84/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors) |
 | BNSF Railway | Technology Trainee | Remote in USA |  | No sponsorship, US work auth | \$50/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Trainee-2027-(Remote-US)-US-76131/1428269800/?ats=successfactors) |
 | 🔥 Apple | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA |  |  | \$62–\$94/hr | 2026-12-10 | [Apply](https://jobs.apple.com/en-us/details/200698930) |
-| 🔥 Boeing | Entry-level Software Engineer–Developers | El Segundo, CA |  | US clearance, US citizenship, No sponsorship | \$40–\$54/hr | 2026-12-10 | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1) |
 | Duly Health and Care | Data Engineer 1 | Downers Grove, IL |  |  | \$26–\$41/hr | 2026-12-10 | [Apply](https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990) |
 | 🔥 Entrust | AI Software Developer 1 | Shakopee, MN |  |  | \$36–\$52/hr | 2026-12-10 | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509) |
 | 🔥 Snap | Software Engineer 3 - Augmented Reality | Sunnyvale, CA |  |  | \$48–\$85/hr | 2026-12-10 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1) |
