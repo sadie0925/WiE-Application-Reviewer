@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**90 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 21:41 ET
+**90 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 00:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -64,7 +64,7 @@ Software, data, and AI co-ops and internships in Canada.
 | Klick | Associate Data Solutions Consultant Intern | Toronto, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$31–CA\$34/hr | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
 | Klick | Associate Analyst Intern | Toronto, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$29/hr | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670459) |
 | 🔥 NVIDIA | Software Engineer Intern - AI Inference Systems | Canada, Remote in Canada | Summer 2027 |  | CA\$29–CA\$53/hr | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) |
-| SOTI | Software Developer Intern - Full-Stack Development | Mississauga, ON, Canada | Summer 2027 |  | CA\$26.44/hr | 2026-12-01 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748) |
+| SOTI | Software Developer Intern - Full-Stack Development | Mississauga, ON, Canada | Summer 2027 |  | CA\$26/hr | 2026-12-01 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748) |
 | Bruce Power | Data Analytics Development Student Intern | Ontario, Canada | Summer 2027 |  |  | 2026-11-30 | [Apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) |
 | Magna | AI Vision & Machine Learning Co-op | Brampton, ON, Canada |  |  | CA\$21.60–CA\$26.46/hr | 2026-11-30 | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) |
 | 🔥 NVIDIA | Deep Learning Software Engineer Intern | Toronto, ON, Canada, Canada (+1) | Summer 2027 |  | CA\$29–CA\$69/hr | 2026-11-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) |
