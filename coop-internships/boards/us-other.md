@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**255 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 17:31 ET
+**254 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -264,4 +264,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Meta | Research Scientist Intern - Materials Architecture & Device Integration | Redmond, WA |  |  | \$42–\$73/hr | 2026-11-13 | [Apply](https://www.metacareers.com/jobs/1674297360998408) |
 | Koch Industries | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-13 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197821) |
 | FieldPulse | Product Intern | Dallas, TX | Summer 2027 |  |  | 2026-11-13 | [Apply](https://ats.rippling.com/fieldpulse/jobs/c62a858b-8eea-47e8-b481-07b9363d509f) |
-| Texas Instruments | Product Engineering Failure Analysis Intern | Dallas, TX |  | No sponsorship, US work auth |  | 2026-11-13 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016015) |

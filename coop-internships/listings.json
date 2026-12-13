@@ -47161,43 +47161,6 @@
     ]
   },
   {
-    "id": "82f22736-6d39-41dc-88ed-e53ac7a10f0f",
-    "company_name": "Texas Instruments",
-    "company_url": "https://simplify.jobs/c/Texas-Instruments",
-    "title": "Product Engineering Failure Analysis Intern",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016015",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794611066,
-    "date_updated": 1794611166,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
-    ]
-  },
-  {
     "id": "2012de0c-dde8-4f5e-bdc0-f7cf6130e697",
     "company_name": "Everest",
     "company_url": "https://simplify.jobs/c/Everest",
@@ -53127,38 +53090,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "2331133d-deba-41ac-9bfc-8972ef00c147",
-    "company_name": "i360technologies",
-    "company_url": "https://simplify.jobs/c/I360technologies",
-    "title": "Oracle Analytics FDI Developer",
-    "url": "https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009",
-    "locations": [
-      "Washington, DC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792019072,
-    "date_updated": 1793237586,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
     ]
   }
 ]
