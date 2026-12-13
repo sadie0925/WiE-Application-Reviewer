@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**691 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 00:41 ET
+**690 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 01:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -700,4 +700,3 @@ Software, data, and AI co-ops and internships in the United States.
 | StepStone Group | Junior Analyst Intern - Client Services | Cleveland, OH |  |  | \$22/hr | 2026-11-13 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8386648) |
 | 🔥 Samsung | SSD Firmware Development Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003) |
 | Minitab | Research & Design Intern | State College, PA |  | No sponsorship, US work auth |  | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200707003) |
-| 🔥 Samsung | Compiler Engineer Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) |
