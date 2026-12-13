@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**256 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 05:41 ET
+**255 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -91,7 +91,6 @@ Other co-ops and internships in the United States (not software).
 | Micron Technology | Advanced Packaging TD Intern - Package Health | Boise, ID |  | US work auth |  | 2026-12-06 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Advanced-Packaging-TD--Package-Health_JR119553) |
 | 🔥 NVIDIA | Product Management MBA Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-12-06 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) |
 | PNC Financial Services | Product Innovation Intern | Philadelphia, PA, Pittsburgh, PA | Summer 2027 | No sponsorship |  | 2026-12-06 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243716-1) |
-| Thermo Fisher Scientific | Research & Development Co-op - FIB Technologies Group | Hillsboro, OR |  |  |  | 2026-12-06 | [Apply](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Co-op--Research---Development_R-01366598-1) |
 | Skyworks | Test Engineer Intern | United States |  |  | \$23–\$49/hr | 2026-12-04 | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors) |
 | 🔥 TerraPower | Operations Technical Data Intern | Everett, WA | Summer 2027 | US citizenship, No sponsorship | \$23.15–\$52.85/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
 | Saab | Systems Engineering Co-op | East Syracuse, NY | Summer 2027 | US citizenship | \$20.27–\$22.30/hr | 2026-12-04 | [Apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1) |
