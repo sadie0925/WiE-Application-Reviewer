@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**253 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 18:21 ET
+**252 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 18:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -262,4 +262,3 @@ Other co-ops and internships in the United States (not software).
 | General Dynamics Mission Systems | Engineer Intern | Pittsfield, MA |  | US clearance, US citizenship, No sponsorship |  | 2026-11-13 | [Apply](https://careers-gdms.icims.com/jobs/75487/job?mobile=true&needsRedirect=false) |
 | 🔥 Meta | Research Scientist Intern - Diffractive Optics | Redmond, WA |  |  | \$42–\$73/hr | 2026-11-13 | [Apply](https://www.metacareers.com/jobs/1158829233342350) |
 | 🔥 Meta | Research Scientist Intern - Materials Architecture & Device Integration | Redmond, WA |  |  | \$42–\$73/hr | 2026-11-13 | [Apply](https://www.metacareers.com/jobs/1674297360998408) |
-| Koch Industries | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-13 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197821) |
