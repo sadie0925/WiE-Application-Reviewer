@@ -53160,34 +53160,5 @@
       "Data & Analytics",
       "Business Intelligence"
     ]
-  },
-  {
-    "id": "fa84b6b2-1b89-404d-b27b-e521b6a1c732",
-    "company_name": "CLEAR",
-    "company_url": "https://simplify.jobs/c/CLEAR",
-    "title": "Software Development Engineer 1",
-    "url": "https://job-boards.greenhouse.io/clear/jobs/8241829",
-    "locations": [
-      "Austin, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792016602,
-    "date_updated": 1792016775,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$50–$60/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
   }
 ]
