@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**692 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 19:01 ET
+**691 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -701,4 +701,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Samsung | SSD Firmware Development Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003) |
 | Minitab | Research & Design Intern | State College, PA |  | No sponsorship, US work auth |  | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200707003) |
 | 🔥 Samsung | Compiler Engineer Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) |
-| 🔥 TikTok | Machine Learning Engineer Intern | San Jose, CA | Winter/Spring 2027 |  | \$45/hr | 2026-11-12 | [Apply](https://lifeattiktok.com/search/7698822572474583301) |
