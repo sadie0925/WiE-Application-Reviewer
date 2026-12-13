@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**688 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 09:20 ET
+**689 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 09:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -295,6 +295,7 @@ Software, data, and AI co-ops and internships in the United States.
 | General Dynamics Mission Systems | Data Engineering and Analytics Intern | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$29.25/hr | 2026-12-02 | [Apply](https://careers-gdms.icims.com/jobs/78113/job?mobile=true&needsRedirect=false) |
 | GlobalFoundries | Commercial Data & Insights Intern | Austin, TX, Santa Clara, CA | Summer 2027 |  | \$20–\$40/hr | 2026-12-02 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230) |
 | Jabil | Software Engineer Intern - Power Electronics | St. Petersburg, FL | Summer 2027 |  |  | 2026-12-02 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637) |
+| KLA | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1) |
 | KLA | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804) |
 | KLA | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2) |
 | KLA | Scanning Electron Microscopy Digital Twin Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1) |
