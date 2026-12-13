@@ -2375,30 +2375,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"12ab8bbb-1f52-460e-a738-e1ef336e0845": {
-"auth": [
-"US work auth",
-"US citizenship",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1796874357,
-"functions": [
-"Desktop Application Development",
-"Software Engineering"
-],
-"page_checked": 1796875830,
-"page_pay": "$43–$72/hr",
-"page_src": "embedded",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$43–$72/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
 "12c9cbe7-cfc0-4977-abc5-d1db7163857b": {
 "auth": [],
 "desc_terms": "",
@@ -30799,7 +30775,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797199832,
+"page_checked": 1797200424,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",

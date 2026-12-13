@@ -53189,41 +53189,5 @@
       "Full-Stack Engineering",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "12ab8bbb-1f52-460e-a738-e1ef336e0845",
-    "company_name": "Keysight Technologies",
-    "company_url": "https://simplify.jobs/c/Keysight-Technologies-Inc",
-    "title": "R&D Software Engineer - Electronic Measurement Systems",
-    "url": "https://jobs.keysight.com/jobs/55077?icims=1",
-    "locations": [
-      "Colorado Springs, CO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792016212,
-    "date_updated": 1792016288,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$43–$72/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Desktop Application Development",
-      "Software Engineering"
-    ]
   }
 ]
