@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**685 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 16:21 ET
+**684 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 17:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -146,7 +146,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Motorola Solutions | Audio Software Engineering Intern | Plantation, FL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-08 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) |
 | Motorola Solutions | Edge AI Engineer Intern | Plantation, FL | Summer 2027 | US citizenship |  | 2026-12-08 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-08 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) |
-| Persona AI | Data Collection Engineer Intern | Houston, TX | Fall 2027, Winter/Spring 2027, Summer 2027 |  |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true) |
 | Persona AI | Perception Engineer Intern | Houston, TX, Pensacola, FL | Fall 2027, Winter/Spring 2027, Summer 2027 |  |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true) |
 | 🔥 Roche | RDS Sequencing Network Intern - Sequencing Software Chapter | Santa Clara, CA | Summer 2027 |  | \$28–\$52/hr | 2026-12-08 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253) |
 | Sanofi | Operational Excellence Digital Analytics Co-op | Framingham, MA | Summer 2027 | Citizen/PR only, No sponsorship, US work auth |  | 2026-12-08 | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) |
