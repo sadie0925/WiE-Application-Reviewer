@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**689 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 09:41 ET
+**688 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 14:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -698,4 +698,3 @@ Software, data, and AI co-ops and internships in the United States.
 | TransUnion | Data Analyst Intern | Chicago, IL | Summer 2027 |  |  | 2026-11-15 | [Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Analysis-Internship---Summer-2027_19042654) |
 | Viavi Solutions | Software Engineering Co-op | Germantown, MD |  |  | \$19–\$35/hr | 2026-11-14 | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Engineering-Co-op_260005308-1) |
 | StepStone Group | Junior Analyst Intern - Client Services | Cleveland, OH |  |  | \$22/hr | 2026-11-13 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8386648) |
-| 🔥 Samsung | SSD Firmware Development Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003) |
