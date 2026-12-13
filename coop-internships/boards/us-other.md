@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 18:40 ET
+**256 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -266,9 +266,3 @@ Other co-ops and internships in the United States (not software).
 | Koch Industries | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-13 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197821) |
 | FieldPulse | Product Intern | Dallas, TX | Summer 2027 |  |  | 2026-11-13 | [Apply](https://ats.rippling.com/fieldpulse/jobs/c62a858b-8eea-47e8-b481-07b9363d509f) |
 | Texas Instruments | Product Engineering Failure Analysis Intern | Dallas, TX |  | No sponsorship, US work auth |  | 2026-11-13 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016015) |
-| Entegris | Associate Product Manager Intern | Chaska, MN | Summer 2027 | No sponsorship | \$20–\$30/hr | 2026-11-12 | [Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844) |
-| Rambus | Mixed Signal EMIR Intern | Morrisville, NC | Summer 2026 |  |  | 2026-11-12 | [Apply](https://careers-rambus.icims.com/jobs/23124/job?mobile=true&needsRedirect=false) |
-| 🔥 Reliable Robotics | FPGA Design Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$62/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54/application?embed=true) |
-| Reliable Robotics | Hardware Test Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$50/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e/application?embed=true) |
-| The Toro Company | CX and Customer Lifetime Value Intern - Operations Analyst | Bloomington, MN | Summer 2027 | No sponsorship, US work auth | \$20–\$29/hr | 2026-11-12 | [Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819) |
-| Watts Water | Product Management Co-op | Menomonee Falls, WI | Winter/Spring 2027, Summer 2027 |  |  | 2026-11-12 | [Apply](https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1) |

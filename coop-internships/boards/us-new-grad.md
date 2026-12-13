@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**435 open** · newest first · removed when closed or after 60 days · Updated 2026-12-12 18:40 ET
+**432 open** · newest first · removed when closed or after 60 days · Updated 2026-12-12 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -442,6 +442,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | i360technologies | Oracle Analytics FDI Developer | Washington, DC |  | US citizenship, No sponsorship |  | 2026-10-14 | [Apply](https://job-boards.greenhouse.io/i360technologiesinc/jobs/4452547009) |
 | 🔥 CLEAR | Software Development Engineer 1 | Austin, TX |  |  | \$50–\$60/hr | 2026-10-14 | [Apply](https://job-boards.greenhouse.io/clear/jobs/8241829) |
 | 🔥 Keysight Technologies | R&D Software Engineer - Electronic Measurement Systems | Colorado Springs, CO |  | US citizenship, No sponsorship | \$43–\$72/hr | 2026-10-14 | [Apply](https://jobs.keysight.com/jobs/55077?icims=1) |
-| 🔥 AeroVironment | Junior Software Engineer | Jessup, MD |  | US clearance, US citizenship, No sponsorship | \$40–\$72/hr | 2026-10-13 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Jessup-MD/Jr-Software-Engineer_9123-1) |
-| Avis Budget Group | Deployed Transformation Engineer New Grad | Parsippany-Troy Hills, NJ |  |  | \$31–\$36/hr | 2026-10-13 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---Deployed-Transformation-Engineer---Post-Grad-Opportunity_R0191172) |
-| 🔥 TP-Link Systems | Embedded Software Engineer | United States |  | No sponsorship, US work auth | \$48–\$58/hr | 2026-10-13 | [Apply](https://tplink.wd503.myworkdayjobs.com/External/job/US-10-Mauchly/XMLNAME-2026-Early-Career-Embedded-Software-Engineer_R26_0000000032) |

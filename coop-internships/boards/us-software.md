@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**700 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 18:40 ET
+**692 open** · newest first · removed when closed or after 30 days · Updated 2026-12-12 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -702,11 +702,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Minitab | Research & Design Intern | State College, PA |  | No sponsorship, US work auth |  | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200707003) |
 | 🔥 Samsung | Compiler Engineer Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003) |
 | 🔥 TikTok | Machine Learning Engineer Intern | San Jose, CA | Winter/Spring 2027 |  | \$45/hr | 2026-11-12 | [Apply](https://lifeattiktok.com/search/7698822572474583301) |
-| Blizzard Entertainment | Animation & Cinematic Tools Engineering Intern - Animation & Cinematic Tools Engineering | Irvine, CA | Summer 2027 |  | \$20–\$50/hr | 2026-11-12 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Animation---Cinematic-Tools-Engineering_R028350) |
-| Horizon3.ai | Research Intern - Adversarial Intelligence | Chicago, IL, West Lafayette, IN | Summer 2027 |  | \$40–\$50/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/horizon3ai/818f854b-f212-4817-8227-3b9e654d39a2/application?embed=true) |
-| Martin Marietta | Data Scientist Intern | Raleigh, NC |  |  |  | 2026-11-12 | [Apply](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Data-Scientist_JR024144-1) |
-| Martin Marietta | Software Data Integration Engineer Intern | Raleigh, NC |  |  |  | 2026-11-12 | [Apply](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--Software-Data-Integration-Engineer_JR024146) |
-| Nexus Cognitive Technologies | Data Engineer Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true) |
-| Pennsylvania State University | Energy Savings Program Intern | University Park, State College, PA | Winter/Spring 2027, Summer 2027 |  | \$16/hr | 2026-11-12 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Energy-Savings-Program-Intern_REQ_0000084318-1) |
-| 🔥 Reliable Robotics | Flight Software Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$62/hr | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed/application?embed=true) |
-| Valeo | Software Engineer Intern | Troy, MI |  |  |  | 2026-11-12 | [Apply](https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Troy-MI/Software-Engineer-Intern--Year-Round-_REQ2026081794) |
