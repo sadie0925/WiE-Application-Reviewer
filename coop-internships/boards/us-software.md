@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**688 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 14:01 ET
+**686 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 16:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -265,8 +265,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Crane Co. | Software Engineer Intern | Lynnwood, WA | Summer 2027 | US person, US work auth | \$26–\$31/hr | 2026-12-03 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) |
 | Jones Lang LaSalle | Data Analytics Intern | Atlanta, GA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-03 | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-03 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982) |
-| Parsons | Computer Engineering Intern | Remote in USA | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship | \$22.93–\$40.14/hr | 2026-12-03 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303) |
-| Parsons | Data Science Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.93–\$40.14/hr | 2026-12-03 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) |
 | RaceTrac | Data Governance Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-03 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
 | Rescale | Agentic AI Solutions Intern | Remote in USA | Winter/Spring 2027 | US person, US work auth | \$41.73/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true) |
 | Rescale | Software Engineer Intern - AI | Remote in USA |  | US citizenship, US person, No sponsorship | \$48.45/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application?embed=true) |
