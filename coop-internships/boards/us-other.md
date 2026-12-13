@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**255 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 02:11 ET
+**256 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -61,6 +61,7 @@ Other co-ops and internships in the United States (not software).
 | Ambiq | Physical Design Intern | Austin, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009) |
 | RAVE Aerospace | Product Management Intern | Brea, CA | Winter/Spring 2027 |  | \$26–\$27/hr | 2026-12-08 | [Apply](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) |
 | Ambiq | Analog Engineer Intern | Austin, TX |  |  |  | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469543009) |
+| Banner Engineering | Electrical Engineer Intern | Plymouth, MN | Summer 2027 |  | \$22.50–\$28.50/hr | 2026-12-08 | [Apply](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2) |
 | SharkNinja | Product Development Co-op | Needham, MA | Winter/Spring 2027 |  | \$27–\$33/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006) |
 | Noblis | Computer Hardware Integration Intern | Virginia Beach, VA, San Diego, CA | Winter/Spring 2027, Summer 2027 | US citizenship, No sponsorship | \$23–\$38/hr | 2026-12-08 | [Apply](https://careers.noblis.org/jobs/29435?icims=1&lang=en-us) |
 | SharkNinja | Product Development Co-op | Needham, MA | Winter/Spring 2027 |  | \$27–\$33/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006) |
