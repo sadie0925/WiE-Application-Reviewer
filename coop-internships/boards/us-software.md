@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**683 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 01:41 ET
+**682 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 02:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -57,7 +57,6 @@ Software, data, and AI co-ops and internships in the United States.
 | KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2) |
 | Motorola Solutions | Software Engineer Cybersecurity Services Intern | Salt Lake City, UT, Remote in USA (+4) | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-10 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1) |
 | Northrop Grumman | Software Engineer Intern | Chantilly, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$21.50–\$39/hr | 2026-12-10 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870) |
-| Northrop Grumman | Software Engineer Intern | Melbourne, FL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18.50–\$41.50/hr | 2026-12-10 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952) |
 | Philadelphia Gas Works | Data Science Intern - Engineering Services | Philadelphia, PA | Summer 2027 |  | \$16–\$21/hr | 2026-12-10 | [Apply](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) |
 | Rescale | Software Engineer Intern - Agent Platform | Remote in USA |  |  | \$48.35/hr | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true) |
 | T-Mobile | Fintech Platforms Software Engineer Intern | Frisco, TX | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-10 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594) |
