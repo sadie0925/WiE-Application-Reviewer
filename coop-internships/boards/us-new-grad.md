@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**426 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 14:11 ET
+**427 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -154,6 +154,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Rolls-Royce | Test and Measurement Software Engineer | Indianapolis, IN |  | US citizenship, No sponsorship | \$32–\$52/hr | 2026-11-30 | [Apply](https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Indianapolis/Test-and-Measurement-Software-Engineer_JR6163350) |
 | 🔥 Scout AI | Software Engineer New Grad - Agent Harnessing | Sunnyvale, CA |  | US clearance, No sponsorship, US work auth | \$65–\$91/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true) |
 | Varsity Brands | Full Stack Developer | Farmers Branch, TX, Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://careers.varsitybrands.com/global/en/job/JR114516) |
+| TOGA Technology | Junior AI Engineer | Naperville, IL |  |  | \$24–\$31/hr | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285) |
 | 🔥 Amazon | Software Developer Engineer | San Jose, CA |  |  |  | 2026-11-30 | [Apply](https://amazon.jobs/en/jobs/10616800/software-dev-engineer) |
 | 🔥 Booz Allen | Software Engineer | Rome, NY |  | US clearance | \$25–\$52/hr | 2026-11-29 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410) |
 | CAE | Software Engineer | Dayton, OH |  | US clearance, US citizenship, No sponsorship |  | 2026-11-29 | [Apply](https://cae.wd3.myworkdayjobs.com/career/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1) |

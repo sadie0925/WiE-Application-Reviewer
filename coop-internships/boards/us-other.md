@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**248 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 14:11 ET
+**247 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -213,7 +213,6 @@ Other co-ops and internships in the United States (not software).
 | Centier Bank | Marketing Analyst Intern | Merrillville, IN |  |  | \$19/hr | 2026-11-19 | [Apply](https://centier.wd501.myworkdayjobs.com/centierbankcareers/job/Merrillville-IN/Marketing-Analyst-Intern_R2999) |
 | First PREMIER Bank | Digital Innovation & Strategy Intern | Sioux Falls, SD |  |  |  | 2026-11-19 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Digital-Innovation---Strategy-Internship_R-551-1) |
 | Littelfuse | R&D Engineering Intern | Rapid City, SD | Summer 2027 |  |  | 2026-11-19 | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Rapid-City/R-D-Engineering-Intern_JR-112833-1) |
-| Sierra Space | Electrical Engineering Intern - Electrical Engineering | Madison, WI, Centennial, CO (+3) | Summer 2027 | US clearance, US citizenship, No sponsorship | \$31/hr | 2026-11-19 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Electrical-Engineering_R26563-1) |
 | The Aerospace Corporation | Electronic Components Lab Intern | El Segundo, CA |  | US clearance, US citizenship, No sponsorship | \$25–\$30/hr | 2026-11-19 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electronic-Components-Lab-Undergrad-Intern_R017285) |
 | 🔥 Walmart | MBA Product Manager Intern - MBA | Bentonville, AR | Summer 2027 | No sponsorship, US work auth | \$26–\$51/hr | 2026-11-19 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166) |
 | Ralliant | Electrical Design Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-11-19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11169) |
