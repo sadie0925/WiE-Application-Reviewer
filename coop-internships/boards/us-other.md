@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**249 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 02:11 ET
+**248 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 02:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -111,7 +111,6 @@ Other co-ops and internships in the United States (not software).
 | Lennox International | Product Management Intern | Columbia, SC |  |  | \$22.50–\$25/hr | 2026-12-02 | [Apply](https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false) |
 | 🔥 Marvell | Hardware & Design Verification Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$28–\$56/hr | 2026-12-02 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1) |
 | 🔥 Marvell | Hardware & Design Verification Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$28–\$56/hr | 2026-12-02 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865) |
-| Moog | Electrical Engineer Intern - FPGA Design | East Aurora, NY | Summer 2027 |  | \$25.50–\$31/hr | 2026-12-02 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering---FPGA-Design_R-26-21620) |
 | Starfish Space | Electrical Engineering Intern | Tukwila, WA | Summer 2027 | US person, Citizen/PR only, US work auth | \$30–\$35/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true) |
 | Emerson Electric | Digital Hardware Engineer Intern | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-02 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) |
 | Staples | Print & Marketing Services Intern | Framingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |

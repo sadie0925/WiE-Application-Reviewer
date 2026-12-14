@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**682 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 02:11 ET
+**679 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 02:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -87,7 +87,6 @@ Software, data, and AI co-ops and internships in the United States.
 | UntilLabs | Robotics & Software Intern | United States | Winter/Spring 2027 |  | \$40–\$50/hr | 2026-12-09 | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) |
 | 🔥 Adobe | Design Engineer Intern | San Jose, CA | Summer 2027 |  | \$25–\$30/hr | 2026-12-09 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) |
 | AeroVironment | Software Quality Assurance Engineering Intern | Melbourne, FL | Summer 2027 | US citizenship, US person | \$31/hr | 2026-12-09 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
-| 🔥 Booz Allen | Systems Engineer Intern | Fort Walton Beach, FL | Summer 2027 | US clearance | \$25–\$52/hr | 2026-12-09 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053) |
 | CDPHP | College Intern - AI Engineering | Rochester, NY, De Witt, NY (+4) | Winter/Spring 2027 |  | \$18–\$20/hr | 2026-12-09 | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463) |
 | Dewberry | GIS Analyst Intern | Richmond, VA | Summer 2027 | No sponsorship, US work auth | \$18.75–\$29.75/hr | 2026-12-09 | [Apply](https://careers-dewberry.icims.com/jobs/19409/job?mobile=true&needsRedirect=false) |
 | Draper | Software Engineering Intern | Cambridge, MA | Summer 2027 | US clearance | \$20–\$45/hr | 2026-12-09 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
@@ -120,7 +119,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Forward Networks | Productivity Engineering Intern | Santa Clara, CA | Summer 2027 |  | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) |
 | Forward Networks | Software Engineer Intern - Java - Apps Team | Santa Clara, CA | Summer 2027 |  | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) |
 | Forward Networks | AI Engineering Intern | Santa Clara, CA | Summer 2027 |  | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) |
-| Persona AI | Reinforcement Learning Engineer Intern | Houston, TX, Pensacola, FL | Fall 2027, Winter/Spring 2027, Summer 2027 |  |  | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb/application?embed=true) |
 | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$23–\$33/hr | 2026-12-09 | [Apply](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) |
 | Schneider Electric | Firmware/Software Engineer Intern | Cedar Rapids, IA | Summer 2027 | No sponsorship, US work auth | \$23–\$47.50/hr | 2026-12-09 | [Apply](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us) |
 | Emerson Electric | Cloud Software Engineer Intern | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-09 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) |
@@ -146,7 +144,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Motorola Solutions | Audio Software Engineering Intern | Plantation, FL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-08 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) |
 | Motorola Solutions | Edge AI Engineer Intern | Plantation, FL | Summer 2027 | US citizenship |  | 2026-12-08 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-08 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) |
-| Persona AI | Perception Engineer Intern | Houston, TX, Pensacola, FL | Fall 2027, Winter/Spring 2027, Summer 2027 |  |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true) |
 | 🔥 Roche | RDS Sequencing Network Intern - Sequencing Software Chapter | Santa Clara, CA | Summer 2027 |  | \$28–\$52/hr | 2026-12-08 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253) |
 | Sanofi | Operational Excellence Digital Analytics Co-op | Framingham, MA | Summer 2027 | Citizen/PR only, No sponsorship, US work auth |  | 2026-12-08 | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) |
 | Stifel | Data Analyst Intern | St. Louis, MO | Summer 2027 |  |  | 2026-12-08 | [Apply](https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false) |
