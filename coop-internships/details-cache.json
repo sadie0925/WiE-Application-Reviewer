@@ -18844,11 +18844,11 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797210633,
+"page_checked": 1797232820,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 15,
+"page_tries": 16,
 "page_v": 3,
 "pay": "$20–$34/hr",
 "pay_src": "fields",
@@ -30308,7 +30308,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797232221,
+"page_checked": 1797232820,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
