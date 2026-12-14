@@ -206,45 +206,6 @@
     ]
   },
   {
-    "id": "466f3c40-f664-49de-8a48-8549eb34eb63",
-    "company_name": "Quest Analytics",
-    "company_url": "https://simplify.jobs/c/Quest-Analytics",
-    "title": "Data Engineer Intern - Summer 2027",
-    "url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply",
-    "locations": [
-      "Overland Park, KS"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797261093,
-    "date_updated": 1797261122,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "40527535-5926-4b27-b543-bc2d6a7f468b",
     "company_name": "Medpace",
     "company_url": "https://simplify.jobs/c/Medpace",
@@ -14114,39 +14075,6 @@
     ]
   },
   {
-    "id": "4545316d-c4da-4630-863b-999b376cf6dd",
-    "company_name": "T-Mobile",
-    "company_url": "https://simplify.jobs/c/T-Mobile",
-    "title": "Associate Software Engineer",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/contractorconversion/job/Bellevue-Washington/Associate-Engineer--Software_REQ383432",
-    "locations": [
-      "Frisco, TX",
-      "Bellevue, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796688000,
-    "date_updated": 1796771753,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$32–$58/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "918eeed3-726a-4b94-9ff7-6bf65eae0840",
     "company_name": "T-Mobile",
     "company_url": "https://simplify.jobs/c/T-Mobile",
@@ -15883,44 +15811,6 @@
     "functions": [
       "Hardware Engineering",
       "Board & Electronics Design"
-    ]
-  },
-  {
-    "id": "48c39a8a-3a9a-4a08-9c82-c537bfd50f7d",
-    "company_name": "Bristol Myers Squibb",
-    "company_url": "https://simplify.jobs/c/Bristol-Myers-Squibb",
-    "title": "Agentic AI & Enterprise Workflow Automation Intern",
-    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336",
-    "locations": [
-      "Remote in USA",
-      "Princeton, NJ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796601600,
-    "date_updated": 1796695741,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$21–$45/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
     ]
   },
   {
@@ -20762,45 +20652,6 @@
       "Data Analysis",
       "Data & Analytics",
       "Business Intelligence"
-    ]
-  },
-  {
-    "id": "2319d4da-2427-470b-8a60-d20b403641b7",
-    "company_name": "Cambridge Associates",
-    "company_url": "https://simplify.jobs/c/Cambridge-Associates",
-    "title": "Data Science & AI Engineer Intern",
-    "url": "https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493",
-    "locations": [
-      "Boston, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796256000,
-    "date_updated": 1796341162,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
     ]
   },
   {
@@ -37904,45 +37755,6 @@
     ]
   },
   {
-    "id": "3b2feb23-bb5c-496d-bb8d-a059ce89b288",
-    "company_name": "Method",
-    "company_url": "https://simplify.jobs/c/MethodGL",
-    "title": "Product Management Intern",
-    "url": "https://job-boards.greenhouse.io/method/jobs/8207585003",
-    "locations": [
-      "Remote in USA",
-      "Santa Clara, CA",
-      "Charlotte, NC",
-      "Remote in Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795202686,
-    "date_updated": 1795218932,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$20/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
     "id": "c339b2ee-361c-42dc-9a66-57e89474841d",
     "company_name": "STR",
     "company_url": "https://simplify.jobs/c/STR",
@@ -51471,37 +51283,6 @@
     "functions": [
       "Product Management",
       "Product"
-    ]
-  },
-  {
-    "id": "3aef27f1-81a0-4132-86e8-047f408b4c2c",
-    "company_name": "Argonne National Laboratory",
-    "company_url": "https://simplify.jobs/c/Argonne-National-Laboratory",
-    "title": "Robotics Software Developer Postbaccalaureate Appointee - Rapid Prototyping Laboratory",
-    "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Postbaccalaureate-Appointee---Robotics-Software-Developer--Rapid-Prototyping-Laboratory_423629-1",
-    "locations": [
-      "Lemont, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793232000,
-    "date_updated": 1793312715,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$28–$44/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Robotics & Autonomous Systems",
-      "AI & Machine Learning"
     ]
   },
   {
