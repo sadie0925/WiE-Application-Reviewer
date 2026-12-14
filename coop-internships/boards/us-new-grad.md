@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**425 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 01:11 ET
+**424 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -99,7 +99,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Machina Cognita Technologies | Junior Software Engineer | Northern Virginia, VA |  |  |  | 2026-12-06 | [Apply](https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true) |
 | Machina Cognita Technologies | Junior Software Engineer | Lafayette, IN |  |  |  | 2026-12-06 | [Apply](https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true) |
 | 🔥 Northrop Grumman | Associate Simulation Software Engineer / Simulation Software Engineer | Dulles, VA |  | US clearance, US citizenship, No sponsorship | \$38–\$68/hr | 2026-12-06 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10263121) |
-| U.S. Bank | Mainframe Software Engineer Apprentice | Hopkins, MN, St Paul, MN |  | US citizenship, No sponsorship |  | 2026-12-06 | [Apply](https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168) |
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  |  | \$35–\$53/hr | 2026-12-06 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835) |
 | 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528) |
 | 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2) |
