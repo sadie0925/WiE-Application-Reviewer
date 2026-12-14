@@ -228,26 +228,6 @@
 "sponsors_h1b": false,
 "v": 4
 },
-"01d6f284-838b-4e6b-9d48-1049f46ba65b": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796819769,
-"functions": [
-"Data Engineering",
-"Data & Analytics"
-],
-"page_checked": 1797249022,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 20,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
 "01fb0906-c350-482e-85ac-e0dc2c16dab9": {
 "auth": [],
 "desc_terms": "",
@@ -10033,11 +10013,11 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1797248422,
+"page_checked": 1797270025,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 20,
+"page_tries": 21,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -21748,11 +21728,11 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1797248422,
+"page_checked": 1797270025,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 20,
+"page_tries": 21,
 "page_v": 3,
 "pay": "$22–$41/hr",
 "pay_src": "fields",
@@ -29747,11 +29727,11 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1797248422,
+"page_checked": 1797270025,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 20,
+"page_tries": 21,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -31082,7 +31062,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797269441,
+"page_checked": 1797270025,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
