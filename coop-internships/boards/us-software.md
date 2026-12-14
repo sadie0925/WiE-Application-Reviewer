@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**696 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 16:41 ET
+**695 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 17:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -49,7 +49,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Komatsu | Robotics Intern | Warrendale, PA |  |  |  | 2026-12-11 | [Apply](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) |
 | Allianz | AIM Hedging Analyst Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$31–\$35/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors) |
 | Allianz | AIM Investment Systems Analyst Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$25–\$29/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors) |
-| Allianz | Data Science Intern | Richmond, VA | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors) |
 | Atlas Copco Group | Applications Engineer Intern - AI | Houston, TX |  |  | \$22–\$26/hr | 2026-12-11 | [Apply](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors) |
 | Atlas Copco Group | Business Intelligence Intern | Rock Hill, SC |  |  | \$20–\$22/hr | 2026-12-11 | [Apply](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors) |
 | Passive Logic | Embedded Systems Engineer Intern - Wireless Product | Holladay, UT |  |  |  | 2026-12-11 | [Apply](https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor) |
