@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**684 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 19:01 ET
+**685 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Connelly Partners | Data & Analytics Intern | Boston, MA |  |  |  | 2026-12-13 | [Apply](https://connellypartners.bamboohr.com/careers/223/) |
 | Terranova | Controls/Robotics Intern | Berkeley, CA | Summer 2027 | US citizenship, No sponsorship | \$25–\$35/hr | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true) |
 | Terranova | Embedded Systems Engineer Intern - Summer 2027 | Berkeley, CA | Summer 2027 | US citizenship, No sponsorship | \$25–\$35/hr | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) |
 | 🔥 Meta | Research Scientist Intern - Machine Perception for Input and Interaction | Burlingame, CA, Redmond, WA (+1) |  |  | \$44–\$73/hr | 2026-12-11 | [Apply](https://www.metacareers.com/jobs/1129574636745960) |
