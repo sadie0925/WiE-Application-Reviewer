@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**685 open** · newest first · removed when closed or after 30 days · Updated 2026-12-13 20:21 ET
+**684 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 00:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -413,7 +413,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Signet Jewelers | AWS Developer Intern | Dallas, TX | Summer 2027 |  | \$18–\$19.50/hr | 2026-11-29 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1) |
 | Signet Jewelers | Developer Intern | Dallas, TX | Summer 2027 |  | \$18–\$19.50/hr | 2026-11-29 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731) |
 | Trimble | Firmware Engineer Intern | Dayton, OH |  |  | \$21.39–\$26.73/hr | 2026-11-29 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) |
-| Trimble | Software Engineering Intern | Portsmouth, NH |  | No sponsorship, US work auth | \$22.69–\$28.32/hr | 2026-11-29 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965) |
 | University Corporation for Atmospheric Research | EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams | Boulder, CO | Summer 2027 | No sponsorship, US work auth | \$23.41/hr | 2026-11-29 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) |
 | Micron Technology | Product Development AI Intern | Boise, ID |  | US work auth |  | 2026-11-28 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) |
 | Trimble | Software Engineer Intern | Lake Oswego, OR |  | No sponsorship, US work auth | \$22.69–\$28.32/hr | 2026-11-28 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214) |

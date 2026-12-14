@@ -9,11 +9,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1797204626,
+"page_checked": 1797226820,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 18,
+"page_tries": 19,
 "page_v": 3,
 "pay": "$26–$31/hr",
 "pay_src": "fields",
@@ -3056,27 +3056,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"1a34ae58-23ac-4106-80e0-584a2f02f5e2": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796949624,
-"functions": [
-"Data & Analytics"
-],
-"page_checked": 1797213630,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 15,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
 "1a6786b0-124e-4cef-8339-bfc1223a65e7": {
 "auth": [
 "US citizenship",
@@ -3120,29 +3099,6 @@
 "Summer 2027"
 ],
 "sponsors_h1b": null,
-"v": 4
-},
-"1accb3be-2917-4ba9-bbad-e22e30bc9b73": {
-"auth": [
-"US work auth",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1796819773,
-"functions": [
-"Full-Stack Engineering",
-"Software Engineering"
-],
-"page_checked": 1796985029,
-"page_pay": "$22.69–$28.32/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 8,
-"page_v": 3,
-"pay": "$22.69–$28.32/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": false,
 "v": 4
 },
 "1ae2f086-ceab-4219-a280-70dddd8d8956": {
@@ -9608,11 +9564,11 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1797204626,
+"page_checked": 1797226820,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 18,
+"page_tries": 19,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -21216,11 +21172,11 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1797204626,
+"page_checked": 1797226820,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 18,
+"page_tries": 19,
 "page_v": 3,
 "pay": "$22–$41/hr",
 "pay_src": "fields",
@@ -29197,11 +29153,11 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1797204626,
+"page_checked": 1797226820,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 18,
+"page_tries": 19,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -30511,7 +30467,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797226226,
+"page_checked": 1797226820,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
