@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**245 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 09:41 ET
+**246 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Parsons | Electrical Engineering Intern | Huntsville, AL | Summer 2027 | US clearance | \$22.93–\$40.14/hr | 2026-12-13 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919) |
 | 🔥 Tesla | Product Engineer Intern - Applications Engineering | Fremont, CA | Summer 2027 |  |  | 2026-12-11 | [Apply](https://www.tesla.com/careers/search/job/292724) |
 | Skyworks | Radio Frequency Integrated Circuit Design Co-op | Andover, MA | Summer 2027 |  | \$23–\$49/hr | 2026-12-11 | [Apply](https://careers.skyworksinc.com/job/Andover-RFIC-Design-6-month-SummerFall-Co-op-(June-'27-Dec-'27)-MA-01810/1458003300/?ats=successfactors) |
 | Synopsys | GPU-Accelerated Design Analysis & Verification Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-11 | [Apply](https://synopsys.avature.net/careers/JobDetail/20084) |

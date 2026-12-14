@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**423 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 09:41 ET
+**424 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,6 +11,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | 🔥 Weekday AI | Software Engineer - AI Expert | Remote in USA |  | No sponsorship | \$40–\$140/hr | 2026-12-14 | [Apply](https://apply.workable.com/weekday-1/j/06CE642BF0/apply) |
+| AssetMark | Associate Engineer | Charlotte, NC |  | No sponsorship, US work auth | \$46–\$50/hr | 2026-12-13 | [Apply](https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Charlotte-NC/Associate-Engineer_Req-003976) |
 | 🔥 Oracle | Software Engineer - Core Infrastructure | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) |
 | 🔥 Oracle | Software Engineer - Core Infrastructure Engineer | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971) |
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD, Redmond, WA (+1) |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-11 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557098591) |

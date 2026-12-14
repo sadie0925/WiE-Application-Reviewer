@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**677 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 09:41 ET
+**683 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,8 +10,15 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Tampa International Forest Products | AI & Business Systems Development Intern | Tampa, FL |  |  |  | 2026-12-14 | [Apply](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) |
+| GAI Consultants | Project Analyst Intern - Data and Research | Orlando, FL |  |  |  | 2026-12-14 | [Apply](https://recruiting.ultipro.com/GAI1001GAII/JobBoard/9e7a337c-fc28-4f1a-baf7-5872b4fb4763/OpportunityDetail?opportunityId=f253244d-4834-4a22-a36d-b39154c76a15) |
+| Quest Analytics | Data Engineer Intern - Summer 2027 | Overland Park, KS | Summer 2027 | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply) |
+| Medpace | Data Engineer Intern | Cincinnati, OH | Summer 2027 |  |  | 2026-12-14 | [Apply](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us) |
+| Baxter International | R&D Software Intern | Raleigh, NC |  | No sponsorship, US work auth | \$26/hr | 2026-12-13 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1) |
+| Freddie Mac | Software Engineering and Data Intern | McLean, VA | Summer 2027 |  | \$32/hr | 2026-12-13 | [Apply](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) |
 | Invenergy | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$22–\$25/hr | 2026-12-13 | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) |
 | Invenergy | Data Engineer Intern - Operations Engineering | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$22–\$27/hr | 2026-12-13 | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) |
+| Northrop Grumman | Software Engineer Intern | Linthicum Heights, MD | Summer 2027 | US citizenship, No sponsorship | \$25.50–\$38/hr | 2026-12-13 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008) |
 | Connelly Partners | Data & Analytics Intern | Boston, MA |  |  |  | 2026-12-13 | [Apply](https://connellypartners.bamboohr.com/careers/223/) |
 | Terranova | Controls/Robotics Intern | Berkeley, CA | Summer 2027 | US citizenship, No sponsorship | \$25–\$35/hr | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true) |
 | Terranova | Embedded Systems Engineer Intern - Summer 2027 | Berkeley, CA | Summer 2027 | US citizenship, No sponsorship | \$25–\$35/hr | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) |
@@ -548,7 +555,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Modern Woodmen of America | Data Analyst Intern | Rock Island, IL | Summer 2026 | No sponsorship, US work auth | \$20/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mod1003mwa/JobBoard/8990acfc-04f3-d65f-0565-a772e1a0157b/OpportunityDetail?opportunityId=f691b9ac-4ef9-479c-8338-1b7294ee6da1) |
 | Garmin | Software Engineer Intern - Web/Mobile | Yarmouth, ME |  |  | \$28–\$34/hr | 2026-11-20 | [Apply](https://careers.garmin.com/jobs/22650?icims=1&lang=en-us) |
 | Constellation Energy | Powerfolio Data Analyst Intern | Houston, TX | Summer 2027 |  |  | 2026-11-20 | [Apply](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) |
-| Method | Engineering Resident Intern | Remote in USA, Santa Clara, CA (+2) |  |  | \$20/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/method/jobs/8208724003) |
 | Resultant | Data & Analytics Consultant Intern | Indianapolis, IN | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://jobs.smartrecruiters.com/Resultant/744000162782371) |
 | 🔥 Lucid Motors | AI/ML Intern - Vehicle Infotainment - Summer 2027 | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-11-20 | [Apply](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
 | The SilverLogic | AI Engineer/Consultant Intern | Boca Raton, FL |  |  |  | 2026-11-20 | [Apply](https://silverlogic.bamboohr.com/careers/36/) |
