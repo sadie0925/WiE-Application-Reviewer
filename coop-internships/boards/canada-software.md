@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**107 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 11:11 ET
+**108 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 12:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,6 +11,7 @@ Software, data, and AI co-ops and internships in Canada.
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | City of Woodstock | GIS Co-op | Woodstock, ON, Canada | Summer 2027 |  | CA\$20.16/hr | 2026-12-14 | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) |
+| Mastercard | Software Engineer Intern | Vancouver, BC, Canada | Summer 2027 | Canada work auth |  | 2026-12-13 | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620) |
 | Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$20–CA\$32/hr | 2026-12-13 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) |
 | Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$20–CA\$32/hr | 2026-12-13 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1) |
 | Royal Bank of Canada | AI Engineer Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) |
