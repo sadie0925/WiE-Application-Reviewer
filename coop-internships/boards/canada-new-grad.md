@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**45 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 18:10 ET
+**47 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -12,6 +12,8 @@ Software engineering new-grad and entry-level roles in Canada.
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | Scotiabank | Developer | Toronto, ON, Canada |  |  |  | 2026-12-14 | [Apply](https://jobs.scotiabank.com/job/Scarborough-Developer-ON-M1L4S2/606157917/?ats=successfactors) |
 | EUROPEAN DYNAMICS | Junior Java Web Developer with German | Remote in Åland Islands |  |  |  | 2026-12-14 | [Apply](https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply) |
+| Amplitude | Software Engineer 1 - Session Replay - Infrastructure | Vancouver, BC, Canada |  |  |  | 2026-12-13 | [Apply](https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f/application?embed=true) |
+| Amplitude | Software Engineer 1 - Session Replay - Product Engineering | Vancouver, BC, Canada |  |  |  | 2026-12-13 | [Apply](https://jobs.ashbyhq.com/amplitude/7b701a7d-c084-4688-9952-ae69981ab9bc/application?embed=true) |
 | 🔥 Intuit | Full-Stack Software Developer 1 | Toronto, ON, Canada |  |  | CA\$45–CA\$61/hr | 2026-12-10 | [Apply](https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688) |
 | 🔥 Gauntlet Networks | Quant Developer – Early Career | Remote in USA, Remote in Canada (+1) |  |  | \$58–\$72/hr | 2026-12-10 | [Apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) |
 | DFX5 | AI Engineer | Alberta, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/68/) |

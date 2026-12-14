@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**426 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 18:10 ET
+**429 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -16,6 +16,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Johns Hopkins Applied Physics Laboratory | Quantum Software Engineer New Grad | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$79/hr | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us) |
 | 🔥 Weekday AI | Software Engineer - AI Expert | Remote in USA |  | No sponsorship | \$40–\$140/hr | 2026-12-14 | [Apply](https://apply.workable.com/weekday-1/j/06CE642BF0/apply) |
 | AssetMark | Associate Engineer | Charlotte, NC |  | No sponsorship, US work auth | \$46–\$50/hr | 2026-12-13 | [Apply](https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Charlotte-NC/Associate-Engineer_Req-003976) |
+| 🔥 Procore Technologies | Software Engineer - UIAM Permissions | Austin, TX |  |  | \$46–\$63/hr | 2026-12-13 | [Apply](https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205) |
 | Rocket Companies | Software Engineer 1 | Detroit, MI |  |  |  | 2026-12-13 | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858) |
 | 🔥 Oracle | Software Engineer - Core Infrastructure | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) |
 | 🔥 Oracle | Software Engineer - Core Infrastructure Engineer | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971) |
@@ -52,8 +53,8 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Oracle | Application Software Engineer 1 | United States |  |  | \$29–\$64/hr | 2026-12-09 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) |
 | Accenture | Application Developer Springboot Java | Reston, VA |  | No sponsorship, US work auth | \$25–\$30/hr | 2026-12-09 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850) |
 | Amentum | Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer | Huntsville, AL |  | US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) |
+| 🔥 Broadview Federal Credit Union | AI Context Engineer | Albany, NY |  |  | \$40–\$51/hr | 2026-12-09 | [Apply](https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1) |
 | 🔥 Entrust | Software Developer 1 | Shakopee, MN |  |  | \$36–\$52/hr | 2026-12-09 | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517) |
-| General Dynamics Mission Systems | Software Engineer Entry Level for Crypto and Cross Domain Solutions | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$37–\$42/hr | 2026-12-09 | [Apply](https://careers-gdms.icims.com/jobs/89328/job?mobile=true&needsRedirect=false) |
 | 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-09 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189505) |
 | Sinclair | Associate Engineer - Software Development | Seattle, WA |  | No sponsorship | \$44/hr | 2026-12-09 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) |
 | Global Lending Services | Software Developer | Greenville, SC |  | US work auth |  | 2026-12-09 | [Apply](https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98/apply) |
@@ -352,6 +353,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Wash U | Neuroimaging Engineer - Psychiatry | St. Louis, MO |  |  | \$26–\$44/hr | 2026-11-03 | [Apply](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Neuroimaging-Engineer---Psychiatry_JR98464) |
 | 🔥 Amazon | Software Development Engineer – Early Career - Embedded Systems | Seattle, WA, Cupertino, CA (+1) |  |  | \$62–\$71/hr | 2026-11-03 | [Apply](https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us) |
 | 🔥 SambaNova Systems | Machine Learning Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$95/hr | 2026-11-03 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) |
+| 🔥 Alarm.com | Software Rotation Program Associate | Tysons, VA |  | No sponsorship, US work auth | \$50–\$53/hr | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/alarmcom/jobs/8923631002) |
 | 🔥 CrowdStrike | Engineer 3 - OverWatch Labs | Remote in USA |  | US citizenship, No sponsorship | \$58–\$89/hr | 2026-11-02 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III--OverWatch-Labs--Remote-_R30760) |
 | LexisNexis Risk Solutions | Software Engineer 1 New Grad - Software Engineer I | Alpharetta, GA |  |  | \$28–\$47/hr | 2026-11-02 | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836) |
 | M&T Bank | Technology Development Program - Software Engineering - Data Engineering | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-02 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Data-Engineering-_R91882) |
@@ -436,3 +438,4 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Faraday Future | SDK Platform Engineer | El Segundo, CA |  |  | \$38–\$58/hr | 2026-10-16 | [Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/8036218003) |
 | 🔥 Fortinet | Software Development Engineer | Sunnyvale, CA |  | No sponsorship, US work auth | \$64–\$106/hr | 2026-10-16 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24668) |
 | M&T Bank | Technology Apprentice - Application Developer | Buffalo, NY |  |  | \$18–\$28/hr | 2026-10-15 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Apprentice---Application-Developer--ZDP-_R91349) |
+| 🔥 T-Mobile | Associate Engineer - Software - Mobile App Development | Frisco, TX, Bellevue, WA (+1) |  | US work auth | \$32–\$58/hr | 2026-10-15 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Associate-Engineer---Software---Mobile-App-Development_REQ370392-1) |

@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**112 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 18:10 ET
+**120 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,10 +10,18 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Scotiabank | Canadian Banking – Technology & Analysis Co-op Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors) |
 | Scotiabank | Analyst Intern Co-op - GWO | Toronto, ON, Canada | Fall 2027 |  |  | 2026-12-14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-(12-Month)-Fall-2027-ON/608919017/?ats=successfactors) |
 | Scotiabank | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) |
 | Scotiabank | Wealth Management Data Analytics Internship/Co-op | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) |
+| Orennia | Analytics Intern | Calgary, AB, Canada |  |  |  | 2026-12-14 | [Apply](https://boards.greenhouse.io/orennia/jobs/5510007008) |
 | City of Woodstock | GIS Co-op | Woodstock, ON, Canada | Summer 2027 |  | CA\$20.16/hr | 2026-12-14 | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) |
+| Capital One | Backend Software Engineer Intern - Customer Acquisitions App Experience | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) |
+| Capital One | Backend Software Engineer Intern - Team BackToTheCRedit | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) |
+| Capital One | Full Stack Software Engineer Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273) |
+| Capital One | Full Stack Software Engineer Intern - Team Integrated Storefront | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) |
+| Capital One | Full Stack Software Engineer Intern - Team Pickle | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269) |
+| Capital One | Full Stack Software Engineer Intern - Team Sprout | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268) |
 | Mastercard | Software Engineer Intern | Vancouver, BC, Canada | Summer 2027 | Canada work auth |  | 2026-12-13 | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620) |
 | Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$20–CA\$32/hr | 2026-12-13 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) |
 | Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$20–CA\$32/hr | 2026-12-13 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1) |

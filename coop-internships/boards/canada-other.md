@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**19 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 18:10 ET
+**20 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in Canada (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| ProCogia | Product Management Intern | Vancouver, BC, Canada | Winter/Spring 2027 | Canadian citizen/PR | CA\$23/hr | 2026-12-14 | [Apply](https://procogia.com/about-us/careers/?gh_jid=5510009008) |
 | Royal Bank of Canada | Product Management Analyst Intern - CDO | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1) |
 | Royal Bank of Canada | Product Management Analyst Intern - Chief Data Office | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773) |
 | Royal Bank of Canada | Technical Operations Co-op - PCO National Office | Montreal, QC, Canada, Toronto, ON, Canada (+2) | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2) |
