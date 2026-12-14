@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**102 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 10:41 ET
+**107 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,13 +10,18 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| City of Woodstock | GIS Co-op | Woodstock, ON, Canada | Summer 2027 |  | CA\$20.16/hr | 2026-12-14 | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) |
 | Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$20–CA\$32/hr | 2026-12-13 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) |
 | Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$20–CA\$32/hr | 2026-12-13 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1) |
+| Royal Bank of Canada | AI Engineer Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) |
 | Royal Bank of Canada | Business Intelligence Developer/Engineer Intern - Cdo | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1) |
+| Royal Bank of Canada | Business Intelligence Developer/Engineer Intern - Cdo | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089) |
 | Royal Bank of Canada | Capital Markets Co-op - QTS - Software Developer | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035) |
 | Royal Bank of Canada | Data Analyst Co-op Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150-1) |
 | Royal Bank of Canada | Data Analyst Intern - Personal Banking | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1) |
+| Royal Bank of Canada | Data Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150) |
 | Royal Bank of Canada | Data Scientist Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133) |
+| Royal Bank of Canada | Data Scientist Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133-2) |
 | Royal Bank of Canada | Developer Co-op - Software Developer | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1) |
 | Royal Bank of Canada | Machine Learning Software Engineer Co-op | Toronto, ON, Canada, Vancouver, BC, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2) |
 | Royal Bank of Canada | Machine Learning Software Engineer Co-op - Machine Learning Software Engineer | Toronto, ON, Canada, Vancouver, BC, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1) |
