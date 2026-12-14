@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**424 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 09:11 ET
+**423 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 09:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -433,4 +433,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Fortinet | Software Development Engineer | Sunnyvale, CA |  | No sponsorship, US work auth | \$64–\$106/hr | 2026-10-16 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24668) |
 | M&T Bank | Technology Apprentice - Application Developer | Buffalo, NY |  |  | \$18–\$28/hr | 2026-10-15 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Apprentice---Application-Developer--ZDP-_R91349) |
 | 🔥 Apple | Graphics Software Content Engineer | Orlando, FL |  |  |  | 2026-10-15 | [Apply](https://jobs.apple.com/en-us/details/200689345) |
-| Arcfield | Software Engineer 1 | Rome, NY |  | US clearance | \$28–\$49/hr | 2026-10-15 | [Apply](https://careers.arcfield.com/jobs/8780?icims=1) |

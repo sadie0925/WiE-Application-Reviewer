@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**678 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 09:11 ET
+**677 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 09:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -198,7 +198,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Trimble | Software Engineer Intern | Dayton, OH |  |  | \$21.39–\$26.73/hr | 2026-12-07 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Software-Engineering-Intern_R58745) |
 | Uhaul | Software Development Intern | Phoenix, AZ | Winter/Spring 2027 | No sponsorship, US work auth | \$17/hr | 2026-12-07 | [Apply](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023) |
 | University of Nevada, Reno | Junior Web Developer Intern - Student Worker | Reno, NV |  |  | \$18/hr | 2026-12-07 | [Apply](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) |
-| Viavi Solutions | Software Engineer Intern | Indianapolis, IN | Summer 2027 |  |  | 2026-12-07 | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464) |
 | RAVE Aerospace | Software Engineering Intern | Brea, CA |  |  | \$30–\$31/hr | 2026-12-07 | [Apply](https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply) |
 | University of Phoenix | Application Engineer Intern | Remote in USA | Summer 2027 |  | \$21.97–\$28.85/hr | 2026-12-07 | [Apply](https://uop.avature.net/careers/JobDetail/26100) |
 | Trace3 | Software Engineer Intern | Colorado Springs, CO |  | US clearance, US citizenship, No sponsorship | \$17–\$21/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) |

@@ -18275,26 +18275,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"87e9db48-70ac-4605-a49b-884ef8f3faab": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796989232,
-"functions": [
-"Hardware Engineering",
-"Board & Electronics Design"
-],
-"page_checked": 1796989232,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "8805197a-09eb-4fc7-9b76-01d7283a84f1": {
 "auth": [],
 "desc_terms": "",
@@ -18516,29 +18496,6 @@
 "pay": "$30/hr",
 "pay_src": "fields",
 "seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
-"88e64909-beb5-453a-9302-f6fdac50ae46": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796819765,
-"functions": [
-"AI Application Engineering",
-"Full-Stack Engineering",
-"Software Engineering"
-],
-"page_checked": 1797094229,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 13,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [
-"Summer 2027"
-],
 "sponsors_h1b": null,
 "v": 4
 },
@@ -30480,7 +30437,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797258630,
+"page_checked": 1797259231,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -31118,27 +31075,6 @@
 "Spring 2027"
 ],
 "sponsors_h1b": false,
-"v": 4
-},
-"e3dc3916-c56e-4402-833e-d675b99b9d0c": {
-"auth": [
-"US clearance"
-],
-"desc_terms": "",
-"fetched": 1796874357,
-"functions": [
-"Software Engineering"
-],
-"page_checked": 1796875829,
-"page_pay": "$28–$49/hr",
-"page_src": "embedded",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$28–$49/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": null,
 "v": 4
 },
 "e3e053b8-8e7b-4690-9875-c136637ed047": {
