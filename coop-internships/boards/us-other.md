@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**246 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 07:11 ET
+**245 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 09:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -23,7 +23,6 @@ Other co-ops and internships in the United States (not software).
 | Torch Technologies | Electrical Engineer Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-10 | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2285) |
 | Torch Technologies | Electrical Engineer Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-10 | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2286) |
 | Hyundai Motor Company | Network/Electrical Validation Engineer Intern | Superior Township, MI | Summer 2027 | US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457637500/?ats=successfactors) |
-| Bosch Home Comfort | Motorsport Engineering Intern | Farmington Hills, MI |  | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166537239) |
 | ABB | Computer Engineering Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth | \$20–\$34/hr | 2026-12-09 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) |
 | Analog Devices | Design Verification Engineer Intern | Wilmington, MA, Durham, NC |  | US citizenship |  | 2026-12-09 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966) |
 | CrowdStrike | IT Launch Intern | Austin, TX, Redmond, WA (+1) | Summer 2027 | US work auth | \$22–\$30/hr | 2026-12-09 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046) |
