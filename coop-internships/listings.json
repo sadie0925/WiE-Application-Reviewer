@@ -1,5 +1,36 @@
 [
   {
+    "id": "33ef5292-f99c-4a01-89fc-c928185a05dd",
+    "company_name": "Weekday AI",
+    "company_url": "https://simplify.jobs/c/Weekday-AI",
+    "title": "Software Engineer - AI Expert",
+    "url": "https://apply.workable.com/weekday-1/j/06CE642BF0/apply",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797240765,
+    "date_updated": 1797240782,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$40–$140/hr",
+    "detail_auth": [],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "6ebfbc0e-b927-485a-a78e-033f9f5e92bf",
     "company_name": "Invenergy",
     "company_url": "https://simplify.jobs/c/Invenergy",
@@ -27999,43 +28030,6 @@
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "182b6b08-02f6-4e5d-9d04-66cff81a01f5",
-    "company_name": "Trimble",
-    "company_url": "https://simplify.jobs/c/Trimble",
-    "title": "Software Engineer Intern",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214",
-    "locations": [
-      "Lake Oswego, OR"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795910400,
-    "date_updated": 1796023133,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$22.69–$28.32/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },
