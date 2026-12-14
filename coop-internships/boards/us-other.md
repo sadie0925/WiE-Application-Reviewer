@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**245 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 13:11 ET
+**248 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 13:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -16,6 +16,7 @@ Other co-ops and internships in the United States (not software).
 | Synopsys | GPU-Accelerated Design Analysis & Verification Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-11 | [Apply](https://synopsys.avature.net/careers/JobDetail/20084) |
 | Komatsu | Hardware Intern | Warrendale, PA |  |  |  | 2026-12-11 | [Apply](https://komatsu.jobs/job/Warrendale-Hardware-Intern-PA-15086/1456395800/?ats=successfactors) |
 | Allianz | Digital Platforms Intern | Richmond, VA | Summer 2027 |  | \$24/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) |
+| Vontier | Product Owner Intern | Raleigh, NC | Summer 2027 |  | \$23–\$27/hr | 2026-12-11 | [Apply](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) |
 | 🔥 Amazon | ASIC Engineer Intern | Austin, TX, Redmond, WA (+2) | Summer 2027 | US citizenship, No sponsorship | \$53–\$68/hr | 2026-12-10 | [Apply](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) |
 | Ralliant | Silicon Photonics Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-10 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) |
 | Analog Devices | Design Evaluation Engineer Intern | Wilmington, MA |  | US citizenship | \$22–\$41/hr | 2026-12-10 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483) |
@@ -175,11 +176,13 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Lightmatter | Design Verification Intern | Mountain View, CA | Summer 2027 | US work auth | \$53–\$57/hr | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008) |
 | Indie | Camera Host Tools Intern | San Jose, CA |  |  |  | 2026-11-24 | [Apply](https://www.indie.inc/careers/job-opportunities/?gh_jid=5291418007) |
 | 🔥 Intuitive Surgical | Product Management MBA Intern | Sunnyvale, CA | Summer 2027 |  | \$69/hr | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000163546809) |
+| HighTower Advisors | Enterprise Data Governance and Operations Intern | Chicago, IL | Summer 2027 | US citizenship, No sponsorship | \$24/hr | 2026-11-24 | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329) |
 | First PREMIER Bank | Marketing Analytics Intern | Sioux Falls, SD |  |  |  | 2026-11-23 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Marketing-Analytics-Internship_R-568-1) |
 | Pennsylvania State University | Electrical Engineer Intern | State College, PA |  | US clearance, US citizenship, No sponsorship |  | 2026-11-23 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Designer-Intern_REQ_0000084512) |
 | Legrand | Electrical Engineer Intern | Canonsburg, PA | Summer 2027 |  |  | 2026-11-23 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) |
 | Seasats | Electronics Engineering Intern | San Diego, CA | Winter/Spring 2027 | US citizenship, US person, No sponsorship | \$30/hr | 2026-11-23 | [Apply](https://seasats.breezy.hr/p/58eb0549bc6d/apply) |
 | L3Harris Technologies | Specialist, Integration/Test Engineering Intern | Greenville, TX |  | US clearance, No sponsorship |  | 2026-11-23 | [Apply](https://jobs.l3harris.com/job/Greenville-(DoD-SkillBridge),-Specialist,-IntegrationTest-Engineering-TX-75402/1452921700/?ats=successfactors) |
+| HighTower Advisors | Advisor Products and Enablement Intern | Chicago, IL | Summer 2027 | US citizenship, No sponsorship | \$24/hr | 2026-11-23 | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294) |
 | ASML | Electrical Engineer Intern | Wilton, CT | Summer 2027 | No sponsorship, US work auth | \$18–\$48/hr | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00358102) |
 | Electric Power Engineers | Product Management Intern | Austin, TX | Summer 2026 |  | \$20–\$40/hr | 2026-11-22 | [Apply](https://careers-epeconsulting.icims.com/jobs/2449/job?mobile=true&needsRedirect=false) |
 | First Resonance | Product Management Intern | El Segundo, CA | Summer 2027 | US citizenship, US person | \$30–\$35/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741/application?embed=true) |

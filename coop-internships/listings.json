@@ -1,5 +1,135 @@
 [
   {
+    "id": "5d6370f7-6e0a-4440-b30b-01e126691703",
+    "company_name": "NetJets",
+    "company_url": "https://simplify.jobs/c/NetJets",
+    "title": "Software Engineer - Associate - Njus",
+    "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1438403200/?ats=successfactors",
+    "locations": [
+      "Columbus, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797272520,
+    "date_updated": 1797272642,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "34ff10fd-2e06-4f7c-8ed9-41ee2bc9966b",
+    "company_name": "NetJets",
+    "company_url": "https://simplify.jobs/c/NetJets",
+    "title": "Software Engineer Intern",
+    "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors",
+    "locations": [
+      "Columbus, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797272514,
+    "date_updated": 1797272795,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "7ed400ec-9d78-440b-98cb-adab10610cdf",
+    "company_name": "NetJets",
+    "company_url": "https://simplify.jobs/c/NetJets",
+    "title": "Software Engineer Intern",
+    "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/?ats=successfactors",
+    "locations": [
+      "Columbus, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797272512,
+    "date_updated": 1797272764,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "127c2c68-37d3-4f23-9b36-558d6f11ae5b",
+    "company_name": "NetJets",
+    "company_url": "https://simplify.jobs/c/NetJets",
+    "title": "Software Engineer",
+    "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1452541200/?ats=successfactors",
+    "locations": [
+      "Columbus, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797272509,
+    "date_updated": 1797272642,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "0a607131-011d-4e84-a812-c3f3428f765f",
     "company_name": "City of Greeley",
     "company_url": "https://simplify.jobs/c/City-Of-Greeley",
@@ -2426,37 +2556,6 @@
     ]
   },
   {
-    "id": "59c0aef8-33e8-4682-8905-508f98a1e1cf",
-    "company_name": "Alarm.com",
-    "company_url": "https://simplify.jobs/c/Alarm",
-    "title": "Software Engineer 1 – Android",
-    "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8958980002",
-    "locations": [
-      "Tysons, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797021816,
-    "date_updated": 1797033827,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$43–$48/hr",
-    "detail_auth": [],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Mobile Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "fabd6e4a-5629-4112-8071-d783bc7d7513",
     "company_name": "DMC Engineering",
     "company_url": "https://simplify.jobs/c/DMC-Engineering",
@@ -3639,6 +3738,81 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "6c4c42e2-5d55-4765-b7a7-40c94900de47",
+    "company_name": "Indianapolis Colts",
+    "company_url": "https://simplify.jobs/c/Indianapolis-Colts",
+    "title": "Business Analytics Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221",
+    "locations": [
+      "Indianapolis, IN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796965200,
+    "date_updated": 1797272830,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "Work auth required"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "8c952c4a-3497-4331-8654-9cef8cffa142",
+    "company_name": "Vontier",
+    "company_url": "https://simplify.jobs/c/Vontier",
+    "title": "Product Owner Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987",
+    "locations": [
+      "Raleigh, NC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796965200,
+    "date_updated": 1797272806,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$23–$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
     ]
   },
   {
@@ -6472,6 +6646,73 @@
     ]
   },
   {
+    "id": "c1f2a906-b157-4430-a8b2-6f744c7e5059",
+    "company_name": "Landmark Credit Union",
+    "company_url": "https://simplify.jobs/c/Landmark-Credit-Union",
+    "title": "Data Analytics Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382",
+    "locations": [
+      "Brookfield, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796882400,
+    "date_updated": 1797272878,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "8cdfea89-7a8a-4a4f-95f8-a9ba661d1212",
+    "company_name": "New Jersey Resources",
+    "company_url": "https://simplify.jobs/c/New-Jersey-Resources",
+    "title": "Associate Business Application Developer",
+    "url": "https://jobs.dayforcehcm.com/en-US/njr/CANDIDATEPORTAL/jobs/8703",
+    "locations": [
+      "Wall Township, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796878800,
+    "date_updated": 1797272642,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$31–$42/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "ee283358-7ce1-4374-9968-52513bf8eb2a",
     "company_name": "UntilLabs",
     "company_url": "https://simplify.jobs/c/UntilLabs",
@@ -6949,40 +7190,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "56f12fad-9c40-4eea-b840-facc0ff4d560",
-    "company_name": "CAE",
-    "company_url": "https://simplify.jobs/c/CAE",
-    "title": "Avionics Software Engineer",
-    "url": "https://cae.wd3.myworkdayjobs.com/career/job/Arlington-TX/Avionics-Software-Engineer_124857",
-    "locations": [
-      "Arlington, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796860800,
-    "date_updated": 1796945771,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
     ]
   },
   {
@@ -12918,6 +13125,39 @@
     ]
   },
   {
+    "id": "dcb24ee2-f0d4-402e-8214-cb2012a1d86c",
+    "company_name": "Interactive Brokers",
+    "company_url": "https://simplify.jobs/c/IBKR",
+    "title": "Marketing Data Analytics and Automation Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025",
+    "locations": [
+      "Greenwich, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796727600,
+    "date_updated": 1797272913,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "546b6462-6dbf-4660-9844-f0e047196d87",
     "company_name": "ION Group",
     "company_url": "https://simplify.jobs/c/ION-Group",
@@ -15478,6 +15718,41 @@
     ]
   },
   {
+    "id": "1e6c4b95-4222-44bc-a5e3-dcdf14a96969",
+    "company_name": "ArchWell Health",
+    "company_url": "https://simplify.jobs/c/ArchWell-Health",
+    "title": "Medical Economics Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/archwellhealth/CANDIDATEPORTAL/jobs/30583",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796626800,
+    "date_updated": 1797272734,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "8c0bbf30-cc5d-4444-80ab-18c049d9e4dc",
     "company_name": "AeroVironment",
     "company_url": "https://simplify.jobs/c/AeroVironment",
@@ -16660,40 +16935,6 @@
     "detail_desc_terms": "",
     "functions": [
       "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "524e5078-ab78-42c8-b2a8-5f305bb03cd0",
-    "company_name": "Northrop Grumman",
-    "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-    "title": "Associate Simulation Software Engineer / Simulation Software Engineer",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10263121",
-    "locations": [
-      "Dulles, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796601600,
-    "date_updated": 1796659567,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$38–$68/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   },
@@ -18563,6 +18804,37 @@
     ]
   },
   {
+    "id": "06420b0e-2336-492a-9864-852b6000a9bd",
+    "company_name": "Eclipse Automation",
+    "company_url": "https://simplify.jobs/c/Eclipse-Automation",
+    "title": "Junior Omniverse Developer",
+    "url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4345",
+    "locations": [
+      "Cambridge, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796360400,
+    "date_updated": 1797272642,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$31–$38/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Desktop Application Development",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "9c29dbc8-cb0e-4206-8a66-5c62e2be5560",
     "company_name": "Toyota Research Institute",
     "company_url": "https://simplify.jobs/c/Toyota-Research-Institute",
@@ -19148,42 +19420,6 @@
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "86fe6940-f296-4dc1-a921-65985edf985c",
-    "company_name": "OCLC",
-    "company_url": "https://simplify.jobs/c/OCLC",
-    "title": "Software Engineer Intern",
-    "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982",
-    "locations": [
-      "Dublin, OH"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796342400,
-    "date_updated": 1796428293,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Frontend Engineering",
       "Software Engineering"
     ]
   },
@@ -20357,6 +20593,38 @@
     "functions": [
       "AI Research",
       "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "22a8d186-3291-4dcc-b160-16af9912e24b",
+    "company_name": "Give and Go",
+    "company_url": "https://simplify.jobs/c/Give-And-Go",
+    "title": "Data Analyst Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745",
+    "locations": [
+      "Etobicoke, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796274000,
+    "date_updated": 1797272830,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
     ]
   },
   {
@@ -25129,6 +25397,40 @@
     ]
   },
   {
+    "id": "ffb89946-a69b-44d2-9a2e-70a20c4af016",
+    "company_name": "Interactive Brokers",
+    "company_url": "https://simplify.jobs/c/IBKR",
+    "title": "Web Applications Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2977",
+    "locations": [
+      "Greenwich, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796122800,
+    "date_updated": 1797272904,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "bbd5c0b4-c660-4946-bf58-3e6bd4125114",
     "company_name": "ByteDance",
     "company_url": "https://simplify.jobs/c/ByteDance",
@@ -25234,6 +25536,42 @@
     "detail_desc_terms": "",
     "functions": [
       "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "1fd7f560-daa5-4469-97e9-ee0694709f1e",
+    "company_name": "ASRC Federal",
+    "company_url": "https://simplify.jobs/c/ASRC-Federal",
+    "title": "Full Stack Developer",
+    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32234",
+    "locations": [
+      "Egg Harbor Township, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796101200,
+    "date_updated": 1797272830,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "US clearance",
+      "US citizenship",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },
@@ -32622,6 +32960,86 @@
     ]
   },
   {
+    "id": "85155421-9a12-4395-b6f9-1c6406a235a3",
+    "company_name": "HighTower Advisors",
+    "company_url": "https://simplify.jobs/c/HighTower-Advisors",
+    "title": "Enterprise Data Governance and Operations Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795500000,
+    "date_updated": 1797272892,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$24/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "0f5cf2c0-3c51-4582-801a-216964361bb5",
+    "company_name": "ASRC Federal",
+    "company_url": "https://simplify.jobs/c/ASRC-Federal",
+    "title": "Business Systems Development & Data Integration Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059",
+    "locations": [
+      "Aberdeen Proving Ground, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795496400,
+    "date_updated": 1797272830,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "96d5032c-7603-4116-af57-e676879a678e",
     "company_name": "X Development",
     "company_url": "https://simplify.jobs/c/X-Development",
@@ -33837,6 +34255,165 @@
     "functions": [
       "Hardware Engineering",
       "Hardware Systems Integration"
+    ]
+  },
+  {
+    "id": "efdff497-c138-4ca7-89e4-61a5826757a9",
+    "company_name": "HighTower Advisors",
+    "company_url": "https://simplify.jobs/c/HighTower-Advisors",
+    "title": "Advisor Products and Enablement Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795413600,
+    "date_updated": 1797272899,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$24/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "167f171d-d8e0-46f1-bb24-9c8b0eeaac89",
+    "company_name": "ASRC Federal",
+    "company_url": "https://simplify.jobs/c/ASRC-Federal",
+    "title": "Knowledge Management Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31982",
+    "locations": [
+      "Aberdeen Proving Ground, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795410000,
+    "date_updated": 1797272830,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "82085b93-5be2-47e5-9fb1-ca777476850b",
+    "company_name": "ASRC Federal",
+    "company_url": "https://simplify.jobs/c/ASRC-Federal",
+    "title": "Software Development Intern - Data Applications",
+    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986",
+    "locations": [
+      "Aberdeen Proving Ground, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795410000,
+    "date_updated": 1797272850,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "0dd08472-8e6d-40b2-a603-f7ae829b72bd",
+    "company_name": "ASRC Federal",
+    "company_url": "https://simplify.jobs/c/ASRC-Federal",
+    "title": "Super Intelligence Engineering Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988",
+    "locations": [
+      "Aberdeen Proving Ground, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795410000,
+    "date_updated": 1797272830,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
     ]
   },
   {
@@ -49926,6 +50503,39 @@
     ]
   },
   {
+    "id": "7dbdb832-5f5b-484d-a393-e57c00ed419c",
+    "company_name": "ASRC Federal",
+    "company_url": "https://simplify.jobs/c/ASRC-Federal",
+    "title": "Associate Software Engineer",
+    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31191",
+    "locations": [
+      "Moorestown, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793854800,
+    "date_updated": 1797272830,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "1ebb8945-a47e-48a3-a181-d6bc174efd7d",
     "company_name": "Amazon",
     "company_url": "https://simplify.jobs/c/Amazon",
@@ -52406,6 +53016,39 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "bcedcc59-7078-4cdc-adc7-3a47db4c7898",
+    "company_name": "ASRC Federal",
+    "company_url": "https://simplify.jobs/c/ASRC-Federal",
+    "title": "Associate Software Engineer",
+    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30399",
+    "locations": [
+      "Moorestown, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1792641600,
+    "date_updated": 1797272830,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
       "Software Engineering"
     ]
   },
