@@ -18978,11 +18978,11 @@
 "Embedded Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797189023,
+"page_checked": 1797210633,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 14,
+"page_tries": 15,
 "page_v": 3,
 "pay": "$20–$34/hr",
 "pay_src": "fields",
@@ -30554,7 +30554,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797210034,
+"page_checked": 1797210633,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -30562,29 +30562,6 @@
 "seasons": [
 "Summer 2027"
 ],
-"sponsors_h1b": false,
-"v": 4
-},
-"de0250e1-0963-49f6-91fa-1fa33cfe8528": {
-"auth": [
-"US work auth",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1796874357,
-"functions": [
-"Data Science",
-"Data & Analytics"
-],
-"page_checked": 1796875830,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
 "sponsors_h1b": false,
 "v": 4
 },
