@@ -52779,37 +52779,5 @@
     "functions": [
       "Software Engineering"
     ]
-  },
-  {
-    "id": "a254c38f-5fae-467c-9cff-3dd2e72094f5",
-    "company_name": "SirenOpt",
-    "company_url": "https://simplify.jobs/c/SirenOpt",
-    "title": "Software Engineer - Early Career - C++ & Systems",
-    "url": "https://job-boards.greenhouse.io/sirenopt/jobs/4452002009",
-    "locations": [
-      "San Leandro, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792026786,
-    "date_updated": 1792026925,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$58–$77/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
   }
 ]
