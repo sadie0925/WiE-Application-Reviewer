@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**427 open** · newest first · removed when closed or after 60 days · Updated 2026-12-13 18:51 ET
+**426 open** · newest first · removed when closed or after 60 days · Updated 2026-12-13 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -436,4 +436,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Apple | Graphics Software Content Engineer | Orlando, FL |  |  |  | 2026-10-15 | [Apply](https://jobs.apple.com/en-us/details/200689345) |
 | Arcfield | Software Engineer 1 | Rome, NY |  | US clearance | \$28–\$49/hr | 2026-10-15 | [Apply](https://careers.arcfield.com/jobs/8780?icims=1) |
 | 🔥 SirenOpt | Software Engineer - Early Career - C++ & Systems | San Leandro, CA |  |  | \$58–\$77/hr | 2026-10-14 | [Apply](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009) |
-| Micron Technology | Computer Engineer New Grad - Central Engineering | Boise, ID |  |  |  | 2026-10-14 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1) |
