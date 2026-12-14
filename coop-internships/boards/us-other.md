@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**247 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 05:09 ET
+**246 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 05:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -256,4 +256,3 @@ Other co-ops and internships in the United States (not software).
 | Southern States, LLC | Electrical Engineer Intern | Hampton, GA | Summer 2027 |  |  | 2026-11-15 | [Apply](https://southernstatesllc.applytojob.com/apply/NL0wxVo8tr/Summer-2027-Electrical-Engineering-Intern-SATD1) |
 | Fanatics | Product Management Intern | Seattle, WA | Summer 2027 |  | \$27/hr | 2026-11-15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009) |
 | Fanatics | Product Intern - Physical Trading Cards | Coppell, TX | Summer 2027 |  |  | 2026-11-15 | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009) |
-| 🔥 Tesla | Electrical Engineer Intern - High Speed Hardware Design | Palo Alto, CA | Winter/Spring 2027 |  |  | 2026-11-14 | [Apply](https://www.tesla.com/careers/search/job/289951) |
