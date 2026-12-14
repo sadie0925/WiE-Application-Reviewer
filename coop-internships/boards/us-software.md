@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**694 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 17:41 ET
+**692 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 18:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -39,7 +39,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Lawrence Berkeley National Laboratory | Environmental Data Management Student Assistant Intern | Berkeley, CA | Winter/Spring 2027 | No sponsorship, US work auth | \$19.61–\$51.69/hr | 2026-12-11 | [Apply](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107993) |
 | Nokia | Optical Sensing Hardware Developer Co-op | New Providence, NJ | Summer 2027 |  | \$22.25–\$43.70/hr | 2026-12-11 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) |
 | APEX Analytix | Application Developer Intern | Greensboro, NC | Summer 2027 |  |  | 2026-12-11 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) |
-| 🔥 Atoms | AI Research Intern | Mountain View, CA |  |  | \$70/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982023002) |
 | Smartsheet | Software Engineer Intern - AI Experience Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
 | Rocket Lab Corporation | Flight Software Intern | Long Beach, CA | Summer 2027 | US citizenship, US person | \$30/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
 | Universal Health Services | Intern | Champaign, IL |  |  |  | 2026-12-11 | [Apply](https://jobs.uhsinc.com/jobs/400404?icims=1&lang=en-us) |
@@ -323,7 +322,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Shamrock Foods Company | Data Science Intern - Workforce Intelligence | Phoenix, AZ | Summer 2027 |  |  | 2026-12-02 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df) |
 | Staples | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
 | Synopsys | R&D Intern - Hav | Sunnyvale, CA | Summer 2027 |  | \$38–\$41/hr | 2026-12-02 | [Apply](https://synopsys.avature.net/careers/JobDetail/19943) |
-| Texas Instruments | Systems Engineer Intern - MEMS | Dallas, TX |  |  |  | 2026-12-02 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016337) |
 | 🔥 Tesla | CAE Engineer Intern - Drive Systems | Palo Alto, CA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291767) |
 | Podium | Software Engineer Intern | Lehi, UT | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
 | Garmin | Software Engineer Intern | Olathe, KS | Summer 2027 |  |  | 2026-12-02 | [Apply](https://careers.garmin.com/jobs/23236?icims=1&lang=en-us) |
