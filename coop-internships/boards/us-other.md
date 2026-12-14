@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**247 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 14:41 ET
+**246 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -130,7 +130,6 @@ Other co-ops and internships in the United States (not software).
 | Sygaldry Technologies | Quantum Hardware Intern | Ann Arbor, MI | Summer 2027 | Sponsors |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true) |
 | Ralliant | Marketing Analyst Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |
 | Skyworks | Component Engineering Co-op | Irvine, CA | Fall 2027, Summer 2027 |  | \$23–\$49/hr | 2026-12-01 | [Apply](https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors) |
-| 🔥 Tesla | Manufacturing Test Engineering Intern | Houston, TX, Fremont, CA (+1) | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291709) |
 | 🔥 Tesla | Electrical Design Engineer Intern - Battery Electronics | Palo Alto, CA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291586) |
 | Shamrock Foods Company | Sales Analytics Intern | Phoenix, AZ | Summer 2027 |  |  | 2026-12-01 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) |
 | Rivian | FPGA Design Engineering Intern - FPGA Design | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-01 | [Apply](https://careers.rivian.com/jobs/38593?icims=1&lang=en-us) |

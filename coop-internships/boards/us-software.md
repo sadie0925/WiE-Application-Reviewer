@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**699 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 14:41 ET
+**696 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -39,7 +39,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Lawrence Berkeley National Laboratory | Environmental Data Management Student Assistant Intern | Berkeley, CA | Winter/Spring 2027 | No sponsorship, US work auth | \$19.61–\$51.69/hr | 2026-12-11 | [Apply](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107993) |
 | Nokia | Optical Sensing Hardware Developer Co-op | New Providence, NJ | Summer 2027 |  | \$22.25–\$43.70/hr | 2026-12-11 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) |
 | APEX Analytix | Application Developer Intern | Greensboro, NC | Summer 2027 |  |  | 2026-12-11 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) |
-| 🔥 Atoms | AI Research Intern | Mountain View, CA |  |  | \$70/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980560002) |
 | 🔥 Atoms | AI Research Intern | Mountain View, CA |  |  | \$70/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982023002) |
 | Smartsheet | Software Engineer Intern - AI Experience Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
 | Rocket Lab Corporation | Flight Software Intern | Long Beach, CA | Summer 2027 | US citizenship, US person | \$30/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
@@ -203,7 +202,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 GEICO | TDP Software and AI Intern | Palo Alto, CA, Bethesda, MD | Summer 2027 | No sponsorship, US work auth | \$32.05–\$50.36/hr | 2026-12-07 | [Apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024) |
 | Kentucky Farm Bureau | Application Programmer Analyst Intern | Louisville, KY | Summer 2027 |  | \$22/hr | 2026-12-07 | [Apply](https://careers-kyfb.icims.com/jobs/2482/job?mobile=true&needsRedirect=false) |
 | Kentucky Farm Bureau | Business Research Assistant Intern | Louisville, KY | Summer 2027 |  | \$15/hr | 2026-12-07 | [Apply](https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false) |
-| Leidos | Data Engineer Intern | Fort Belvoir, VA |  | US clearance, US citizenship, No sponsorship | \$21–\$37/hr | 2026-12-07 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704) |
 | Leidos | Site Reliability Engineering Metrics Analyst Intern | United States |  | US clearance, US citizenship, No sponsorship | \$24–\$43/hr | 2026-12-07 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Metrics-Analyst_R-00197653) |
 | Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | Summer 2027 |  | \$23.40–\$28.60/hr | 2026-12-07 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) |
 | Marmon Holdings | ERP Data Reporting Intern | Chicago, IL | Summer 2027 |  | \$23.40–\$28.60/hr | 2026-12-07 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1) |
@@ -420,7 +418,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Gordon Food Service | Category Insights Analyst Intern | Wyoming, MI |  | US work auth |  | 2026-11-29 | [Apply](https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/NA-Category-Insights-Analyst-Intern_R-57366-2) |
 | 🔥 KLA | Engineering AI Analytics for Robotics Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-11-29 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387) |
 | Live Nation Entertainment | Strategy and Analytics Intern | Beverly Hills, CA | Winter/Spring 2027 |  | \$16.90–\$20/hr | 2026-11-29 | [Apply](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525) |
-| National Laboratory of the Rockies | Spring Semester Undergraduate Intern - Vehicle Infrastructure Analysis | Golden, CO | Winter/Spring |  | \$16.73–\$26.78/hr | 2026-11-29 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639) |
 | 🔥 NVIDIA | Hardware Applications Engineer Intern - Physical AI | Santa Clara, CA | Summer 2027 |  | \$20–\$86/hr | 2026-11-29 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
 | RaceTrac | Payment Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-29 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043) |
 | RaceTrac | Software Developer Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-29 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
