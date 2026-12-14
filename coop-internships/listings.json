@@ -5179,40 +5179,6 @@
     ]
   },
   {
-    "id": "692910d8-f099-413e-9326-7fdd62447fb8",
-    "company_name": "Royal Bank of Canada",
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-    "title": "Product Manager Intern - Product Delivery and Growth - Commercial Banking",
-    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796947200,
-    "date_updated": 1797033997,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
     "id": "c7538d3d-b204-4319-a4ee-0aaa95dac1cc",
     "company_name": "Snap",
     "company_url": "https://simplify.jobs/c/Snap",
@@ -12022,37 +11988,6 @@
     "detail_seasons": [
       "Summer 2027"
     ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "6e81becc-a488-4c25-8a07-bc92403716d0",
-    "company_name": "Amdocs",
-    "company_url": "https://simplify.jobs/c/Amdocs",
-    "title": "Graduate Software Engineer - Java/Linux",
-    "url": "https://amdocs.eightfold.ai/careers/job/563431015331019",
-    "locations": [
-      "Brampton, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796773162,
-    "date_updated": 1796773349,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
@@ -31016,39 +30951,6 @@
     "functions": [
       "Backend Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "6d9381cc-2655-4404-851d-efb28660dba7",
-    "company_name": "Harvard Companies",
-    "company_url": "https://simplify.jobs/c/Harvard-Companies",
-    "title": "AI Engineer Intern",
-    "url": "https://hmi-harvard.icims.com/jobs/41029/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Miami, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795582800,
-    "date_updated": 1795648919,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$20/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics",
-      "Business Intelligence"
     ]
   },
   {
@@ -54001,37 +53903,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "86c9474f-6e5a-412d-86b0-43966e80038a",
-    "company_name": "Apple",
-    "company_url": "https://simplify.jobs/c/Apple",
-    "title": "Graphics Software Content Engineer",
-    "url": "https://jobs.apple.com/en-us/details/200689345",
-    "locations": [
-      "Orlando, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792103632,
-    "date_updated": 1792103761,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
     ]
   }
 ]
