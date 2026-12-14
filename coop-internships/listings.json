@@ -1,5 +1,245 @@
 [
   {
+    "id": "6634e5c1-fa2e-4c1e-a289-425c2da54669",
+    "company_name": "Illinois Housing Development Authority",
+    "company_url": "https://simplify.jobs/c/Illinois-Housing-Development-Authority",
+    "title": "Software Engineer Intern",
+    "url": "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797273719,
+    "date_updated": 1797273778,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18–$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "a8194222-a2eb-4db4-961b-775abbc26e40",
+    "company_name": "Investment Company Institute",
+    "company_url": "https://simplify.jobs/c/Investment-Company-Institute",
+    "title": "Statistical Research Intern",
+    "url": "https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6",
+    "locations": [
+      "Washington, DC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797273634,
+    "date_updated": 1797273756,
+    "category": "Quant",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Quantitative Research",
+      "Quantitative Finance"
+    ]
+  },
+  {
+    "id": "8450f47c-0f03-4ab0-8f8a-90fd5c4e6302",
+    "company_name": "Ascend Learning",
+    "company_url": "https://simplify.jobs/c/Ascend-Learning",
+    "title": "Software Engineer Intern",
+    "url": "https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors",
+    "locations": [
+      "Leawood, KS"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797272968,
+    "date_updated": 1797273100,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "1fef8904-8418-447b-bd07-189f09a8c86d",
+    "company_name": "Scotiabank",
+    "company_url": "https://simplify.jobs/c/Scotiabank",
+    "title": "Analyst Intern Co-op - GWO",
+    "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-(12-Month)-Fall-2027-ON/608919017/?ats=successfactors",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797272968,
+    "date_updated": 1797273098,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Fall 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "Fall 2027",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "2520e8e9-1972-4b2b-be72-60daaa9843db",
+    "company_name": "Scotiabank",
+    "company_url": "https://simplify.jobs/c/Scotiabank",
+    "title": "Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE",
+    "url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797272965,
+    "date_updated": 1797273095,
+    "category": "Quant",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Quantitative Finance",
+      "Quantitative Development"
+    ]
+  },
+  {
+    "id": "852584a7-4915-4e9e-903a-c75f3865ab32",
+    "company_name": "Scotiabank",
+    "company_url": "https://simplify.jobs/c/Scotiabank",
+    "title": "Wealth Management Data Analytics Internship/Co-op",
+    "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797272965,
+    "date_updated": 1797273095,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "29080246-b2f7-4ba3-b0d0-74e669a6bf03",
+    "company_name": "Scotiabank",
+    "company_url": "https://simplify.jobs/c/Scotiabank",
+    "title": "Developer",
+    "url": "https://jobs.scotiabank.com/job/Scarborough-Developer-ON-M1L4S2/606157917/?ats=successfactors",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797272932,
+    "date_updated": 1797273010,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "5d6370f7-6e0a-4440-b30b-01e126691703",
     "company_name": "NetJets",
     "company_url": "https://simplify.jobs/c/NetJets",
@@ -12430,37 +12670,6 @@
     "detail_auth": [
       "US work auth"
     ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "b3306615-0079-4c58-9488-9dee109b234b",
-    "company_name": "CTG",
-    "company_url": "https://simplify.jobs/c/CTG",
-    "title": "Junior Software Developer",
-    "url": "https://careers.ctg.com/jobs/20643?icims=1&lang=en-us",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796758860,
-    "date_updated": 1796772601,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
     "detail_desc_terms": "",
@@ -43588,42 +43797,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "aadac344-466b-49c1-9edf-8e0bbb15a85d",
-    "company_name": "Bose",
-    "company_url": "https://simplify.jobs/c/Bose",
-    "title": "Software Engineer Co-op",
-    "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387",
-    "locations": [
-      "Framingham, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794960000,
-    "date_updated": 1795075023,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$29–$37.25/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
       "Software Engineering"
     ]
   },

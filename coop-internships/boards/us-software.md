@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**698 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 13:41 ET
+**700 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 14:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Illinois Housing Development Authority | Software Engineer Intern | Chicago, IL | Summer 2027 |  | \$18–\$20/hr | 2026-12-14 | [Apply](https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23) |
+| Investment Company Institute | Statistical Research Intern | Washington, DC | Summer 2027 |  |  | 2026-12-14 | [Apply](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) |
+| Ascend Learning | Software Engineer Intern | Leawood, KS | Summer 2027 | US work auth |  | 2026-12-14 | [Apply](https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors) |
 | NetJets | Software Engineer Intern | Columbus, OH | Summer 2027 |  |  | 2026-12-14 | [Apply](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors) |
 | NetJets | Software Engineer Intern | Columbus, OH | Summer 2027 |  |  | 2026-12-14 | [Apply](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/?ats=successfactors) |
 | City of Greeley | AI Development and Testing Intern 2-3 | Greeley, CO |  |  | \$18.40–\$25/hr | 2026-12-14 | [Apply](https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857) |
@@ -635,7 +638,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 | US person, US work auth | \$28–\$45/hr | 2026-11-18 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007) |
 | Amer Sports | Golf Product Insights and Data Intern | Chicago, IL | Summer 2026 |  | \$23–\$24/hr | 2026-11-17 | [Apply](https://careers-wilson.icims.com/jobs/5238/job?mobile=true&needsRedirect=false) |
 | Analog Devices | Embedded Software Engineer Intern | Austin, TX |  | US citizenship |  | 2026-11-17 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Austin-Plaza-on-the-Lake/Embedded-Software-Engineer-Intern_R269548) |
-| Bose | Software Engineer Co-op | Framingham, MA | Winter/Spring 2027 | No sponsorship, US work auth | \$29–\$37.25/hr | 2026-11-17 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387) |
 | Camping World | BI & AI Analyst Intern | Chicago, IL | Summer 2027 |  |  | 2026-11-17 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/BI---AI-Analyst-Intern_26_09294) |
 | Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-11-17 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1) |
 | Delta Dental | Application Development Intern | Okemos, MI |  |  |  | 2026-11-17 | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship--Application-Development_JR101534) |
