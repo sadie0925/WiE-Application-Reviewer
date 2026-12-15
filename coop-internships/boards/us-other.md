@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 15:41 ET
+**263 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -232,7 +232,6 @@ Other co-ops and internships in the United States (not software).
 | First PREMIER Bank | Digital Innovation & Strategy Intern | Sioux Falls, SD |  |  |  | 2026-11-19 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Digital-Innovation---Strategy-Internship_R-551-1) |
 | Littelfuse | R&D Engineering Intern | Rapid City, SD | Summer 2027 |  |  | 2026-11-19 | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Rapid-City/R-D-Engineering-Intern_JR-112833-1) |
 | The Aerospace Corporation | Electronic Components Lab Intern | El Segundo, CA |  | US clearance, US citizenship, No sponsorship | \$25–\$30/hr | 2026-11-19 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electronic-Components-Lab-Undergrad-Intern_R017285) |
-| 🔥 Walmart | MBA Product Manager Intern - MBA | Bentonville, AR | Summer 2027 | No sponsorship, US work auth | \$26–\$51/hr | 2026-11-19 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166) |
 | Ralliant | Electrical Design Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-11-19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11169) |
 | Ralliant | System Level Verification Engineer Intern | United States | Summer 2027 | US citizenship |  | 2026-11-19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168) |
 | V2X | Electrical Engineer Production Support Intern | Indianapolis, IN | Summer 2027 | US clearance |  | 2026-11-19 | [Apply](https://careers.gov2x.com/jobs/63954?icims=1&lang=en-us) |

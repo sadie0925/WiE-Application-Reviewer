@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**747 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 15:41 ET
+**746 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -449,7 +449,6 @@ Software, data, and AI co-ops and internships in the United States.
 | State of Wisconsin Investment Board | Data Scientist Intern | Madison, WI | Summer 2027 |  |  | 2026-11-30 | [Apply](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331) |
 | State Street | Enterprise Risk Management – Interest Rate Risk Intern | Boston, MA | Summer 2027 |  | \$20–\$31.25/hr | 2026-11-30 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Interest-Rate-Risk-Internship---Summer-2027_R-801738) |
 | University of Virginia | Undergraduate / Graduate Research Assistant Intern - VR/AR Developer | Charlottesville, VA |  |  | \$18–\$25/hr | 2026-11-30 | [Apply](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451) |
-| Vanguard | Investment Management Fintech Strategies Intern | Malvern, PA |  | Sponsors |  | 2026-11-30 | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Investment-Management-Fintech-Strategies--IMFS--Internship_183331) |
 | 🔥 Wayve | Intern | Sunnyvale, CA | Summer 2027 |  | \$106/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true) |
 | West Bend Insurance | IT Intern - IT Software Engineer | Madison, WI, West Bend, WI | Summer 2027 |  | \$20–\$24/hr | 2026-11-30 | [Apply](https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false) |
 | MarshBerry | Data Analyst Intern | Beachwood, OH | Summer 2027 |  |  | 2026-11-30 | [Apply](https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e) |

@@ -1030,31 +1030,6 @@
 "sponsors_h1b": false,
 "v": 4
 },
-"060bdac5-8e6c-447e-ae09-d04ae31a8b25": {
-"auth": [
-"US work auth",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1796873674,
-"functions": [
-"Product Management",
-"Product"
-],
-"page_checked": 1796874633,
-"page_pay": "$26–$51/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$26–$51/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": false,
-"v": 4
-},
 "06263188-040c-4beb-918d-ac5cb0924394": {
 "auth": [
 "No sponsorship"
@@ -3251,26 +3226,6 @@
 "pay_src": "",
 "seasons": [],
 "sponsors_h1b": null,
-"v": 4
-},
-"13c471f4-24cc-4666-8451-9e52a30263c1": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796819772,
-"functions": [
-"Quantitative Research",
-"Quantitative Finance"
-],
-"page_checked": 1797271824,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 21,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": true,
 "v": 4
 },
 "13cb67a5-c287-4ef1-a6ec-ff256d6c3e0b": {
@@ -33904,7 +33859,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797370227,
+"page_checked": 1797370822,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
