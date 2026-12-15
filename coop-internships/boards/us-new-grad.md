@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**443 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 02:36 ET
+**442 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -59,7 +59,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Mayo Clinic | Associate AI/ML Engineer | Rochester, MN |  |  | \$45–\$62/hr | 2026-12-10 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863) |
 | 🔥 Amazon | Software Development Engineer - Robotics Manipulation and Automation | Seattle, WA, North Reading, MA (+1) |  |  | \$62/hr | 2026-12-10 | [Apply](https://amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) |
 | 🔥 Gauntlet Networks | Quant Developer – Early Career | Remote in USA, Remote in Canada (+1) |  |  | \$58–\$72/hr | 2026-12-10 | [Apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) |
-| 🔥 Microsoft | Software Engineer - Engineering Operations | United States |  |  | \$41–\$88/hr | 2026-12-10 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113270) |
 | Ursa Major | Software Engineer - Additive Manufacturing | Youngstown, OH |  | US clearance, US citizenship, No sponsorship |  | 2026-12-10 | [Apply](https://ursamajor.com/careers/?gh_jid=4762627005) |
 | 🔥 Visionist | Applied AI Engineer | Columbia, MD |  | US clearance, US citizenship, No sponsorship | \$48–\$65/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/visionist/job/oGHbBfwT?nl=1&nl=1&fr=false) |
 | New Jersey Resources | Associate Business Application Developer | Wall Township, NJ |  |  | \$31–\$42/hr | 2026-12-10 | [Apply](https://jobs.dayforcehcm.com/en-US/njr/CANDIDATEPORTAL/jobs/8703) |
