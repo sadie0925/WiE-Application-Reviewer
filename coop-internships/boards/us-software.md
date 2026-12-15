@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**738 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 12:41 ET
+**734 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -39,7 +39,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Bombardier | Strategy & Data Analyst Intern | Wichita, KS |  |  |  | 2026-12-14 | [Apply](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) |
 | Crocs | Business Intelligence Intern | Broomfield, CO | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-12-14 | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Business-Intelligence-Intern-CO-80021/1458015800/?ats=successfactors) |
 | Crocs | Applied AI Intern | Broomfield, CO | Summer 2027 | US work auth | \$27/hr | 2026-12-14 | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors) |
-| Synopsys | AI Engineer Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://synopsys.avature.net/careers/JobDetail/20050) |
 | Staples | Marketing Technology Software Engineer Intern | Framingham, MA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119) |
 | Starkey | Software Engineer Intern | Eden Prairie, MN |  |  | \$25–\$28/hr | 2026-12-14 | [Apply](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=cc2cedc6-691e-44b7-8e24-b950320792f7) |
 | Zurich Insurance | Senior AI Project Intern | Chicago, IL, Schaumburg, IL | Winter/Spring 2027 | No sponsorship, US work auth | \$28.50/hr | 2026-12-14 | [Apply](https://www.careers.zurich.com/job/Virtual-Zurich-Resilience-Solutions-Senior-AI-Project-Intern-IL/1380092957/?ats=successfactors) |
@@ -102,7 +101,6 @@ Software, data, and AI co-ops and internships in the United States.
 | APEX Analytix | Application Developer Intern | Greensboro, NC | Summer 2027 |  |  | 2026-12-11 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) |
 | Smartsheet | Software Engineer Intern - AI Experience Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
 | Rocket Lab Corporation | Flight Software Intern | Long Beach, CA | Summer 2027 | US citizenship, US person | \$30/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
-| Universal Health Services | Intern | Champaign, IL |  |  |  | 2026-12-11 | [Apply](https://jobs.uhsinc.com/jobs/400404?icims=1&lang=en-us) |
 | Space Kinetic | Software Engineer Intern - Firmware - Engineering Development Program | El Segundo, CA | Summer 2027 | US clearance, US citizenship | \$30–\$42/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) |
 | Space Kinetic | Software Engineering Development Program Intern - 3 Months - Path to Hire | El Segundo, CA | Summer 2027 | US citizenship, US person | \$30–\$42/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008) |
 | Mott MacDonald | GIS Intern | Charleston, WV | Summer 2027 | No sponsorship, US work auth |  | 2026-12-11 | [Apply](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors) |
@@ -245,7 +243,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Samsung | Generative AI Software Engineer Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
 | 🔥 ByteDance | Software Engineer Intern - Infrastructure Distributed Storage | San Jose, CA |  |  | \$45/hr | 2026-12-07 | [Apply](https://jobs.bytedance.com/en/position/7714139341548554501/detail) |
 | Smartsheet | Software Engineering Intern - Vsactual | Bellevue, WA | Summer 2027 | US work auth | \$40/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) |
-| Amgen | R&D Business Insights & Performance Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$28.87/hr | 2026-12-07 | [Apply](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375) |
 | ASML | Proto Operations Engineer Intern | Wilton, CT | Summer 2027 | US work auth | \$18–\$48/hr | 2026-12-07 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449) |
 | Axcelis Technologies | Data Scientist Co-op | Beverly, MA |  |  | \$20–\$24/hr | 2026-12-07 | [Apply](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184) |
 | Baxter International | Data Science Intern | Round Lake, IL | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-07 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1) |
@@ -354,7 +351,6 @@ Software, data, and AI co-ops and internships in the United States.
 | First Citizens BancShares | Model Risk/Validation Intern - Model Risk Management/Validation | Raleigh, NC | Summer 2027 |  |  | 2026-12-03 | [Apply](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) |
 | Arkansas Blue Cross | Data Engineer Intern | Little Rock, AR | Summer 2027 |  | \$16–\$18/hr | 2026-12-02 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) |
 | Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
-| Draper | Systems Engineer Intern | Cambridge, MA | Summer 2027 |  | \$20–\$45/hr | 2026-12-02 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1) |
 | Environmental Defense Fund | Flood Resilience Intern | New Orleans, LA, Remote in USA | Summer 2027 |  | \$18/hr | 2026-12-02 | [Apply](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801) |
 | General Dynamics Information Technology | Technical Writer / Data Analytics Analyst Intern | Bossier City, LA | Summer 2027 | US citizenship, No sponsorship | \$18.22–\$24.15/hr | 2026-12-02 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170) |
 | General Dynamics Mission Systems | Data Engineering and Analytics Intern | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$29.25/hr | 2026-12-02 | [Apply](https://careers-gdms.icims.com/jobs/78113/job?mobile=true&needsRedirect=false) |

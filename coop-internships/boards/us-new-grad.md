@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 12:41 ET
+**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -18,7 +18,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Peraton | Physical Scientist/Software Developer | John C. Stennis Space Center, MS |  | US clearance, US citizenship, No sponsorship | \$25–\$39/hr | 2026-12-15 | [Apply](https://peraton.jibeapply.com/jobs/184572?icims=1&lang=en-us) |
 | 🔥 Akamai Technologies | Software Engineer | United States |  |  | \$36–\$66/hr | 2026-12-15 | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) |
 | Celestica | Software Engineer Graduate Development Program - Software | Austin, TX |  | US person, Canadian citizen/PR |  | 2026-12-14 | [Apply](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) |
-| 🔥 Super Micro Computer | Software Engineer - Switch Design | San Jose, CA |  |  | \$53–\$58/hr | 2026-12-14 | [Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors) |
 | 🔥 Super Micro Computer | Software Engineer | San Jose, CA |  |  | \$43–\$53/hr | 2026-12-14 | [Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors) |
 | Capgemini | Junior AI-Native Software Engineer | Atlanta, GA |  |  | \$29–\$31/hr | 2026-12-14 | [Apply](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors) |
 | 🔥 MiniMed | Software Engineer 1 - Mobile Apps | San Diego, CA |  |  | \$34–\$65/hr | 2026-12-14 | [Apply](https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) |
@@ -410,7 +409,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Oxbridge Health | AI Engineer | Norwalk, CT |  |  | \$38–\$53/hr | 2026-10-28 | [Apply](https://ats.rippling.com/oxbridge-health/jobs/196c59b6-8360-4766-a205-f873a3d2c2f4) |
 | Tyson Foods | Data Engineer 1 | Springdale, AR |  | No sponsorship, US work auth |  | 2026-10-27 | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-Emma---Springdale-Arkansas/Data-Engineer-I---Onsite-_R0492784-2) |
 | Emerson Electric | Software Engineer | Austin, TX |  |  |  | 2026-10-27 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013042) |
-| RainFocus | Junior UI Developer | Remote in USA |  |  |  | 2026-10-27 | [Apply](https://jobs.lever.co/rainfocus/ae4ee26f-6b97-4e15-9072-433d92a82798/apply) |
 | 🔥 Amazon | Software Developer Engineer 1 - Graviton Software - Annapurna Labs | Austin, TX |  |  | \$62/hr | 2026-10-27 | [Apply](https://amazon.jobs/en/jobs/10526808/software-dev-engineer-i-graviton-software-annapurna-labs) |
 | 🔥 SambaNova Systems | ML Infrastructure Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$95/hr | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004) |
 | 🔥 SambaNova Systems | Runtime Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$94/hr | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004) |
