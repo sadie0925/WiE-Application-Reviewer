@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**707 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 18:41 ET
+**706 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -716,4 +716,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Reliable Robotics | Displays Software Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$62/hr | 2026-11-15 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9/application?embed=true) |
 | SRI International | Software Engineering/Full Stack Development Co-op | Princeton, NJ |  | US citizenship, No sponsorship | \$20–\$27/hr | 2026-11-15 | [Apply](https://careers-sri.icims.com/jobs/6541/job?mobile=true&needsRedirect=false) |
 | TransUnion | Data Analyst Intern | Chicago, IL | Summer 2027 |  |  | 2026-11-15 | [Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Analysis-Internship---Summer-2027_19042654) |
-| Viavi Solutions | Software Engineering Co-op | Germantown, MD |  |  | \$19–\$35/hr | 2026-11-14 | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Engineering-Co-op_260005308-1) |
