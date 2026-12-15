@@ -16232,37 +16232,6 @@
     ]
   },
   {
-    "id": "8a05a2a2-8257-405e-b7d8-99b6b13eb75c",
-    "company_name": "Life Fitness",
-    "company_url": "https://simplify.jobs/c/Life-Fitness",
-    "title": "Software Engineer 1",
-    "url": "https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL/Software-Engineer-I_JR-025378",
-    "locations": [
-      "Schaumburg, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796774400,
-    "date_updated": 1796832035,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$34–$48/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "c6eb095a-ed7b-48fd-b65f-9a4318d4fd08",
     "company_name": "Lowes Foods Grocery Stores",
     "company_url": "https://simplify.jobs/c/Lowes-Foods-Grocery-Stores",
@@ -20341,42 +20310,6 @@
     ]
   },
   {
-    "id": "8adc349b-716d-4bb4-8254-f61dc378f8c4",
-    "company_name": "GRVTY",
-    "company_url": "https://simplify.jobs/c/GRVTY",
-    "title": "AI Scientist Intern",
-    "url": "https://job-boards.greenhouse.io/grvty/jobs/4538647009",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796668611,
-    "date_updated": 1796686921,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$25–$28/hr",
-    "detail_auth": [
-      "US citizenship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Research",
-      "AI & Machine Learning"
-    ]
-  },
-  {
     "id": "cd3a08f8-9a0f-49a4-8294-6c0aaffcbe39",
     "company_name": "Astera Labs",
     "company_url": "https://simplify.jobs/c/AsteraLabs",
@@ -22918,39 +22851,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "9a0917ba-9e36-48af-9ee3-a77523dac5df",
-    "company_name": "Texas Instruments",
-    "company_url": "https://simplify.jobs/c/Texas-Instruments",
-    "title": "Magnetics Systems Engineer Intern",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796428104,
-    "date_updated": 1796428279,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering"
     ]
   },
   {

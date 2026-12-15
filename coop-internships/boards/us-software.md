@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**743 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 17:51 ET
+**741 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -287,7 +287,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Smartsheet | Software Engineering Intern - Table Team | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526) |
 | Smartsheet | Software Engineering Intern - Subscriptions Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) |
 | Smartsheet | Product Management Intern - AI Experiences Team | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) |
-| GRVTY | AI Scientist Intern | Cambridge, MA |  | US citizenship, No sponsorship | \$25–\$28/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4538647009) |
 | 🔥 Pinterest | Software Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$48–\$63/hr | 2026-12-07 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | Textron | Software Engineer 1 Intern | Hunt Valley, Cockeysville, MD |  | US clearance, US citizenship, No sponsorship |  | 2026-12-07 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600) |
 | 🔥 Microsoft | Software Engineer Intern - CoreAI | Redmond, WA | Summer 2027 |  | \$32.83–\$70.67/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
@@ -318,7 +317,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Starfish Space | Software Engineer Intern | Tukwila, WA | Summer 2027 | US citizenship, US person, No sponsorship | \$30–\$35/hr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
 | Honeywell | Full Stack Data Engineer Co-op | Atlanta, GA |  | US citizenship, US person |  | 2026-12-04 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301) |
 | Honeywell | Data Engineer Intern - Data Engineering | Atlanta, GA |  | US citizenship, US person |  | 2026-12-04 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289) |
-| Texas Instruments | Magnetics Systems Engineer Intern | Santa Clara, CA |  |  |  | 2026-12-04 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327) |
 | McKinstry | AI Intern | Seattle, WA | Summer 2027 | US work auth | \$26/hr | 2026-12-04 | [Apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false) |
 | 🔥 Tesla | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-04 | [Apply](https://www.tesla.com/careers/search/job/292179) |
 | North Carolina's Electric Cooperatives | Data Analyst Intern | Raleigh, NC |  | No sponsorship, US work auth |  | 2026-12-04 | [Apply](https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354) |
