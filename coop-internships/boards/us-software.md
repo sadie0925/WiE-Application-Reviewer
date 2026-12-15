@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**746 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 16:41 ET
+**745 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 17:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -606,7 +606,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Southwest Power Pool | Market Monitoring Intern | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=053a469a-5814-43e3-aff9-af40031df83d) |
 | Southwest Power Pool | Operations Developer Intern | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=51168e8a-cd42-4169-9c50-0019367a9d83) |
 | 🔥 Amazon | Design Technologist Intern | Seattle, WA, United States | Summer 2026 |  | \$41/hr | 2026-11-20 | [Apply](https://amazon.jobs/en/jobs/10610836/design-technologist-intern-fy2027-summer) |
-| Baltimore Aircoil Company | HVAC Applications Engineer Intern | Jessup, MD |  |  | \$22–\$28/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/AMS1003AMSII/JobBoard/15976ef7-7f1f-4b2f-8a0c-0e0ac1193dd8/OpportunityDetail?opportunityId=e416d019-d6a5-41ea-bd1c-eb8bf31e4cf8) |
 | Jewelers Mutual Group | Behavioral Analytics Intern | Raleigh, NC | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=ee5ca626-0eea-4cb4-95ce-735ab0ebca6e) |
 | Ralliant | Software Design Engineer Intern | Beaverton, OR | Summer 2027 | US citizenship |  | 2026-11-20 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154) |
 | Ralliant | Software Engineering Intern - AI Building | Beaverton, OR | Summer 2027 |  |  | 2026-11-20 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324) |
