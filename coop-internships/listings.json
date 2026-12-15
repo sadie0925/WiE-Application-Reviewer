@@ -3243,40 +3243,6 @@
     ]
   },
   {
-    "id": "7d09d6b7-8e44-4532-a634-d53d9d9c7d0d",
-    "company_name": "Pekin Insurance",
-    "company_url": "https://simplify.jobs/c/Pekin-Insurance",
-    "title": "Data Engineer 1",
-    "url": "https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a",
-    "locations": [
-      "Pekin, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797292495,
-    "date_updated": 1797292672,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$35–$47/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "474935b8-5590-43d8-97af-6de0bdbec297",
     "company_name": "Bombardier",
     "company_url": "https://simplify.jobs/c/Bombardier",
@@ -10159,37 +10125,6 @@
     "functions": [
       "Data & Analytics",
       "Business Intelligence"
-    ]
-  },
-  {
-    "id": "6b33ec3f-1f86-487d-a036-9c0296dd5257",
-    "company_name": "Duly Health and Care",
-    "company_url": "https://simplify.jobs/c/Duly-Health-And-Care",
-    "title": "Data Engineer 1",
-    "url": "https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990",
-    "locations": [
-      "Downers Grove, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796947200,
-    "date_updated": 1797030944,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$26–$41/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
     ]
   },
   {
@@ -23427,43 +23362,6 @@
     "is_visible": true,
     "source": "simplify",
     "date_posted": 1796420948,
-    "date_updated": 1796428814,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$23.15–$40.22/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "66afd4ab-a475-440c-aac5-f0942d381b46",
-    "company_name": "TerraPower",
-    "company_url": "https://simplify.jobs/c/TerraPower",
-    "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
-    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796419292,
     "date_updated": 1796428814,
     "category": "Software",
     "sponsorship": "Other",
@@ -52488,42 +52386,6 @@
     "functions": [
       "Product Management",
       "Product"
-    ]
-  },
-  {
-    "id": "5f58a0fb-d141-428a-9d07-2aaafd67354e",
-    "company_name": "SRI International",
-    "company_url": "https://simplify.jobs/c/SRI-International",
-    "title": "Software Engineering/Full Stack Development Co-op",
-    "url": "https://careers-sri.icims.com/jobs/6541/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Princeton, NJ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794787200,
-    "date_updated": 1794870751,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$20–$27/hr",
-    "detail_auth": [
-      "US citizenship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
     ]
   },
   {
