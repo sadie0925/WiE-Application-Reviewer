@@ -1,5 +1,76 @@
 [
   {
+    "id": "6d70cd7e-6bc5-41d4-bafa-21b6a0ca620a",
+    "company_name": "Carnival Corporation",
+    "company_url": "https://simplify.jobs/c/Carnival-Corporation",
+    "title": "Ecommerce Product Intern",
+    "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404",
+    "locations": [
+      "Fort Lauderdale, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797299873,
+    "date_updated": 1797300150,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "08c52f5e-b5a7-49ac-b1df-fb4a54a4b700",
+    "company_name": "Carnival Corporation",
+    "company_url": "https://simplify.jobs/c/Carnival-Corporation",
+    "title": "Casino Marketing Analytics & AI Automation Intern",
+    "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624",
+    "locations": [
+      "Seattle, WA",
+      "Miami, FL",
+      "Doral, FL",
+      "Fort Lauderdale, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797299845,
+    "date_updated": 1797300092,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "9e8cb023-db8b-4685-9ad8-992b79b5d934",
     "company_name": "Capgemini",
     "company_url": "https://simplify.jobs/c/Capgemini",
@@ -29,6 +100,46 @@
       "AI Application Engineering",
       "Full-Stack Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "c51b1349-db9b-4254-ad29-b6824205d853",
+    "company_name": "Skydio",
+    "company_url": "https://simplify.jobs/c/Skydio",
+    "title": "Camera Systems Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797292800,
+    "date_updated": 1797300723,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$47–$70/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
     ]
   },
   {
@@ -1951,6 +2062,42 @@
     ]
   },
   {
+    "id": "c5469abf-d473-4838-abe5-418cf42238c6",
+    "company_name": "Airbus",
+    "company_url": "https://simplify.jobs/c/Airbus",
+    "title": "Engineering Applications Developer Intern",
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337",
+    "locations": [
+      "Wichita, KS"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797206400,
+    "date_updated": 1797301104,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "dc350f63-fea5-44bf-8b26-c07cfe072f9b",
     "company_name": "Amplitude",
     "company_url": "https://simplify.jobs/c/Amplitude",
@@ -2988,6 +3135,39 @@
     "detail_auth": [
       "US work auth",
       "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "066edb83-9113-4012-ade3-51796e9ff856",
+    "company_name": "Leidos",
+    "company_url": "https://simplify.jobs/c/Leidos",
+    "title": "Software Developer",
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173",
+    "locations": [
+      "Eagan, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797206400,
+    "date_updated": 1797301275,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$29–$52/hr",
+    "detail_auth": [
+      "US citizenship"
     ],
     "detail_h1b": false,
     "detail_seasons": [],
@@ -7509,50 +7689,6 @@
     ]
   },
   {
-    "id": "606ffa6b-cd23-4a70-a88e-dfee1837832f",
-    "company_name": "Motorola Solutions",
-    "company_url": "https://simplify.jobs/c/MotorolaSolutions",
-    "title": "Software Engineer Cybersecurity Services Intern",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1",
-    "locations": [
-      "Salt Lake City, UT",
-      "Remote in USA",
-      "Chicago, IL",
-      "Ashburn, VA",
-      "Schaumburg, IL",
-      "Plantation, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796947200,
-    "date_updated": 1797033282,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "d39beb77-3c15-49b6-8a52-40a711874804",
     "company_name": "Northrop Grumman",
     "company_url": "https://simplify.jobs/c/Northrop-Grumman",
@@ -9622,38 +9758,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "914b6d4a-23a6-41f2-8bda-a1e7759a32e7",
-    "company_name": "Accenture",
-    "company_url": "https://simplify.jobs/c/Accenture-FS",
-    "title": "Application Developer Springboot Java",
-    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850",
-    "locations": [
-      "Reston, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796860800,
-    "date_updated": 1796946130,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$25–$30/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
       "Software Engineering"
     ]
   },
@@ -33874,39 +33978,6 @@
     ]
   },
   {
-    "id": "712ebe2f-ad58-4cd9-9b74-44b35f09a100",
-    "company_name": "Harvard Companies",
-    "company_url": "https://simplify.jobs/c/Harvard-Companies",
-    "title": "AI Engineering Intern",
-    "url": "https://corporate-harvard.icims.com/jobs/41029/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Miami, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795564800,
-    "date_updated": 1795648321,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$20/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
     "id": "43df0106-07f1-4fd6-91d2-4ef65de3c5f6",
     "company_name": "Humana",
     "company_url": "https://simplify.jobs/c/Humana",
@@ -49243,42 +49314,6 @@
       "Summer 2027"
     ],
     "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "727e38b8-6d35-4125-a4de-e549c42874ec",
-    "company_name": "Ralliant",
-    "company_url": "https://simplify.jobs/c/Ralliant",
-    "title": "Hardware Verification Engineer Co-op",
-    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10490",
-    "locations": [
-      "Solon, OH"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794871534,
-    "date_updated": 1794871657,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"

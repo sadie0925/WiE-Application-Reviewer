@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**435 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 21:11 ET
+**435 open** · newest first · removed when closed or after 60 days · Updated 2026-12-14 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -23,6 +23,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Johns Hopkins Applied Physics Laboratory | Quantum Software Engineer New Grad | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$79/hr | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us) |
 | 🔥 Weekday AI | Software Engineer - AI Expert | Remote in USA |  | No sponsorship | \$40–\$140/hr | 2026-12-14 | [Apply](https://apply.workable.com/weekday-1/j/06CE642BF0/apply) |
 | AssetMark | Associate Engineer | Charlotte, NC |  | No sponsorship, US work auth | \$46–\$50/hr | 2026-12-13 | [Apply](https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Charlotte-NC/Associate-Engineer_Req-003976) |
+| 🔥 Leidos | Software Developer | Eagan, MN |  | US citizenship, No sponsorship | \$29–\$52/hr | 2026-12-13 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) |
 | 🔥 Northrop Grumman | Associate Software Systems Engineer - Engineering Knowledge Systems | Linthicum Heights, MD |  | US clearance, US citizenship, No sponsorship | \$36–\$54/hr | 2026-12-13 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117) |
 | 🔥 Procore Technologies | Software Engineer - UIAM Permissions | Austin, TX |  |  | \$46–\$63/hr | 2026-12-13 | [Apply](https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205) |
 | Rocket Companies | Software Engineer 1 | Detroit, MI |  |  |  | 2026-12-13 | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858) |
@@ -59,7 +60,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Visionist | Applied AI Engineer | Columbia, MD |  | US clearance, US citizenship, No sponsorship | \$48–\$65/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/visionist/job/oGHbBfwT?nl=1&nl=1&fr=false) |
 | New Jersey Resources | Associate Business Application Developer | Wall Township, NJ |  |  | \$31–\$42/hr | 2026-12-10 | [Apply](https://jobs.dayforcehcm.com/en-US/njr/CANDIDATEPORTAL/jobs/8703) |
 | 🔥 Oracle | Application Software Engineer 1 | United States |  |  | \$29–\$64/hr | 2026-12-09 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) |
-| Accenture | Application Developer Springboot Java | Reston, VA |  | No sponsorship, US work auth | \$25–\$30/hr | 2026-12-09 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850) |
 | Amentum | Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer | Huntsville, AL |  | US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) |
 | 🔥 Broadview Federal Credit Union | AI Context Engineer | Albany, NY |  |  | \$40–\$51/hr | 2026-12-09 | [Apply](https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1) |
 | 🔥 Entrust | Software Developer 1 | Shakopee, MN |  |  | \$36–\$52/hr | 2026-12-09 | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517) |

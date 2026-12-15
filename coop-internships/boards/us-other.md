@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**252 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 21:11 ET
+**253 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Carnival Corporation | Ecommerce Product Intern | Fort Lauderdale, FL | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
+| 🔥 Skydio | Camera Systems Engineering Intern | San Mateo, CA | Summer 2027 | US work auth | \$47–\$70/hr | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true) |
 | 🔥 Keysight Technologies | R&D Hardware Engineering Intern | Santa Clara, CA |  | US citizenship, US person, No sponsorship | \$35.96–\$58.88/hr | 2026-12-14 | [Apply](https://jobs.keysight.com/jobs/61623?icims=1&lang=en-us) |
 | Figure | Systems Integration Engineer Intern | San Jose, CA | Winter/Spring 2027 |  | \$40–\$45/hr | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006) |
 | General Dynamics Mission Systems | Digital Engineering Intern | Canonsburg, PA | Summer 2027 | US citizenship, No sponsorship | \$26.25–\$29.25/hr | 2026-12-13 | [Apply](https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false) |
@@ -254,7 +256,6 @@ Other co-ops and internships in the United States (not software).
 | GM Financial | Product Owner Intern | Arlington, TX | Summer 2027 | No sponsorship |  | 2026-11-16 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261247) |
 | Bound | Product Management Intern | Ames, IA | Summer 2027 |  |  | 2026-11-16 | [Apply](https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316) |
 | Ralliant | Hardware Verification Engineer Co-op | Solon, OH | Summer 2027 |  |  | 2026-11-16 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491) |
-| Ralliant | Hardware Verification Engineer Co-op | Solon, OH | Winter/Spring 2027 |  |  | 2026-11-16 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10490) |
 | 🔥 Meta | Research Scientist Intern - Perception - Displays and Graphics | Sunnyvale, CA |  |  | \$44–\$73/hr | 2026-11-16 | [Apply](https://www.metacareers.com/jobs/1500136678656794) |
 | Integration Innovation (i3) | Embedded Systems Reverse Engineer Intern | Washington, DC | Summer 2027 | US clearance, US citizenship, No sponsorship | \$25–\$48/hr | 2026-11-16 | [Apply](https://i3-corps.jibeapply.com/jobs/5588?icims=1&lang=en-us) |
 | OneDigital | Retirement Operations Intern | Orlando, FL |  | No sponsorship, US work auth | \$19/hr | 2026-11-15 | [Apply](https://onedigital.wd504.myworkdayjobs.com/OneDigital/job/Orlando-FL/Retirement-Intern---Hybrid--Orlando--FL-_R9686) |
