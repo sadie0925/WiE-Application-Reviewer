@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**736 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 00:11 ET
+**734 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 00:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -254,11 +254,9 @@ Software, data, and AI co-ops and internships in the United States.
 | T-Mobile | Product Owner Intern | Bellevue, WA, Overland Park, KS | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-07 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605) |
 | T-Mobile | Software Engineer Intern | Frisco, TX | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-07 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ383602) |
 | T-Mobile | Software Engineering Intern | Frisco, TX, Overland Park, KS | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-07 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ382319) |
-| T-Mobile | Software Engineering Intern | Atlanta, GA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-07 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978) |
 | The Aerospace Corporation | Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division | El Segundo, CA |  | US clearance, US citizenship, No sponsorship | \$32–\$38/hr | 2026-12-07 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436) |
 | The Aerospace Corporation | Data Engineer Intern | Chantilly, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$25–\$30/hr | 2026-12-07 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396) |
 | The American Housing Corporation | Software Engineering Intern | Austin, TX | Summer 2027 | US work auth |  | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true) |
-| Trimble | Software Engineer Intern | Dayton, OH |  |  | \$21.39–\$26.73/hr | 2026-12-07 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Software-Engineering-Intern_R58745) |
 | Uhaul | Software Development Intern | Phoenix, AZ | Winter/Spring 2027 | No sponsorship, US work auth | \$17/hr | 2026-12-07 | [Apply](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023) |
 | University of Nevada, Reno | Junior Web Developer Intern - Student Worker | Reno, NV |  |  | \$18/hr | 2026-12-07 | [Apply](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) |
 | RAVE Aerospace | Software Engineering Intern | Brea, CA |  |  | \$30–\$31/hr | 2026-12-07 | [Apply](https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply) |
