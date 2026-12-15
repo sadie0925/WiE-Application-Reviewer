@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**737 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 01:41 ET
+**734 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 02:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -39,7 +39,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Content Integration Engineer Intern - Vehicle Firmware | Palo Alto, CA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://www.tesla.com/careers/search/job/292993) |
 | Ralliant | Firmware Engineer Co-op | Solon, OH | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505) |
 | CoServ | Software Engineer Intern | Corinth, TX | Summer 2027 |  |  | 2026-12-14 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) |
-| 🔥 CVS Health | Data Engineer Intern | Hartford, CT, Woonsocket, RI (+1) |  | Sponsors | \$33–\$71/hr | 2026-12-14 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224) |
 | DMC Engineering | Test Systems Engineer Intern | Seattle, WA | Summer 2027 |  | \$30–\$32/hr | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008) |
 | Panasonic Holdings | Data Analytics Intern | Newark, NJ |  | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://careers.na.panasonic.com/jobs/56139?icims=1&lang=en-us) |
 | Illinois Housing Development Authority | Software Engineer Intern | Chicago, IL | Summer 2027 |  | \$18–\$20/hr | 2026-12-14 | [Apply](https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23) |
@@ -377,7 +376,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Denver, CO | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Philadelphia, PA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Charlotte, NC | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
-| Red Bull | Data Analytics & CRM Intern | Harrison, NJ | Winter/Spring 2027 |  |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000164823832) |
 | Ameren | Application Development Co-op | St. Louis, MO | Fall 2027 |  | \$21–\$30/hr | 2026-12-01 | [Apply](https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Application-Development-Co-Op_034623-1) |
 | Arkansas Blue Cross | Data Integration Developer Intern | Little Rock, AR | Summer 2027 |  | \$16–\$18/hr | 2026-12-01 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897) |
 | Bloomberg Industry Group | Engineer Intern - AI Enablement | Arlington County, Arlington, VA |  |  |  | 2026-12-01 | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846) |
@@ -662,7 +660,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Ralliant | Software Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-11-19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11231) |
 | Publicis Groupe | Identity Analytics Intern | Chicago, IL | Summer 2027 |  | \$27/hr | 2026-11-19 | [Apply](https://careers.publicisgroupe.com/jobs/182970?icims=1&lang=en-us) |
 | Publicis Groupe | Identity Analytics Intern | Chicago, IL | Summer 2027 |  | \$27/hr | 2026-11-19 | [Apply](https://publicisgroupe.jibeapply.com/jobs/182970?icims=1&lang=en-us) |
-| 🔥 Amperity | Software Development Engineer Intern | Seattle, WA | Summer 2027 |  | \$55/hr | 2026-11-19 | [Apply](https://amperity.com/careers?gh_jid=8393990#openpositions) |
 | 🔥 Meta | Research Scientist Intern - Physics-Grounded Multimodal Robot Learning | Redmond, WA |  |  | \$44–\$73/hr | 2026-11-18 | [Apply](https://www.metacareers.com/jobs/994911809842621) |
 | 🔥 Cadence Design Systems | Software Engineer Intern - Circuit Simulation infrastructure | San Jose, CA |  |  | \$31.63–\$58.75/hr | 2026-11-18 | [Apply](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254) |
 | 🔥 Cadence Design Systems | Software Engineer Intern - Circuit Simulation infrastructure | San Jose, CA |  |  | \$31.63–\$58.75/hr | 2026-11-18 | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1) |

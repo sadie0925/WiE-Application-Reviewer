@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**259 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 01:41 ET
+**258 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 02:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -78,7 +78,6 @@ Other co-ops and internships in the United States (not software).
 | Noblis | Computer Hardware Integration Intern | Virginia Beach, VA, San Diego, CA | Winter/Spring 2027, Summer 2027 | US citizenship, No sponsorship | \$23–\$38/hr | 2026-12-08 | [Apply](https://careers.noblis.org/jobs/29435?icims=1&lang=en-us) |
 | SharkNinja | Product Development Co-op | Needham, MA | Winter/Spring 2027 |  | \$27–\$33/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006) |
 | Echodyne | Radar Verification & Flight Test Intern | Kirkland, WA | Summer 2027 | US citizenship | \$38–\$44/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
-| Amentum | Digital & Logic Design Engineer Intern | Huntsville, AL | Winter/Spring 2027 | US citizenship, No sponsorship |  | 2026-12-07 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Digital---Logic-Design-Engineer-Spring-Intern_R0177459) |
 | Boston Dynamics | Compute Electrical Engineer Co-op | Waltham, MA | Fall 2027, Summer 2027 | No sponsorship, US work auth | \$32–\$37/hr | 2026-12-07 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488) |
 | ZOLL Medical | Test Development Engineering Co-op | Chelmsford, MA | Winter/Spring 2027 | No sponsorship | \$25–\$28/hr | 2026-12-07 | [Apply](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Test-Development-Engineering-Co-Op_R20956) |
 | ZOLL Medical | Test Development Engineering Co-op | Chelmsford, MA | Winter/Spring 2027 | No sponsorship | \$25–\$28/hr | 2026-12-07 | [Apply](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Test-Development-Engineering-Co-Op_R20954) |
