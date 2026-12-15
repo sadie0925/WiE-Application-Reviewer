@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 13:11 ET
+**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 13:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -257,7 +257,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 CWILL | AI Agent R&D Trainee - Full-Stack Engineer - Bilingual Mandarin | Cary, NC |  |  | \$38–\$53/hr | 2026-11-18 | [Apply](https://apply.workable.com/cwill-us/j/1BC6285A3C/apply) |
 | Garmin | Test Software Engineer 1 - Aviation | Olathe, KS |  |  |  | 2026-11-18 | [Apply](https://careers.garmin.com/jobs/20379?icims=1&lang=en-us) |
 | Cummins | Electronic Systems Engineer - Software | Galesburg, MI |  | US work auth | \$37–\$49/hr | 2026-11-18 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440078) |
-| 🔥 Berkshire Hathaway Energy | Software Engineer - Bhepg | Omaha, NE |  |  | \$38–\$63/hr | 2026-11-18 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006023) |
 | 🔥 Amazon | Software Development Engineer - Robotics | Austin, TX, North Reading, MA (+1) |  |  | \$59/hr | 2026-11-17 | [Apply](https://amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027) |
 | Booz Allen | Data Engineer | Huntsville, AL |  | US clearance, No sponsorship | \$23–\$47/hr | 2026-11-17 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---Data-Engineer_R0253754) |
 | 🔥 Booz Allen | Full-Stack Developer | Huntsville, AL |  | US clearance, No sponsorship | \$25–\$52/hr | 2026-11-17 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---Full-Stack-Developer_R0253758) |

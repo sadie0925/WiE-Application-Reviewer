@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**734 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 13:11 ET
+**729 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 13:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -27,7 +27,6 @@ Software, data, and AI co-ops and internships in the United States.
 | CACI | Software Development/Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$19–\$38/hr | 2026-12-14 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) |
 | General Dynamics Mission Systems | Software Engineer Intern | Dedham, MA |  | US clearance, US citizenship, No sponsorship | \$22–\$29/hr | 2026-12-14 | [Apply](https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false) |
 | M&T Bank | Corporate Summer Internship Program - Mortgage Servicing Analytics Intern | Amherst, NY | Summer | No sponsorship | \$18–\$28/hr | 2026-12-14 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326) |
-| Ribbon | Software Engineering Co-op - Cloud SaaS Applications | Westford, MA |  | US citizenship |  | 2026-12-14 | [Apply](https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/USA-MA-Westford/Software-Engineering-Co-op---Cloud-SaaS-Applications_REQ-2026-3090) |
 | Unisys | Software Engineer Intern | Eagan, MN |  | US work auth |  | 2026-12-14 | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) |
 | University of Arkansas | Student Cloud Data Integration and Infrastructure Analytics Intern | Fayetteville, AR |  | No sponsorship, US work auth | \$15/hr | 2026-12-14 | [Apply](https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1) |
 | Commonwealth of Massachusetts | Environmental, Social, and Governance Co-op - Social | Boston, MA | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TY) |
@@ -73,7 +72,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Freddie Mac | Software Engineering and Data Intern | McLean, VA | Summer 2027 |  | \$32/hr | 2026-12-13 | [Apply](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) |
 | Global Partners | Data Science Intern | Newton, MA | Summer 2027 |  | \$18/hr | 2026-12-13 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) |
 | Global Partners | IT Retail Level 2 Support Intern | Newton, MA | Summer 2027 |  |  | 2026-12-13 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) |
-| Intel | Firmware Development Undergraduate Engineer Intern | Santa Clara, CA, Hillsboro, OR (+1) |  | No sponsorship |  | 2026-12-13 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066) |
 | Intel | Software Engineer Intern | Hillsboro, OR |  | No sponsorship | \$46/hr | 2026-12-13 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009) |
 | Invenergy | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$22–\$25/hr | 2026-12-13 | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) |
 | Invenergy | Data Engineer Intern - Operations Engineering | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$22–\$27/hr | 2026-12-13 | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) |
@@ -209,7 +207,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Goaly | Applied AI Engineer Intern | Palo Alto, CA | Summer 2027 | Sponsors |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true) |
 | 🔥 KLA | System Engineer Intern | Milpitas, CA |  |  | \$35–\$56/hr | 2026-12-08 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/System-Engineering-Intern_2642445-1) |
 | 🔥 KLA | System Engineer Intern | Milpitas, CA |  |  | \$35–\$56/hr | 2026-12-08 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445) |
-| Leidos | Software Engineer Intern | Lawton, OK | Summer 2027 | US clearance, US citizenship, No sponsorship | \$24–\$43/hr | 2026-12-08 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836) |
 | Lowes Foods Grocery Stores | Data Analytics & Analytics Intern | Winston-Salem, NC |  |  |  | 2026-12-08 | [Apply](https://careers-lowesfoods.icims.com/jobs/144326/job?mobile=true&needsRedirect=false) |
 | Lowes Foods Grocery Stores | Data Analytics Intern - Merchandising - Trend Development | Winston-Salem, NC |  |  |  | 2026-12-08 | [Apply](https://careers-lowesfoods.icims.com/jobs/144324/job?mobile=true&needsRedirect=false) |
 | Magna | AI & Business Process Improvement Intern | Highland Park, MI |  | No sponsorship |  | 2026-12-08 | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270) |
@@ -602,7 +599,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Jewelers Mutual Group | Data Science Intern | Neenah, WI | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=31935864-401f-416a-9671-92af3d294895) |
 | AFL | Business Intelligence Co-op | Duncan, SC | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=33f4e729-d1f6-4137-a95a-4ac8b27a9453) |
 | AFL | Web Design/Development Intern | Duncan, SC | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80) |
-| AFL | Web Design/Development Intern | Duncan, SC | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=6e9432db-e1de-4103-b8dd-5bfd57365e4d) |
 | Watchfire Signs | Software Engineering Intern | Danville, IL | Summer 2026 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://watchfiresigns.rec.pro.ukg.net/WAT1501WFSI/JobBoard/d3278620-b590-426f-899b-eb88c1096ad9/OpportunityDetail?opportunityId=b1838552-e606-4247-a3ce-2ce25d11e732) |
 | Encore | IT Application Development Intern - Summer 2027 | Schiller Park, IL | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=542e34a6-1977-4fcb-a173-6f32705efcb8) |
 | Encore | IT Data Analyst Intern | Schiller Park, IL | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=00243c22-9228-4aab-8146-9699c52b1fa0) |
@@ -638,7 +634,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Melaleuca | Software Development Intern | Idaho Falls, ID | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail?opportunityId=da1623df-5176-4008-9b62-c1c59dda63bf) |
 | Southern Mississippi Trading | AI and Business Analytics Intern | Waynesboro, MS |  |  |  | 2026-11-19 | [Apply](https://southernmississippitradingllc.applytojob.com/apply/jIkpJ1ZhDo/AI-Business-Analytics-Intern) |
 | 🔥 Lucid Motors | Infotainment Software Intern | Newark, CA | Fall 2027, Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-11-19 | [Apply](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) |
-| Draper | Operational Analysis Intern - Summer 2027 | Cambridge, MA | Summer 2027 |  | \$20–\$45/hr | 2026-11-19 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Operational-Analysis-Intern--Summer-2027-_JR003182) |
 | First Bank & Trust | Data Analyst Intern | Brookings, SD, Sioux Falls, SD |  | No sponsorship |  | 2026-11-19 | [Apply](https://bankeasy.wd5.myworkdayjobs.com/bank-easy-job-openings/job/Brookings-SD-East/Data-Analyst-Intern_R-100864) |
 | First PREMIER Bank | Analytics Intern | Sioux Falls, SD |  |  |  | 2026-11-19 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Analytics-Internship_R-507-1) |
 | GlobalFoundries | Fab Systems Setup & Routing Intern | Essex Junction, VT | Summer 2027 |  | \$20–\$40/hr | 2026-11-19 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641) |
