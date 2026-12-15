@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 09:41 ET
+**729 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 10:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -168,7 +168,6 @@ Software, data, and AI co-ops and internships in the United States.
 | General Dynamics Information Technology | Software Development Intern | Chantilly, VA | Summer 2027 | US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859) |
 | General Dynamics Mission Systems | Systems Engineer Intern | Dedham, MA |  |  | \$27.50–\$30.70/hr | 2026-12-09 | [Apply](https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false) |
 | Hewlett Packard Enterprise | Cloud Developer Intern | Sunnyvale, CA |  |  | \$35–\$46/hr | 2026-12-09 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074) |
-| Johnson Controls | Software Engineer Intern | Glendale, WI | Summer 2027 | US citizenship, No sponsorship | \$20–\$23.50/hr | 2026-12-09 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) |
 | LabCorp | Tax, Treasury & Risk Management Data Science & Analytics Intern - Treasury & Risk Management - Data Science & Analytics | Research Triangle Park, Durham, NC, Burlington, NC | Winter/Spring 2027 | No sponsorship |  | 2026-12-09 | [Apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722) |
