@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 11:41 ET
+**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 12:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -103,7 +103,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Iowa State University | Software Developer 1 | Ames, IA |  | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20304) |
 | Iowa State University | Software Developer 1 | Ames, IA |  | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20356) |
 | Little Caesars Enterprises | Applied AI Engineer 1 | Detroit, MI |  | US work auth |  | 2026-12-07 | [Apply](https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639) |
-| Motorola Solutions | Entry Level Software Engineer | Chicago, IL, Schaumburg, IL |  | US citizenship, No sponsorship | \$37–\$41/hr | 2026-12-07 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668) |
 | Nike | Software Engineer 1 | Beaverton, OR |  |  |  | 2026-12-07 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294) |
 | 🔥 Peraton | Software Engineer Associate | Herndon, VA |  | US clearance, US citizenship, No sponsorship | \$32–\$51/hr | 2026-12-07 | [Apply](https://careers-peraton.icims.com/jobs/182597/job?mobile=true&needsRedirect=false) |
 | 🔥 Apple | Home Energy Software Engineer | Cupertino, CA |  |  | \$72–\$133/hr | 2026-12-07 | [Apply](https://jobs.apple.com/en-us/details/200693245) |
