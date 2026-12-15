@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**732 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 04:41 ET
+**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 05:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -360,7 +360,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Life Time | Machine Learning Intern | United States |  |  | \$14.25–\$17/hr | 2026-12-02 | [Apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181) |
 | Motorola Solutions | Data Scientist Intern | Schaumburg, IL | Summer 2027 | No sponsorship, US work auth | \$20.70–\$24.10/hr | 2026-12-02 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) |
 | 🔥 Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | Palo Alto, CA, Irvine, CA | Fall 2027, Summer 2027 |  | \$40–\$51/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true) |
-| RTX | Software Engineer Co-op | Remote in USA |  | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-02 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003) |
 | Waters | IT Intern - AI Center of Excellence | Milford, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false) |
 | Advanced Energy | Firmware Engineer Intern | Eden Prairie, MN | Winter/Spring 2027 |  | \$26–\$36/hr | 2026-12-02 | [Apply](https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors) |
 | Twin Labs | Research Engineer Intern - Core Platform | Remote in Åland Islands |  |  |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) |
@@ -538,7 +537,6 @@ Software, data, and AI co-ops and internships in the United States.
 | ASRC Federal | Knowledge Management Intern | Aberdeen Proving Ground, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23/hr | 2026-11-23 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31982) |
 | ASRC Federal | Software Development Intern - Data Applications | Aberdeen Proving Ground, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23/hr | 2026-11-23 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986) |
 | ASRC Federal | Super Intelligence Engineering Intern | Aberdeen Proving Ground, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23/hr | 2026-11-23 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988) |
-| Red Bull | RBII Team Analysis Intern | Morristown, NJ | Winter/Spring 2027 |  |  | 2026-11-22 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163139439) |
 | Contoro | Robotics Software Engineer Intern - Autonomy - Automation | Austin, TX |  |  |  | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/contoro/6a1f0c10-3e5f-4899-ad86-38036a9cd434/application?embed=true) |
 | Federal Home Loan Bank of Dallas | Digital Transformation Intern | Irving, TX | Summer 2027 |  |  | 2026-11-22 | [Apply](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/XMLNAME-2027-Summer-Digital-Transformation-Intern_REQ-457) |
 | Federal Home Loan Bank of Indianapolis | Data Platform Engineer Intern | Indianapolis, IN |  |  |  | 2026-11-22 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) |

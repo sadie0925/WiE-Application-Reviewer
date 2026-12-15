@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**442 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 04:41 ET
+**442 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 05:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -257,6 +257,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Booz Allen | Data Engineer | Huntsville, AL |  | US clearance, No sponsorship | \$23–\$47/hr | 2026-11-17 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---Data-Engineer_R0253754) |
 | 🔥 Booz Allen | Full-Stack Developer | Huntsville, AL |  | US clearance, No sponsorship | \$25–\$52/hr | 2026-11-17 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---Full-Stack-Developer_R0253758) |
 | 🔥 CACI | Software Engineer | Florham Park, NJ |  | US clearance, No sponsorship | \$32–\$64/hr | 2026-11-17 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Florham-Park-NJ-US/Software-Engineer_335172-1) |
+| 🔥 GrayMatter Robotics | Forward Deployed Engineer | Remote in USA |  | US citizenship, No sponsorship | \$43–\$144/hr | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/graymatter-robotics/7f806a1c-2874-4a0b-a64c-d8e8e87822bf/application?embed=true) |
 | 🔥 Hewlett Packard Enterprise | Linux Software Engineer | Roseville, CA |  |  | \$40–\$82/hr | 2026-11-17 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876) |
 | 🔥 Hewlett Packard Enterprise | Linux Software Engineer | Roseville, CA |  |  | \$40–\$82/hr | 2026-11-17 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876-2) |
 | 🔥 Hewlett Packard Enterprise | Linux Software Engineer | Roseville, CA |  |  | \$40–\$82/hr | 2026-11-17 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876-1) |
@@ -386,7 +387,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Built Technologies | Innovation Software Engineer 1 - Marketplace | Nashville, TN |  |  | \$38–\$53/hr | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/getbuilt/jobs/4749545005) |
 | 🔥 Kairos Power | Firmware Development Engineer | Alameda, CA |  | US work auth | \$44–\$52/hr | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/kairospower/jobs/6193295004) |
 | BodySpec | Junior Software Engineer | Austin, TX |  |  | \$34/hr | 2026-10-30 | [Apply](https://bodyspec.applytojob.com/apply/YsrsS9yEg7/Junior-Developer) |
-| 🔥 Microsoft | Firmware Engineer | Redmond, WA, Mountain View, CA |  | Citizen/PR only, US work auth | \$41–\$88/hr | 2026-10-30 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557039426) |
 | Nightwing Intelligence Solutions | Software Developer 2 - System Security | Huntsville, AL |  | US clearance, US citizenship, No sponsorship |  | 2026-10-29 | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-II--System-Security-_JR102207) |
 | 🔥 TSC | Software Engineer 1 | Silver Spring, MD |  | US clearance, US citizenship, No sponsorship | \$40–\$52/hr | 2026-10-29 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Silver-Spring-MD/Software-Engineer-I_JR2898) |
 | Urban Science | Associate Software Engineer | Detroit, MI |  | No sponsorship |  | 2026-10-29 | [Apply](https://careers-urbanscience.icims.com/jobs/5234/job?mobile=true&needsRedirect=false) |

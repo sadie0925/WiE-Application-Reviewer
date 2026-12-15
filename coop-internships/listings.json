@@ -25092,42 +25092,6 @@
     ]
   },
   {
-    "id": "2472978d-ee5c-4534-8ed1-1c8ec9bbeaf7",
-    "company_name": "RTX",
-    "company_url": "https://simplify.jobs/c/RTX",
-    "title": "Software Engineer Co-op",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796256000,
-    "date_updated": 1796341596,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$18–$39/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "dafe1ef6-0862-4434-985e-31610ac09560",
     "company_name": "Starfish Space",
     "company_url": "https://simplify.jobs/c/Starfish-Space",
@@ -37616,40 +37580,6 @@
     ]
   },
   {
-    "id": "5a0d7972-1370-47d6-bacf-3777c937018d",
-    "company_name": "Red Bull",
-    "company_url": "https://simplify.jobs/c/Red-Bull",
-    "title": "RBII Team Analysis Intern",
-    "url": "https://jobs.smartrecruiters.com/RedBull/744000163139439",
-    "locations": [
-      "Morristown, NJ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795409334,
-    "date_updated": 1795420647,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "55867962-d7ee-4d8e-ba9b-d7e6d5afe18a",
     "company_name": "ASML",
     "company_url": "https://simplify.jobs/c/ASML",
@@ -46783,6 +46713,37 @@
     ]
   },
   {
+    "id": "300a3078-84ab-4ba2-a881-d74186eb9064",
+    "company_name": "GrayMatter Robotics",
+    "company_url": "https://simplify.jobs/c/GrayMatterRobotics",
+    "title": "Forward Deployed Engineer",
+    "url": "https://jobs.ashbyhq.com/graymatter-robotics/7f806a1c-2874-4a0b-a64c-d8e8e87822bf/application?embed=true",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794960000,
+    "date_updated": 1795361941,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$43–$144/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "881e0fd8-4e57-4368-bf12-8091121232b1",
     "company_name": "Great American Insurance Company",
     "company_url": "https://simplify.jobs/c/Great-American-Insurance-Company",
@@ -54556,42 +54517,6 @@
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "744cbad0-fb7b-4d61-bd7e-98bb423c0513",
-    "company_name": "Microsoft",
-    "company_url": "https://simplify.jobs/c/Microsoft",
-    "title": "Firmware Engineer",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557039426",
-    "locations": [
-      "Redmond, WA",
-      "Mountain View, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793342000,
-    "date_updated": 1793342203,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$41–$88/hr",
-    "detail_auth": [
-      "US work auth",
-      "Citizen/PR only"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
       "Software Engineering"
     ]
   },
