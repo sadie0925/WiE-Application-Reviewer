@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**20 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 19:01 ET
+**22 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -13,7 +13,9 @@ Other co-ops and internships in Canada (not software).
 | ProCogia | Product Management Intern | Vancouver, BC, Canada | Winter/Spring 2027 | Canadian citizen/PR | CA\$23/hr | 2026-12-14 | [Apply](https://procogia.com/about-us/careers/?gh_jid=5510009008) |
 | Royal Bank of Canada | Product Management Analyst Intern - CDO | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1) |
 | Royal Bank of Canada | Product Management Analyst Intern - Chief Data Office | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773) |
+| Royal Bank of Canada | Student Intern - Product Delivery and Growth - Commercial Banking | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028-1) |
 | Royal Bank of Canada | Technical Operations Co-op - PCO National Office | Montreal, QC, Canada, Toronto, ON, Canada (+2) | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2) |
+| Royal Bank of Canada | Technology & Operations Intern - Data Specialists | Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-3) |
 | Royal Bank of Canada | Creditor Insurance Product Analyst Intern | Mississauga, ON, Canada | Summer 2027 |  |  | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) |
 | Marvell | Digital IC Design Intern Co-op - BS/MS | Ottawa, ON, Canada | Summer 2027 | US citizenship | CA\$32–CA\$43/hr | 2026-12-08 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648) |
 | 🔥 NVIDIA | Product Management MBA Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-12-06 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) |
