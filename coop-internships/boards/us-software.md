@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**729 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 10:11 ET
+**733 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Whisker | Machine Learning Engineer Intern | Auburn Hills, MI | Summer 2027 |  |  | 2026-12-15 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206) |
+| RFA Engineering | Software Engineer Intern | Dubuque, IA | Summer 2027 |  | \$24–\$28/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc) |
 | Red Bull | Data Science Intern | Morristown, NJ | Summer 2027 |  |  | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167090889) |
 | Infleqtion | Software Engineer Intern | Madison, WI | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/762CA7A812/apply) |
 | Infleqtion | Software Engineer Intern | Boulder, CO | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/C9C9A6A200/apply) |
@@ -21,6 +23,8 @@ Software, data, and AI co-ops and internships in the United States.
 | WSP | GIS Intern | Lakewood, CO |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-28698) |
 | WSP | Advanced Energy Intern | Clifton Park, NY |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952) |
 | Carnival Corporation | Casino Marketing Analytics & AI Automation Intern | Seattle, WA, Miami, FL (+2) | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
+| CACI | Software Development/Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$19–\$38/hr | 2026-12-14 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) |
+| M&T Bank | Corporate Summer Internship Program - Mortgage Servicing Analytics Intern | Amherst, NY | Summer | No sponsorship | \$18–\$28/hr | 2026-12-14 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326) |
 | Unisys | Software Engineer Intern | Eagan, MN |  | US work auth |  | 2026-12-14 | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) |
 | Commonwealth of Massachusetts | Environmental, Social, and Governance Co-op - Social | Boston, MA | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TY) |
 | Commonwealth of Massachusetts | AI Engineering Co-op Intern | Boston, MA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1) |

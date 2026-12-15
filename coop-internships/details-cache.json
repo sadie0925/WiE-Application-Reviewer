@@ -257,6 +257,30 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"014a0753-8367-4357-9e47-3b0b76e3cc97": {
+"auth": [
+"Canada work auth",
+"US clearance",
+"Canadian citizen/PR"
+],
+"desc_terms": "",
+"fetched": 1797349222,
+"functions": [
+"Hardware Engineering",
+"Hardware Systems Integration"
+],
+"page_checked": 1797349223,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$20–$22/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": false,
+"v": 4
+},
 "01621fc8-7548-4424-b9ad-9317028540a5": {
 "auth": [],
 "desc_terms": "Summer 2027",
@@ -6892,6 +6916,25 @@
 "pay_src": "fields",
 "seasons": [],
 "sponsors_h1b": false,
+"v": 4
+},
+"301007f6-9545-41fb-9f62-ad2aacdf9d5a": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1797349223,
+"functions": [
+"Software Engineering"
+],
+"page_checked": 1797349223,
+"page_pay": "",
+"page_src": "",
+"page_status": -1,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$34–$53/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": null,
 "v": 4
 },
 "30183857-b7a3-4985-b6f2-d8db104f0ae1": {
@@ -14274,6 +14317,28 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"63769e52-b828-43fb-8622-a8a2774138df": {
+"auth": [
+"US citizenship",
+"US clearance"
+],
+"desc_terms": "",
+"fetched": 1797349223,
+"functions": [
+"Software Engineering"
+],
+"page_checked": 1797349223,
+"page_pay": "$25–$39/hr",
+"page_src": "embedded",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$25–$39/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": false,
+"v": 4
+},
 "638e7655-ff1d-4621-b535-8296d99b0482": {
 "auth": [],
 "desc_terms": "",
@@ -17482,6 +17547,28 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"78d9e657-2b31-4bd4-8979-c81a3f30000f": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1797349222,
+"functions": [
+"Applied Machine Learning",
+"AI & Machine Learning"
+],
+"page_checked": 1797349223,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
 "78e80744-3ce1-4b18-b9ea-2404285d8fc8": {
 "auth": [
 "US work auth",
@@ -18254,6 +18341,31 @@
 "Summer 2027"
 ],
 "sponsors_h1b": null,
+"v": 4
+},
+"7da58a7a-c917-40b7-8ace-58c86f1c5a19": {
+"auth": [
+"US work auth",
+"No sponsorship"
+],
+"desc_terms": "Summer 2026, Summer 2027",
+"fetched": 1797349223,
+"functions": [
+"Full-Stack Engineering",
+"Software Engineering"
+],
+"page_checked": 1797349223,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$19–$38/hr",
+"pay_src": "fields",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": false,
 "v": 4
 },
 "7dbdb832-5f5b-484d-a393-e57c00ed419c": {
@@ -21801,6 +21913,28 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"9490121e-09e2-4acb-998a-41243fe8fcbc": {
+"auth": [
+"No sponsorship"
+],
+"desc_terms": "",
+"fetched": 1797349223,
+"functions": [
+"Embedded Engineering",
+"Software Engineering"
+],
+"page_checked": 1797349223,
+"page_pay": "",
+"page_src": "",
+"page_status": -1,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$34–$53/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": false,
+"v": 4
+},
 "94a72a59-20ae-4fcc-a654-f08453eb1a00": {
 "auth": [],
 "desc_terms": "",
@@ -23240,6 +23374,31 @@
 "Summer 2027"
 ],
 "sponsors_h1b": null,
+"v": 4
+},
+"9c9db715-d847-4d94-8546-bc1f4d0b408e": {
+"auth": [
+"No sponsorship"
+],
+"desc_terms": "",
+"fetched": 1797349223,
+"functions": [
+"Data Analysis",
+"Data & Analytics",
+"Business Intelligence"
+],
+"page_checked": 1797349223,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$18–$28/hr",
+"pay_src": "fields",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": false,
 "v": 4
 },
 "9c9ff27f-75fd-4c1b-b076-e687f7e08f74": {
@@ -27653,6 +27812,29 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"bb8b24aa-6131-41fb-b104-b715275d779f": {
+"auth": [
+"US work auth",
+"No sponsorship"
+],
+"desc_terms": "",
+"fetched": 1797349222,
+"functions": [
+"Embedded Engineering",
+"Software Engineering"
+],
+"page_checked": 1797349223,
+"page_pay": "",
+"page_src": "",
+"page_status": -1,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$31–$38/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": false,
+"v": 4
+},
 "bb8d152a-1f70-45b7-a947-8f0ce9641ff7": {
 "auth": [
 "US work auth",
@@ -29208,6 +29390,26 @@
 "sponsors_h1b": false,
 "v": 4
 },
+"c524b4e6-384f-42e0-9c07-7ee34cc36702": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1797349222,
+"functions": [
+"Embedded Engineering",
+"Software Engineering"
+],
+"page_checked": 1797349223,
+"page_pay": "",
+"page_src": "",
+"page_status": -1,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$31–$43/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": null,
+"v": 4
+},
 "c53bbe46-fa57-4eb0-ba61-89d943546e78": {
 "auth": [],
 "desc_terms": "",
@@ -30612,6 +30814,29 @@
 "pay_src": "fields",
 "seasons": [],
 "sponsors_h1b": null,
+"v": 4
+},
+"cebacf2d-c315-44ec-bc51-8dc5ba91dbbe": {
+"auth": [
+"US work auth",
+"No sponsorship"
+],
+"desc_terms": "",
+"fetched": 1797349223,
+"functions": [
+"Embedded Engineering",
+"Software Engineering"
+],
+"page_checked": 1797349223,
+"page_pay": "",
+"page_src": "",
+"page_status": -1,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$36–$55/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": false,
 "v": 4
 },
 "cef5d03d-6ca0-4d34-8fe9-e017f393a0c0": {
@@ -32778,7 +33003,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797348628,
+"page_checked": 1797349223,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -33496,6 +33721,28 @@
 "pay_src": "fields",
 "seasons": [
 "Winter 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
+"e3b4edb3-1567-41cb-a6a5-4eef063bf850": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1797349222,
+"functions": [
+"Embedded Engineering",
+"Software Engineering"
+],
+"page_checked": 1797349223,
+"page_pay": "",
+"page_src": "",
+"page_status": -1,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$24–$28/hr",
+"pay_src": "fields",
+"seasons": [
+"Summer 2027"
 ],
 "sponsors_h1b": null,
 "v": 4
@@ -37556,6 +37803,29 @@
 "Summer 2027"
 ],
 "sponsors_h1b": null,
+"v": 4
+},
+"fdb1184b-6d33-4b9d-8b3c-ed1b62ef6122": {
+"auth": [
+"US work auth",
+"No sponsorship"
+],
+"desc_terms": "",
+"fetched": 1797349223,
+"functions": [
+"Embedded Engineering",
+"Software Engineering"
+],
+"page_checked": 1797349223,
+"page_pay": "",
+"page_src": "",
+"page_status": -1,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$34–$53/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": false,
 "v": 4
 },
 "fdf2d3e7-cd51-4d49-8ca7-ca4c68cac8d9": {
