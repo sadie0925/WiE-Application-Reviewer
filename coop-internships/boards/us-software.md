@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**731 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 09:11 ET
+**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 09:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -521,7 +521,6 @@ Software, data, and AI co-ops and internships in the United States.
 | ASML | Data Analyst Intern | San Jose, CA | Summer 2027 | US work auth | \$18–\$48/hr | 2026-11-23 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833) |
 | Blizzard Entertainment | Tech Art Intern | Irvine, CA | Summer 2027 |  | \$20–\$50/hr | 2026-11-23 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383) |
 | Camping World | AI Intern | Chicago, IL, Lincolnshire, IL | Summer 2027 |  |  | 2026-11-23 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088) |
-| Carpenter Technology | Business Continuity Data Analyst & Reporting Intern | Reading, PA | Summer 2027 | US citizenship, No sponsorship | \$22–\$35/hr | 2026-11-23 | [Apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047) |
 | Charles Schwab | Treasury Modeling Intern | Lone Tree, CO | Summer 2027 |  |  | 2026-11-23 | [Apply](https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false) |
 | Draper | Simulation Engineer Intern | Cambridge, MA | Summer 2027 | US clearance | \$20–\$45/hr | 2026-11-23 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | Summer 2027 | US citizenship, No sponsorship | \$22.97–\$31.07/hr | 2026-11-23 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) |

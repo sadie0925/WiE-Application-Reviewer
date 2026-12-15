@@ -1257,40 +1257,6 @@
     ]
   },
   {
-    "id": "7d09d6b7-8e44-4532-a634-d53d9d9c7d0d",
-    "company_name": "Pekin Insurance",
-    "company_url": "https://simplify.jobs/c/Pekin-Insurance",
-    "title": "Data Engineer 1",
-    "url": "https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a",
-    "locations": [
-      "Pekin, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797292495,
-    "date_updated": 1797292672,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$35–$47/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "474935b8-5590-43d8-97af-6de0bdbec297",
     "company_name": "Bombardier",
     "company_url": "https://simplify.jobs/c/Bombardier",
@@ -36550,45 +36516,6 @@
     ]
   },
   {
-    "id": "74c2343c-e85c-4478-a5ff-027869c23b0d",
-    "company_name": "Carpenter Technology",
-    "company_url": "https://simplify.jobs/c/Carpenter-Technology",
-    "title": "Business Continuity Data Analyst & Reporting Intern",
-    "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047",
-    "locations": [
-      "Reading, PA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795478400,
-    "date_updated": 1795831236,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$22–$35/hr",
-    "detail_auth": [
-      "US citizenship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
     "id": "4e617c54-d8d6-419c-8227-7acd67ed01b7",
     "company_name": "Charles Schwab",
     "company_url": "https://simplify.jobs/c/Charles-Schwab",
@@ -51882,35 +51809,6 @@
     "track": "new_grad",
     "program": "cs",
     "detail_pay": "$46–$60/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "828e0967-a10d-43b8-a626-6768e2d26833",
-    "company_name": "Sirion",
-    "company_url": "https://simplify.jobs/c/Sirion",
-    "title": "Junior AI Agent Builder",
-    "url": "https://job-boards.anz.greenhouse.io/sirionlabspteltd/jobs/4009600201",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794388487,
-    "date_updated": 1794394866,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "CA$29–CA$31/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
