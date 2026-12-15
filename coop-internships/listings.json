@@ -58242,39 +58242,5 @@
       "Full-Stack Engineering",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "cf904f5a-a670-482c-be58-58e7136a8cc7",
-    "company_name": "Accenture",
-    "company_url": "https://simplify.jobs/c/Accenture-FS",
-    "title": "Software Developer",
-    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4720695006",
-    "locations": [
-      "Hanover, MD"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792190805,
-    "date_updated": 1797331141,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$45–$90/hr",
-    "detail_auth": [
-      "US work auth",
-      "US clearance",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
   }
 ]

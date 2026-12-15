@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**457 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 17:41 ET
+**456 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 17:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -466,4 +466,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | HP Inc. | Software Applications Engineer | Fort Collins, CO |  | No sponsorship, US work auth | \$32–\$49/hr | 2026-10-18 | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Fort-Collins-Colorado-United-States-of-America/Software-Applications-Engineer_UNI4485) |
 | 🔥 VTG | Junior Software Engineer | Hanover, MD |  | US clearance, US citizenship, No sponsorship | \$58–\$72/hr | 2026-10-18 | [Apply](https://careers.vtgdefense.com/jobs/9669?icims=1) |
 | 🔥 Faraday Future | SDK Platform Engineer | El Segundo, CA |  |  | \$38–\$58/hr | 2026-10-16 | [Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/8036218003) |
-| 🔥 Accenture | Software Developer | Hanover, MD |  | US clearance, No sponsorship, US work auth | \$45–\$90/hr | 2026-10-16 | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4720695006) |
