@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**131 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 14:11 ET
+**133 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,12 +10,14 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-15 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) |
 | Acumatica | Developer Intern | Montreal, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/Acumatica/744000167242234) |
 | Celestica | Engineering AI Development Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$23–CA\$30/hr | 2026-12-14 | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors) |
 | Celestica | Engineering Data Analytics Intern | Toronto, ON, Canada | Summer 2027 | Canadian citizen/PR | CA\$23–CA\$30/hr | 2026-12-14 | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) |
 | Celestica | Student Intern - Analytics Centre of Excellence | Toronto, ON, Canada | Summer 2027 |  | CA\$24–CA\$30/hr | 2026-12-14 | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors) |
 | Celestica | AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence | Ontario, Canada | Summer 2027 |  | CA\$23–CA\$30/hr | 2026-12-14 | [Apply](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) |
 | Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montreal, QC, Canada | Summer 2027 |  | CA\$33–CA\$38/hr | 2026-12-14 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) |
+| PricewaterhouseCoopers (PwC) | Tax Technology Enabled Delivery Co-op - Non-Cpa | Toronto, ON, Canada | Summer 2027 |  | CA\$28–CA\$33/hr | 2026-12-14 | [Apply](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) |
 | Scotiabank | Canadian Banking – Technology & Analysis Co-op Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors) |
 | Scotiabank | Analyst Intern Co-op - GWO | Toronto, ON, Canada | Fall 2027 |  |  | 2026-12-14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-(12-Month)-Fall-2027-ON/608919017/?ats=successfactors) |
 | Scotiabank | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) |
