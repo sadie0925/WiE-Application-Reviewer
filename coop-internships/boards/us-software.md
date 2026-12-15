@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**734 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 20:11 ET
+**731 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 20:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -186,7 +186,6 @@ Software, data, and AI co-ops and internships in the United States.
 | AstraZeneca | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA | Summer 2027 | No sponsorship, US work auth | \$37–\$39/hr | 2026-12-08 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) |
 | Baxter International | Digital Applications SW-Systems Intern | Raleigh, NC | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-08 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) |
 | 🔥 Bose | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 |  | \$40–\$51.25/hr | 2026-12-08 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) |
-| Callaway Golf | Business Data Reporting and Analytics Intern | Carlsbad, CA | Summer 2027 | No sponsorship, US work auth | \$23–\$25/hr | 2026-12-08 | [Apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) |
 | Caterpillar | Corporate Intern - Autonomy & Intelligent Systems Engineering | Irving, TX, Tucson, AZ | Summer 2027 | No sponsorship | \$25–\$43/hr | 2026-12-08 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) |
 | Cerebras | System Engineer Intern | Sunnyvale, CA |  |  |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b/application?embed=true) |
 | EPRI | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | Summer 2027 | US work auth | \$16–\$36/hr | 2026-12-08 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
@@ -205,7 +204,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Motorola Solutions | Edge AI Engineer Intern | Plantation, FL | Summer 2027 | US citizenship |  | 2026-12-08 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-08 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) |
 | Sanofi | Operational Excellence Digital Analytics Co-op | Framingham, MA | Summer 2027 | Citizen/PR only, No sponsorship, US work auth |  | 2026-12-08 | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) |
-| Stifel | Data Analyst Intern | St. Louis, MO | Summer 2027 |  |  | 2026-12-08 | [Apply](https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false) |
 | FieldPulse | AI Product Manager Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-08 | [Apply](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
 | 🔥 Tesla | Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291577) |
 | L3Harris Technologies | Software/Cloud Engineer Intern | Melbourne, FL |  |  |  | 2026-12-08 | [Apply](https://jobs.l3harris.com/job/Melbourne-Intern,-SoftwareCloud-Engineer-FL-32919/1456927300/?ats=successfactors) |
@@ -699,7 +697,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Attain Partners | Data Analytics Intern | McLean, VA | Summer 2027 | US clearance | \$17/hr | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/attainpartners/jobs/5485427008) |
 | Sedaro | Compiler Intern - Simulator | Arlington County, Arlington, VA |  | US citizenship, No sponsorship |  | 2026-11-17 | [Apply](https://sedarotech.bamboohr.com/careers/95/) |
 | Sedaro | Software Engineer Intern | Arlington County, Arlington, VA |  | US citizenship, No sponsorship |  | 2026-11-17 | [Apply](https://sedarotech.bamboohr.com/careers/97/) |
-| ECM Tek | Developer Intern - Python Development | Nashville, TN |  |  |  | 2026-11-17 | [Apply](https://ecmtek.bamboohr.com/careers/51/) |
 | IPConfigure | Software Development for Video Surveillance Software Intern | Norfolk, VA |  |  |  | 2026-11-17 | [Apply](https://ipconfigure.bamboohr.com/careers/71/) |
 | All Options | Graduate Quantitative Trader Intern | Austin, TX | Winter/Spring 2027, Summer 2027 | No sponsorship, US work auth |  | 2026-11-17 | [Apply](https://alloptions.bamboohr.com/careers/85/) |
 | Basis Research Institute | Research Intern | Cambridge, MA | Summer 2027 |  | \$48/hr | 2026-11-16 | [Apply](https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?embed=true) |
