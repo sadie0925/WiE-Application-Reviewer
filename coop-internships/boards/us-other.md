@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**254 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 22:41 ET
+**255 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 23:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -53,6 +53,7 @@ Other co-ops and internships in the United States (not software).
 | Rivian | ADAS HW Systems Validation Intern | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-09 | [Apply](https://careers.rivian.com/jobs/39947?icims=1&lang=en-us) |
 | Schneider Electric | Electrical Engineer Intern | Cedar Rapids, IA | Summer 2027 | No sponsorship, US work auth | \$23–\$47.50/hr | 2026-12-09 | [Apply](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us) |
 | Acquired Data Solutions | Test Integration Engineer Intern | Rockville, MD | Fall 2027, Summer 2027 | US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://acquiredata.bamboohr.com/careers/26/) |
+| Seaman Corporation | Product Management & Pricing Intern | Wooster, OH | Summer 2027 |  |  | 2026-12-09 | [Apply](https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207) |
 | Baird | Finance Data & Analytics Intern | Milwaukee, WI | Summer 2027 | No sponsorship |  | 2026-12-08 | [Apply](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2) |
 | Constellation Brands | Sales Enablement Product Management Intern | Rochester, NY, Chicago, IL (+1) |  |  | \$19–\$32/hr | 2026-12-08 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Sales-Enablement-Product-Management_R-41858) |
 | Crane Co. | Systems Engineering Intern | Lynnwood, WA | Summer 2026 | US person, US work auth | \$26–\$31/hr | 2026-12-08 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033) |
