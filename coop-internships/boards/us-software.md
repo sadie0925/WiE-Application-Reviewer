@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**736 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 11:11 ET
+**738 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 11:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -25,6 +25,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Carnival Corporation | Casino Marketing Analytics & AI Automation Intern | Seattle, WA, Miami, FL (+2) | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
 | Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ | Summer 2027 |  | \$30/hr | 2026-12-14 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
 | CACI | Software Development/Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$19–\$38/hr | 2026-12-14 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) |
+| General Dynamics Mission Systems | Software Engineer Intern | Dedham, MA |  | US clearance, US citizenship, No sponsorship | \$22–\$29/hr | 2026-12-14 | [Apply](https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false) |
 | M&T Bank | Corporate Summer Internship Program - Mortgage Servicing Analytics Intern | Amherst, NY | Summer | No sponsorship | \$18–\$28/hr | 2026-12-14 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326) |
 | Ribbon | Software Engineering Co-op - Cloud SaaS Applications | Westford, MA |  | US citizenship |  | 2026-12-14 | [Apply](https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/USA-MA-Westford/Software-Engineering-Co-op---Cloud-SaaS-Applications_REQ-2026-3090) |
 | Unisys | Software Engineer Intern | Eagan, MN |  | US work auth |  | 2026-12-14 | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) |
@@ -319,6 +320,7 @@ Software, data, and AI co-ops and internships in the United States.
 | TerraPower | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA | Summer 2027 | US citizenship | \$23.15–\$40.22/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) |
 | Tactile Medical | Data Analytics Intern - Enablement | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
 | Auburn University | Student Web Assistant Intern | Auburn, AL |  |  | \$12/hr | 2026-12-04 | [Apply](https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us) |
+| Johns Hopkins Applied Physics Laboratory | Distributed Tactical Awareness & Decision-Making Group Intern | Laurel, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-12-04 | [Apply](https://careers.jhuapl.edu/jobs/61308?icims=1&lang=en-us) |
 | Ralliant | Software Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-04 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383) |
 | Advanced Energy | Firmware Engineer Intern | Fort Collins, CO | Winter/Spring 2027 |  | \$26–\$36/hr | 2026-12-04 | [Apply](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors) |
 | Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-04 | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) |

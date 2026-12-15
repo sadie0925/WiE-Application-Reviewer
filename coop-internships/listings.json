@@ -1327,6 +1327,42 @@
     ]
   },
   {
+    "id": "165e9fb7-c7e4-415b-9a02-b8e47102f235",
+    "company_name": "General Dynamics Mission Systems",
+    "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+    "title": "Software Engineer Intern",
+    "url": "https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Dedham, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797292800,
+    "date_updated": 1797350986,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22–$29/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "9c9db715-d847-4d94-8546-bc1f4d0b408e",
     "company_name": "M&T Bank",
     "company_url": "https://simplify.jobs/c/M-And-T-Bank",
@@ -1400,6 +1436,71 @@
     "detail_desc_terms": "Summer 2027",
     "functions": [
       "AI Application Engineering",
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "d51ac7ba-1adb-449b-b643-897fb4096769",
+    "company_name": "MiniMed",
+    "company_url": "https://simplify.jobs/c/MiniMed",
+    "title": "Software Engineer 1 - Mobile Apps",
+    "url": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797292800,
+    "date_updated": 1797350451,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$34–$65/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Mobile Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "afd28428-b573-4eca-9081-28b2a369f806",
+    "company_name": "Peraton",
+    "company_url": "https://simplify.jobs/c/Peraton",
+    "title": "Physical Scientist/Software Developer",
+    "url": "https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "John C. Stennis Space Center, MS"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797292800,
+    "date_updated": 1797350418,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$25–$39/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
       "Backend Engineering",
       "Software Engineering"
     ]
@@ -22386,6 +22487,47 @@
     "functions": [
       "Backend Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "d97fdebd-ff83-49bc-be7c-ef097c4ef136",
+    "company_name": "Johns Hopkins Applied Physics Laboratory",
+    "company_url": "https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory",
+    "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
+    "url": "https://careers.jhuapl.edu/jobs/61308?icims=1&lang=en-us",
+    "locations": [
+      "Laurel, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796406300,
+    "date_updated": 1796425801,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.60–$47.95/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
     ]
   },
   {

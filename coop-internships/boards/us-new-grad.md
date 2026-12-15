@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**448 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 11:11 ET
+**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 11:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -21,6 +21,8 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Super Micro Computer | Software Engineer - Switch Design | San Jose, CA |  |  | \$53–\$58/hr | 2026-12-14 | [Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors) |
 | 🔥 Super Micro Computer | Software Engineer | San Jose, CA |  |  | \$43–\$53/hr | 2026-12-14 | [Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors) |
 | Capgemini | Junior AI-Native Software Engineer | Atlanta, GA |  |  | \$29–\$31/hr | 2026-12-14 | [Apply](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors) |
+| 🔥 MiniMed | Software Engineer 1 - Mobile Apps | San Diego, CA |  |  | \$34–\$65/hr | 2026-12-14 | [Apply](https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) |
+| Peraton | Physical Scientist/Software Developer | John C. Stennis Space Center, MS |  | US clearance, US citizenship, No sponsorship | \$25–\$39/hr | 2026-12-14 | [Apply](https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false) |
 | Vermeer | IT Software Engineer | Remote in USA |  |  |  | 2026-12-14 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
 | 🔥 Qualcomm | Engineer – Modem Technologies - Modem Technologies Software | San Diego, CA |  | No sponsorship | \$55–\$83/hr | 2026-12-14 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722650952) |
 | 🔥 Ryan | Full Stack AI Engineer | Houston, TX, Plano, TX (+1) |  |  | \$72–\$123/hr | 2026-12-14 | [Apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
