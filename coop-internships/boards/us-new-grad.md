@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**442 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 05:11 ET
+**443 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Akamai Technologies | Software Engineer | United States |  |  | \$36–\$66/hr | 2026-12-15 | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) |
 | Celestica | Software Engineer Graduate Development Program - Software | Austin, TX |  | US person, Canadian citizen/PR |  | 2026-12-14 | [Apply](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) |
 | 🔥 Super Micro Computer | Software Engineer - Switch Design | San Jose, CA |  |  | \$53–\$58/hr | 2026-12-14 | [Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors) |
 | 🔥 Super Micro Computer | Software Engineer | San Jose, CA |  |  | \$43–\$53/hr | 2026-12-14 | [Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors) |

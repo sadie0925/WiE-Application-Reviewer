@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**258 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 05:11 ET
+**259 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -254,6 +254,7 @@ Other co-ops and internships in the United States (not software).
 | Deeplocal | Engineering Intern | Pittsburgh, PA | Summer 2027 |  | \$25–\$33/hr | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8395842) |
 | Rivian | ADAS HW Systems Validation Intern - ADAS HW Systems Validation | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-11-17 | [Apply](https://careers.rivian.com/jobs/36514?icims=1&lang=en-us) |
 | Canyon AeroConnect | Electrical Engineer Intern | Prescott, AZ |  |  |  | 2026-11-17 | [Apply](https://canyonaeroconnect.bamboohr.com/careers/165/) |
+| Canyon AeroConnect | Electronics Service Technician Intern - Electronics | Prescott, AZ |  | US citizenship, US person |  | 2026-11-17 | [Apply](https://canyonaeroconnect.bamboohr.com/careers/175/) |
 | Canyon AeroConnect | Test Engineer Intern | Prescott, AZ |  | US citizenship, US person |  | 2026-11-17 | [Apply](https://canyonaeroconnect.bamboohr.com/careers/166/) |
 | Analog Devices | Analog Design Engineer Intern | Dallas, TX | Summer 2027 | US citizenship |  | 2026-11-16 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Dallas-Tollway/Analog-Design-Engineering-Intern---Summer-2027_R268074) |
 | Analog Devices | Research Science Engineer Intern | Wilmington, MA | Summer 2027 | US citizenship, No sponsorship | \$22–\$41/hr | 2026-11-16 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Research-Science-Engineering-Intern---Summer-2027_R268072) |

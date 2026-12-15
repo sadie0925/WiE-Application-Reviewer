@@ -1,5 +1,36 @@
 [
   {
+    "id": "503e3f75-9fdd-4c49-bd76-34f0ea352c65",
+    "company_name": "Akamai Technologies",
+    "company_url": "https://simplify.jobs/c/Akamai",
+    "title": "Software Engineer",
+    "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505",
+    "locations": [
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797329264,
+    "date_updated": 1797329342,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$36–$66/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "fbd137b9-267c-4610-bdde-cba470f000ff",
     "company_name": "Infleqtion",
     "company_url": "https://simplify.jobs/c/Infleqtion",
@@ -48422,6 +48453,42 @@
     "functions": [
       "Hardware Engineering",
       "Board & Electronics Design"
+    ]
+  },
+  {
+    "id": "75831707-c748-4e1f-97d3-7f91a9f9ec02",
+    "company_name": "Canyon AeroConnect",
+    "company_url": "https://simplify.jobs/c/Canyon-AeroConnect",
+    "title": "Electronics Service Technician Intern - Electronics",
+    "url": "https://canyonaeroconnect.bamboohr.com/careers/175/",
+    "locations": [
+      "Prescott, AZ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794912345,
+    "date_updated": 1797329019,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship",
+      "US person"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
     ]
   },
   {

@@ -2664,11 +2664,11 @@
 "Technical Product Management",
 "Product"
 ],
-"page_checked": 1797309620,
+"page_checked": 1797331225,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -3487,11 +3487,11 @@
 "Data Science",
 "Data & Analytics"
 ],
-"page_checked": 1797309620,
+"page_checked": 1797331225,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -7702,11 +7702,11 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797309620,
+"page_checked": 1797331225,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "$18/hr",
 "pay_src": "fields",
@@ -11476,6 +11476,26 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"503e3f75-9fdd-4c49-bd76-34f0ea352c65": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1797331225,
+"functions": [
+"Backend Engineering",
+"Software Engineering"
+],
+"page_checked": 1797331225,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$36–$66/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": null,
+"v": 4
+},
 "50475e1d-7406-45d1-aea1-4f1ed5575cea": {
 "auth": [],
 "desc_terms": "",
@@ -14972,11 +14992,11 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1797309620,
+"page_checked": 1797331225,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -16824,6 +16844,30 @@
 "seasons": [
 "Summer 2027"
 ],
+"sponsors_h1b": null,
+"v": 4
+},
+"75831707-c748-4e1f-97d3-7f91a9f9ec02": {
+"auth": [
+"US work auth",
+"US citizenship",
+"US person"
+],
+"desc_terms": "",
+"fetched": 1797331225,
+"functions": [
+"Hardware Validation & Testing",
+"Hardware Engineering"
+],
+"page_checked": 1797331226,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [],
 "sponsors_h1b": null,
 "v": 4
 },
@@ -20863,11 +20907,11 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1797309620,
+"page_checked": 1797331225,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -22493,11 +22537,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1797309620,
+"page_checked": 1797331225,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -27191,11 +27235,11 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797309620,
+"page_checked": 1797331226,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 15,
+"page_tries": 16,
 "page_v": 3,
 "pay": "$25.50–$34.50/hr",
 "pay_src": "fields",
@@ -32826,7 +32870,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797330629,
+"page_checked": 1797331226,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -37225,11 +37269,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797309620,
+"page_checked": 1797331225,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
