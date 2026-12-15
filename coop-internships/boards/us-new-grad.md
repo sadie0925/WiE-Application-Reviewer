@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 14:41 ET
+**453 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,6 +11,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | L3Harris Technologies | Associate Software Engineer New Grad | Salt Lake City, UT |  |  |  | 2026-12-15 | [Apply](https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors) |
+| DMC Engineering | Entry Level Software Engineer | Seattle, WA, Chicago, IL |  | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008) |
 | 🔥 RFA Engineering | Embedded Software Engineer | Chillicothe, IL, East Peoria, IL |  | No sponsorship, US work auth | \$36–\$55/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=40830bfe-9cb5-4e46-ab8f-c59fac436833) |
 | RFA Engineering | Entry Level Software Engineer | Dubuque, IA |  |  | \$31–\$43/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=209c7b7f-cd94-47ce-854c-e9be9df91db1) |
 | 🔥 RFA Engineering | Embedded Software Engineer | Dubuque, IA |  | No sponsorship | \$34–\$53/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=d6581ddf-acb5-4bad-bd4d-5655cc7e2b25) |
@@ -23,8 +24,13 @@ Software engineering new-grad and entry-level roles in the United States.
 | Capgemini | Junior AI-Native Software Engineer | Atlanta, GA |  |  | \$29–\$31/hr | 2026-12-14 | [Apply](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors) |
 | Caterpillar | IT Generalist Apprentice | Nashville, TN |  | No sponsorship |  | 2026-12-14 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729) |
 | 🔥 Draper | Hardware Embedded Software Engineer | Cambridge, MA |  | US clearance | \$30–\$67/hr | 2026-12-14 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251) |
+| 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$52–\$99/hr | 2026-12-14 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2) |
+| 🔥 KLA | Full Stack Software Engineer | Ann Arbor, MI |  |  | \$40–\$68/hr | 2026-12-14 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649) |
 | 🔥 MiniMed | Software Engineer 1 - Mobile Apps | San Diego, CA |  |  | \$34–\$65/hr | 2026-12-14 | [Apply](https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) |
+| Motorola Solutions | Embedded Software Engineer | Schaumburg, IL |  | US clearance, US citizenship, No sponsorship | \$32–\$46/hr | 2026-12-14 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Embedded-Software-Engineer_R71727) |
+| 🔥 Nordson | Software Engineer 1 | Carlsbad, CA |  |  | \$41.65–\$62.40/hr | 2026-12-14 | [Apply](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) |
 | Peraton | Physical Scientist/Software Developer | John C. Stennis Space Center, MS |  | US clearance, US citizenship, No sponsorship | \$25–\$39/hr | 2026-12-14 | [Apply](https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false) |
+| Trinzic | Junior Software Engineer | Beavercreek, OH |  | US clearance | \$38–\$48/hr | 2026-12-14 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261) |
 | Vermeer | IT Software Engineer | Remote in USA |  |  |  | 2026-12-14 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
 | 🔥 Qualcomm | Engineer – Modem Technologies - Modem Technologies Software | San Diego, CA |  | No sponsorship | \$55–\$83/hr | 2026-12-14 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722650952) |
 | 🔥 Ryan | Full Stack AI Engineer | Houston, TX, Plano, TX (+1) |  |  | \$72–\$123/hr | 2026-12-14 | [Apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
