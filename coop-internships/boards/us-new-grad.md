@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**460 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 17:11 ET
+**459 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 17:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -469,4 +469,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 VTG | Junior Software Engineer | Hanover, MD |  | US clearance, US citizenship, No sponsorship | \$58–\$72/hr | 2026-10-18 | [Apply](https://careers.vtgdefense.com/jobs/9669?icims=1) |
 | 🔥 Faraday Future | SDK Platform Engineer | El Segundo, CA |  |  | \$38–\$58/hr | 2026-10-16 | [Apply](https://job-boards.greenhouse.io/faradayfuture/jobs/8036218003) |
 | 🔥 Accenture | Software Developer | Hanover, MD |  | US clearance, No sponsorship, US work auth | \$45–\$90/hr | 2026-10-16 | [Apply](https://boards.greenhouse.io/accenturefederalservices/jobs/4720695006) |
-| 🔥 Fortinet | Software Development Engineer | Sunnyvale, CA |  | No sponsorship, US work auth | \$64–\$106/hr | 2026-10-16 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24668) |

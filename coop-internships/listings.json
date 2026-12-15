@@ -58414,37 +58414,5 @@
     "functions": [
       "Software Engineering"
     ]
-  },
-  {
-    "id": "78e80744-3ce1-4b18-b9ea-2404285d8fc8",
-    "company_name": "Fortinet",
-    "company_url": "https://simplify.jobs/c/Fortinet",
-    "title": "Software Development Engineer",
-    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24668",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792189593,
-    "date_updated": 1792190161,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$64–$106/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering",
-      "Systems Software Engineering"
-    ]
   }
 ]
