@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**255 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 23:11 ET
+**256 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 00:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Infleqtion | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL (+1) | Summer 2027 |  | \$25–\$35/hr | 2026-12-14 | [Apply](https://apply.workable.com/coldquanta/j/08C5925B21/apply) |
 | AMETEK | FPGA Engineer Intern | San Diego, CA |  |  | \$26–\$30/hr | 2026-12-14 | [Apply](https://jobs.ametek.com/job/San-Diego-FPGA-Engineering-Intern-CA-92121/1457438700/?ats=successfactors) |
 | Carnival Corporation | Ecommerce Product Intern | Fort Lauderdale, FL | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
 | 🔥 Skydio | Camera Systems Engineering Intern | San Mateo, CA | Summer 2027 | US work auth | \$47–\$70/hr | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true) |

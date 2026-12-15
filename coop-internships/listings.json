@@ -1,5 +1,45 @@
 [
   {
+    "id": "d3af9d37-c58d-48d3-86a3-016288595b85",
+    "company_name": "Infleqtion",
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "title": "Embedded Systems Intern - Time-Sensitive Networks",
+    "url": "https://apply.workable.com/coldquanta/j/08C5925B21/apply",
+    "locations": [
+      "Madison, WI",
+      "Chicago, IL",
+      "Louisville, CO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797309058,
+    "date_updated": 1797309225,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$25–$35/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Hardware Engineering",
+      "Hardware Systems Integration"
+    ]
+  },
+  {
     "id": "95ed956b-cce6-4ac7-92e6-4710d56abf6d",
     "company_name": "Celestica",
     "company_url": "https://simplify.jobs/c/Celestica",

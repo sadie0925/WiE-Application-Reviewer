@@ -31497,6 +31497,28 @@
 "sponsors_h1b": false,
 "v": 4
 },
+"d3af9d37-c58d-48d3-86a3-016288595b85": {
+"auth": [],
+"desc_terms": "Summer 2027",
+"fetched": 1797311423,
+"functions": [
+"Hardware Engineering",
+"Hardware Systems Integration"
+],
+"page_checked": 1797311423,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$25–$35/hr",
+"pay_src": "fields",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
 "d3b1b57b-fec7-4885-88e4-b966925bde6e": {
 "auth": [
 "US citizenship"
@@ -32879,7 +32901,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797310851,
+"page_checked": 1797311423,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
