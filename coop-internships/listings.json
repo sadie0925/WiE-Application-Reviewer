@@ -31,6 +31,40 @@
     ]
   },
   {
+    "id": "69b3138b-10dd-42af-92ec-ce6a76f52cae",
+    "company_name": "Red Bull",
+    "company_url": "https://simplify.jobs/c/Red-Bull",
+    "title": "Data Science Intern",
+    "url": "https://jobs.smartrecruiters.com/RedBull/744000167090889",
+    "locations": [
+      "Morristown, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797314874,
+    "date_updated": 1797330644,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "fbd137b9-267c-4610-bdde-cba470f000ff",
     "company_name": "Infleqtion",
     "company_url": "https://simplify.jobs/c/Infleqtion",
@@ -7850,6 +7884,41 @@
     "functions": [
       "Embedded Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "e9aa5347-e131-46a3-a156-d061f23525c2",
+    "company_name": "Avanade",
+    "company_url": "https://simplify.jobs/c/Avanade",
+    "title": "Data Engineer New Grad",
+    "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796947200,
+    "date_updated": 1797331366,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "CA$31–CA$37/hr",
+    "detail_auth": [
+      "Canada work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
     ]
   },
   {
@@ -17658,46 +17727,6 @@
     "detail_desc_terms": "Summer 2027",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "918eeed3-726a-4b94-9ff7-6bf65eae0840",
-    "company_name": "T-Mobile",
-    "company_url": "https://simplify.jobs/c/T-Mobile",
-    "title": "Product Owner Intern",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605",
-    "locations": [
-      "Bellevue, WA",
-      "Overland Park, KS"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796688000,
-    "date_updated": 1796773371,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$27–$50/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
       "Software Engineering"
     ]
   },
@@ -46110,40 +46139,6 @@
     ]
   },
   {
-    "id": "d9d64ad1-bfcf-465d-90e1-bad73dcb61da",
-    "company_name": "Toyota Research Institute",
-    "company_url": "https://simplify.jobs/c/Toyota-Research-Institute",
-    "title": "Robotics Intern - Prototyping and Robotics Operations",
-    "url": "https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8/apply",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795016564,
-    "date_updated": 1795016709,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "$40–$63/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI & Machine Learning"
-    ]
-  },
-  {
     "id": "3f41f4ba-396e-475d-9a5c-3a7ee8e5470f",
     "company_name": "Cummins",
     "company_url": "https://simplify.jobs/c/Cummins",
@@ -56983,6 +56978,40 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "cf904f5a-a670-482c-be58-58e7136a8cc7",
+    "company_name": "Accenture",
+    "company_url": "https://simplify.jobs/c/Accenture-FS",
+    "title": "Software Developer",
+    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4720695006",
+    "locations": [
+      "Hanover, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1792190805,
+    "date_updated": 1797331141,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$45–$90/hr",
+    "detail_auth": [
+      "US work auth",
+      "US clearance",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
       "Software Engineering"
     ]
   },

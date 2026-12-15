@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 05:41 ET
+**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Red Bull | Data Science Intern | Morristown, NJ | Summer 2027 |  |  | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167090889) |
 | Infleqtion | Software Engineer Intern | Madison, WI | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/762CA7A812/apply) |
 | Infleqtion | Software Engineer Intern | Boulder, CO | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/C9C9A6A200/apply) |
 | Celestica | Student Intern - Software & Hardware Engineer | Austin, TX | Summer 2027 | US work auth |  | 2026-12-14 | [Apply](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors) |
@@ -254,7 +255,6 @@ Software, data, and AI co-ops and internships in the United States.
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-07 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-07 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994) |
 | 🔥 Scout AI | Embedded Software Engineer Intern | Sunnyvale, CA | Summer 2027 | US clearance, No sponsorship, US work auth | \$40–\$60/hr | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true) |
-| T-Mobile | Product Owner Intern | Bellevue, WA, Overland Park, KS | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-07 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605) |
 | The Aerospace Corporation | Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division | El Segundo, CA |  | US clearance, US citizenship, No sponsorship | \$32–\$38/hr | 2026-12-07 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436) |
 | The Aerospace Corporation | Data Engineer Intern | Chantilly, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$25–\$30/hr | 2026-12-07 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396) |
 | The American Housing Corporation | Software Engineering Intern | Austin, TX | Summer 2027 | US work auth |  | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true) |
