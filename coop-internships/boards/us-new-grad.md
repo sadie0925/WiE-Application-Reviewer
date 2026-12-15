@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 10:41 ET
+**448 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -57,7 +57,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Entrust | AI Software Developer 1 | Shakopee, MN |  |  | \$36–\$52/hr | 2026-12-10 | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509) |
 | 🔥 Snap | Software Engineer 3 - Augmented Reality | Sunnyvale, CA |  |  | \$48–\$85/hr | 2026-12-10 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1) |
 | 🔥 Snap | Software Engineer 3 - Augmented Reality | Sunnyvale, CA |  |  | \$48–\$85/hr | 2026-12-10 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766) |
-| 🔥 St. Jude Children's Research Hospital | AI Scientific Computing Engineer | Memphis, TN |  |  | \$38–\$67/hr | 2026-12-10 | [Apply](https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1) |
 | 🔥 Trinzic | Entry Level Software Engineer - Flight Software and Computer Vision | Mountain View, CA |  |  | \$39–\$58/hr | 2026-12-10 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1) |
 | University of Chicago | Software Engineer | Chicago, IL |  |  | \$31–\$40/hr | 2026-12-10 | [Apply](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052) |
 | University of Wisconsin-Madison | Data Engineer | Madison, WI |  | Citizen/PR only, No sponsorship, US work auth | \$26/hr | 2026-12-10 | [Apply](https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126) |
