@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**455 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 18:11 ET
+**460 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,12 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Roblox | Software Engineer – Early Career | San Mateo, CA |  | No sponsorship | \$74/hr | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
+| 🔥 Roblox | Frontend Software Engineer – Early Career | San Mateo, CA |  | No sponsorship | \$74/hr | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
+| 🔥 Roblox | Machine Learning Engineer – Early Career | San Mateo, CA |  | No sponsorship | \$74/hr | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
+| 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-15 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352974) |
+| 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-15 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352976) |
+| 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-15 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352953) |
 | L3Harris Technologies | Associate Software Engineer New Grad | Salt Lake City, UT |  |  |  | 2026-12-15 | [Apply](https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors) |
 | DMC Engineering | Entry Level Software Engineer | Seattle, WA, Chicago, IL |  | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008) |
 | 🔥 RFA Engineering | Embedded Software Engineer | Chillicothe, IL, East Peoria, IL |  | No sponsorship, US work auth | \$36–\$55/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=40830bfe-9cb5-4e46-ab8f-c59fac436833) |
@@ -32,6 +38,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Caterpillar | IT Generalist Apprentice | Nashville, TN |  | No sponsorship |  | 2026-12-14 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729) |
 | 🔥 Draper | Hardware Embedded Software Engineer | Cambridge, MA |  | US clearance | \$30–\$67/hr | 2026-12-14 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251) |
 | 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$52–\$99/hr | 2026-12-14 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2) |
+| 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$52–\$99/hr | 2026-12-14 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-1) |
 | 🔥 KLA | Full Stack Software Engineer | Ann Arbor, MI |  |  | \$40–\$68/hr | 2026-12-14 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649) |
 | 🔥 MiniMed | Software Engineer 1 - Mobile Apps | San Diego, CA |  |  | \$34–\$65/hr | 2026-12-14 | [Apply](https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) |
 | Motorola Solutions | Embedded Software Engineer | Schaumburg, IL |  | US clearance, US citizenship, No sponsorship | \$32–\$46/hr | 2026-12-14 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Embedded-Software-Engineer_R71727) |
@@ -128,7 +135,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Third Wave Systems | Software Development Engineer | Eden Prairie, MN |  |  | \$34–\$50/hr | 2026-12-07 | [Apply](https://apply.workable.com/third-wave-systems/j/CA3B53B825/apply) |
 | 🔥 Microsoft | Software Engineering - CoreAI | United States | Summer 2027 |  | \$41–\$88/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114914) |
 | Deluxe | Associate Data Engineer | Atlanta, GA |  |  |  | 2026-12-06 | [Apply](https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD) |
-| 🔥 Everfox | Software Engineer 1 | Richardson, TX |  | US citizenship, US person, Canadian citizen/PR | \$36–\$52/hr | 2026-12-06 | [Apply](https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763) |
 | 🔥 Machina Cognita Technologies | Junior Machine Learning Engineer | Carlsbad, CA |  |  | \$43–\$58/hr | 2026-12-06 | [Apply](https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true) |
 | Machina Cognita Technologies | Junior Software Engineer | Carlsbad, CA |  |  |  | 2026-12-06 | [Apply](https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true) |
 | Machina Cognita Technologies | Junior Software Engineer | Northern Virginia, VA |  |  |  | 2026-12-06 | [Apply](https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true) |
@@ -350,7 +356,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Planview | Software Engineer 1 | Austin, TX |  |  |  | 2026-11-09 | [Apply](https://careers.planview.com/jobs/5149?icims=1&lang=en-us) |
 | Wolverine Trading | C++ Software Engineer New Grad | Chicago, IL |  | No sponsorship, US work auth |  | 2026-11-09 | [Apply](https://wolve.pinpointhq.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c?ats=pinpointhq) |
 | CSI | Software Engineer 1 - C#/.NET | Paducah, KY, Valparaiso, IN |  | No sponsorship, US work auth |  | 2026-11-08 | [Apply](https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Paducah-KY-Corporate/Software-Engineer-I---C--NET---Hybrid---Paducah--KY_R-100739) |
-| Old Republic Title | Associate Developer - C#/.Net | Orlando, FL |  |  |  | 2026-11-08 | [Apply](https://oldrepublic.wd1.myworkdayjobs.com/oldrepublictitle/job/FL-Orlando-6545-Corporate-Ctr-Blvd/Associate-Developer---C--NET_R-4410) |
 | M&T Bank | Technology Development Program - Software Engineering - Data & API Engineering | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-07 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Data---API-Engineering-_R92036) |
 | M&T Bank | Technology Development Program - Software Engineering - Enterprise & Wealth Application Development | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-07 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Enterprise---Wealth-Application-Development-_R92035) |
 | 🔥 Shield AI | Engineer 1 New Grad - Software - Autonomous Pilot Integration | Washington, DC |  | US clearance |  | 2026-11-07 | [Apply](https://jobs.ashbyhq.com/shield/29917792-e504-4cb5-9e70-9d74212d3b1f/application?embed=true) |
