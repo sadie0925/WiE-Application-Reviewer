@@ -1,5 +1,176 @@
 [
   {
+    "id": "fbd137b9-267c-4610-bdde-cba470f000ff",
+    "company_name": "Infleqtion",
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "title": "Software Engineer Intern",
+    "url": "https://apply.workable.com/coldquanta/j/762CA7A812/apply",
+    "locations": [
+      "Madison, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797312641,
+    "date_updated": 1797312931,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25–$35/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "db5993e3-db90-4772-a60b-484a327a7631",
+    "company_name": "Infleqtion",
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "title": "Test Automation Engineer Intern",
+    "url": "https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply",
+    "locations": [
+      "Louisville, CO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797312634,
+    "date_updated": 1797312931,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$25–$35/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "01621fc8-7548-4424-b9ad-9317028540a5",
+    "company_name": "Infleqtion",
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "title": "Software Engineer Intern",
+    "url": "https://apply.workable.com/coldquanta/j/C9C9A6A200/apply",
+    "locations": [
+      "Boulder, CO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797312632,
+    "date_updated": 1797312926,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25–$35/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "0b8e2309-9c13-43ee-a9b6-83e5e78b800e",
+    "company_name": "Infleqtion",
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "title": "Quantum Physicist Intern",
+    "url": "https://apply.workable.com/coldquanta/j/084601DB2C/apply",
+    "locations": [
+      "Madison, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797312631,
+    "date_updated": 1797312925,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$25–$35/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering",
+      "Hardware Systems Integration"
+    ]
+  },
+  {
+    "id": "3110c179-5239-40a6-a1e8-ba315e63e819",
+    "company_name": "Infleqtion",
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "title": "QGG Intern",
+    "url": "https://apply.workable.com/coldquanta/j/7AB448C2A1/apply",
+    "locations": [
+      "Louisville, KY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797312630,
+    "date_updated": 1797312921,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$25–$35/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
     "id": "d3af9d37-c58d-48d3-86a3-016288595b85",
     "company_name": "Infleqtion",
     "company_url": "https://simplify.jobs/c/Infleqtion",
@@ -5351,6 +5522,81 @@
     ]
   },
   {
+    "id": "b3ddcee8-e7c1-48de-a8aa-a432dbafdc07",
+    "company_name": "Snap",
+    "company_url": "https://simplify.jobs/c/Snap",
+    "title": "Machine Learning Engineer Intern",
+    "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
+    "locations": [
+      "Bellevue, WA",
+      "Sunnyvale, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797206400,
+    "date_updated": 1797312781,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$51.92–$57.69/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "4946fa27-6e67-48ef-8e6b-8f4c08d8362b",
+    "company_name": "Snap",
+    "company_url": "https://simplify.jobs/c/Snap",
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
+    "locations": [
+      "Bellevue, WA",
+      "Sunnyvale, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797206400,
+    "date_updated": 1797312781,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$51.92–$57.69/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Mobile Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "d5c81d8b-c787-44ed-a284-c277e61a29ab",
     "company_name": "T-Mobile",
     "company_url": "https://simplify.jobs/c/T-Mobile",
@@ -8436,42 +8682,6 @@
     ]
   },
   {
-    "id": "3d64cb59-0624-49e2-ab52-7465a4f170ca",
-    "company_name": "Royal Bank of Canada",
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-    "title": "Data Analyst Intern - Commercial Banking",
-    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796947200,
-    "date_updated": 1797033990,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "c7538d3d-b204-4319-a4ee-0aaa95dac1cc",
     "company_name": "Snap",
     "company_url": "https://simplify.jobs/c/Snap",
@@ -8485,6 +8695,37 @@
     "source": "simplify",
     "date_posted": 1796947200,
     "date_updated": 1797043351,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$48–$85/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Game Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "e22c09d1-2228-4050-87a6-36b036fdabcd",
+    "company_name": "Snap",
+    "company_url": "https://simplify.jobs/c/Snap",
+    "title": "Software Engineer 3 - Augmented Reality",
+    "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796947200,
+    "date_updated": 1797312928,
     "category": "Software",
     "sponsorship": "Other",
     "degrees": [
@@ -12142,45 +12383,6 @@
     "detail_desc_terms": "Summer 2027",
     "functions": [
       "Technical Product Management",
-      "Product"
-    ]
-  },
-  {
-    "id": "2a142876-b34d-44b0-8946-a1e19d9e86bd",
-    "company_name": "Zebra Technologies",
-    "company_url": "https://simplify.jobs/c/Zebra-Technologies",
-    "title": "Product Management Intern - Advanced Data Capture",
-    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
-    "locations": [
-      "Holtsville, NY"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796860800,
-    "date_updated": 1796947040,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$27–$29/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
       "Product"
     ]
   },
@@ -17246,6 +17448,44 @@
     ]
   },
   {
+    "id": "ccd409c8-bde0-4f95-9027-e15f55ea8e47",
+    "company_name": "Marmon Holdings",
+    "company_url": "https://simplify.jobs/c/Marmon-Holdings",
+    "title": "AI Development Intern - Data Services",
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796688000,
+    "date_updated": 1797312817,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23.40–$28.60/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "cc17add4-62e6-4e8e-9cda-57b5b7f0f02d",
     "company_name": "Marmon Holdings",
     "company_url": "https://simplify.jobs/c/Marmon-Holdings",
@@ -17259,6 +17499,43 @@
     "source": "simplify",
     "date_posted": 1796688000,
     "date_updated": 1796745798,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23.40–$28.60/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "2d3bc366-3d90-4883-b140-eb315b1d2186",
+    "company_name": "Marmon Holdings",
+    "company_url": "https://simplify.jobs/c/Marmon-Holdings",
+    "title": "ERP Data Reporting Intern",
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796688000,
+    "date_updated": 1797312601,
     "category": "AI/ML/Data",
     "sponsorship": "Other",
     "degrees": [
@@ -20686,6 +20963,38 @@
     ]
   },
   {
+    "id": "75965faf-21b6-4861-8e75-df5246075c1c",
+    "company_name": "Hewlett Packard Enterprise",
+    "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+    "title": "Cloud Software Developer",
+    "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796515200,
+    "date_updated": 1797312601,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$46–$93/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "7dc4ec01-5082-4ac8-a68a-fe8400ca9bae",
     "company_name": "RTX",
     "company_url": "https://simplify.jobs/c/RTX",
@@ -22578,6 +22887,111 @@
     ]
   },
   {
+    "id": "f7cbdd42-8cdc-4b6e-b4c4-423f0c120dbd",
+    "company_name": "Marmon Holdings",
+    "company_url": "https://simplify.jobs/c/Marmon-Holdings",
+    "title": "Data Science and Business Analytics Intern",
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415",
+    "locations": [
+      "Manchester, NH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1797312601,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22–$26/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "121cb70d-ed8d-4cdc-a57b-2169a6b814bc",
+    "company_name": "Marmon Holdings",
+    "company_url": "https://simplify.jobs/c/Marmon-Holdings",
+    "title": "Data Scientist Intern",
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Hartselle-AL/Data-Scientist-Intern_JR0000047387",
+    "locations": [
+      "Hartselle, AL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1797312601,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22–$26/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "0f80db18-60f6-4f36-bbdf-90105dab9e42",
+    "company_name": "Marmon Holdings",
+    "company_url": "https://simplify.jobs/c/Marmon-Holdings",
+    "title": "Fiber Optics Engineer Intern",
+    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Norfolk-VA/Fiber-Optics-Engineering-Intern_JR0000047399",
+    "locations": [
+      "Norfolk, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1797312825,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$23–$27/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US person"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Hardware Systems Integration"
+    ]
+  },
+  {
     "id": "f29ad5c1-7ba3-4ef5-8641-9a8f9376305a",
     "company_name": "Nike",
     "company_url": "https://simplify.jobs/c/Nike",
@@ -22801,6 +23215,37 @@
     "source": "simplify",
     "date_posted": 1796342400,
     "date_updated": 1796437622,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$48–$85/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "60618a98-7eda-4814-af5c-8f87ac52c19a",
+    "company_name": "Snap",
+    "company_url": "https://simplify.jobs/c/Snap",
+    "title": "Embedded Software Engineer - Camera - Level 3",
+    "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1797312781,
     "category": "Hardware",
     "sponsorship": "Other",
     "degrees": [
@@ -31789,39 +32234,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "3c7a8890-4a68-4d74-aea1-3cf42ad70826",
-    "company_name": "Rochester Regional Health",
-    "company_url": "https://simplify.jobs/c/Rochester-Regional-Health",
-    "title": "Web Applications Co-op",
-    "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
-    "locations": [
-      "Rochester, NY",
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795996800,
-    "date_updated": 1796051565,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$20/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Frontend Engineering",
-      "Software Engineering"
     ]
   },
   {
@@ -45267,42 +45679,6 @@
     ]
   },
   {
-    "id": "343cb6b0-d922-492a-a64f-cc6b1d26b6d0",
-    "company_name": "Leidos",
-    "company_url": "https://simplify.jobs/c/Leidos",
-    "title": "Software Developer Intern",
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1",
-    "locations": [
-      "Fort Belvoir, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795046400,
-    "date_updated": 1795829877,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$21–$37/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "997560e4-6959-458f-b916-d03dfd783ff3",
     "company_name": "Megger",
     "company_url": "https://simplify.jobs/c/Megger",
@@ -46850,6 +47226,37 @@
     "source": "simplify",
     "date_posted": 1794960000,
     "date_updated": 1795829895,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$40–$82/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
+  },
+  {
+    "id": "ad3343b8-c98c-4523-8ed8-70f2d7589491",
+    "company_name": "Hewlett Packard Enterprise",
+    "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+    "title": "Linux Software Engineer",
+    "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876-1",
+    "locations": [
+      "Roseville, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794960000,
+    "date_updated": 1797312847,
     "category": "Software",
     "sponsorship": "Other",
     "degrees": [

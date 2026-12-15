@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**256 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 00:41 ET
+**259 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 01:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Infleqtion | Test Automation Engineer Intern | Louisville, CO | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) |
+| Infleqtion | Quantum Physicist Intern | Madison, WI | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/084601DB2C/apply) |
+| Infleqtion | QGG Intern | Louisville, KY | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/7AB448C2A1/apply) |
 | Infleqtion | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL (+1) | Summer 2027 |  | \$25–\$35/hr | 2026-12-14 | [Apply](https://apply.workable.com/coldquanta/j/08C5925B21/apply) |
 | AMETEK | FPGA Engineer Intern | San Diego, CA |  |  | \$26–\$30/hr | 2026-12-14 | [Apply](https://jobs.ametek.com/job/San-Diego-FPGA-Engineering-Intern-CA-92121/1457438700/?ats=successfactors) |
 | Carnival Corporation | Ecommerce Product Intern | Fort Lauderdale, FL | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
@@ -41,7 +44,6 @@ Other co-ops and internships in the United States (not software).
 | Micron Technology | DRAM Product Engineer Intern | Boise, ID |  | US work auth |  | 2026-12-09 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Product-Engineer_JR119794) |
 | Radiance Technologies | Engineering Technician Co-op | Dayton, OH |  | US clearance, No sponsorship |  | 2026-12-09 | [Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Dayton-Office/Engineering-Technician-Co-op_HR102613) |
 | UMB | Data Product Management Intern | Kansas City, MO | Summer 2027 | No sponsorship, US work auth | \$16–\$24/hr | 2026-12-09 | [Apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) |
-| Zebra Technologies | Product Management Intern - Advanced Data Capture | Holtsville, NY | Summer 2027 | No sponsorship, US work auth | \$27–\$29/hr | 2026-12-09 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) |
 | Smartsheet | Product Management Intern - Vsactual Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
 | Skyworks | RISC-5 Processing Intern | United States | Summer 2027 |  | \$23–\$49/hr | 2026-12-09 | [Apply](https://careers.skyworksinc.com/job/San-Jose-RISC-V-Processing-Summer-Internship-(May-Aug-'27)-CA-95134/1457345000/?ats=successfactors) |
 | Skyworks | Systems Modeling Intern | United States | Summer 2027 |  | \$23–\$49/hr | 2026-12-09 | [Apply](https://careers.skyworksinc.com/job/San-Jose-Systems-Modeling-Summer-Internship-(May-Aug-'27)-CA-95134/1457345200/?ats=successfactors) |
@@ -109,6 +111,7 @@ Other co-ops and internships in the United States (not software).
 | ASML | Electrical Connectivity Design Engineering Intern - Electronics Development | Wilton, CT | Summer 2027 | US work auth | \$18–\$48/hr | 2026-12-03 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209) |
 | Littelfuse | Engineering Intern - Industrial Fuses | Champaign, IL |  |  |  | 2026-12-03 | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129) |
 | Littelfuse | Engineering Intern - Industrial Fuses | Champaign, IL |  |  |  | 2026-12-03 | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129-1) |
+| Marmon Holdings | Fiber Optics Engineer Intern | Norfolk, VA |  | US citizenship, US person, No sponsorship | \$23–\$27/hr | 2026-12-03 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Norfolk-VA/Fiber-Optics-Engineering-Intern_JR0000047399) |
 | REGENT | Product Strategy Intern | North Kingstown, RI |  |  |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1/application?embed=true) |
 | 🔥 Rivian and Volkswagen Group Technologies | Mechanical Lab Engineering Intern | Palo Alto, CA | Fall 2027, Summer 2027 |  | \$45–\$51/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true) |
 | Honeywell | Product Management Intern | Richardson, TX |  | US citizenship, No sponsorship | \$20–\$45/hr | 2026-12-03 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) |

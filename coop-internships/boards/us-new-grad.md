@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**439 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 00:41 ET
+**443 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 01:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -50,6 +50,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Duly Health and Care | Data Engineer 1 | Downers Grove, IL |  |  | \$26–\$41/hr | 2026-12-10 | [Apply](https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990) |
 | 🔥 Entrust | AI Software Developer 1 | Shakopee, MN |  |  | \$36–\$52/hr | 2026-12-10 | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509) |
 | 🔥 Snap | Software Engineer 3 - Augmented Reality | Sunnyvale, CA |  |  | \$48–\$85/hr | 2026-12-10 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1) |
+| 🔥 Snap | Software Engineer 3 - Augmented Reality | Sunnyvale, CA |  |  | \$48–\$85/hr | 2026-12-10 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766) |
 | 🔥 St. Jude Children's Research Hospital | AI Scientific Computing Engineer | Memphis, TN |  |  | \$38–\$67/hr | 2026-12-10 | [Apply](https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1) |
 | 🔥 Trinzic | Entry Level Software Engineer - Flight Software and Computer Vision | Mountain View, CA |  |  | \$39–\$58/hr | 2026-12-10 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1) |
 | University of Chicago | Software Engineer | Chicago, IL |  |  | \$31–\$40/hr | 2026-12-10 | [Apply](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052) |
@@ -117,6 +118,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  |  | \$35–\$53/hr | 2026-12-06 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835) |
 | 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528) |
 | 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2) |
+| 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1) |
 | Amentum | C/C++ GUI Developer | Houston, TX |  | US citizenship | \$30/hr | 2026-12-04 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3) |
 | Global Lending Services | Data Developer | Greenville, SC |  | US work auth |  | 2026-12-04 | [Apply](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply) |
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
@@ -128,6 +130,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Leidos | Software Developer - EO/IR System Algorithm Development | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$29–\$52/hr | 2026-12-03 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228) |
 | Nike | Software Engineer 1 - CP&I | Beaverton, OR |  |  |  | 2026-12-03 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392) |
 | 🔥 Snap | Embedded Software Engineer - Camera - Level 3 | San Diego, CA |  |  | \$48–\$85/hr | 2026-12-03 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) |
+| 🔥 Snap | Embedded Software Engineer - Camera - Level 3 | San Diego, CA |  |  | \$48–\$85/hr | 2026-12-03 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694) |
 | WOOD Consulting Services | Software Engineer 0 | Fort Meade, MD |  | US clearance, US citizenship, No sponsorship | \$38–\$48/hr | 2026-12-03 | [Apply](https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false) |
 | 🔥 PayPal | Machine Learning Engineer - Machine Learning Engineering | San Jose, CA |  | No sponsorship | \$62–\$73/hr | 2026-12-03 | [Apply](https://paypal.eightfold.ai/careers/job/274923791064) |
 | 🔥 Relativity Space | Software Engineer 1 | Long Beach, CA |  |  | \$55–\$83/hr | 2026-12-03 | [Apply](https://boards.greenhouse.io/relativity/jobs/8969954002) |
@@ -257,6 +260,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 CACI | Software Engineer | Florham Park, NJ |  | US clearance, No sponsorship | \$32–\$64/hr | 2026-11-17 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Florham-Park-NJ-US/Software-Engineer_335172-1) |
 | 🔥 Hewlett Packard Enterprise | Linux Software Engineer | Roseville, CA |  |  | \$40–\$82/hr | 2026-11-17 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876) |
 | 🔥 Hewlett Packard Enterprise | Linux Software Engineer | Roseville, CA |  |  | \$40–\$82/hr | 2026-11-17 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876-2) |
+| 🔥 Hewlett Packard Enterprise | Linux Software Engineer | Roseville, CA |  |  | \$40–\$82/hr | 2026-11-17 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876-1) |
 | 🔥 Walmart | Software Engineer 3 | Seattle, WA, Denver, CO |  |  | \$48–\$104/hr | 2026-11-17 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VIZIO-SERVICES-DENVER-CO-DENVER-Home-Office/XMLNAME--USA--Software-Engineer-III_R-2674054-1) |
 | 🔥 Utilidata | Embedded Firmware Engineer | Remote in USA |  |  | \$58–\$77/hr | 2026-11-17 | [Apply](https://karman.applytojob.com/apply/ZATv9CJjd9/Embedded-Firmware-Engineer) |
 | 🔥 Fortinet | Early Careers Software Developer | Sunnyvale, CA |  | No sponsorship, US work auth | \$44–\$67/hr | 2026-11-17 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983) |
