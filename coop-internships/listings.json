@@ -1808,41 +1808,6 @@
     ]
   },
   {
-    "id": "44bbc1d3-8c83-49c5-8e38-bef2899510b6",
-    "company_name": "GAI Consultants",
-    "company_url": "https://simplify.jobs/c/GAI-Consultants",
-    "title": "Project Analyst Intern - Data and Research",
-    "url": "https://recruiting.ultipro.com/GAI1001GAII/JobBoard/9e7a337c-fc28-4f1a-baf7-5872b4fb4763/OpportunityDetail?opportunityId=f253244d-4834-4a22-a36d-b39154c76a15",
-    "locations": [
-      "Orlando, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797261216,
-    "date_updated": 1797261307,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "40527535-5926-4b27-b543-bc2d6a7f468b",
     "company_name": "Medpace",
     "company_url": "https://simplify.jobs/c/Medpace",
@@ -30272,43 +30237,6 @@
       "Summer 2027"
     ],
     "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "97313dbe-1dd3-42dd-9223-022a2318d726",
-    "company_name": "Intuitive Surgical",
-    "company_url": "https://simplify.jobs/c/Intuitive-Surgical",
-    "title": "AI/ML Engineer Intern",
-    "url": "https://jobs.smartrecruiters.com/Intuitive/744000164381059",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796065270,
-    "date_updated": 1796080155,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$55–$65/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
     "functions": [
       "AI Application Engineering",
       "Software Engineering"

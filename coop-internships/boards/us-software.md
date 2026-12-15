@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**731 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 20:41 ET
+**729 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 21:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -42,7 +42,6 @@ Software, data, and AI co-ops and internships in the United States.
 | City of Greeley | AI Development and Testing Intern 2-3 | Greeley, CO |  |  | \$18.40–\$25/hr | 2026-12-14 | [Apply](https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857) |
 | BioMarin | AI Data Scientist Intern | Remote in USA | Summer 2027 |  | \$24–\$50/hr | 2026-12-14 | [Apply](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false) |
 | Tampa International Forest Products | AI & Business Systems Development Intern | Tampa, FL |  |  |  | 2026-12-14 | [Apply](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) |
-| GAI Consultants | Project Analyst Intern - Data and Research | Orlando, FL |  |  |  | 2026-12-14 | [Apply](https://recruiting.ultipro.com/GAI1001GAII/JobBoard/9e7a337c-fc28-4f1a-baf7-5872b4fb4763/OpportunityDetail?opportunityId=f253244d-4834-4a22-a36d-b39154c76a15) |
 | Medpace | Data Engineer Intern | Cincinnati, OH | Summer 2027 |  |  | 2026-12-14 | [Apply](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us) |
 | Johns Hopkins Applied Physics Laboratory | Quantum Computing Research Intern | Laurel, MD | Summer 2027 | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us) |
 | Baxter International | Commercial Analytics Intern | Deerfield, IL |  | No sponsorship, US work auth | \$26/hr | 2026-12-13 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) |
@@ -443,7 +442,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Keysight Technologies | Signal Monitoring & Signal Intelligence Intern | Santa Rosa, CA |  | US citizenship, US person, No sponsorship | \$38.31–\$41.25/hr | 2026-11-30 | [Apply](https://jobs.keysight.com/jobs/59379?icims=1&lang=en-us) |
 | PatientPoint | Data Governance Engineer Intern | Cincinnati, OH |  |  |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) |
 | Aptima | AI Engineer Intern | Woburn, MA | Summer 2027 | US clearance | \$25–\$27/hr | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571) |
-| 🔥 Intuitive Surgical | AI/ML Engineer Intern | Sunnyvale, CA | Summer 2027 |  | \$55–\$65/hr | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164381059) |
 | SPLC | Development Intern - Systems & Data Integrity | Atlanta, GA, Montgomery, AL | Summer 2027 |  | \$18.40/hr | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002) |
 | 🔥 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007) |
 | Garmin | Embedded Software Engineer Intern - Audio Products | Portland, OR |  |  |  | 2026-11-30 | [Apply](https://careers.garmin.com/jobs/19887?icims=1&lang=en-us) |
