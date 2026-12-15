@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 19:11 ET
+**734 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,11 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Commonwealth of Massachusetts | Environmental, Social, and Governance Co-op - Social | Boston, MA | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TY) |
+| Commonwealth of Massachusetts | AI Engineering Co-op Intern | Boston, MA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1) |
+| Commonwealth of Massachusetts | GIS AI Data Engineer Co-op | Boston, MA | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TM) |
+| Commonwealth of Massachusetts | GIS Data Analyst Co-op | Boston, MA | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TQ) |
+| Commonwealth of Massachusetts | IT Application Business Analyst Developer Co-op | Boston, MA | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0) |
 | Bombardier | Software Engineer Intern | Wichita, KS |  |  |  | 2026-12-14 | [Apply](https://jobs.bombardier.com/job/Wichita-Software-Engineering-Intern-(Year-round)-KS-67209/1459029933/?ats=successfactors) |
 | Bombardier | Strategy & Data Analyst Intern | Wichita, KS |  |  |  | 2026-12-14 | [Apply](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) |
 | Crocs | Business Intelligence Intern | Broomfield, CO | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-12-14 | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Business-Intelligence-Intern-CO-80021/1458015800/?ats=successfactors) |
@@ -26,6 +31,7 @@ Software, data, and AI co-ops and internships in the United States.
 | CoServ | Software Engineer Intern | Corinth, TX | Summer 2027 |  |  | 2026-12-14 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) |
 | 🔥 CVS Health | Data Engineer Intern | Hartford, CT, Woonsocket, RI (+1) |  | Sponsors | \$33–\$71/hr | 2026-12-14 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224) |
 | DMC Engineering | Test Systems Engineer Intern | Seattle, WA | Summer 2027 |  | \$30–\$32/hr | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008) |
+| Panasonic Holdings | Data Analytics Intern | Newark, NJ |  | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://careers.na.panasonic.com/jobs/56139?icims=1&lang=en-us) |
 | Illinois Housing Development Authority | Software Engineer Intern | Chicago, IL | Summer 2027 |  | \$18–\$20/hr | 2026-12-14 | [Apply](https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23) |
 | Investment Company Institute | Statistical Research Intern | Washington, DC | Summer 2027 |  |  | 2026-12-14 | [Apply](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) |
 | Ascend Learning | Software Engineer Intern | Leawood, KS | Summer 2027 | US work auth |  | 2026-12-14 | [Apply](https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors) |
@@ -50,17 +56,21 @@ Software, data, and AI co-ops and internships in the United States.
 | Global Partners | Data Science Intern | Newton, MA | Summer 2027 |  | \$18/hr | 2026-12-13 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) |
 | Global Partners | IT Retail Level 2 Support Intern | Newton, MA | Summer 2027 |  |  | 2026-12-13 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) |
 | Heron Power | Software Engineer Intern - Connected Systems | Scotts Valley, CA |  |  | \$30–\$50/hr | 2026-12-13 | [Apply](http://jobs.ashbyhq.com/heron-power/db650c10-6375-4fdf-a246-6e32f47c819f/application?embed=true) |
+| Intel | Firmware Development Undergraduate Engineer Intern | Santa Clara, CA, Hillsboro, OR (+1) |  | No sponsorship |  | 2026-12-13 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066) |
+| Intel | Software Engineer Intern | Hillsboro, OR |  | No sponsorship | \$46/hr | 2026-12-13 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009) |
 | Invenergy | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$22–\$25/hr | 2026-12-13 | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) |
 | Invenergy | Data Engineer Intern - Operations Engineering | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$22–\$27/hr | 2026-12-13 | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) |
 | KION Group | Quality Intern | Grand Rapids, MI |  |  | \$21–\$23/hr | 2026-12-13 | [Apply](https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334) |
 | KION Group | Quality Intern | Grand Rapids, MI |  |  | \$21–\$23/hr | 2026-12-13 | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334-1) |
 | KLA | Software Engineer Intern - Tooling Analytics & Automation | Ann Arbor, MI, Phoenix, AZ |  | No sponsorship, US work auth | \$29–\$42/hr | 2026-12-13 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1) |
+| KLA | Software Engineer Intern - Tooling Analytics & Automation | Ann Arbor, MI, Phoenix, AZ |  | No sponsorship, US work auth | \$29–\$42/hr | 2026-12-13 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517) |
 | Northrop Grumman | Software Engineer Intern | Linthicum Heights, MD | Summer 2027 | US citizenship, No sponsorship | \$25.50–\$38/hr | 2026-12-13 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008) |
 | 🔥 Skydio | Wireless Software Engineer Intern | San Mateo, CA | Summer 2027 | US work auth | \$47–\$70/hr | 2026-12-13 | [Apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true) |
 | T-Mobile | AI Engineer Intern | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$26–\$47/hr | 2026-12-13 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) |
 | T-Mobile | AI Engineering Intern - IntentCX AI Agents Team | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$26–\$47/hr | 2026-12-13 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |
 | Toll Brothers | Applied AI Engineer Intern | Fort Washington, PA |  |  |  | 2026-12-13 | [Apply](https://jobs-tollbrothers.icims.com/jobs/26869/job?mobile=true&needsRedirect=false) |
 | Toll Brothers | Software Engineer Intern | Fort Washington, PA | Summer 2027 |  |  | 2026-12-13 | [Apply](https://jobs-tollbrothers.icims.com/jobs/26870/job?mobile=true&needsRedirect=false) |
+| 🔥 Workday | Data Scientist Intern | Pleasanton, CA | Summer 2027 |  | \$22.84–\$74.28/hr | 2026-12-13 | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541) |
 | Connelly Partners | Data & Analytics Intern | Boston, MA |  |  |  | 2026-12-13 | [Apply](https://connellypartners.bamboohr.com/careers/223/) |
 | Terranova | Controls/Robotics Intern | Berkeley, CA | Summer 2027 | US citizenship, No sponsorship | \$25–\$35/hr | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true) |
 | Terranova | Embedded Systems Engineer Intern - Summer 2027 | Berkeley, CA | Summer 2027 | US citizenship, No sponsorship | \$25–\$35/hr | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) |

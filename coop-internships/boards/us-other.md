@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**250 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 19:11 ET
+**251 open** · newest first · removed when closed or after 30 days · Updated 2026-12-14 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,6 +11,7 @@ Other co-ops and internships in the United States (not software).
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | 🔥 Keysight Technologies | R&D Hardware Engineering Intern | Santa Clara, CA |  | US citizenship, US person, No sponsorship | \$35.96–\$58.88/hr | 2026-12-14 | [Apply](https://jobs.keysight.com/jobs/61623?icims=1&lang=en-us) |
+| Figure | Systems Integration Engineer Intern | San Jose, CA | Winter/Spring 2027 |  | \$40–\$45/hr | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006) |
 | General Dynamics Mission Systems | Digital Engineering Intern | Canonsburg, PA | Summer 2027 | US citizenship, No sponsorship | \$26.25–\$29.25/hr | 2026-12-13 | [Apply](https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false) |
 | Parsons | Computer Engineer Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.93–\$40.14/hr | 2026-12-13 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637) |
 | Parsons | Electrical Engineering Intern | Huntsville, AL | Summer 2027 | US clearance | \$22.93–\$40.14/hr | 2026-12-13 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919) |
