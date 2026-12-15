@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**261 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 15:11 ET
+**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| onsemi | Mask Design Automation Intern | Allen, TX | Summer 2027 |  |  | 2026-12-15 | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474) |
+| Akamai Technologies | Product Management Intern | Remote in USA | Summer 2027 |  |  | 2026-12-15 | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) |
 | Vantage MedTech | Medical Device Electrical Engineer Intern | Olathe, KS | Summer 2026 | US work auth | \$25/hr | 2026-12-15 | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
 | 🔥 Meta | Optical Engineer Intern - AR Display Engines | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/3579602805553049) |
 | Infleqtion | Test Automation Engineer Intern | Louisville, CO | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) |
@@ -263,6 +265,7 @@ Other co-ops and internships in the United States (not software).
 | Analog Devices | Analog Design Engineer Intern | Dallas, TX | Summer 2027 | US citizenship |  | 2026-11-16 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Dallas-Tollway/Analog-Design-Engineering-Intern---Summer-2027_R268074) |
 | Analog Devices | Research Science Engineer Intern | Wilmington, MA | Summer 2027 | US citizenship, No sponsorship | \$22–\$41/hr | 2026-11-16 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Research-Science-Engineering-Intern---Summer-2027_R268072) |
 | Micron Technology | DRAM Customer Enablement Engineering Intern | Boise, ID |  | US work auth |  | 2026-11-16 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Customer-Enablement-Engineering_JR117268) |
+| SRI International | Electrical Engineering Co-op | Princeton, NJ |  | US citizenship, No sponsorship | \$20–\$27/hr | 2026-11-16 | [Apply](https://careers-sri.icims.com/jobs/6543/job?mobile=true&needsRedirect=false) |
 | GM Financial | Product Owner Intern | Arlington, TX | Summer 2027 | No sponsorship |  | 2026-11-16 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261247) |
 | Bound | Product Management Intern | Ames, IA | Summer 2027 |  |  | 2026-11-16 | [Apply](https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316) |
 | Ralliant | Hardware Verification Engineer Co-op | Solon, OH | Summer 2027 |  |  | 2026-11-16 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491) |

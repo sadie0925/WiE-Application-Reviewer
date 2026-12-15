@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**453 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 15:11 ET
+**461 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -22,6 +22,13 @@ Software engineering new-grad and entry-level roles in the United States.
 | Celestica | Software Engineer Graduate Development Program - Software | Austin, TX |  | US person, Canadian citizen/PR |  | 2026-12-14 | [Apply](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) |
 | 🔥 Super Micro Computer | Software Engineer | San Jose, CA |  |  | \$43–\$53/hr | 2026-12-14 | [Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors) |
 | Capgemini | Junior AI-Native Software Engineer | Atlanta, GA |  |  | \$29–\$31/hr | 2026-12-14 | [Apply](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors) |
+| 🔥 Accenture | AI Native Engineer - Technology | Boston, MA, Seattle, WA (+11) |  | No sponsorship, US work auth | \$19.66–\$70.72/hr | 2026-12-14 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691) |
+| 🔥 Amentum | Entry Level Software Engineer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$43–\$53/hr | 2026-12-14 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177710) |
+| 🔥 Amentum | Entry Level Software Engineer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$43–\$53/hr | 2026-12-14 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177712) |
+| 🔥 Amentum | Entry Level Software Engineer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$43–\$53/hr | 2026-12-14 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177714) |
+| 🔥 Amentum | Entry Level Software Engineer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$43–\$53/hr | 2026-12-14 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177711-1) |
+| 🔥 Amentum | Entry Level Software Engineer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$43–\$53/hr | 2026-12-14 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177713) |
+| 🔥 Amentum | Entry Level Software Engineer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$43–\$53/hr | 2026-12-14 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177709) |
 | Caterpillar | IT Generalist Apprentice | Nashville, TN |  | No sponsorship |  | 2026-12-14 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729) |
 | 🔥 Draper | Hardware Embedded Software Engineer | Cambridge, MA |  | US clearance | \$30–\$67/hr | 2026-12-14 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251) |
 | 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$52–\$99/hr | 2026-12-14 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2) |
@@ -33,6 +40,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Trinzic | Junior Software Engineer | Beavercreek, OH |  | US clearance | \$38–\$48/hr | 2026-12-14 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261) |
 | Vermeer | IT Software Engineer | Remote in USA |  |  |  | 2026-12-14 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
 | 🔥 Qualcomm | Engineer – Modem Technologies - Modem Technologies Software | San Diego, CA |  | No sponsorship | \$55–\$83/hr | 2026-12-14 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722650952) |
+| Pekin Insurance | Data Engineer 1 | Pekin, IL |  | No sponsorship, US work auth | \$35–\$47/hr | 2026-12-14 | [Apply](https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a) |
 | 🔥 Ryan | Full Stack AI Engineer | Houston, TX, Plano, TX (+1) |  |  | \$72–\$123/hr | 2026-12-14 | [Apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | TXSE | Core Exchange Developer | Dallas, TX |  |  |  | 2026-12-14 | [Apply](https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21/apply) |
 | Coats | Embedded Software Engineer 1 | La Vergne, TN |  | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I) |

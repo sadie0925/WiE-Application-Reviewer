@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**739 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 15:11 ET
+**747 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,10 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| APEX Analytix | AI Engineer Intern | Greensboro, NC |  |  |  | 2026-12-15 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7) |
+| 🔥 Microsoft | Research Intern - AI GPU Optimization for Inference | Redmond, WA |  |  | \$39.29–\$84.29/hr | 2026-12-15 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138831) |
+| 🔥 Tesla | Software Engineer Intern - SI Infrastructure | Palo Alto, CA | Summer 2027 |  |  | 2026-12-15 | [Apply](https://www.tesla.com/careers/search/job/293013) |
+| AbbVie | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
 | Lactalis | Digital Assets Intern | Buffalo, NY |  |  | \$19–\$21/hr | 2026-12-15 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735679) |
 | 🔥 Meta | Research Scientist Intern - Physical Foundational Model | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/2220426085498247) |
 | 🔥 Meta | Research Science Intern - Optimization and ML | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/1209043004893414) |
@@ -31,8 +35,10 @@ Software, data, and AI co-ops and internships in the United States.
 | Carnival Corporation | Casino Marketing Analytics & AI Automation Intern | Seattle, WA, Miami, FL (+2) | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
 | Air Space Intelligence | Software Engineer Intern | Boston, MA | Summer 2027 | US clearance |  | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true) |
 | Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ | Summer 2027 |  | \$30/hr | 2026-12-14 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
+| CACI | Application Developer Intern | King George, VA | Summer 2027 | US clearance | \$21–\$42/hr | 2026-12-14 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) |
 | CACI | Software Development/Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$19–\$38/hr | 2026-12-14 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) |
 | CrowdStrike | Rev Ops Launch Intern - Summer 2027 | Sunnyvale, CA | Summer 2027 | US work auth | \$22–\$30/hr | 2026-12-14 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) |
+| General Dynamics Information Technology | Technical Intern | Falls Church, VA | Summer 2027 | US citizenship | \$25.50–\$34.50/hr | 2026-12-14 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3) |
 | General Dynamics Mission Systems | Software Engineer Intern | Dedham, MA |  | US clearance, US citizenship, No sponsorship | \$22–\$29/hr | 2026-12-14 | [Apply](https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false) |
 | M&T Bank | Corporate Summer Internship Program - Mortgage Servicing Analytics Intern | Amherst, NY | Summer | No sponsorship | \$18–\$28/hr | 2026-12-14 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326) |
 | 🔥 Shield AI | Software Engineer Co-op - Hardware Test | Seattle, WA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) |
@@ -392,6 +398,7 @@ Software, data, and AI co-ops and internships in the United States.
 | General Dynamics Mission Systems | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC, Chantilly, VA (+2) |  | US clearance, US citizenship, No sponsorship | \$26.25–\$29.25/hr | 2026-12-01 | [Apply](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) |
 | Granite Construction | People Analytics Intern - Data Engineering | Watsonville, CA |  |  | \$25–\$30/hr | 2026-12-01 | [Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545) |
 | M&T Bank | Technology Intern | Buffalo, NY | Summer 2027 | No sponsorship | \$18–\$28/hr | 2026-12-01 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) |
+| Moog | Computer Science Intern - Data Analytics | Buffalo, NY | Winter/Spring 2027 | US work auth | \$23.50–\$31/hr | 2026-12-01 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766) |
 | RaceTrac | Operation Data and Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) |
 | 🔥 Rivian and Volkswagen Group Technologies | Software Engineer Intern - Applications - Infotainment & Mobile | Palo Alto, CA, Irvine, CA | Summer 2027 |  | \$40–\$51/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true) |
 | RTX | Engineer Intern - Agile Software Development | East Hartford, CT | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-01 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) |
@@ -706,6 +713,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Sedaro | Software Engineer Intern | Arlington County, Arlington, VA |  | US citizenship, No sponsorship |  | 2026-11-17 | [Apply](https://sedarotech.bamboohr.com/careers/97/) |
 | IPConfigure | Software Development for Video Surveillance Software Intern | Norfolk, VA |  |  |  | 2026-11-17 | [Apply](https://ipconfigure.bamboohr.com/careers/71/) |
 | All Options | Graduate Quantitative Trader Intern | Austin, TX | Winter/Spring 2027, Summer 2027 | No sponsorship, US work auth |  | 2026-11-17 | [Apply](https://alloptions.bamboohr.com/careers/85/) |
+| SecurityMetrics | Software Engineer Intern | Orem, UT |  |  |  | 2026-11-17 | [Apply](https://securitymetrics.bamboohr.com/careers/215/) |
 | Basis Research Institute | Research Intern | Cambridge, MA | Summer 2027 |  | \$48/hr | 2026-11-16 | [Apply](https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?embed=true) |
 | Camping World | AI Intern | Chicago, IL, Lincolnshire, IL | Summer 2026 |  |  | 2026-11-16 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/AI-Intern_26_09302) |
 | General Dynamics Mission Systems | Systems Engineer Intern | Pittsfield, MA |  |  |  | 2026-11-16 | [Apply](https://careers-gdms.icims.com/jobs/80617/job?mobile=true&needsRedirect=false) |
