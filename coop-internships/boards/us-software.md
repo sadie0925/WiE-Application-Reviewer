@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 02:41 ET
+**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 03:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -238,7 +238,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Motorola Solutions | Audio Software Engineering Intern | Plantation, FL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-08 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) |
 | Motorola Solutions | Edge AI Engineer Intern | Plantation, FL | Summer 2027 | US citizenship |  | 2026-12-08 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-08 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) |
-| Sanofi | Operational Excellence Digital Analytics Co-op | Framingham, MA | Summer 2027 | Citizen/PR only, No sponsorship, US work auth |  | 2026-12-08 | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) |
 | FieldPulse | AI Product Manager Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-08 | [Apply](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
 | 🔥 Tesla | Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291577) |
 | 🔥 Tesla | Product Support Engineer Intern - Service Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/292388) |

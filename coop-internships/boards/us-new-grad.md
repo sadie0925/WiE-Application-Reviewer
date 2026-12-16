@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**462 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 02:41 ET
+**461 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 03:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -125,7 +125,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Peraton | Software Engineer | Herndon, VA |  | US clearance, US citizenship, No sponsorship | \$32–\$51/hr | 2026-12-08 | [Apply](https://peraton.jibeapply.com/jobs/182597?icims=1&lang=en-us) |
 | ION Group | Software Developer - 2027 Leadership Development Program | Houston, TX |  | No sponsorship, US work auth |  | 2026-12-08 | [Apply](https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply) |
 | Finastra | Associate AI Engineer | Atlanta, GA |  |  |  | 2026-12-07 | [Apply](https://finastra.wd3.myworkdayjobs.com/FINC/job/Atlanta/Associate-AI-Engineer_REQ1226_0038595) |
-| Iowa State University | Software Developer 1 | Ames, IA |  | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20356) |
 | Little Caesars Enterprises | Applied AI Engineer 1 | Detroit, MI |  | US work auth |  | 2026-12-07 | [Apply](https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639) |
 | Nike | Software Engineer 1 | Beaverton, OR |  |  |  | 2026-12-07 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294) |
 | 🔥 Peraton | Software Engineer Associate | Herndon, VA |  | US clearance, US citizenship, No sponsorship | \$32–\$51/hr | 2026-12-07 | [Apply](https://careers-peraton.icims.com/jobs/182597/job?mobile=true&needsRedirect=false) |
