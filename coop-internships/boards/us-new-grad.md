@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**462 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 14:51 ET
+**466 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,9 +10,11 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Microsoft | Software Engineer Security | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-16 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557054037) |
 | Cummins | Electronic Systems Engineer - Software | Columbus, IN |  | US work auth | \$37–\$49/hr | 2026-12-16 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441628) |
 | 🔥 Red Arch Solutions | Junior Cloud Software Engineer | Laurel, MD |  | US clearance, No sponsorship | \$58–\$62/hr | 2026-12-16 | [Apply](https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer) |
 | Tyler Technologies | Software Developer | Yarmouth, ME |  |  | \$25–\$50/hr | 2026-12-16 | [Apply](https://jobs.jobvite.com/tylertech/job/oSKaBfw7?nl=1&nl=1&fr=false) |
+| 🔥 RTX | Embedded Software Engineer | Cedar Rapids, IA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-12-15 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095) |
 | 🔥 Trimble | AI Agentic Software Engineer | Westminster, CO |  |  | \$38–\$52/hr | 2026-12-15 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806) |
 | 🔥 ManTech | Associate Software Engineer | Fort Meade, MD |  | US clearance, No sponsorship | \$37–\$62/hr | 2026-12-15 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67589) |
 | 🔥 ManTech | Associate Software Engineer | Fort Meade, MD |  | US clearance, No sponsorship | \$37–\$62/hr | 2026-12-15 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67590) |
@@ -151,6 +153,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Amentum | C/C++ GUI Developer | Houston, TX |  | US citizenship | \$30/hr | 2026-12-04 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3) |
 | Global Lending Services | Data Developer | Greenville, SC |  | US work auth |  | 2026-12-04 | [Apply](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply) |
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
+| 🔥 Amazon | Software Development Engineer - AWS Neuron Graph Compiler | Cupertino, CA |  |  | \$62–\$71/hr | 2026-12-04 | [Apply](https://amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler) |
 | 🔥 Johns Hopkins Applied Physics Laboratory | AI Engineer | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$48–\$118/hr | 2026-12-04 | [Apply](https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us) |
 | 🔥 Affirm | Software Engineer 1 - Backend | Remote in USA |  |  | \$55–\$87/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 | 🔥 Applied Materials | Software Engineer New Grad - BS/MS Degree | Santa Clara, CA |  |  | \$50–\$69/hr | 2026-12-03 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1) |
@@ -252,6 +255,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Garmin | Software Engineer 1 | Salem, OR |  |  |  | 2026-11-20 | [Apply](https://careers.garmin.com/jobs/21486?icims=1&lang=en-us) |
 | Vertex Service Partners | Junior AI Engineer | Charlotte, NC |  |  |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009) |
 | 🔥 STR | Software Engineer | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$53–\$67/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727237006) |
+| 🔥 Zscaler | Software Development Engineer | Santa Clara, CA |  |  | \$49–\$70/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5283494007) |
 | Further | Analytics Developer New Grad | Cleveland, OH |  | No sponsorship | \$31–\$33/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002) |
 | Further | Entry-Level AI/Data Engineer | Cleveland, OH |  | No sponsorship | \$31–\$33/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002) |
 | Further | Entry Level Developer New Grad | Dallas, TX |  | No sponsorship | \$33–\$34/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002) |

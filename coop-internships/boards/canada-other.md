@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**24 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 14:51 ET
+**26 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Other co-ops and internships in Canada (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Intel | High Speed Serdes Post-Silicon Validation PEY Intern | Toronto, ON, Canada |  | No sponsorship, Canada work auth |  | 2026-12-15 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125) |
+| Royal Bank of Canada | Technical Systems Analyst Co-op - Technology & Operations | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-15 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3) |
 | Canadian Strategic Missions | Engineering Intern | Waterloo, ON, Canada |  | US clearance, Canadian citizen/PR | CA\$20–CA\$22/hr | 2026-12-15 | [Apply](https://csmc.bamboohr.com/careers/66/) |
 | 🔥 NVIDIA | Industrial Automation and Simulation Intern - Omniverse Product Management | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$71/hr | 2026-12-14 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) |
 | ProCogia | Product Management Intern | Vancouver, BC, Canada | Winter/Spring 2027 | Canadian citizen/PR | CA\$23/hr | 2026-12-14 | [Apply](https://procogia.com/about-us/careers/?gh_jid=5510009008) |
