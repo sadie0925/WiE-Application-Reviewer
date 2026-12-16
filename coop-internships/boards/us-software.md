@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**734 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 17:01 ET
+**732 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 17:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -203,7 +203,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Draper | Software Engineering Intern | Cambridge, MA | Summer 2027 | US clearance | \$20–\$45/hr | 2026-12-09 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
 | Ensign-Bickford Industries | Data and Analytics Intern | Simsbury, CT | Summer 2027 |  | \$19.29–\$22/hr | 2026-12-09 | [Apply](https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Data-and-Analytics-Intern_REQ107687) |
 | Excellus BCBS | College Intern - AI Engineering | Rochester, NY, De Witt, NY (+4) | Winter/Spring 2027 |  | \$18–\$20/hr | 2026-12-09 | [Apply](https://lthc.wd1.myworkdayjobs.com/ExcellusBCBSCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2) |
-| General Dynamics Information Technology | Artificial Intelligence/Machine Learning Associate Intern | Chantilly, VA | Summer 2027 | US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852) |
 | General Dynamics Information Technology | Cloud Developer Intern | Falls Church, VA | Summer 2027 | US citizenship, No sponsorship | \$22.26–\$25.30/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3) |
 | General Dynamics Information Technology | Data Analytics Associate Internship | Chantilly, VA | Summer 2027 | US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857) |
 | General Dynamics Information Technology | Software Development Intern | Chantilly, VA | Summer 2027 | US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859) |
@@ -492,7 +491,6 @@ Software, data, and AI co-ops and internships in the United States.
 | RaceTrac | Software Developer Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-29 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
 | S&T Bank | Analytics Intern - Commercial Banking | United States | Summer 2027 |  | \$15–\$22.21/hr | 2026-11-29 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
 | S&T Bank | Analytics Intern - Consumer Banking | United States | Summer 2027 |  | \$15–\$22.21/hr | 2026-11-29 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
-| Signet Jewelers | Developer Intern | Dallas, TX | Summer 2027 |  | \$18–\$19.50/hr | 2026-11-29 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731) |
 | Trimble | Firmware Engineer Intern | Dayton, OH |  |  | \$21.39–\$26.73/hr | 2026-11-29 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) |
 | University Corporation for Atmospheric Research | EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams | Boulder, CO | Summer 2027 | No sponsorship, US work auth | \$23.41/hr | 2026-11-29 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) |
 | Micron Technology | Product Development AI Intern | Boise, ID |  | US work auth |  | 2026-11-28 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) |
