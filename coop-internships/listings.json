@@ -37,6 +37,43 @@
     ]
   },
   {
+    "id": "4cf0547a-6780-4728-9b65-56c110255b83",
+    "company_name": "Ambiq",
+    "company_url": "https://simplify.jobs/c/Ambiq",
+    "title": "Validation Intern",
+    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009",
+    "locations": [
+      "Austin, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797383625,
+    "date_updated": 1797389136,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
     "id": "d560bb66-c86c-4ce5-bf64-31bc2ad10284",
     "company_name": "WPS Health Solutions",
     "company_url": "https://simplify.jobs/c/WPS-Health-Solutions",
