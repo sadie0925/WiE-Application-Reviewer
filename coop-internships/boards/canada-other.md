@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**23 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 20:41 ET
+**24 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,6 +11,7 @@ Other co-ops and internships in Canada (not software).
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | Canadian Strategic Missions | Engineering Intern | Waterloo, ON, Canada |  | US clearance, Canadian citizen/PR | CA\$20–CA\$22/hr | 2026-12-15 | [Apply](https://csmc.bamboohr.com/careers/66/) |
+| 🔥 NVIDIA | Industrial Automation and Simulation Intern - Omniverse Product Management | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$71/hr | 2026-12-14 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) |
 | ProCogia | Product Management Intern | Vancouver, BC, Canada | Winter/Spring 2027 | Canadian citizen/PR | CA\$23/hr | 2026-12-14 | [Apply](https://procogia.com/about-us/careers/?gh_jid=5510009008) |
 | Royal Bank of Canada | Product Management Analyst Intern - CDO | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1) |
 | Royal Bank of Canada | Product Management Analyst Intern - Chief Data Office | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773) |

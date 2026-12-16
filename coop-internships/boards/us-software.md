@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 20:41 ET
+**735 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,7 +10,12 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Intuitive Surgical | Manufacturing Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  | \$37–\$58/hr | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
 | WPS Health Solutions | Data Analyst Intern | Madison, WI | Summer 2027 |  | \$23/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
+| 🔥 Collaborative Robotics | AI Research Engineer Intern | Seattle, WA | Summer 2027 | No sponsorship, US work auth | \$50–\$55/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) |
+| Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | US work auth | \$35–\$40/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true) |
+| Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true) |
+| Collaborative Robotics | Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics | Santa Clara, CA | Summer 2027 | No sponsorship, US work auth | \$35–\$40/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true) |
 | Bright Machines | Robotics Engineer Intern | Burlingame, CA |  |  | \$40–\$45/hr | 2026-12-15 | [Apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) |
 | Allen Lund Company | Data Integrity Intern | Orlando, FL |  |  |  | 2026-12-15 | [Apply](https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern) |
 | 🔥 Meta | Research Intern - Machine Perception for Input and Interaction | Sunnyvale, CA |  |  | \$44–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/2621256928341063) |
@@ -40,6 +45,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Carnival Corporation | Casino Marketing Analytics & AI Automation Intern | Seattle, WA, Miami, FL (+2) | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
 | Air Space Intelligence | Software Engineer Intern | Boston, MA | Summer 2027 | US clearance |  | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true) |
 | Angi | AI Data Engineering Intern | Remote in USA | Winter/Spring 2027 |  | \$25–\$30/hr | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true) |
+| ASML | Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence | Austin, TX | Summer 2027 |  |  | 2026-12-14 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195) |
 | Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ | Summer 2027 |  | \$30/hr | 2026-12-14 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
 | CACI | Application Developer Intern | King George, VA | Summer 2027 | US clearance | \$21–\$42/hr | 2026-12-14 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) |
 | CACI | Software Development/Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$19–\$38/hr | 2026-12-14 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) |
@@ -478,7 +484,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Bank of Montreal | Regulatory Data Analyst Co-op Intern | Chicago, IL | Summer 2027 |  | \$22–\$46/hr | 2026-11-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
 | Conning | Investment Data Analyst Intern | Hartford, CT | Summer 2027 |  | \$25/hr | 2026-11-29 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
 | Dairyland Power Cooperative | Software Engineer Intern | La Crosse, WI |  |  | \$18/hr | 2026-11-29 | [Apply](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118) |
-| Gordon Food Service | Category Insights Analyst Intern | Wyoming, MI |  | US work auth |  | 2026-11-29 | [Apply](https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/NA-Category-Insights-Analyst-Intern_R-57366-2) |
 | 🔥 KLA | Engineering AI Analytics for Robotics Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-11-29 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387) |
 | Live Nation Entertainment | Strategy and Analytics Intern | Beverly Hills, CA | Winter/Spring 2027 |  | \$16.90–\$20/hr | 2026-11-29 | [Apply](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525) |
 | 🔥 NVIDIA | Hardware Applications Engineer Intern - Physical AI | Santa Clara, CA | Summer 2027 |  | \$20–\$86/hr | 2026-11-29 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
@@ -523,7 +528,6 @@ Software, data, and AI co-ops and internships in the United States.
 | KLA | Computational & Electromagnetics Intern | Ann Arbor, MI |  |  |  | 2026-11-24 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-2) |
 | KLA | Computational & Electromagnetics Intern | Ann Arbor, MI |  |  |  | 2026-11-24 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325) |
 | 🔥 NVIDIA | Accounting AI Solution Engineer Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$71/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
-| 🔥 NVIDIA | Finance AI Engineer Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$71/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131) |
 | State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-11-24 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) |
 | University of St. Thomas | Graduate Assistant for Data Analytics Intern - Center for Well-Being | St Paul, MN |  |  | \$19/hr | 2026-11-24 | [Apply](https://studentemployment-stthomas.icims.com/jobs/10464/job?mobile=true&needsRedirect=false) |
 | Waters | IT Digital Intern | Milford, MA | Summer 2027 |  |  | 2026-11-24 | [Apply](https://uscareers-waters.icims.com/jobs/30387/job?mobile=true&needsRedirect=false) |
@@ -569,6 +573,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Illinois Tool Works | Software Engineer Intern | Fairmont, MN | Summer 2027 |  | \$17.80–\$25.65/hr | 2026-11-22 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356) |
 | Illumio | Security Platforms Engineer Intern - Security Platforms | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$37/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45/application?embed=true) |
 | Jabil | IT Programmer Analyst Intern | Florence, KY |  |  |  | 2026-11-22 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386) |
+| KLA | Software Engineer Intern | Milpitas, CA |  |  | \$37–\$49/hr | 2026-11-22 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953) |
 | Lifeway | Front-End Engineer Intern | Nashville, TN, Remote in USA | Summer 2027 |  |  | 2026-11-22 | [Apply](https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false) |
 | Lifeway | Software Engineer Intern - Full Stack - Back-End | Remote in USA | Summer 2027 |  |  | 2026-11-22 | [Apply](https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false) |
 | Lifeway | Summer Internship - Business Intelligence | Remote in USA | Summer |  |  | 2026-11-22 | [Apply](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) |

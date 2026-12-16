@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**268 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 20:41 ET
+**269 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -29,6 +29,7 @@ Other co-ops and internships in the United States (not software).
 | GE Vernova | Product Management Leadership Program Intern | Schenectady, NY | Summer 2027 | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2) |
 | Micron Technology | ATE Test Engineer Intern - DRAM | Boise, ID |  | US work auth |  | 2026-12-14 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137) |
 | Micron Technology | HBM Component Validation Intern | Boise, ID |  | US work auth |  | 2026-12-14 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814) |
+| 🔥 NVIDIA | Industrial Automation and Simulation Intern - Omniverse Product Management | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$71/hr | 2026-12-14 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) |
 | QTS | Associate Product Owner Intern | Duluth, GA | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-14 | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) |
 | Samsung | Product Management Intern | Plano, TX |  | No sponsorship |  | 2026-12-14 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) |
 | 🔥 Skydio | Camera Systems Engineering Intern | San Mateo, CA | Summer 2027 | US work auth | \$47–\$70/hr | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true) |
