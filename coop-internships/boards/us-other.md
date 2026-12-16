@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**269 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 04:41 ET
+**270 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 05:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -25,6 +25,7 @@ Other co-ops and internships in the United States (not software).
 | Infleqtion | QGG Intern | Louisville, KY | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/7AB448C2A1/apply) |
 | Infleqtion | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL (+1) | Summer 2027 |  | \$25–\$35/hr | 2026-12-14 | [Apply](https://apply.workable.com/coldquanta/j/08C5925B21/apply) |
 | AMETEK | FPGA Engineer Intern | San Diego, CA |  |  | \$26–\$30/hr | 2026-12-14 | [Apply](https://jobs.ametek.com/job/San-Diego-FPGA-Engineering-Intern-CA-92121/1457438700/?ats=successfactors) |
+| AMETEK | Electrical Engineer Intern | Franklin, MA |  |  |  | 2026-12-14 | [Apply](https://jobs.ametek.com/job/Franklin-Electrical-Engineering-Intern-MA-02038/1458447100/?ats=successfactors) |
 | Carnival Corporation | Ecommerce Product Intern | Fort Lauderdale, FL | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
 | GE Vernova | Product Management Leadership Program Intern | Schenectady, NY | Summer 2027 | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) |
 | GE Vernova | Product Management Leadership Program Intern | Schenectady, NY | Summer 2027 | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2) |
