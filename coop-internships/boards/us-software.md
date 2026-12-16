@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**731 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 20:11 ET
+**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 20:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -208,7 +208,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Emerson Collective | Data Intern | Chicago, IL | Summer 2027 |  | \$25/hr | 2026-12-09 | [Apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
 | Westinghouse Electric Company | Summer Intern - Reporting & Analytics | Cranberry Township, PA | Summer |  | \$25.40–\$29/hr | 2026-12-09 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) |
 | Aptima | Software Engineer Intern | Fairborn, OH | Summer 2027 | US clearance | \$23–\$25/hr | 2026-12-09 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662) |
-| Redapt | Artificial Intelligence Intern - AI | Las Vegas, NV | Summer 2027 |  |  | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/redapt/jobs/5507059008) |
 | 🔥 Waymo | Software Engineer Intern - Multiple Teams | Mountain View, CA | Summer 2027 |  | \$60/hr | 2026-12-09 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8465430) |
 | International | Engineer Intern | Lisle, IL |  | US citizenship, No sponsorship | \$27–\$32/hr | 2026-12-09 | [Apply](https://careers.international.com/jobs/62132?icims=1&lang=en-us) |
 | Smartsheet | Software Engineer Intern - Agent Engineering | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
