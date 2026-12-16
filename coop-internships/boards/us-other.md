@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**270 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 05:11 ET
+**269 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -261,7 +261,6 @@ Other co-ops and internships in the United States (not software).
 | Analog Devices | Design Evaluation Engineer Intern | Wilmington, MA |  | US citizenship | \$22–\$41/hr | 2026-11-17 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern_R269550-1) |
 | Analog Devices | Product Applications Engineer Intern | San Jose, CA, Canada (+1) |  | US citizenship | \$22–\$41/hr | 2026-11-17 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications-Intern_R269555) |
 | Axos Bank | Product Intern | San Diego, CA | Summer 2026 | US citizenship | \$17.85–\$24.15/hr | 2026-11-17 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5648) |
-| CVS Health | Store Brands Corporate Internship | Woonsocket, RI | Summer 2027 | No sponsorship | \$25–\$26/hr | 2026-11-17 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Store-Brands-Corporate-Internship---Summer-2027_R1106847) |
 | KLA | Marketing Analyst Intern | Milpitas, CA |  |  | \$25–\$28/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Marketing-Analyst-Intern_2642982) |
 | KLA | Marketing Analyst Intern | Milpitas, CA |  |  | \$25–\$28/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Marketing-Analyst-Intern_2642982-1) |
 | Blount Fine Foods | Manufacturing Operations Analytics Intern | Fall River, MA |  |  | \$19–\$20/hr | 2026-11-17 | [Apply](https://jobs.jobvite.com/blountfinefoods/job/oBf3Afwd?nl=1&nl=1&fr=false) |
