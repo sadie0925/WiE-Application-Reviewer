@@ -110,6 +110,40 @@
     ]
   },
   {
+    "id": "24451540-973e-4777-9834-52e526326255",
+    "company_name": "Bloomberg Industry Group",
+    "company_url": "https://simplify.jobs/c/Bloomberg-Industry-Group",
+    "title": "Data Analyst Intern",
+    "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Data-Analyst-Intern_145487",
+    "locations": [
+      "Arlington County, Arlington, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797379200,
+    "date_updated": 1797434642,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "8e76389a-6a21-4523-8cad-550f01073fd8",
     "company_name": "Collaborative Robotics",
     "company_url": "https://simplify.jobs/c/Collaborative-Robotics",
@@ -36627,37 +36661,6 @@
       "Summer 2027"
     ],
     "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "d1793677-6679-4021-a52b-75b87bbb2676",
-    "company_name": "Metropolitan Transportation Authority",
-    "company_url": "https://simplify.jobs/c/Metropolitan-Transportation-Authority",
-    "title": "Application Developer Analyst Levels 1–2",
-    "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oHP8AfwY?nl=1&nl=1&fr=false",
-    "locations": [
-      "Jamaica, Queens, NY"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795570395,
-    "date_updated": 1795570574,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$27–$43/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
       "Software Engineering"
