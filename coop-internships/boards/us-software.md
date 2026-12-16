@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 19:01 ET
+**729 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Bright Machines | Robotics Engineer Intern | Burlingame, CA |  |  | \$40–\$45/hr | 2026-12-15 | [Apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) |
+| Allen Lund Company | Data Integrity Intern | Orlando, FL |  |  |  | 2026-12-15 | [Apply](https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern) |
+| 🔥 Meta | Research Intern - Machine Perception for Input and Interaction | Sunnyvale, CA |  |  | \$44–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/2621256928341063) |
 | Ralliant | AI Product Quality & Innovation Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-15 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) |
 | APEX Analytix | AI Engineer Intern | Greensboro, NC |  |  |  | 2026-12-15 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7) |
 | 🔥 Microsoft | Research Intern - AI GPU Optimization for Inference | Redmond, WA |  |  | \$39.29–\$84.29/hr | 2026-12-15 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138831) |
@@ -35,14 +38,17 @@ Software, data, and AI co-ops and internships in the United States.
 | WSP | Advanced Energy Intern | Clifton Park, NY |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952) |
 | Carnival Corporation | Casino Marketing Analytics & AI Automation Intern | Seattle, WA, Miami, FL (+2) | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
 | Air Space Intelligence | Software Engineer Intern | Boston, MA | Summer 2027 | US clearance |  | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true) |
+| Angi | AI Data Engineering Intern | Remote in USA | Winter/Spring 2027 |  | \$25–\$30/hr | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true) |
 | Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ | Summer 2027 |  | \$30/hr | 2026-12-14 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
 | CACI | Application Developer Intern | King George, VA | Summer 2027 | US clearance | \$21–\$42/hr | 2026-12-14 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) |
 | CACI | Software Development/Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$19–\$38/hr | 2026-12-14 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) |
 | CrowdStrike | Rev Ops Launch Intern - Summer 2027 | Sunnyvale, CA | Summer 2027 | US work auth | \$22–\$30/hr | 2026-12-14 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) |
 | General Dynamics Mission Systems | Software Engineer Intern | Dedham, MA |  | US clearance, US citizenship, No sponsorship | \$22–\$29/hr | 2026-12-14 | [Apply](https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false) |
+| Gordon Food Service | Category Support Intern | Wyoming, MI |  | US work auth |  | 2026-12-14 | [Apply](https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/NA-Category-Support-Intern_R-58892) |
 | M&T Bank | Corporate Summer Internship Program - Mortgage Servicing Analytics Intern | Amherst, NY | Summer | No sponsorship | \$18–\$28/hr | 2026-12-14 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326) |
 | Ohio State University | Student Assistant 2 Intern - Agricultural, Environmental and Development Economics | Columbus, OH |  |  |  | 2026-12-14 | [Apply](https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Student-Assistant-2---AEDE_R164388-1) |
 | ORAU | Applied Super Intelligence Intern - SI | Oak Ridge, TN |  |  | \$18.63–\$24.91/hr | 2026-12-14 | [Apply](https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false) |
+| Pennsylvania State University | Undergraduate Research Assistant Intern | University Park, State College, PA |  |  |  | 2026-12-14 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Undergraduate-Research-Assistant---Rajabipour_REQ_0000085044-1) |
 | 🔥 Shield AI | Software Engineer Co-op - Hardware Test | Seattle, WA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) |
 | Unisys | Software Engineer Intern | Eagan, MN |  | US work auth |  | 2026-12-14 | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) |
 | University of Arkansas | Student Cloud Data Integration and Infrastructure Analytics Intern | Fayetteville, AR |  | No sponsorship, US work auth | \$15/hr | 2026-12-14 | [Apply](https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1) |
@@ -325,7 +331,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) |
 | Tactile Medical | Digital Firmware Engineer Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) |
 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | Summer 2027 | US citizenship | \$23.15–\$40.22/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
-| TerraPower | AI Developer Intern - Finance | Bellevue, WA | Summer 2027 | US citizenship | \$23.15–\$40.22/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
 | Tactile Medical | Data Analytics Intern - Enablement | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
 | Auburn University | Student Web Assistant Intern | Auburn, AL |  |  | \$12/hr | 2026-12-04 | [Apply](https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us) |
 | Ralliant | Software Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-04 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383) |

@@ -4,18 +4,18 @@ Co-op, internship, new-grad, and hackathon listings in the United States and Can
 
 <!-- LISTINGS:START -->
 
-**1640 open listings** · newest first · Updated 2026-12-15 19:01 ET
+**1654 open listings** · newest first · Updated 2026-12-15 19:11 ET
 
 Internships are removed after **30 days** and new-grad roles after **60 days**, or sooner if the posting closes. Roles open in both countries appear on both country pages.
 
 | Board | Open |
 | ----- | ---- |
 | [Canada — Software internships](boards/canada-software.md) | 134 |
-| [United States — Software internships](boards/us-software.md) | 724 |
+| [United States — Software internships](boards/us-software.md) | 729 |
 | [Canada — Other internships](boards/canada-other.md) | 23 |
-| [United States — Other internships](boards/us-other.md) | 262 |
+| [United States — Other internships](boards/us-other.md) | 267 |
 | [Canada — Software new grad](boards/canada-new-grad.md) | 48 |
-| [United States — Software new grad](boards/us-new-grad.md) | 460 |
+| [United States — Software new grad](boards/us-new-grad.md) | 464 |
 | [Hackathons and innovation challenges](boards/hackathons.md) | 21 (1 Waterloo first) |
 | [Early undergrad programs](boards/programs.md) | 3 |
 

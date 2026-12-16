@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**460 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 19:01 ET
+**464 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,12 +10,16 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 ManTech | Associate Software Engineer | Fort Meade, MD |  | US clearance, No sponsorship | \$37–\$62/hr | 2026-12-15 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67589) |
+| 🔥 ManTech | Associate Software Engineer | Fort Meade, MD |  | US clearance, No sponsorship | \$37–\$62/hr | 2026-12-15 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67590) |
 | 🔥 Roblox | Software Engineer – Early Career | San Mateo, CA |  | No sponsorship | \$74/hr | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
 | 🔥 Roblox | Frontend Software Engineer – Early Career | San Mateo, CA |  | No sponsorship | \$74/hr | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
 | 🔥 Roblox | Machine Learning Engineer – Early Career | San Mateo, CA |  | No sponsorship | \$74/hr | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 | 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-15 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352974) |
 | 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-15 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352976) |
 | 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-15 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352953) |
+| 🔥 Impiricus | Software Engineer | Remote in USA, Atlanta, GA |  |  | \$48–\$55/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) |
+| 🔥 SpaceX | Full Stack Software Engineer (CI/CD) - CI/CD | Hawthorne, CA |  | US citizenship, US person, No sponsorship | \$65–\$94/hr | 2026-12-15 | [Apply](https://boards.greenhouse.io/spacex/jobs/8987261002) |
 | L3Harris Technologies | Associate Software Engineer New Grad | Salt Lake City, UT |  |  |  | 2026-12-15 | [Apply](https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors) |
 | DMC Engineering | Entry Level Software Engineer | Seattle, WA, Chicago, IL |  | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008) |
 | 🔥 RFA Engineering | Embedded Software Engineer | Chillicothe, IL, East Peoria, IL |  | No sponsorship, US work auth | \$36–\$55/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=40830bfe-9cb5-4e46-ab8f-c59fac436833) |
@@ -44,6 +48,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Motorola Solutions | Embedded Software Engineer | Schaumburg, IL |  | US clearance, US citizenship, No sponsorship | \$32–\$46/hr | 2026-12-14 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Embedded-Software-Engineer_R71727) |
 | 🔥 Nordson | Software Engineer 1 | Carlsbad, CA |  |  | \$41.65–\$62.40/hr | 2026-12-14 | [Apply](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) |
 | Peraton | Physical Scientist/Software Developer | John C. Stennis Space Center, MS |  | US clearance, US citizenship, No sponsorship | \$25–\$39/hr | 2026-12-14 | [Apply](https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false) |
+| 🔥 Tandem Diabetes Care | Embedded Software Engineer 1 | United States |  | No sponsorship, US work auth | \$40.38–\$50.53/hr | 2026-12-14 | [Apply](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1) |
 | Trinzic | Junior Software Engineer | Beavercreek, OH |  | US clearance | \$38–\$48/hr | 2026-12-14 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261) |
 | Vermeer | IT Software Engineer | Remote in USA |  |  |  | 2026-12-14 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
 | 🔥 Qualcomm | Engineer – Modem Technologies - Modem Technologies Software | San Diego, CA |  | No sponsorship | \$55–\$83/hr | 2026-12-14 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722650952) |
@@ -93,7 +98,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Oracle | Application Software Engineer 1 | United States |  |  | \$29–\$64/hr | 2026-12-09 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) |
 | Amentum | Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer | Huntsville, AL |  | US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) |
 | 🔥 Broadview Federal Credit Union | AI Context Engineer | Albany, NY |  |  | \$40–\$51/hr | 2026-12-09 | [Apply](https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1) |
-| 🔥 Entrust | Software Developer 1 | Shakopee, MN |  |  | \$36–\$52/hr | 2026-12-09 | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517) |
 | 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-09 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189505) |
 | Sinclair | Associate Engineer - Software Development | Seattle, WA |  | No sponsorship | \$44/hr | 2026-12-09 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) |
 | Global Lending Services | Software Developer | Greenville, SC |  | US work auth |  | 2026-12-09 | [Apply](https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98/apply) |

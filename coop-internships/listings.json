@@ -1,5 +1,241 @@
 [
   {
+    "id": "8863af05-0bea-4830-bf97-9dfede34987a",
+    "company_name": "Bright Machines",
+    "company_url": "https://simplify.jobs/c/Bright-Machines",
+    "title": "Robotics Engineer Intern",
+    "url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply",
+    "locations": [
+      "Burlingame, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797378913,
+    "date_updated": 1797379064,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$40–$45/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Robotics & Autonomous Systems",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "c0a71a17-bd6b-4da7-ad9e-15afe59ee9a2",
+    "company_name": "Allen Lund Company",
+    "company_url": "https://simplify.jobs/c/Allen-Lund-Company",
+    "title": "Data Integrity Intern",
+    "url": "https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern",
+    "locations": [
+      "Orlando, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797378581,
+    "date_updated": 1797378661,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "88acbb15-5365-4182-88cf-3b2d8c9e4286",
+    "company_name": "Meta",
+    "company_url": "https://simplify.jobs/c/Meta",
+    "title": "Optical Engineer Intern - Display Systems Engineering",
+    "url": "https://www.metacareers.com/jobs/1468763265366666",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797378092,
+    "date_updated": 1797378151,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "2c5628e3-a42b-432b-9324-fa1d9e2db827",
+    "company_name": "Meta",
+    "company_url": "https://simplify.jobs/c/Meta",
+    "title": "Research Intern - Machine Perception for Input and Interaction",
+    "url": "https://www.metacareers.com/jobs/2621256928341063",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797378090,
+    "date_updated": 1797378126,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$44–$73/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Computer Vision",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "3dd56665-531f-44ad-abc4-56a93b2d9f2f",
+    "company_name": "nLIGHT",
+    "company_url": "https://simplify.jobs/c/NLIGHT",
+    "title": "Electrical Engineering Intern",
+    "url": "https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false",
+    "locations": [
+      "Camas, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797377967,
+    "date_updated": 1797378126,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$26–$28/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship",
+      "US person"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Board & Electronics Design"
+    ]
+  },
+  {
+    "id": "44fa0d1d-bf91-4b45-a7cc-ae38d6ed84a1",
+    "company_name": "ManTech",
+    "company_url": "https://simplify.jobs/c/ManTech",
+    "title": "Associate Software Engineer",
+    "url": "https://mantech.avature.net/en_US/careers/JobDetail/67589",
+    "locations": [
+      "Fort Meade, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797377376,
+    "date_updated": 1797377413,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$37–$62/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "7507bea3-1273-4bb1-a43b-50395c17f1b4",
+    "company_name": "ManTech",
+    "company_url": "https://simplify.jobs/c/ManTech",
+    "title": "Associate Software Engineer",
+    "url": "https://mantech.avature.net/en_US/careers/JobDetail/67590",
+    "locations": [
+      "Fort Meade, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797377375,
+    "date_updated": 1797377413,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$37–$62/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "cefe88a3-ffe6-49bd-90c6-8f3c1e5a3b1b",
     "company_name": "Nokia",
     "company_url": "https://simplify.jobs/c/Nokia",
@@ -281,6 +517,44 @@
     ]
   },
   {
+    "id": "79f212dc-1c24-4d04-95fa-4d3b0daf622d",
+    "company_name": "Neptune Medical",
+    "company_url": "https://simplify.jobs/c/Neptune-Medical",
+    "title": "FPGA and Embedded Vision Engineer Co-op",
+    "url": "https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005",
+    "locations": [
+      "Burlingame, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797374503,
+    "date_updated": 1797378893,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$38–$50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Silicon & ASIC Design",
+      "Hardware Systems Integration"
+    ]
+  },
+  {
     "id": "49998826-c462-4dbb-9373-b2cc2cfd77d6",
     "company_name": "Pacific Northwest National Laboratory",
     "company_url": "https://simplify.jobs/c/Pacific-Northwest-National-Laboratory",
@@ -315,6 +589,38 @@
     "detail_desc_terms": "",
     "functions": [
       "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "f41dd550-f235-4648-9c05-2b8594a6430f",
+    "company_name": "Impiricus",
+    "company_url": "https://simplify.jobs/c/Impiricus",
+    "title": "Software Engineer",
+    "url": "https://job-boards.greenhouse.io/impiricus/jobs/5511994008",
+    "locations": [
+      "Remote in USA",
+      "Atlanta, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797371063,
+    "date_updated": 1797377944,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$48–$55/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
     ]
   },
   {
@@ -487,6 +793,41 @@
     "functions": [
       "Applied Machine Learning",
       "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "ed6aec39-22be-415b-9bd0-3e1d27c07473",
+    "company_name": "SpaceX",
+    "company_url": "https://simplify.jobs/c/SpaceX",
+    "title": "Full Stack Software Engineer (CI/CD) - CI/CD",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8987261002",
+    "locations": [
+      "Hawthorne, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797364579,
+    "date_updated": 1797377960,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$65–$94/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship",
+      "US person"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
     ]
   },
   {
@@ -2406,6 +2747,42 @@
     ]
   },
   {
+    "id": "7fa0511f-6996-44ee-b5ca-c334415f954d",
+    "company_name": "Angi",
+    "company_url": "https://simplify.jobs/c/Angi",
+    "title": "AI Data Engineering Intern",
+    "url": "https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797292800,
+    "date_updated": 1797377782,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25–$30/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "6ebd2729-e0dd-4f3c-9f29-606be4f2b919",
     "company_name": "Avis Budget Group",
     "company_url": "https://simplify.jobs/c/Avis-Budget-Group",
@@ -2729,6 +3106,42 @@
     ]
   },
   {
+    "id": "de30c2a9-8fbe-431d-bc17-628188365608",
+    "company_name": "Gordon Food Service",
+    "company_url": "https://simplify.jobs/c/Gordon-Food-Service",
+    "title": "Category Support Intern",
+    "url": "https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/NA-Category-Support-Intern_R-58892",
+    "locations": [
+      "Wyoming, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797292800,
+    "date_updated": 1797378854,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "ec697ac1-566a-46c0-a57c-c31fe5575ca5",
     "company_name": "Hewlett Packard Enterprise",
     "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
@@ -2903,6 +3316,79 @@
     ]
   },
   {
+    "id": "6de8ebb2-3123-446b-8488-7757d476470a",
+    "company_name": "Micron Technology",
+    "company_url": "https://simplify.jobs/c/Micron-Technology",
+    "title": "ATE Test Engineer Intern - DRAM",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137",
+    "locations": [
+      "Boise, ID"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797292800,
+    "date_updated": 1797378154,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "50eba3d2-0bed-471d-a7bf-574e0fae074d",
+    "company_name": "Micron Technology",
+    "company_url": "https://simplify.jobs/c/Micron-Technology",
+    "title": "HBM Component Validation Intern",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814",
+    "locations": [
+      "Boise, ID"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797292800,
+    "date_updated": 1797378155,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
     "id": "d51ac7ba-1adb-449b-b643-897fb4096769",
     "company_name": "MiniMed",
     "company_url": "https://simplify.jobs/c/MiniMed",
@@ -3062,6 +3548,38 @@
     "detail_desc_terms": "",
     "functions": [
       "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "044e35c3-8534-456b-bcc2-1d0baa6c2476",
+    "company_name": "Pennsylvania State University",
+    "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
+    "title": "Undergraduate Research Assistant Intern",
+    "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Undergraduate-Research-Assistant---Rajabipour_REQ_0000085044-1",
+    "locations": [
+      "University Park, State College, PA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797292800,
+    "date_updated": 1797377777,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
       "Software Engineering"
     ]
   },
@@ -3277,6 +3795,41 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "8e903498-9152-4b0c-b91d-d3639d0b9203",
+    "company_name": "Tandem Diabetes Care",
+    "company_url": "https://simplify.jobs/c/Tandem-Diabetes-Care",
+    "title": "Embedded Software Engineer 1",
+    "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1",
+    "locations": [
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797292800,
+    "date_updated": 1797379038,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$40.38–$50.53/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
     ]
   },
   {
@@ -13240,37 +13793,6 @@
       "Data Engineering",
       "Data & Analytics",
       "Business Intelligence"
-    ]
-  },
-  {
-    "id": "ef3033ff-c283-4c79-bfd0-d7e52d324f92",
-    "company_name": "Entrust",
-    "company_url": "https://simplify.jobs/c/Entrust",
-    "title": "Software Developer 1",
-    "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517",
-    "locations": [
-      "Shakopee, MN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796860800,
-    "date_updated": 1796944371,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$36–$52/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Desktop Application Development",
-      "Software Engineering"
     ]
   },
   {
@@ -23590,43 +24112,6 @@
     ],
     "detail_desc_terms": "",
     "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "b3ddfe2a-6c3c-4af3-a41f-84b7188f6f29",
-    "company_name": "TerraPower",
-    "company_url": "https://simplify.jobs/c/TerraPower",
-    "title": "AI Developer Intern - Finance",
-    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796420948,
-    "date_updated": 1796428814,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$23.15–$40.22/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
       "Software Engineering"
     ]
   },

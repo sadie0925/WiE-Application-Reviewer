@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 19:01 ET
+**267 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,7 +10,10 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Meta | Optical Engineer Intern - Display Systems Engineering | Redmond, WA |  |  |  | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/1468763265366666) |
+| nLIGHT | Electrical Engineering Intern | Camas, WA | Summer 2027 | US citizenship, US person, No sponsorship | \$26–\$28/hr | 2026-12-15 | [Apply](https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false) |
 | Nokia | TRX Engineer Co-op | Dallas, TX | Winter/Spring 2027 |  | \$20.10–\$36.80/hr | 2026-12-15 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616) |
+| Neptune Medical | FPGA and Embedded Vision Engineer Co-op | Burlingame, CA | Winter/Spring 2027 |  | \$38–\$50/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005) |
 | Pacific Northwest National Laboratory | NSIP Undergraduate Intern - Physical Detection Systems & Deployment | Seattle, WA, Richland, WA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$17.13–\$27.02/hr | 2026-12-15 | [Apply](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us) |
 | onsemi | Mask Design Automation Intern | Allen, TX | Summer 2027 |  |  | 2026-12-15 | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474) |
 | Akamai Technologies | Product Management Intern | Remote in USA | Summer 2027 |  |  | 2026-12-15 | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) |
@@ -24,6 +27,8 @@ Other co-ops and internships in the United States (not software).
 | Carnival Corporation | Ecommerce Product Intern | Fort Lauderdale, FL | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
 | GE Vernova | Product Management Leadership Program Intern | Schenectady, NY | Summer 2027 | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) |
 | GE Vernova | Product Management Leadership Program Intern | Schenectady, NY | Summer 2027 | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2) |
+| Micron Technology | ATE Test Engineer Intern - DRAM | Boise, ID |  | US work auth |  | 2026-12-14 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137) |
+| Micron Technology | HBM Component Validation Intern | Boise, ID |  | US work auth |  | 2026-12-14 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814) |
 | Samsung | Product Management Intern | Plano, TX |  | No sponsorship |  | 2026-12-14 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) |
 | 🔥 Skydio | Camera Systems Engineering Intern | San Mateo, CA | Summer 2027 | US work auth | \$47–\$70/hr | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true) |
 | 🔥 Keysight Technologies | R&D Hardware Engineering Intern | Santa Clara, CA |  | US citizenship, US person, No sponsorship | \$35.96–\$58.88/hr | 2026-12-14 | [Apply](https://jobs.keysight.com/jobs/61623?icims=1&lang=en-us) |
