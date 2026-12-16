@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**729 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 19:11 ET
+**731 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| WPS Health Solutions | Data Analyst Intern | Madison, WI | Summer 2027 |  | \$23/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
 | Bright Machines | Robotics Engineer Intern | Burlingame, CA |  |  | \$40–\$45/hr | 2026-12-15 | [Apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) |
 | Allen Lund Company | Data Integrity Intern | Orlando, FL |  |  |  | 2026-12-15 | [Apply](https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern) |
 | 🔥 Meta | Research Intern - Machine Perception for Input and Interaction | Sunnyvale, CA |  |  | \$44–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/2621256928341063) |
@@ -50,6 +51,7 @@ Software, data, and AI co-ops and internships in the United States.
 | ORAU | Applied Super Intelligence Intern - SI | Oak Ridge, TN |  |  | \$18.63–\$24.91/hr | 2026-12-14 | [Apply](https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false) |
 | Pennsylvania State University | Undergraduate Research Assistant Intern | University Park, State College, PA |  |  |  | 2026-12-14 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Undergraduate-Research-Assistant---Rajabipour_REQ_0000085044-1) |
 | 🔥 Shield AI | Software Engineer Co-op - Hardware Test | Seattle, WA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) |
+| Trinzic | Planetary Sampling Automation Development Intern | Mountain View, CA |  |  | \$25–\$37/hr | 2026-12-14 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Planetary-Sampling-Automation-Development-Internship_R3002285-1) |
 | Unisys | Software Engineer Intern | Eagan, MN |  | US work auth |  | 2026-12-14 | [Apply](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575422) |
 | University of Arkansas | Student Cloud Data Integration and Infrastructure Analytics Intern | Fayetteville, AR |  | No sponsorship, US work auth | \$15/hr | 2026-12-14 | [Apply](https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1) |
 | Commonwealth of Massachusetts | Environmental, Social, and Governance Co-op - Social | Boston, MA | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TY) |
