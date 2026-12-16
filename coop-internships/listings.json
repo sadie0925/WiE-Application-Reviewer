@@ -58284,36 +58284,5 @@
     "functions": [
       "Software Engineering"
     ]
-  },
-  {
-    "id": "4b7d9212-ac43-4c9a-8377-465403c23615",
-    "company_name": "Faraday Future",
-    "company_url": "https://simplify.jobs/c/Faraday-Future",
-    "title": "SDK Platform Engineer",
-    "url": "https://job-boards.greenhouse.io/faradayfuture/jobs/8036218003",
-    "locations": [
-      "El Segundo, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792199187,
-    "date_updated": 1792199374,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$38–$58/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
   }
 ]
