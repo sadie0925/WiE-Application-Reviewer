@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**466 open** · newest first · removed when closed or after 60 days · Updated 2026-12-15 22:40 ET
+**465 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 00:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -195,7 +195,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Coco Robotics | System Software Engineer | Palo Alto, CA, United States |  |  |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true) |
 | 🔥 FullStory | Data Engineer | Atlanta, GA |  |  | \$55–\$60/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/fullstory/90e5e445-c726-4a0a-95eb-6787ca809ce0/application?embed=true) |
 | PowerSchool Group | Associate Software Engineer | Plano, TX |  |  | \$28–\$44/hr | 2026-11-30 | [Apply](https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false) |
-| 🔥 Rolls-Royce | Test and Measurement Software Engineer | Indianapolis, IN |  | US citizenship, No sponsorship | \$32–\$52/hr | 2026-11-30 | [Apply](https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Indianapolis/Test-and-Measurement-Software-Engineer_JR6163350) |
 | 🔥 Scout AI | Software Engineer New Grad - Agent Harnessing | Sunnyvale, CA |  | US clearance, No sponsorship, US work auth | \$65–\$91/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true) |
 | Varsity Brands | Full Stack Developer | Farmers Branch, TX, Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://careers.varsitybrands.com/global/en/job/JR114516) |
 | TOGA Technology | Junior AI Engineer | Naperville, IL |  |  | \$24–\$31/hr | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285) |
