@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**731 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 02:11 ET
+**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 02:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -105,8 +105,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Global Partners | Data Science Intern | Newton, MA | Summer 2027 |  | \$18/hr | 2026-12-13 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) |
 | Global Partners | IT Retail Level 2 Support Intern | Newton, MA | Summer 2027 |  |  | 2026-12-13 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) |
 | Intel | Software Engineer Intern | Hillsboro, OR |  | No sponsorship | \$46/hr | 2026-12-13 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009) |
-| Invenergy | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$22–\$25/hr | 2026-12-13 | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) |
-| Invenergy | Data Engineer Intern - Operations Engineering | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$22–\$27/hr | 2026-12-13 | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) |
 | KION Group | Quality Intern | Grand Rapids, MI |  |  | \$21–\$23/hr | 2026-12-13 | [Apply](https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334) |
 | KION Group | Quality Intern | Grand Rapids, MI |  |  | \$21–\$23/hr | 2026-12-13 | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334-1) |
 | KLA | Software Engineer Intern - Tooling Analytics & Automation | Ann Arbor, MI, Phoenix, AZ |  | No sponsorship, US work auth | \$29–\$42/hr | 2026-12-13 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1) |
@@ -157,8 +155,6 @@ Software, data, and AI co-ops and internships in the United States.
 | CarMax | Technology Intern | Atlanta, GA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466) |
 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Associate Intern | Falls Church, VA | Summer 2026 | US citizenship, No sponsorship | \$25.50–\$34.50/hr | 2026-12-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2) |
 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Associate Intern | Falls Church, VA | Summer 2026 | US citizenship, No sponsorship | \$25.50–\$34.50/hr | 2026-12-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1) |
-| KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) |
-| KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-1) |
 | Philadelphia Gas Works | Data Science Intern - Engineering Services | Philadelphia, PA | Summer 2027 |  | \$16–\$21/hr | 2026-12-10 | [Apply](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) |
 | Rescale | Software Engineer Intern - Agent Platform | Remote in USA |  |  | \$48.35/hr | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true) |
 | T-Mobile | Fintech Platforms Software Engineer Intern | Frisco, TX | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-10 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594) |
@@ -169,7 +165,6 @@ Software, data, and AI co-ops and internships in the United States.
 | The Clearing House | Real-Time Payments Intern | Winston-Salem, NC | Summer 2027 |  |  | 2026-12-10 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259) |
 | Veradigm | Software Development Intern | Raleigh, NC | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267) |
 | Western Governors University | Software Product Intern | Salt Lake City, UT |  | No sponsorship, US work auth | \$29.32–\$43.99/hr | 2026-12-10 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) |
-| Zebra Technologies | Software Engineer Intern | Lincolnshire, IL | Summer 2027 | No sponsorship, US work auth | \$33–\$40.50/hr | 2026-12-10 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651) |
 | Hyundai Motor Company | ADAS Perception & Machine Learning Engineering Intern | Superior Township, MI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) |
 | Pacific Northwest National Laboratory | Post Bachelors Research Associate Intern - Embedded Systems Engineer | Richland, WA |  | US clearance, US citizenship, No sponsorship | \$27.50–\$35.77/hr | 2026-12-10 | [Apply](https://careers.pnnl.gov/jobs/12133?icims=1&lang=en-us) |
 | Synopsys | Hardware-Assisted Verification & Agentic AI Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://synopsys.avature.net/careers/JobDetail/20029) |
@@ -205,7 +200,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Hewlett Packard Enterprise | Cloud Developer Intern | Sunnyvale, CA |  |  | \$35–\$46/hr | 2026-12-09 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) |
-| LabCorp | Tax, Treasury & Risk Management Data Science & Analytics Intern - Treasury & Risk Management - Data Science & Analytics | Research Triangle Park, Durham, NC, Burlington, NC | Winter/Spring 2027 | No sponsorship |  | 2026-12-09 | [Apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722) |
 | Menasha | Data Analyst Intern | Neenah, WI |  |  |  | 2026-12-09 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500) |
 | Menasha | Data Analytics Intern | Neenah, WI | Winter/Spring 2027, Summer 2027 |  |  | 2026-12-09 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535) |
 | Motorola Solutions | Embedded Software Intern | Schaumburg, IL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) |

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**463 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 02:11 ET
+**462 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 02:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -331,7 +331,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Bask Health | Backend Engineer New Grad | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/472CF47F60/apply) |
 | Bask Health | Product Engineer New Grad | Remote in USA |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply) |
 | 🔥 Rubrik | Software Engineer - Virtual Platform | Palo Alto, CA |  |  | \$63–\$95/hr | 2026-11-11 | [Apply](https://www.rubrik.com/company/careers/departments/job.8351288?gh_jid=8351288) |
-| edmentum | Software Engineer 1 | Bloomington, MN |  |  | \$38–\$48/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/edmentum/jobs/6255572004) |
 | 🔥 Self Financial | Associate Software Engineer | Austin, TX |  | US citizenship, No sponsorship | \$50–\$62/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/selffinancial/jobs/6255478004) |
 | 🔥 Avante | Product Engineer - Agent Experience | Seattle, WA |  |  | \$55–\$79/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/avante/jobs/4502314009) |
 | 🔥 SharkNinja | Forward Deployed Engineer - Entry Level - THE FIN | Needham, MA |  |  | \$46–\$60/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006) |
