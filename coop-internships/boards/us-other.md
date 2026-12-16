@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**274 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 17:41 ET
+**273 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -187,7 +187,6 @@ Other co-ops and internships in the United States (not software).
 | Rambus | System Validation Engineering Intern | San Jose, CA |  |  |  | 2026-11-29 | [Apply](https://careers-rambus.icims.com/jobs/23431/job?mobile=true&needsRedirect=false) |
 | Rockwell Automation | Hardware Engineer Intern - Power Motion | Mequon, WI, Eden Prairie, MN |  | No sponsorship, US work auth | \$22–\$40/hr | 2026-11-29 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-1) |
 | Rockwell Automation | Hardware Engineer Intern - Power Motion | Mequon, WI, Eden Prairie, MN |  | No sponsorship, US work auth | \$22–\$40/hr | 2026-11-29 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-2) |
-| Signet Jewelers | Business Analyst Intern | Akron, OH | Summer 2027 |  | \$18–\$19.50/hr | 2026-11-29 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Intern--Remote-_REQ_84702) |
 | Trimble | Electrical Engineer Intern | Dayton, OH |  |  | \$21.39–\$26.73/hr | 2026-11-29 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162) |
 | General Dynamics Mission Systems | Electrical Design Engineer-Hardware Intern | Pittsfield, MA |  | US clearance, US citizenship, No sponsorship | \$26–\$29.25/hr | 2026-11-27 | [Apply](https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false) |
 | Total Quality Logistics | Product Management Intern | Cincinnati, OH | Summer 2027 | No sponsorship | \$17/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) |

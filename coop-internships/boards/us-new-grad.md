@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**464 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 17:41 ET
+**462 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -134,7 +134,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Little Caesars Enterprises | Applied AI Engineer 1 | Detroit, MI |  | US work auth |  | 2026-12-07 | [Apply](https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639) |
 | 🔥 Peraton | Software Engineer Associate | Herndon, VA |  | US clearance, US citizenship, No sponsorship | \$32–\$51/hr | 2026-12-07 | [Apply](https://careers-peraton.icims.com/jobs/182597/job?mobile=true&needsRedirect=false) |
 | 🔥 Apple | Home Energy Software Engineer | Cupertino, CA |  |  | \$72–\$133/hr | 2026-12-07 | [Apply](https://jobs.apple.com/en-us/details/200693245) |
-| 🔥 DHI Group | Associate Software Engineer | Des Moines, IA, Remote in USA (+1) |  |  | \$38–\$53/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) |
 | Nebo | Entry-Level Full Stack Engineering | Atlanta, GA |  |  |  | 2026-12-07 | [Apply](https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship) |
 | State of Montana | Software Developer | Helena, MT |  |  |  | 2026-12-07 | [Apply](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142998) |
 | 🔥 SpaceX | Full Stack Software Engineer - Components - Software Tools | Hawthorne, CA |  | US citizenship, US person | \$60–\$94/hr | 2026-12-07 | [Apply](https://boards.greenhouse.io/spacex/jobs/8974631002) |
@@ -189,7 +188,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 NewsBreak | Data Infrastructure Engineer New Grad | Mountain View, CA |  |  | \$65–\$77/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006) |
 | Resultant | Junior Data Engineer - Databricks | Indianapolis, IN |  |  |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Resultant/744000164646320) |
 | 🔥 Verkada | Embedded Software Engineer New Grad | San Mateo, CA |  | Sponsors | \$58–\$67/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) |
-| Gruve | Junior Full Stack Developer | Remote in USA |  | US citizenship, No sponsorship | \$34–\$38/hr | 2026-12-01 | [Apply](https://gruve.ai/careers/?gh_jid=5496553008) |
 | Sparksoft | Junior Software Engineer | Columbia, MD |  |  | \$29–\$31/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007) |
 | ASRC Federal | Full Stack Developer | Egg Harbor Township, NJ |  | US clearance, US citizenship, No sponsorship |  | 2026-12-01 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32234) |
 | Meyer Distributing | Junior Full Stack Developer | Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129) |
