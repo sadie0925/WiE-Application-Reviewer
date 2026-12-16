@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**460 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 08:11 ET
+**459 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 09:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -196,7 +196,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | TOGA Technology | Junior AI Engineer | Naperville, IL |  |  | \$24–\$31/hr | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285) |
 | 🔥 Amazon | Software Developer Engineer | San Jose, CA |  |  |  | 2026-11-30 | [Apply](https://amazon.jobs/en/jobs/10616800/software-dev-engineer) |
 | 🔥 Booz Allen | Software Engineer | Rome, NY |  | US clearance | \$25–\$52/hr | 2026-11-29 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410) |
-| CAE | Software Engineer | Dayton, OH |  | US clearance, US citizenship, No sponsorship |  | 2026-11-29 | [Apply](https://cae.wd3.myworkdayjobs.com/career/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1) |
 | Chewy | Software Engineer 2 | Boston, MA |  |  |  | 2026-11-29 | [Apply](https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-II_R31648-1) |
 | 🔥 Eide Bailly | AI Engineer | Remote in USA |  | No sponsorship, US work auth | \$43–\$60/hr | 2026-11-29 | [Apply](https://eb-eidebailly.icims.com/jobs/10092/job?mobile=true&needsRedirect=false) |
 | 🔥 Marvell | Software/Firmware Engineer – Early Career | Santa Clara, CA |  | US citizenship | \$45–\$68/hr | 2026-11-29 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2) |
