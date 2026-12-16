@@ -51383,6 +51383,44 @@
     ]
   },
   {
+    "id": "88be1e49-fd4a-47e7-b619-2ae077b5a9b4",
+    "company_name": "State Street",
+    "company_url": "https://simplify.jobs/c/State-Street",
+    "title": "Software Engineer Intern",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241",
+    "locations": [
+      "Quincy, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794873600,
+    "date_updated": 1795826604,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027",
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20–$31/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027",
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "a2c45241-3c90-4ea6-8fe0-afb15cc64580",
     "company_name": "State Street",
     "company_url": "https://simplify.jobs/c/State-Street",

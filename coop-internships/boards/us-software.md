@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**723 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 06:41 ET
+**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 07:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -718,6 +718,7 @@ Software, data, and AI co-ops and internships in the United States.
 | McKesson | CMM Technology Intern | Columbus, OH | Summer 2027 | Citizen/PR only, No sponsorship | \$16.50–\$27.50/hr | 2026-11-16 | [Apply](https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-OH-Columbus/CMM-Technology-Intern---Summer-2027_JR0157549) |
 | Nelnet | Data Analytics Intern | Lincoln, NE |  |  |  | 2026-11-16 | [Apply](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367) |
 | Nissan Global | Battery Modeling Intern | Santa Clara, CA | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-11-16 | [Apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/Battery-Modeling-Intern---Santa-Clara--CA---Spring-2027_R00216727) |
+| State Street | Software Engineer Intern | Quincy, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-11-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241) |
 | State Street | Software Engineer Intern | Quincy, MA | Winter/Spring 2027 |  | \$20–\$31.25/hr | 2026-11-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235) |
 | T.D. Williamson | Software Engineer Intern | Tulsa, OK | Summer 2027 |  |  | 2026-11-16 | [Apply](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014) |
 | University of Texas at Austin | DSR Lab Data Student Assistant Intern | Austin, TX | Winter/Spring 2027 | US work auth | \$15/hr | 2026-11-16 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050038) |
