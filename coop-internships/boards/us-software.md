@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 03:11 ET
+**722 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -168,7 +168,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Hyundai Motor Company | ADAS Perception & Machine Learning Engineering Intern | Superior Township, MI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) |
 | Pacific Northwest National Laboratory | Post Bachelors Research Associate Intern - Embedded Systems Engineer | Richland, WA |  | US clearance, US citizenship, No sponsorship | \$27.50–\$35.77/hr | 2026-12-10 | [Apply](https://careers.pnnl.gov/jobs/12133?icims=1&lang=en-us) |
 | Synopsys | Hardware-Assisted Verification & Agentic AI Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://synopsys.avature.net/careers/JobDetail/20029) |
-| Texas Instruments | Analog IC Design Engineer Intern - AI/ML | Dallas, TX |  |  |  | 2026-12-10 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020320) |
 | IDEMIA | Full Stack Software Engineer Intern | Eden Prairie, MN | Summer 2027 |  | \$25/hr | 2026-12-10 | [Apply](https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false) |
 | John Deere | Student Data Science and Engineering Intern - Data Science and Engineering | Urbandale, IA, Ames, IA |  | No sponsorship | \$15–\$40/hr | 2026-12-10 | [Apply](https://johndeere.eightfold.ai/careers/job/137484901046) |
 | Southwest Power Pool | IT Corporate Applications Internship - Programmer/Developer | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) |
@@ -481,7 +480,6 @@ Software, data, and AI co-ops and internships in the United States.
 | RaceTrac | Software Developer Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-29 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
 | S&T Bank | Analytics Intern - Commercial Banking | United States | Summer 2027 |  | \$15–\$22.21/hr | 2026-11-29 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
 | S&T Bank | Analytics Intern - Consumer Banking | United States | Summer 2027 |  | \$15–\$22.21/hr | 2026-11-29 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
-| Signet Jewelers | AWS Developer Intern | Dallas, TX | Summer 2027 |  | \$18–\$19.50/hr | 2026-11-29 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1) |
 | Signet Jewelers | Developer Intern | Dallas, TX | Summer 2027 |  | \$18–\$19.50/hr | 2026-11-29 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731) |
 | Trimble | Firmware Engineer Intern | Dayton, OH |  |  | \$21.39–\$26.73/hr | 2026-11-29 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) |
 | University Corporation for Atmospheric Research | EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams | Boulder, CO | Summer 2027 | No sponsorship, US work auth | \$23.41/hr | 2026-11-29 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) |
