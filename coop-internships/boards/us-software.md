@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**728 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 14:41 ET
+**726 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 14:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -736,5 +736,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Quest Analytics | Software Engineer Intern - C# - ASP.NET | Overland Park, KS | Summer 2027 | No sponsorship, US work auth |  | 2026-11-16 | [Apply](https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f/apply) |
 | 🔥 Meta | Research Scientist Intern - Intelligent Camera Systems | Redmond, WA |  |  | \$44–\$73/hr | 2026-11-16 | [Apply](https://www.metacareers.com/jobs/971210335715482) |
 | Minitab | Software Engineer Intern | State College, PA |  | No sponsorship, US work auth |  | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200708003) |
-| BGE | GIS Intern | Katy, TX |  |  |  | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5483695008) |
-| BGE | GIS Intern | Katy, TX |  | No sponsorship |  | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5483694008) |
