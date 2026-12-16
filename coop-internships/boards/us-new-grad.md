@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**466 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 17:11 ET
+**464 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 17:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -224,13 +224,11 @@ Software engineering new-grad and entry-level roles in the United States.
 | M&T Bank | Technology Development Program - Software Engineering - Commercial Application Development | Buffalo, NY |  | No sponsorship, US work auth | \$29.57–\$43.99/hr | 2026-11-24 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Commercial-Application-Development-_R92468) |
 | M&T Bank | Technology Development Program - Software Engineering - Identity & Risk Technology | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-24 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Identity---Risk-Technology-_R92451) |
 | 🔥 Parallel Web Systems | Early Career Software Engineer - Developer Experience | Palo Alto, CA |  | Sponsors | \$72–\$144/hr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c/application?embed=true) |
-| 🔥 Sonos | Junior Software Development Engineer - Web | Boston, MA, Seattle, WA |  | No sponsorship, US work auth | \$45–\$56/hr | 2026-11-24 | [Apply](https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912) |
 | SAIC | Computer Programmer Level 1 | Oklahoma City, OK |  |  |  | 2026-11-24 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619464) |
 | 🔥 Amazon | Front-End Engineer | Seattle, WA |  |  | \$59/hr | 2026-11-24 | [Apply](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) |
 | 🔥 Rubrik | Software Engineer - Data Protection | Palo Alto, CA |  |  | \$63–\$95/hr | 2026-11-24 | [Apply](https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058) |
 | Dakota Kitchen & Bath | Visual Basic Developer & Systems Support Specialist | Sioux Falls, SD |  |  |  | 2026-11-24 | [Apply](https://dakotakitchen.bamboohr.com/careers/215/) |
 | Peraton | Software Engineer - Ignite Innovator Pgm | Blacksburg, VA |  | US clearance, US citizenship, No sponsorship | \$25–\$39/hr | 2026-11-24 | [Apply](https://peraton.jibeapply.com/jobs/177377?icims=1&lang=en-us) |
-| Garmin | Software Engineer 1 | Chandler, AZ |  |  |  | 2026-11-24 | [Apply](https://careers.garmin.com/jobs/19953?icims=1&lang=en-us) |
 | Datalab USA | Production Programmer – Entry Level SQL Developer | Germantown, MD |  | No sponsorship | \$31–\$36/hr | 2026-11-24 | [Apply](https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply) |
 | 🔥 Serko | Software Engineer 1 | Seattle, WA |  |  | \$43–\$53/hr | 2026-11-24 | [Apply](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) |
 | 🔥 X Development | AI/ML Engineer & Applied Researcher - Early Stage Projects | Mountain View, CA |  |  | \$71–\$106/hr | 2026-11-23 | [Apply](https://x.company/careers/8959513002?gh_jid=8959513002) |

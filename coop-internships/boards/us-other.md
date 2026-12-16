@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**276 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 17:11 ET
+**274 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 17:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -60,7 +60,6 @@ Other co-ops and internships in the United States (not software).
 | Analog Devices | Design Evaluation Engineer Intern | Wilmington, MA |  | US citizenship | \$22–\$41/hr | 2026-12-10 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483) |
 | Base Power | Hardware Engineer Intern | San Carlos, CA |  |  | \$32–\$38/hr | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true) |
 | Elevance Health | Commercial Product Development Intern | Atlanta, GA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) |
-| Torch Technologies | Electrical Engineer Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-10 | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2286) |
 | Hyundai Motor Company | Network/Electrical Validation Engineer Intern | Superior Township, MI | Summer 2027 | US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457637500/?ats=successfactors) |
 | ABB | Computer Engineering Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth | \$20–\$34/hr | 2026-12-09 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) |
 | Analog Devices | Design Verification Engineer Intern | Wilmington, MA, Durham, NC |  | US citizenship |  | 2026-12-09 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966) |
@@ -271,7 +270,6 @@ Other co-ops and internships in the United States (not software).
 | Axos Bank | Product Intern | San Diego, CA | Summer 2026 | US citizenship | \$17.85–\$24.15/hr | 2026-11-17 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5648) |
 | KLA | Marketing Analyst Intern | Milpitas, CA |  |  | \$25–\$28/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Marketing-Analyst-Intern_2642982) |
 | KLA | Marketing Analyst Intern | Milpitas, CA |  |  | \$25–\$28/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Marketing-Analyst-Intern_2642982-1) |
-| Blount Fine Foods | Manufacturing Operations Analytics Intern | Fall River, MA |  |  | \$19–\$20/hr | 2026-11-17 | [Apply](https://jobs.jobvite.com/blountfinefoods/job/oBf3Afwd?nl=1&nl=1&fr=false) |
 | Schneider Electric | Offer Management Intern | Boston, MA, Foxborough, MA | Summer 2026 |  | \$23–\$27.50/hr | 2026-11-17 | [Apply](https://se.jibeapply.com/jobs/141204?icims=1&lang=en-us) |
 | Deeplocal | Engineering Intern | Pittsburgh, PA | Summer 2027 |  | \$25–\$33/hr | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8395842) |
 | Rivian | ADAS HW Systems Validation Intern - ADAS HW Systems Validation | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-11-17 | [Apply](https://careers.rivian.com/jobs/36514?icims=1&lang=en-us) |

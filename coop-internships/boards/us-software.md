@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**732 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 17:11 ET
+**729 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 17:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -204,8 +204,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Ensign-Bickford Industries | Data and Analytics Intern | Simsbury, CT | Summer 2027 |  | \$19.29–\$22/hr | 2026-12-09 | [Apply](https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Data-and-Analytics-Intern_REQ107687) |
 | Excellus BCBS | College Intern - AI Engineering | Rochester, NY, De Witt, NY (+4) | Winter/Spring 2027 |  | \$18–\$20/hr | 2026-12-09 | [Apply](https://lthc.wd1.myworkdayjobs.com/ExcellusBCBSCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2) |
 | General Dynamics Information Technology | Cloud Developer Intern | Falls Church, VA | Summer 2027 | US citizenship, No sponsorship | \$22.26–\$25.30/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3) |
-| General Dynamics Information Technology | Data Analytics Associate Internship | Chantilly, VA | Summer 2027 | US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857) |
-| General Dynamics Information Technology | Software Development Intern | Chantilly, VA | Summer 2027 | US citizenship, No sponsorship | \$22.95–\$31.05/hr | 2026-12-09 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859) |
 | General Dynamics Mission Systems | Systems Engineer Intern | Dedham, MA |  |  | \$27.50–\$30.70/hr | 2026-12-09 | [Apply](https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false) |
 | Hewlett Packard Enterprise | Cloud Developer Intern | Sunnyvale, CA |  |  | \$35–\$46/hr | 2026-12-09 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) |
@@ -313,7 +311,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Cooper Standard | AI & Digital Tools Intern - Fluids Product Development | Northville, MI | Summer 2027 |  |  | 2026-12-06 | [Apply](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594) |
 | Crane Co. | Software Engineer Intern | Saddle Brook, NJ |  |  | \$25/hr | 2026-12-06 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045) |
 | Firefly Aerospace | Software Engineering Intern | Cedar Park, TX | Summer 2027 | US citizenship, US person |  | 2026-12-06 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491) |
-| G2 | AI Engineering Intern | Chicago, IL | Winter/Spring 2027 |  | \$24/hr | 2026-12-06 | [Apply](https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537/application?embed=true) |
 | 🔥 KLA | AI and Machine Learning Engineering Intern - Multiple Teams | Milpitas, CA |  |  | \$37–\$58/hr | 2026-12-06 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389) |
 | 🔥 KLA | AI and Machine Learning Engineering Intern - Multiple Teams | Milpitas, CA |  |  | \$37–\$58/hr | 2026-12-06 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985) |
