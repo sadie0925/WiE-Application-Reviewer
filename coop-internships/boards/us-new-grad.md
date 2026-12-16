@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**458 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 13:41 ET
+**457 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 14:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -110,7 +110,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 ByteDance | Software Engineer Graduate - GPU Resource Efficiency | San Jose, CA |  |  | \$62–\$152/hr | 2026-12-09 | [Apply](https://jobs.bytedance.com/en/position/7717152533458979125/detail) |
 | 🔥 NewsBreak | Data Infrastructure Engineer New Grad | Mountain View, CA |  |  | \$65–\$75/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4735078006) |
 | 🔥 Caterpillar | Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering | Peoria, IL, Dallas, TX |  | No sponsorship | \$43–\$70/hr | 2026-12-08 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026) |
-| Elanco | Graduate Engineer – AI Enablement & Platform Engineering | Indianapolis, IN |  |  |  | 2026-12-08 | [Apply](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Analyst-Business-Support-IT_R0028231-1) |
 | 🔥 Intel | Software Application Development Engineer | Hillsboro, OR |  |  | \$41–\$80/hr | 2026-12-08 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887) |
 | 🔥 Salesforce | AI Builder New Grad - Emerging Talent | Chicago, IL | Summer 2027 |  | \$49/hr | 2026-12-08 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
 | 🔥 Salesforce | AI Builder New Grad - Emerging Talent | Chicago, IL | Summer 2027 |  | \$49/hr | 2026-12-08 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
