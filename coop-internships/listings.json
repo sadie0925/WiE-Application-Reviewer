@@ -5154,44 +5154,6 @@
     ]
   },
   {
-    "id": "3f8e24b6-587a-426e-b009-62779ddbf3be",
-    "company_name": "Crocs",
-    "company_url": "https://simplify.jobs/c/Crocs",
-    "title": "Business Intelligence Intern",
-    "url": "https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Business-Intelligence-Intern-CO-80021/1458015800/?ats=successfactors",
-    "locations": [
-      "Broomfield, CO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797292432,
-    "date_updated": 1797292447,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$27/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
     "id": "2137eb52-3096-4ec1-b9c7-f912d1888059",
     "company_name": "TXSE",
     "company_url": "https://simplify.jobs/c/TXSE",
@@ -6206,38 +6168,6 @@
     "functions": [
       "Product Management",
       "Product"
-    ]
-  },
-  {
-    "id": "27733f15-412c-424d-8939-b4d23438c6d4",
-    "company_name": "Xscape Photonics",
-    "company_url": "https://simplify.jobs/c/Xscape-Photonics",
-    "title": "Firmware Development Intern",
-    "url": "https://www.xscapephotonics.com/join-us?gh_jid=4551491009",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797270332,
-    "date_updated": 1797290330,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
     ]
   },
   {
