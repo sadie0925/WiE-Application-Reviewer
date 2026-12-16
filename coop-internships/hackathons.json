@@ -67,6 +67,19 @@
     "source": "mlh"
   },
   {
+    "name": "Cruzhacks",
+    "location": "Santa Cruz, California",
+    "url": "https://cruzhacks.com",
+    "starts_at": "2027-01-15T22:00:00Z",
+    "ends_at": "2027-01-17T20:00:00Z",
+    "deadline_at": "",
+    "deadline_kind": "",
+    "when": "JAN 15 - 17",
+    "status": "Upcoming",
+    "tier": "major",
+    "source": "mlh"
+  },
+  {
     "name": "UofTHacks",
     "location": "Toronto, Ontario",
     "url": "https://uofthacks.com/",
