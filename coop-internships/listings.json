@@ -2851,38 +2851,6 @@
     ]
   },
   {
-    "id": "101315f9-c27d-4ab2-8bf4-111bda2aa65d",
-    "company_name": "Businessolver",
-    "company_url": "https://simplify.jobs/c/Businessolver",
-    "title": "Software Engineer Intern",
-    "url": "https://www.businessolver.com/careers/openings/?gh_jid=8487756",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797352600,
-    "date_updated": 1797363048,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$23/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "ba5b56f2-43a5-4b95-89e9-abff1bc9ad99",
     "company_name": "DMC Engineering",
     "company_url": "https://simplify.jobs/c/DMC-Engineering",
@@ -47004,40 +46972,6 @@
     ]
   },
   {
-    "id": "08996931-0906-4f59-8850-7cebf5991d70",
-    "company_name": "Sanofi",
-    "company_url": "https://simplify.jobs/c/Sanofi",
-    "title": "Digital Graduate Program - Product Analyst - Data and AI Engineer",
-    "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Toronto-ON/XMLNAME-2027-Digital-Graduate-Program--Product-Analyst--Data-and-AI-Engineer_R2876172-1",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795132800,
-    "date_updated": 1795401220,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$42–$66/hr",
-    "detail_auth": [
-      "Canada work auth",
-      "Work auth required"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
-    ]
-  },
-  {
     "id": "955f9057-3b81-448d-8411-92be965c2e8a",
     "company_name": "Sierra Space",
     "company_url": "https://simplify.jobs/c/Sierra-Space",
@@ -56950,39 +56884,6 @@
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "06263188-040c-4beb-918d-ac5cb0924394",
-    "company_name": "Urban Science",
-    "company_url": "https://simplify.jobs/c/Urban-Science",
-    "title": "Associate Software Engineer",
-    "url": "https://careers-urbanscience.icims.com/jobs/5234/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Detroit, MI"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793318400,
-    "date_updated": 1793868841,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },

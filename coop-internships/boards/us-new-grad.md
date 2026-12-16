@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**467 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 16:21 ET
+**466 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -417,7 +417,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | BodySpec | Junior Software Engineer | Austin, TX |  |  | \$34/hr | 2026-10-30 | [Apply](https://bodyspec.applytojob.com/apply/YsrsS9yEg7/Junior-Developer) |
 | Nightwing Intelligence Solutions | Software Developer 2 - System Security | Huntsville, AL |  | US clearance, US citizenship, No sponsorship |  | 2026-10-29 | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-II--System-Security-_JR102207) |
 | 🔥 TSC | Software Engineer 1 | Silver Spring, MD |  | US clearance, US citizenship, No sponsorship | \$40–\$52/hr | 2026-10-29 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Silver-Spring-MD/Software-Engineer-I_JR2898) |
-| Urban Science | Associate Software Engineer | Detroit, MI |  | No sponsorship |  | 2026-10-29 | [Apply](https://careers-urbanscience.icims.com/jobs/5234/job?mobile=true&needsRedirect=false) |
 | 🔥 Amazon | Software Privacy Engineer - Multiple Teams | Bellevue, WA |  |  | \$65–\$88/hr | 2026-10-29 | [Apply](https://amazon.jobs/en/jobs/10592045/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) |
 | 🔥 Waggoner Financial | Software Engineer | Lansing, MI |  |  | \$38–\$58/hr | 2026-10-29 | [Apply](https://apply.workable.com/waggoner-financial/j/ECBC946186/apply) |
 | Allegion | Software Systems Engineer | Indianapolis, IN |  | No sponsorship, US work auth |  | 2026-10-28 | [Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Software-Systems-Engineer---Indianapolis--IN_JR38122) |

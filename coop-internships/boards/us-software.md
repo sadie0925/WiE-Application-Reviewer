@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**736 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 16:21 ET
+**735 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -46,7 +46,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Meta | Research Science Intern - Optimization and ML | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/1209043004893414) |
 | RAVE Aerospace | Manufacturing Software Engineering Intern | Brea, CA |  |  | \$30–\$31/hr | 2026-12-15 | [Apply](https://apply.workable.com/raveaerospace/j/D583C1C288/apply) |
 | Corcept Therapeutics | Data Science & Engineering Intern - Market Planning & Operations | Redwood City, CA | Summer 2027 | US work auth | \$27–\$33/hr | 2026-12-15 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
-| Businessolver | Software Engineer Intern | Remote in USA |  |  | \$23/hr | 2026-12-15 | [Apply](https://www.businessolver.com/careers/openings/?gh_jid=8487756) |
 | Whisker | Machine Learning Engineer Intern | Auburn Hills, MI | Summer 2027 |  |  | 2026-12-15 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206) |
 | RFA Engineering | Software Engineer Intern | Dubuque, IA | Summer 2027 |  | \$24–\$28/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc) |
 | Red Bull | Data Science Intern | Morristown, NJ | Summer 2027 |  |  | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167090889) |
