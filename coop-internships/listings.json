@@ -45692,6 +45692,38 @@
     ]
   },
   {
+    "id": "b3468972-56ab-4076-a1ee-c523f1a719cd",
+    "company_name": "Apple",
+    "company_url": "https://simplify.jobs/c/Apple",
+    "title": "AR/VR Software Engineer - Spatial System UI - Vision Products Software",
+    "url": "https://jobs.apple.com/en-us/details/200696147",
+    "locations": [
+      "Sunnyvale, CA",
+      "Boulder, CO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795159460,
+    "date_updated": 1795159630,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$56–$84/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "64e1919d-6c6d-43fa-a3ee-0f0579a5f5d2",
     "company_name": "EFI Foundation",
     "company_url": "https://simplify.jobs/c/EFI-Foundation",
