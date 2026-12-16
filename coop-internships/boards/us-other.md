@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 18:50 ET
+**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -272,5 +272,3 @@ Other co-ops and internships in the United States (not software).
 | Ralliant | Hardware Verification Engineer Co-op | Solon, OH | Summer 2027 |  |  | 2026-11-16 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491) |
 | 🔥 Meta | Research Scientist Intern - Perception - Displays and Graphics | Sunnyvale, CA |  |  | \$44–\$73/hr | 2026-11-16 | [Apply](https://www.metacareers.com/jobs/1500136678656794) |
 | Integration Innovation (i3) | Embedded Systems Reverse Engineer Intern | Washington, DC | Summer 2027 | US clearance, US citizenship, No sponsorship | \$25–\$48/hr | 2026-11-16 | [Apply](https://i3-corps.jibeapply.com/jobs/5588?icims=1&lang=en-us) |
-| OneDigital | Retirement Operations Intern | Orlando, FL |  | No sponsorship, US work auth | \$19/hr | 2026-11-15 | [Apply](https://onedigital.wd504.myworkdayjobs.com/OneDigital/job/Orlando-FL/Retirement-Intern---Hybrid--Orlando--FL-_R9686) |
-| Samsung | Technical Product Management Intern - D2C Shopping Experiences - Mobile & Consumer Electronics | Mountain View, CA |  | No sponsorship, US work auth |  | 2026-11-15 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Technical-Product-Management-Intern---D2C-Shopping-Experiences--Mobile---Consumer-Electronics-_R122020) |

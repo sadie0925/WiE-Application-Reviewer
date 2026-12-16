@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**743 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 18:50 ET
+**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-15 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -734,22 +734,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Minitab | Software Engineer Intern | State College, PA |  | No sponsorship, US work auth |  | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200708003) |
 | BGE | GIS Intern | Katy, TX |  |  |  | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5483695008) |
 | BGE | GIS Intern | Katy, TX |  | No sponsorship |  | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/bgeinc/jobs/5483694008) |
-| 🔥 Atalanta | Forward Deployed Engineer Intern | Washington, DC |  | US clearance, US citizenship, No sponsorship | \$48–\$72/hr | 2026-11-15 | [Apply](https://jobs.ashbyhq.com/atalanta/f7625af9-5408-44bd-a707-7f4519ca41d8/application?embed=true) |
-| Blizzard Entertainment | Data Platform Engineering Intern - Data Platform Engineering | Irvine, CA | Summer 2027 |  | \$20–\$50/hr | 2026-11-15 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358) |
-| Bloomberg Industry Group | Engineering Intern | Arlington County, Arlington, VA |  |  | \$17/hr | 2026-11-15 | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern_145703) |
-| Carnegie Mellon University | AI Engineer Intern - Mission Innovation Lab | Pittsburgh, PA | Summer 2027 | No sponsorship, US work auth |  | 2026-11-15 | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1) |
-| Carnegie Mellon University | AI Engineer Intern - Mission Innovation Lab | Pittsburgh, PA | Summer 2027 | No sponsorship, US work auth |  | 2026-11-15 | [Apply](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364) |
-| Constellation Brands | Data and AI Enablement Intern | Rochester, NY, Chicago, IL |  |  | \$19–\$32/hr | 2026-11-15 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-and-AI-Enablement_R-41721) |
-| Constellation Brands | Data Science Intern | Rochester, NY |  |  | \$19–\$32/hr | 2026-11-15 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Science_R-41527) |
-| Entegris | Materials Solutions Engineer Intern | Aurora, IL | Summer 2027 | No sponsorship | \$20–\$30/hr | 2026-11-15 | [Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856) |
-| Genuine Parts Company | Technology Intern | Atlanta, GA | Summer 2026 |  |  | 2026-11-15 | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA-USA/Technology-Intern-2027_R26_0000037382) |
-| GlobalFoundries | Tapeout Engineering Business Products & Engineer Intern | Austin, TX | Summer 2027 |  | \$20–\$40/hr | 2026-11-15 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926) |
-| 🔥 Lumentum | Data Science & Analytics Intern | San Jose, CA |  |  | \$27.75–\$54.30/hr | 2026-11-15 | [Apply](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771) |
-| Michaels Stores | Digital Software Engineer Intern | Irving, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-11-15 | [Apply](https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Digital-eCommerce-Engineering_R00328727) |
-| Michaels Stores | Software Engineer Intern | Irving, TX | Summer 2027 | US work auth |  | 2026-11-15 | [Apply](https://michaels.wd5.myworkdayjobs.com/external/job/Irving-Irving-Corporate-Office-3939-West-John-Carpenter-Freeway/Intern---Software-Engineering_R00328731) |
-| Micron Technology | Data Science Intern | Boise, ID |  | US work auth |  | 2026-11-15 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Data-Science--SMAI_JR117444) |
-| PTC | Performance Engineer Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$36/hr | 2026-11-15 | [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Onshape-Performance-Engineering-Intern--Summer-2027-_JR112929) |
-| 🔥 Regeneron Pharmaceuticals | Environment Intern - Health & Safety Training & Analytics | Tarrytown, NY | Summer 2027 |  | \$17.90–\$50.90/hr | 2026-11-15 | [Apply](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-2) |
-| 🔥 Regeneron Pharmaceuticals | Workplace Strategy & Planning Analytics Intern | Tarrytown, NY | Summer 2027 |  | \$17.90–\$50.90/hr | 2026-11-15 | [Apply](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1) |
-| 🔥 Reliable Robotics | Displays Software Engineer Intern | Mountain View, CA | Summer 2027 | US citizenship, US person | \$62/hr | 2026-11-15 | [Apply](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9/application?embed=true) |
-| TransUnion | Data Analyst Intern | Chicago, IL | Summer 2027 |  |  | 2026-11-15 | [Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Analysis-Internship---Summer-2027_19042654) |
