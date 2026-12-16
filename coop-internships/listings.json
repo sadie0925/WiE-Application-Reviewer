@@ -49980,7 +49980,7 @@
       "Summer 2027"
     ],
     "program": "cs",
-    "detail_pay": "$20–$31.25/hr",
+    "detail_pay": "$20–$31/hr",
     "detail_auth": [
       "US work auth"
     ],
@@ -52542,46 +52542,6 @@
     ]
   },
   {
-    "id": "749a0e9d-85b5-41f9-a4c6-8ae33659d412",
-    "company_name": "bioMérieux",
-    "company_url": "https://simplify.jobs/c/BioMerieux",
-    "title": "Machine Learning Co-op",
-    "url": "https://jobs.jobvite.com/biofiredx/job/ol94AfwS?nl=1&nl=1&fr=false",
-    "locations": [
-      "Durham, NC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794872880,
-    "date_updated": 1794872933,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$22/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "Computer Vision",
-      "AI & Machine Learning"
-    ]
-  },
-  {
     "id": "1efbbe00-3419-4e1e-8db8-ae31e660ddbc",
     "company_name": "Fortinet",
     "company_url": "https://simplify.jobs/c/Fortinet",
@@ -52649,116 +52609,6 @@
     "functions": [
       "Software Engineering",
       "Systems Software Engineering"
-    ]
-  },
-  {
-    "id": "246b7e44-d669-439e-b813-5ac37fd15240",
-    "company_name": "GM Financial",
-    "company_url": "https://simplify.jobs/c/GM-Financial",
-    "title": "Product Owner Intern",
-    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261247",
-    "locations": [
-      "Arlington, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794872581,
-    "date_updated": 1794872732,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
-    "id": "d95747a2-4b74-4eea-a69c-5530f6a261a7",
-    "company_name": "GM Financial",
-    "company_url": "https://simplify.jobs/c/GM-Financial",
-    "title": "Software Engineer Intern",
-    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261292",
-    "locations": [
-      "Irving, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794872581,
-    "date_updated": 1794872745,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2026"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2026"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "212428e1-6f7b-4829-bf5f-a43560a86ad7",
-    "company_name": "Bound",
-    "company_url": "https://simplify.jobs/c/Bound",
-    "title": "Product Management Intern",
-    "url": "https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316",
-    "locations": [
-      "Ames, IA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794872477,
-    "date_updated": 1794872555,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Product Management",
-      "Product"
     ]
   },
   {

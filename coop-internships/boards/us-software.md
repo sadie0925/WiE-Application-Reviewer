@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 18:41 ET
+**722 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 18:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -696,7 +696,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Sallie Mae | Data Lifecycle and Governance Intern | Newark, DE | Summer 2027 |  |  | 2026-11-17 | [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697) |
 | State Street | Agentic AI Engineer Intern | Quincy, MA, Burlington, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277) |
 | State Street | AI Engineer Intern | Cambridge, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) |
-| State Street | Data Engineering & Product Intern | Boston, MA | Winter/Spring 2027, Summer 2027 | No sponsorship, US work auth | \$20–\$31.25/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274) |
+| State Street | Data Engineering & Product Intern | Boston, MA | Winter/Spring 2027, Summer 2027 | No sponsorship, US work auth | \$20–\$31/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274) |
 | State Street | Data Engineering & Product Intern | Quincy, MA | Winter/Spring 2027, Summer 2027 | No sponsorship, US work auth | \$20–\$31/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276) |
 | State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) |
 | State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1) |
@@ -732,5 +732,3 @@ Software, data, and AI co-ops and internships in the United States.
 | University of Texas at Austin | DSR Lab Data Student Assistant Intern | Austin, TX | Winter/Spring 2027 | US work auth | \$15/hr | 2026-11-16 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050038) |
 | Unum Group | IT Intern | Chattanooga, TN, Columbia, SC (+1) | Summer 2027 |  |  | 2026-11-16 | [Apply](http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795) |
 | 🔥 Toyota Research Institute | Robotics Intern - World Models - Multimodal Sensing | Cambridge, MA |  |  | \$40–\$63/hr | 2026-11-16 | [Apply](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3/apply) |
-| bioMérieux | Machine Learning Co-op | Durham, NC | Winter/Spring 2027 | US work auth | \$22/hr | 2026-11-16 | [Apply](https://jobs.jobvite.com/biofiredx/job/ol94AfwS?nl=1&nl=1&fr=false) |
-| GM Financial | Software Engineer Intern | Irving, TX | Summer 2026 | No sponsorship |  | 2026-11-16 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261292) |
