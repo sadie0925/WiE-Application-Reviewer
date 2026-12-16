@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**270 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 13:11 ET
+**269 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 13:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -53,7 +53,6 @@ Other co-ops and internships in the United States (not software).
 | Analog Devices | Design Evaluation Engineer Intern | Wilmington, MA |  | US citizenship | \$22–\$41/hr | 2026-12-10 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483) |
 | Base Power | Hardware Engineer Intern | San Carlos, CA |  |  | \$32–\$38/hr | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true) |
 | Elevance Health | Commercial Product Development Intern | Atlanta, GA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) |
-| Torch Technologies | Electrical Engineer Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-10 | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2285) |
 | Torch Technologies | Electrical Engineer Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-10 | [Apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2286) |
 | Hyundai Motor Company | Network/Electrical Validation Engineer Intern | Superior Township, MI | Summer 2027 | US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457637500/?ats=successfactors) |
 | ABB | Computer Engineering Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth | \$20–\$34/hr | 2026-12-09 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) |

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**459 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 13:11 ET
+**458 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 13:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -454,7 +454,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Comscore | Software Engineer | Portland, OR |  | No sponsorship, US work auth | \$36–\$43/hr | 2026-10-20 | [Apply](https://comscore.wd5.myworkdayjobs.com/en-US/External/job/OR---Portland-Airport/Software-Engineer_REQ1765) |
 | EBSCO | Software Developer Engineer 1 | Birmingham, AL |  |  | \$33–\$47/hr | 2026-10-20 | [Apply](https://careers-ebscoind.icims.com/jobs/2112/job?mobile=true&needsRedirect=false) |
 | All Lines Technology | Application Developer | Cranberry Township, PA |  |  |  | 2026-10-20 | [Apply](https://alllinestechnology.applytojob.com/apply/Wrf3CfpaGL/Application-Developer) |
-| 🔥 AQR Capital Management | Software Engineer | Greenwich, CT |  |  | \$65–\$75/hr | 2026-10-20 | [Apply](https://careers.aqr.com/jobs?gh_jid=8284812&gh_jid=8284812) |
 | 🔥 Quora | Full Stack Software Engineer New Grad | Remote in USA, Remote in Canada |  |  | \$47–\$67/hr | 2026-10-20 | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52/application?embed=true) |
 | 🔥 Mendix | Enterprise AI Engineer - Americas - Intelligence Center X | United States |  |  | \$60–\$161/hr | 2026-10-20 | [Apply](https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf/apply) |
 | Magna | Junior AI Engineer | Troy, MI |  | No sponsorship |  | 2026-10-19 | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Troy-Michigan-US/Junior-AI-Enigneer_R00266828-1) |
