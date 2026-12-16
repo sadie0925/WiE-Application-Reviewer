@@ -2082,6 +2082,45 @@
     ]
   },
   {
+    "id": "cec7d9d3-36df-4897-bc6d-17553405e2fc",
+    "company_name": "Twenty-Six Defense",
+    "company_url": "https://simplify.jobs/c/Twenty-Six-Defense",
+    "title": "Electrical Engineer Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753",
+    "locations": [
+      "Roanoke, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797310800,
+    "date_updated": 1797420453,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering",
+      "Board & Electronics Design"
+    ]
+  },
+  {
     "id": "d3af9d37-c58d-48d3-86a3-016288595b85",
     "company_name": "Infleqtion",
     "company_url": "https://simplify.jobs/c/Infleqtion",
@@ -5314,6 +5353,42 @@
     "functions": [
       "Hardware Engineering",
       "Hardware Systems Integration"
+    ]
+  },
+  {
+    "id": "739ce7ec-5c96-4160-adaf-15327740f727",
+    "company_name": "Keyfactor",
+    "company_url": "https://simplify.jobs/c/Keyfactor",
+    "title": "Software Development Intern - Analytics & AI",
+    "url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797280865,
+    "date_updated": 1797418801,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
     ]
   },
   {

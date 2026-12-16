@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**722 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 06:11 ET
+**723 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -79,6 +79,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Ralliant | Firmware Engineer Co-op | Solon, OH | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505) |
 | CoServ | Software Engineer Intern | Corinth, TX | Summer 2027 |  |  | 2026-12-14 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) |
 | DMC Engineering | Test Systems Engineer Intern | Seattle, WA | Summer 2027 |  | \$30–\$32/hr | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008) |
+| Keyfactor | Software Development Intern - Analytics & AI | Remote in USA |  | US work auth |  | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004) |
 | Panasonic Holdings | Data Analytics Intern | Newark, NJ |  | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://careers.na.panasonic.com/jobs/56139?icims=1&lang=en-us) |
 | Illinois Housing Development Authority | Software Engineer Intern | Chicago, IL | Summer 2027 |  | \$18–\$20/hr | 2026-12-14 | [Apply](https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23) |
 | Investment Company Institute | Statistical Research Intern | Washington, DC | Summer 2027 |  |  | 2026-12-14 | [Apply](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) |
