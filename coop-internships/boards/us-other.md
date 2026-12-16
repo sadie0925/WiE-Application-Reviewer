@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**270 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 01:10 ET
+**269 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -154,7 +154,6 @@ Other co-ops and internships in the United States (not software).
 | Revelyst | Marketing Analyst Intern | Irvine, CA | Summer 2027 |  | \$25/hr | 2026-12-01 | [Apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1) |
 | Rivet Industries | Hardware Engineer Intern | San Jose, CA, Bellevue, WA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$21/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true) |
 | 🔥 Shield AI | Electrical Engineering Co-op - Electrical Engineering - Hardware Test | Seattle, WA | Summer 2027 |  | \$35–\$65/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true) |
-| State Street | Liquidity Product Intern - Liquidity Product Team | Boston, MA | Summer 2027 |  | \$20–\$31/hr | 2026-12-01 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794) |
 | Sygaldry Technologies | Quantum Hardware Intern | Ann Arbor, MI | Summer 2027 | Sponsors |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true) |
 | Ralliant | Marketing Analyst Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |
 | Skyworks | Component Engineering Co-op | Irvine, CA | Fall 2027, Summer 2027 |  | \$23–\$49/hr | 2026-12-01 | [Apply](https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors) |
