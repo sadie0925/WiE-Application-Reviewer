@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 14:11 ET
+**728 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Amtrak | System Engineer Intern | Wilmington, DE | Summer 2027 |  | \$18–\$35/hr | 2026-12-16 | [Apply](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) |
+| 🔥 Meta | Robotics Intern | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-12-16 | [Apply](https://www.metacareers.com/jobs/1019098644606906) |
 | Arthrex | 3D Application Developer Intern | Naples, FL | Summer 2027 |  |  | 2026-12-16 | [Apply](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) |
 | CareSource | AI Healthcare Operations Intern | Remote in USA | Summer 2027 |  | \$20–\$32/hr | 2026-12-16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | Keysight Technologies | Application Engineer Intern | Santa Rosa, CA |  | No sponsorship | \$32.03–\$34.49/hr | 2026-12-16 | [Apply](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) |
@@ -21,6 +23,9 @@ Software, data, and AI co-ops and internships in the United States.
 | Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | US work auth | \$35–\$40/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true) |
 | Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true) |
 | Collaborative Robotics | Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics | Santa Clara, CA | Summer 2027 | No sponsorship, US work auth | \$35–\$40/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true) |
+| Equinix | Forward Deployment Engineering Intern | Redwood City, CA, Chicago, IL |  |  | \$25–\$40/hr | 2026-12-15 | [Apply](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1) |
+| Nightwing Intelligence Solutions | Software Developer Intern/Co-op | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-15 | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) |
+| PHI Air Medical | Safety (HSEQ) Intern | Phoenix, AZ |  |  |  | 2026-12-15 | [Apply](https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Safety-Intern_REQ002619) |
 | T-Mobile | AI Engineering Intern | Overland Park, KS | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-15 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419) |
 | Bright Machines | Robotics Engineer Intern | Burlingame, CA |  |  | \$40–\$45/hr | 2026-12-15 | [Apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) |
 | Allen Lund Company | Data Integrity Intern | Orlando, FL |  |  |  | 2026-12-15 | [Apply](https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern) |
@@ -248,7 +253,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Williams International | Full Stack Developer Intern | Pontiac, MI | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-08 | [Apply](https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5) |
 | Virginia Green | Applications & Analytics Intern | Richmond, VA | Summer 2027 |  | \$18–\$19/hr | 2026-12-08 | [Apply](https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply) |
 | Geoprobe Systems | Software Development Intern | Salina, KS |  |  |  | 2026-12-08 | [Apply](https://apply.workable.com/geoprobe/j/C17B5D6E69/apply) |
-| 🔥 ViaSat | Software Engineer Intern | San Jose, CA, Carlsbad, CA | Summer 2027 | US citizenship, No sponsorship | \$20.91–\$67.07/hr | 2026-12-08 | [Apply](https://careers.viasat.com/jobs/12557?icims=1&lang=en-us) |
 | 🔥 Waymo | Intern | Mountain View, CA | Summer 2027 |  | \$60/hr | 2026-12-08 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 | Smartsheet | Software Engineering Intern - Knowledge Graph Team | Bellevue, WA | Summer 2027 | US work auth | \$40/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) |
 | 🔥 Lucid Motors | IT AI Engineering Intern | Newark, CA | Summer 2027 | No sponsorship | \$41–\$57/hr | 2026-12-08 | [Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |

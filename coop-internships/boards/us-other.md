@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**269 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 14:11 ET
+**270 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | No sponsorship |  | 2026-12-16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
 | Ambiq | Validation Intern | Austin, TX |  | US work auth |  | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |
 | Crane Co. | Test Engineer Intern - Electrical Test | Burbank, CA | Summer 2027 | US person | \$26–\$31/hr | 2026-12-15 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012) |
 | 🔥 Meta | Optical Engineer Intern - Display Systems Engineering | Redmond, WA |  |  |  | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/1468763265366666) |

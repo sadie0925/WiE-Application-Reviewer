@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**134 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 14:11 ET
+**135 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,6 +11,7 @@ Software, data, and AI co-ops and internships in Canada.
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | Synopsys | AI Engineering Intern | Mississauga, ON, Canada | Summer 2027 |  |  | 2026-12-16 | [Apply](https://synopsys.avature.net/careers/JobDetail/20043) |
+| 🔥 Superhuman | Machine Learning Research Intern | Toronto, ON, Canada |  |  | CA\$55–CA\$72/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true) |
 | Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-15 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) |
 | Acumatica | Developer Intern | Montreal, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/Acumatica/744000167242234) |
 | Celestica | Engineering AI Development Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$23–CA\$30/hr | 2026-12-14 | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors) |
