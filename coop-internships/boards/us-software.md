@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**722 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 09:11 ET
+**721 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 09:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -68,7 +68,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Bombardier | Software Engineer Intern | Wichita, KS |  |  |  | 2026-12-14 | [Apply](https://jobs.bombardier.com/job/Wichita-Software-Engineering-Intern-(Year-round)-KS-67209/1459029933/?ats=successfactors) |
 | Bombardier | Strategy & Data Analyst Intern | Wichita, KS |  |  |  | 2026-12-14 | [Apply](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) |
 | Crocs | Business Intelligence Intern | Broomfield, CO | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-12-14 | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Business-Intelligence-Intern-CO-80021/1458015800/?ats=successfactors) |
-| Crocs | Applied AI Intern | Broomfield, CO | Summer 2027 | US work auth | \$27/hr | 2026-12-14 | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors) |
 | Staples | Marketing Technology Software Engineer Intern | Framingham, MA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119) |
 | Starkey | Software Engineer Intern | Eden Prairie, MN |  |  | \$25–\$28/hr | 2026-12-14 | [Apply](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=cc2cedc6-691e-44b7-8e24-b950320792f7) |
 | Zurich Insurance | Senior AI Project Intern | Chicago, IL, Schaumburg, IL | Winter/Spring 2027 | No sponsorship, US work auth | \$28.50/hr | 2026-12-14 | [Apply](https://www.careers.zurich.com/job/Virtual-Zurich-Resilience-Solutions-Senior-AI-Project-Intern-IL/1380092957/?ats=successfactors) |
