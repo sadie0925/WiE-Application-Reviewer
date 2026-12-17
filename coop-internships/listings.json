@@ -26053,37 +26053,6 @@
     ]
   },
   {
-    "id": "ad9c7528-b54b-4d87-ab01-f1e0927d49ce",
-    "company_name": "Machina Cognita Technologies",
-    "company_url": "https://simplify.jobs/c/Machina-Cognita-Technologies",
-    "title": "Junior Software Engineer",
-    "url": "https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true",
-    "locations": [
-      "Carlsbad, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796601600,
-    "date_updated": 1796686921,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "9565d2f5-9254-47c9-a8f3-2cd649d64097",
     "company_name": "Machina Cognita Technologies",
     "company_url": "https://simplify.jobs/c/Machina-Cognita-Technologies",
@@ -59780,39 +59749,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "22a0a05d-ff1a-4abe-a1be-ef55d7b01fa9",
-    "company_name": "VTG",
-    "company_url": "https://simplify.jobs/c/VTG",
-    "title": "Junior Software Engineer",
-    "url": "https://careers.vtgdefense.com/jobs/9669?icims=1",
-    "locations": [
-      "Hanover, MD"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792361207,
-    "date_updated": 1792361352,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$58–$72/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   }
