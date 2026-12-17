@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**260 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 10:11 ET
+**259 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 10:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -269,4 +269,3 @@ Other co-ops and internships in the United States (not software).
 | KLA | Marketing Analyst Intern | Milpitas, CA |  |  | \$25–\$28/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Marketing-Analyst-Intern_2642982-1) |
 | Schneider Electric | Offer Management Intern | Boston, MA, Foxborough, MA | Summer 2026 |  | \$23–\$27.50/hr | 2026-11-17 | [Apply](https://se.jibeapply.com/jobs/141204?icims=1&lang=en-us) |
 | Deeplocal | Engineering Intern | Pittsburgh, PA | Summer 2027 |  | \$25–\$33/hr | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/deeplocal/jobs/8395842) |
-| Rivian | ADAS HW Systems Validation Intern - ADAS HW Systems Validation | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-11-17 | [Apply](https://careers.rivian.com/jobs/36514?icims=1&lang=en-us) |
