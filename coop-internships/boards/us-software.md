@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 19:01 ET
+**719 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,7 +10,16 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Synopsys | S&D Design Intern - Computational Geometry | Boulder, CO | Summer 2027 |  |  | 2026-12-16 | [Apply](https://synopsys.avature.net/careers/JobDetail/20125) |
+| Figure | Embedded Software Engineer Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
+| Figure | Middleware Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736967006) |
+| Panasonic Holdings | Data Analytics and AI Intern - Cloud Applications | Newark, NJ |  |  |  | 2026-12-16 | [Apply](https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us) |
+| Keysight Technologies | R&D Software Engineer Intern | Santa Rosa, CA |  |  | \$38.31–\$44.31/hr | 2026-12-16 | [Apply](https://jobs.keysight.com/jobs/63801?icims=1&lang=en-us) |
 | Schneider Electric | Software Engineer Intern | Irvine, CA | Summer 2027 | No sponsorship, US work auth | \$23–\$27.50/hr | 2026-12-16 | [Apply](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) |
+| 🔥 Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | Summer 2027 | US person, US work auth |  | 2026-12-16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
+| Red Bull | Data Analytics & CRM Intern - Data Analytics & CRM | Harrison, NJ | Summer 2027 |  |  | 2026-12-16 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
+| Red Bull | RBII Team Analysis Intern | Morristown, NJ | Summer 2027 |  |  | 2026-12-16 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167520410) |
+| TerraPower | AI Developer Intern | Bellevue, WA | Summer 2027 | US citizenship | \$23.15–\$40.22/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | CoServ | GIS Real Estate Intern | Corinth, TX | Summer 2027 |  |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) |
 | Barracuda Networks | Data Engineer Intern | Campbell, CA | Summer 2027 | No sponsorship | \$30–\$40/hr | 2026-12-16 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false) |
 | 🔥 TikTok | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-12-16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
@@ -25,7 +34,10 @@ Software, data, and AI co-ops and internships in the United States.
 | WPS Health Solutions | Data Analyst Intern | Madison, WI | Summer 2027 |  | \$23/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
 | Airbus | Data Analyst Intern - Support & Services | Grand Prairie, TX | Winter/Spring 2027 | US citizenship, US person |  | 2026-12-15 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376) |
 | Alexion | Statistical Programming Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$39–\$41/hr | 2026-12-15 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
+| ASML | E-Beam Inspection Algorithm Intern | San Jose, CA |  | US work auth |  | 2026-12-15 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---E-Beam-Inspection-Algorithm_J-00360937) |
+| ASML | Engineering Intern - Data Science & Computer Vision | San Diego, CA |  | No sponsorship, US work auth |  | 2026-12-15 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796) |
 | Bloomberg Industry Group | Data Analyst Intern | Arlington County, Arlington, VA |  |  |  | 2026-12-15 | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Data-Analyst-Intern_145487) |
+| Clorox | Data Analytics Intern | Spring Hill, KS |  |  | \$20/hr | 2026-12-15 | [Apply](https://clorox.wd1.myworkdayjobs.com/InviteClorox/job/Spring-Hill-KS---USA/Data-Analytics-Intern--Part-time-days-_JR24283) |
 | 🔥 Collaborative Robotics | AI Research Engineer Intern | Seattle, WA | Summer 2027 | No sponsorship, US work auth | \$50–\$55/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) |
 | Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | US work auth | \$35–\$40/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true) |
 | Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true) |
@@ -33,7 +45,9 @@ Software, data, and AI co-ops and internships in the United States.
 | Equinix | Forward Deployment Engineering Intern | Redwood City, CA, Chicago, IL |  |  | \$25–\$40/hr | 2026-12-15 | [Apply](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1) |
 | Nightwing Intelligence Solutions | Software Developer Intern/Co-op | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-15 | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) |
 | PHI Air Medical | Safety (HSEQ) Intern | Phoenix, AZ |  |  |  | 2026-12-15 | [Apply](https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Safety-Intern_REQ002619) |
+| RLI | Data Scientist Intern | Peoria, IL | Summer 2027 |  | \$22–\$28/hr | 2026-12-15 | [Apply](https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935) |
 | T-Mobile | AI Engineering Intern | Overland Park, KS | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-15 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419) |
+| Trimble | Software Product Manager Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$28.32/hr | 2026-12-15 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) |
 | UTA | Data Reporting and Analytics Intern | Salt Lake City, UT |  |  | \$22.86/hr | 2026-12-15 | [Apply](https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820) |
 | Bright Machines | Robotics Engineer Intern | Burlingame, CA |  |  | \$40–\$45/hr | 2026-12-15 | [Apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) |
 | Allen Lund Company | Data Integrity Intern | Orlando, FL |  |  |  | 2026-12-15 | [Apply](https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern) |
@@ -93,6 +107,7 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Content Integration Engineer Intern - Vehicle Firmware | Palo Alto, CA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://www.tesla.com/careers/search/job/292993) |
 | Ralliant | Firmware Engineer Co-op | Solon, OH | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505) |
 | CoServ | Software Engineer Intern | Corinth, TX | Summer 2027 |  |  | 2026-12-14 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) |
+| 🔥 CVS Health | Data Engineer Intern | Hartford, CT, Woonsocket, RI (+1) |  | Sponsors | \$33–\$71/hr | 2026-12-14 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224) |
 | DMC Engineering | Test Systems Engineer Intern | Seattle, WA | Summer 2027 |  | \$30–\$32/hr | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008) |
 | Keyfactor | Software Development Intern - Analytics & AI | Remote in USA |  | US work auth |  | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004) |
 | Panasonic Holdings | Data Analytics Intern | Newark, NJ |  | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://careers.na.panasonic.com/jobs/56139?icims=1&lang=en-us) |
@@ -577,7 +592,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Servco | Summer Intern - Vehicle Data | Honolulu, HI | Summer |  | \$18/hr | 2026-11-22 | [Apply](https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Vehicle-Data_R4085) |
 | The Toro Company | Data Science Intern | Bloomington, MN | Summer 2027 | No sponsorship, US work auth | \$22–\$28/hr | 2026-11-22 | [Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932) |
 | University of Texas at Austin | Analytics Intern | Austin, TX |  | US work auth |  | 2026-11-22 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Analytics-Intern--Texas-Institute-for-Electronics_R_00050136) |
-| Vatic Outsourcing | Business Intelligence Analyst Intern | Marietta, GA |  | US clearance | \$15/hr | 2026-11-21 | [Apply](https://vaticoutsourcing.bamboohr.com/careers/152/) |
 | Kentucky Science and Technology Corporation | Data Management Intern | Lexington, KY | Winter/Spring 2026 |  | \$16.50–\$20.50/hr | 2026-11-21 | [Apply](https://thekentuckyscienceandtechnologycorporation.applytojob.com/apply/ISJX57K0S9/Data-Management-Intern) |
 | Acuity Insurance | Software Engineer Intern | Remote in USA, Sheboygan, WI | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) |
 | Blue Bird | Data Analytics Intern | Macon, GA | Summer 2026 | US citizenship, No sponsorship |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/BLU1004BBBC/JobBoard/1dfd3da7-cc1c-4f67-a1ca-2de669150f8c/OpportunityDetail?opportunityId=040f49cf-a6dd-406f-958c-bd411122159a) |

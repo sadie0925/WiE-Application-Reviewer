@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**467 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 19:01 ET
+**471 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 SDI Presence | Junior Data Engineer | United States |  |  | \$53–\$62/hr | 2026-12-16 | [Apply](https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false) |
+| Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
 | Red Hawk Technologies | AI Engineer Entry Level | Remote in USA |  | No sponsorship, US work auth | \$40/hr | 2026-12-16 | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
 | 🔥 McDonald's | Software Engineer 1 | Chicago, IL |  |  | \$41–\$52/hr | 2026-12-16 | [Apply](https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800/?ats=successfactors) |
 | 🔥 Microsoft | Software Engineer Security | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-16 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557054037) |
@@ -18,6 +20,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Tyler Technologies | Software Developer | Yarmouth, ME |  |  | \$25–\$50/hr | 2026-12-16 | [Apply](https://jobs.jobvite.com/tylertech/job/oSKaBfw7?nl=1&nl=1&fr=false) |
 | 🔥 Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI (+1) |  |  | \$36–\$82/hr | 2026-12-15 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1) |
 | 🔥 Leidos | Software Engineer | Bethesda, MD |  | US clearance, No sponsorship | \$29–\$52/hr | 2026-12-15 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Software-Engineer_R-00199385) |
+| PetSafe Brands | Data Engineer 1 | Knoxville, TN |  |  |  | 2026-12-15 | [Apply](https://radiosystemscorporation.wd501.myworkdayjobs.com/psbcareers/job/RSC-Knoxville/Data-Engineer-I_JR101119) |
 | 🔥 RTX | Embedded Software Engineer | Cedar Rapids, IA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-12-15 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095) |
 | 🔥 RTX | Software Engineer 1 | Cedar Rapids, IA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-12-15 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/AGS-Software-Engineer-1_01895312) |
 | 🔥 Trimble | AI Agentic Software Engineer | Westminster, CO |  |  | \$38–\$52/hr | 2026-12-15 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806) |
@@ -243,6 +246,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 CACI | AI/ML Engineer | Aurora, CO, King of Prussia, PA |  | US clearance, No sponsorship | \$28–\$56/hr | 2026-11-22 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/AI-ML-Engineer_335293) |
 | WebAI | Junior Software Developer | Austin, TX |  |  |  | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true) |
 | Calyx Containers | Junior Software Developer - Print & Packaging | West Valley City, UT |  |  |  | 2026-11-22 | [Apply](https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging) |
+| 🔥 Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI (+1) |  |  | \$36–\$82/hr | 2026-11-21 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679) |
 | 🔥 Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI (+1) |  |  | \$36–\$82/hr | 2026-11-21 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2) |
 | Merchants Insurance Group | Junior SQL Developer | Buffalo, NY |  |  | \$26–\$39/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mer1018mmic/JobBoard/1b36f9bd-51dd-d343-e324-b2b56c792814/OpportunityDetail?opportunityId=47ed54ca-64f0-4dd1-8ffd-c275f0cf58db) |
 | Miami HEAT | Front-End Web Developer | Miami, FL |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mia1004mhlp/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=8e02edd4-aa49-4769-87af-48efdcbc9984) |
