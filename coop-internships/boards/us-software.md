@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**719 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 02:31 ET
+**719 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 02:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -152,7 +152,7 @@ Software, data, and AI co-ops and internships in the United States.
 | T-Mobile | AI Engineering Intern - IntentCX AI Agents Team | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$26–\$47/hr | 2026-12-13 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |
 | Toll Brothers | Applied AI Engineer Intern | Fort Washington, PA |  |  |  | 2026-12-13 | [Apply](https://jobs-tollbrothers.icims.com/jobs/26869/job?mobile=true&needsRedirect=false) |
 | Toll Brothers | Software Engineer Intern | Fort Washington, PA | Summer 2027 |  |  | 2026-12-13 | [Apply](https://jobs-tollbrothers.icims.com/jobs/26870/job?mobile=true&needsRedirect=false) |
-| 🔥 Workday | Data Scientist Intern | Pleasanton, CA | Summer 2027 |  | \$22.84–\$74.28/hr | 2026-12-13 | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541) |
+| 🔥 Workday | Data Scientist Intern | Pleasanton, CA | Summer 2027 |  | \$23–\$74/hr | 2026-12-13 | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541) |
 | Connelly Partners | Data & Analytics Intern | Boston, MA |  |  |  | 2026-12-13 | [Apply](https://connellypartners.bamboohr.com/careers/223/) |
 | Terranova | Controls/Robotics Intern | Berkeley, CA | Summer 2027 | US citizenship, No sponsorship | \$25–\$35/hr | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true) |
 | Terranova | Embedded Systems Engineer Intern - Summer 2027 | Berkeley, CA | Summer 2027 | US citizenship, No sponsorship | \$25–\$35/hr | 2026-12-11 | [Apply](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) |

@@ -11895,7 +11895,7 @@
       "Summer 2027"
     ],
     "program": "cs",
-    "detail_pay": "$22.84–$74.28/hr",
+    "detail_pay": "$23–$74/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [
@@ -28950,40 +28950,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Data Science",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "b3f5a21d-34d7-4d12-821a-8ef064219bdc",
-    "company_name": "Canadian Tire",
-    "company_url": "https://simplify.jobs/c/Canadian-Tire",
-    "title": "Business Analyst Student Intern - Months",
-    "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743",
-    "locations": [
-      "Mississauga, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796256000,
-    "date_updated": 1796339574,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "other",
-    "detail_pay": "CA$23–CA$37/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
       "Data & Analytics"
     ]
   },
