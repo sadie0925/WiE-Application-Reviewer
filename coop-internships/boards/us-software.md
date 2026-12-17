@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**723 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 22:40 ET
+**720 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 02:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -145,7 +145,6 @@ Software, data, and AI co-ops and internships in the United States.
 | KION Group | Quality Intern | Grand Rapids, MI |  |  | \$21–\$23/hr | 2026-12-13 | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334-1) |
 | KLA | Software Engineer Intern - Tooling Analytics & Automation | Ann Arbor, MI, Phoenix, AZ |  | No sponsorship, US work auth | \$29–\$42/hr | 2026-12-13 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1) |
 | KLA | Software Engineer Intern - Tooling Analytics & Automation | Ann Arbor, MI, Phoenix, AZ |  | No sponsorship, US work auth | \$29–\$42/hr | 2026-12-13 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517) |
-| Northrop Grumman | Software Engineer Intern | Linthicum Heights, MD | Summer 2027 | US citizenship, No sponsorship | \$25.50–\$38/hr | 2026-12-13 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008) |
 | 🔥 Skydio | Wireless Software Engineer Intern | San Mateo, CA | Summer 2027 | US work auth | \$47–\$70/hr | 2026-12-13 | [Apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true) |
 | 🔥 Snap | Machine Learning Engineer Intern | Bellevue, WA, Sunnyvale, CA | Summer 2027 |  | \$51.92–\$57.69/hr | 2026-12-13 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) |
 | 🔥 Snap | Software Engineer Intern - Summer 2027 | Bellevue, WA, Sunnyvale, CA | Summer 2027 | No sponsorship | \$51.92–\$57.69/hr | 2026-12-13 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) |
@@ -731,5 +730,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Sedaro | Compiler Intern - Simulator | Arlington County, Arlington, VA |  | US citizenship, No sponsorship |  | 2026-11-17 | [Apply](https://sedarotech.bamboohr.com/careers/95/) |
 | Sedaro | Software Engineer Intern | Arlington County, Arlington, VA |  | US citizenship, No sponsorship |  | 2026-11-17 | [Apply](https://sedarotech.bamboohr.com/careers/97/) |
 | IPConfigure | Software Development for Video Surveillance Software Intern | Norfolk, VA |  |  |  | 2026-11-17 | [Apply](https://ipconfigure.bamboohr.com/careers/71/) |
-| All Options | Graduate Quantitative Trader Intern | Austin, TX | Winter/Spring 2027, Summer 2027 | No sponsorship, US work auth |  | 2026-11-17 | [Apply](https://alloptions.bamboohr.com/careers/85/) |
-| SecurityMetrics | Software Engineer Intern | Orem, UT |  |  |  | 2026-11-17 | [Apply](https://securitymetrics.bamboohr.com/careers/215/) |

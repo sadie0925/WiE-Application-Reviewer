@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**473 open** · newest first · removed when closed or after 60 days · Updated 2026-12-16 22:40 ET
+**472 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 02:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -396,7 +396,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 endeavorai.com | Forward Deployed Engineer | Chicago, IL |  |  | \$67/hr | 2026-11-03 | [Apply](https://jobs.ashbyhq.com/endeavorai/00a6bb4f-fccb-4948-a2e9-71b736c2b0b4/application?embed=true) |
 | 🔥 Guidewire | Software Engineer | Exton, PA |  |  | \$41–\$79/hr | 2026-11-03 | [Apply](https://wd5.myworkdaysite.com/en-US/recruiting/guidewire/external/job/United-States---Exton-PA/Software-Engineer_JR_15373-1) |
 | 🔥 Nooks | Software Engineer | Seattle, WA |  |  | \$96–\$159/hr | 2026-11-03 | [Apply](https://jobs.ashbyhq.com/nooks/6cdc7c9c-d782-415c-91c5-12bdcc31a7b0/application?embed=true) |
-| Rolls-Royce | Integrated Control Systems Engineer - Software | Indianapolis, IN |  | US clearance, US citizenship, No sponsorship | \$40–\$45/hr | 2026-11-03 | [Apply](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/Integrated-Control-Systems-Engineer--Software-_JR6162819) |
 | 🔥 Shield AI | Engineer 1 New Grad - Software Integration | Washington, DC |  |  | \$40–\$59/hr | 2026-11-03 | [Apply](https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true) |
 | 🔥 Target | Technology Leadership Program | Brooklyn Park, MN |  |  | \$35–\$63/hr | 2026-11-03 | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Technology-Leadership-Program---Hybrid--Starting-August-2027-_R0000402314) |
 | Wash U | Neuroimaging Engineer - Psychiatry | St. Louis, MO |  |  | \$26–\$44/hr | 2026-11-03 | [Apply](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Neuroimaging-Engineer---Psychiatry_JR98464) |

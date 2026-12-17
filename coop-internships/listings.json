@@ -10191,44 +10191,6 @@
     ]
   },
   {
-    "id": "a54fabd1-cd4b-4fd6-9a22-50f8bd2a344f",
-    "company_name": "Northrop Grumman",
-    "company_url": "https://simplify.jobs/c/Northrop-Grumman",
-    "title": "Software Engineer Intern",
-    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008",
-    "locations": [
-      "Linthicum Heights, MD"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797206400,
-    "date_updated": 1797261342,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25.50–$38/hr",
-    "detail_auth": [
-      "US citizenship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "7176271b-fd47-4350-8b25-2cf17d5dede4",
     "company_name": "Parsons",
     "company_url": "https://simplify.jobs/c/Parsons",
@@ -52613,80 +52575,6 @@
     ]
   },
   {
-    "id": "c4c07e6a-44f8-4847-ba4c-378473c3515f",
-    "company_name": "All Options",
-    "company_url": "https://simplify.jobs/c/All-Options",
-    "title": "Graduate Quantitative Trader Intern",
-    "url": "https://alloptions.bamboohr.com/careers/85/",
-    "locations": [
-      "Austin, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794899057,
-    "date_updated": 1794899229,
-    "category": "Quant",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027",
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Winter 2027",
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Quantitative Finance",
-      "Quantitative Trading / Algorithm Development"
-    ]
-  },
-  {
-    "id": "c5774094-54c2-4d78-bb91-86ec4d8cb4a7",
-    "company_name": "SecurityMetrics",
-    "company_url": "https://simplify.jobs/c/SecurityMetrics",
-    "title": "Software Engineer Intern",
-    "url": "https://securitymetrics.bamboohr.com/careers/215/",
-    "locations": [
-      "Orem, UT"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794899043,
-    "date_updated": 1794899193,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "d679fa04-c74e-4987-a9aa-2e381ad6fa52",
     "company_name": "Wyetech",
     "company_url": "https://simplify.jobs/c/Wyetech-LLC",
@@ -55496,40 +55384,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "866c8c5a-7b30-481c-bf0d-698990614b64",
-    "company_name": "Rolls-Royce",
-    "company_url": "https://simplify.jobs/c/Rolls-Royce",
-    "title": "Integrated Control Systems Engineer - Software",
-    "url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Indianapolis/Integrated-Control-Systems-Engineer--Software-_JR6162819",
-    "locations": [
-      "Indianapolis, IN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793750400,
-    "date_updated": 1793846702,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$40–$45/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
       "Software Engineering"
     ]
   },
