@@ -3451,40 +3451,6 @@
     ]
   },
   {
-    "id": "e2b00591-45ca-47cb-bb7d-a04d1803b374",
-    "company_name": "Clorox",
-    "company_url": "https://simplify.jobs/c/Clorox",
-    "title": "Data Analytics Intern",
-    "url": "https://clorox.wd1.myworkdayjobs.com/InviteClorox/job/Spring-Hill-KS---USA/Data-Analytics-Intern--Part-time-days-_JR24283",
-    "locations": [
-      "Spring Hill, KS"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797379200,
-    "date_updated": 1797464701,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$20/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "8e76389a-6a21-4523-8cad-550f01073fd8",
     "company_name": "Collaborative Robotics",
     "company_url": "https://simplify.jobs/c/Collaborative-Robotics",
@@ -24811,43 +24777,6 @@
     "functions": [
       "AI Application Engineering",
       "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "e82a2ebc-8e93-4555-af7a-c311c1ad3b6f",
-    "company_name": "Smartsheet",
-    "company_url": "https://simplify.jobs/c/Smartsheet",
-    "title": "Software Engineering Intern - Table Team",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796671698,
-    "date_updated": 1796686223,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$40/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   },
@@ -53519,42 +53448,6 @@
       "Data Science",
       "Data Engineering",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "f5c0fd6f-a358-4c5b-8523-ec698800634b",
-    "company_name": "Exowatt",
-    "company_url": "https://simplify.jobs/c/Exowatt",
-    "title": "Robotics & Physical AI Intern",
-    "url": "https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c/apply",
-    "locations": [
-      "Miami, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794956661,
-    "date_updated": 1794956908,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Robotics & Autonomous Systems",
-      "AI & Machine Learning"
     ]
   },
   {

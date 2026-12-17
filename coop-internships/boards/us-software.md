@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**740 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 17:51 ET
+**737 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 18:09 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -63,7 +63,6 @@ Software, data, and AI co-ops and internships in the United States.
 | ASML | E-Beam Inspection Algorithm Intern | San Jose, CA |  | US work auth |  | 2026-12-15 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---E-Beam-Inspection-Algorithm_J-00360937) |
 | ASML | Engineering Intern - Data Science & Computer Vision | San Diego, CA |  | No sponsorship, US work auth |  | 2026-12-15 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796) |
 | Bloomberg Industry Group | Data Analyst Intern | Arlington County, Arlington, VA |  |  |  | 2026-12-15 | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Data-Analyst-Intern_145487) |
-| Clorox | Data Analytics Intern | Spring Hill, KS |  |  | \$20/hr | 2026-12-15 | [Apply](https://clorox.wd1.myworkdayjobs.com/InviteClorox/job/Spring-Hill-KS---USA/Data-Analytics-Intern--Part-time-days-_JR24283) |
 | 🔥 Collaborative Robotics | AI Research Engineer Intern | Seattle, WA | Summer 2027 | No sponsorship, US work auth | \$50–\$55/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) |
 | Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | US work auth | \$35–\$40/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true) |
 | Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true) |
@@ -333,7 +332,6 @@ Software, data, and AI co-ops and internships in the United States.
 | GM Financial | Robotic Process Automation Intern | Irving, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
 | AbbVie | RDQA External Partner Oversight Intern | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
 | RAVE Aerospace | Engineering Analytics Intern | Brea, CA |  |  | \$28–\$29/hr | 2026-12-07 | [Apply](https://apply.workable.com/raveaerospace/j/181611F66A/apply) |
-| Smartsheet | Software Engineering Intern - Table Team | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526) |
 | Smartsheet | Software Engineering Intern - Subscriptions Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) |
 | Smartsheet | Product Management Intern - AI Experiences Team | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) |
 | 🔥 Pinterest | Software Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$48–\$63/hr | 2026-12-07 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
@@ -749,4 +747,3 @@ Software, data, and AI co-ops and internships in the United States.
 | APEX Analytix | Product Management Intern - DevOps | Greensboro, NC | Summer 2027 |  |  | 2026-11-17 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164) |
 | Falcomm | AI/ML Software Engineer Graduate Intern - AI/CAD Integration | Atlanta, GA | Winter/Spring 2027 | US citizenship, US person, No sponsorship |  | 2026-11-17 | [Apply](https://apply.workable.com/falcomm/j/41F139E6F7/apply) |
 | Falcomm | AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration | Atlanta, GA | Winter/Spring 2027 | US citizenship, US person |  | 2026-11-17 | [Apply](https://apply.workable.com/falcomm/j/64D0E86EFE/apply) |
-| Exowatt | Robotics & Physical AI Intern | Miami, FL | Winter/Spring 2027 |  |  | 2026-11-17 | [Apply](https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c/apply) |
