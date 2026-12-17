@@ -7117,36 +7117,6 @@
     ]
   },
   {
-    "id": "80572814-4c6d-4de3-8ca5-d7d664d027e5",
-    "company_name": "Nordson",
-    "company_url": "https://simplify.jobs/c/Nordson",
-    "title": "Software Engineer 1",
-    "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101",
-    "locations": [
-      "Carlsbad, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797292800,
-    "date_updated": 1797363757,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$41.65–$62.40/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "8e0effa3-9d05-4f35-90c2-915a0ec52fe7",
     "company_name": "NVIDIA",
     "company_url": "https://simplify.jobs/c/NVIDIA",
@@ -38316,37 +38286,6 @@
     ]
   },
   {
-    "id": "73abdb25-d3db-4ec4-8ebd-2716bebe3cae",
-    "company_name": "Vestwell",
-    "company_url": "https://simplify.jobs/c/Vestwell",
-    "title": "Associate Software Engineer",
-    "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209363003",
-    "locations": [
-      "King of Prussia, PA",
-      "Austin, TX",
-      "Scottsdale, AZ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795634020,
-    "date_updated": 1795649074,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$46–$53/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "971d3938-cdd2-4327-a461-d65bbc6ed814",
     "company_name": "Veolia",
     "company_url": "https://simplify.jobs/c/Veolia",
@@ -41272,46 +41211,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "821b7e21-2852-4472-ac93-68a82a5d0bd9",
-    "company_name": "United Parcel Service",
-    "company_url": "https://simplify.jobs/c/United-Parcel-Service",
-    "title": "Industrial Engineering Intern",
-    "url": "https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/XMLNAME-2027-Americas-Region-Industrial-Engineering-Spring-Intern_R26043805",
-    "locations": [
-      "United States"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795478400,
-    "date_updated": 1795827226,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
     ]
   },
   {

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**478 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 09:11 ET
+**476 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 09:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -70,7 +70,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 KLA | Full Stack Software Engineer | Ann Arbor, MI |  |  | \$40–\$68/hr | 2026-12-14 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649) |
 | 🔥 MiniMed | Software Engineer 1 - Mobile Apps | San Diego, CA |  |  | \$34–\$65/hr | 2026-12-14 | [Apply](https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) |
 | Motorola Solutions | Embedded Software Engineer | Schaumburg, IL |  | US clearance, US citizenship, No sponsorship | \$32–\$46/hr | 2026-12-14 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Embedded-Software-Engineer_R71727) |
-| 🔥 Nordson | Software Engineer 1 | Carlsbad, CA |  |  | \$41.65–\$62.40/hr | 2026-12-14 | [Apply](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) |
 | Peraton | Physical Scientist/Software Developer | John C. Stennis Space Center, MS |  | US clearance, US citizenship, No sponsorship | \$25–\$39/hr | 2026-12-14 | [Apply](https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false) |
 | 🔥 Tandem Diabetes Care | Embedded Software Engineer 1 | United States |  | No sponsorship, US work auth | \$40.38–\$50.53/hr | 2026-12-14 | [Apply](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1) |
 | Trinzic | Junior Software Engineer | Beavercreek, OH |  | US clearance | \$38–\$48/hr | 2026-12-14 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261) |
@@ -226,7 +225,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Scout AI | Software Engineer New Grad - Core Systems | Sunnyvale, CA |  | US clearance, No sponsorship, US work auth | \$65–\$91/hr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897/application?embed=true) |
 | 🔥 Bluesight | Data Engineer | Remote in USA |  |  | \$53–\$62/hr | 2026-11-25 | [Apply](https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9/apply) |
 | 🔥 XPENG Motors | Software Engineer New Grad - Computing Platform | Santa Clara, CA |  |  | \$60–\$101/hr | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) |
-| 🔥 Vestwell | Associate Software Engineer | King of Prussia, PA, Austin, TX (+1) |  |  | \$46–\$53/hr | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/vestwell/jobs/8209363003) |
 | 🔥 TikTok | Backend Software Engineer - Data Lifecycle Management | San Jose, CA |  |  | \$62–\$152/hr | 2026-11-25 | [Apply](https://lifeattiktok.com/search/7710030288165996805) |
 | 🔥 Veeva Systems | Associate Software Engineer New Grad | Raleigh, NC |  | No sponsorship, US work auth | \$54/hr | 2026-11-24 | [Apply](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f/apply) |
 | 🔥 Dell Technologies | Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement | Hopkinton, MA |  |  | \$44–\$57/hr | 2026-11-24 | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999) |
