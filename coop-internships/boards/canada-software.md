@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**150 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 05:11 ET
+**149 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -113,7 +113,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Hammond Power Solutions | Simulation Platform Developer Co-op | Guelph, ON, Canada | Winter/Spring 2027 |  | CA\$23/hr | 2026-12-04 | [Apply](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5) |
 | Huawei | Engineer Intern - Research | Markham, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-04 | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-research) |
 | Hammond Power Solutions | HRIS & Data Analytics Co-op | Guelph, ON, Canada | Winter/Spring 2027 |  | CA\$22.50/hr | 2026-12-04 | [Apply](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63) |
-| 4AG Robotics | Robotics Software Co-op | Salmon Arm, BC, Canada | Winter/Spring 2027 |  | CA\$25–CA\$31/hr | 2026-12-03 | [Apply](https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077) |
 | 🔥 Huawei | Researcher Intern - Physical AI | Montreal, QC, Canada |  |  | CA\$50–CA\$74/hr | 2026-12-03 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) |
 | Give and Go | Data Analyst Intern | Etobicoke, ON, Canada |  |  |  | 2026-12-03 | [Apply](https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745) |
 | Qualcomm | AI/ML Research Intern - Autonomous Agents | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-12-02 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722470696) |
