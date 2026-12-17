@@ -5532,6 +5532,42 @@
     ]
   },
   {
+    "id": "0bd6b639-e650-429c-b3cd-128c427e9cef",
+    "company_name": "WSP",
+    "company_url": "https://simplify.jobs/c/WSP",
+    "title": "Safety Intern",
+    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084",
+    "locations": [
+      "Denver, CO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797302523,
+    "date_updated": 1797498722,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "Associate's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "ca626a98-542b-4241-9acc-57ca4397e66c",
     "company_name": "WSP",
     "company_url": "https://simplify.jobs/c/WSP",
@@ -15655,39 +15691,6 @@
     "detail_desc_terms": "",
     "functions": [
       "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "13b25bb9-c043-488d-bf92-dee6acd1ef7a",
-    "company_name": "Asana",
-    "company_url": "https://simplify.jobs/c/Asana",
-    "title": "Software Engineer Intern",
-    "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
-    "locations": [
-      "Vancouver, BC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796934291,
-    "date_updated": 1797032164,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "CA$53/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Software Engineering"
     ]
   },
   {
@@ -38291,45 +38294,6 @@
     "functions": [
       "Data Analysis",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "22cb20f7-3ffa-407e-b57b-85ff52fd59b5",
-    "company_name": "SambaNova Systems",
-    "company_url": "https://simplify.jobs/c/SambaNova-Systems",
-    "title": "DFT Engineer Intern",
-    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271345004",
-    "locations": [
-      "Austin, TX",
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795628752,
-    "date_updated": 1795650122,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
     ]
   },
   {

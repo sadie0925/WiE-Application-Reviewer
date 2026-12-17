@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 03:11 ET
+**264 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -196,7 +196,6 @@ Other co-ops and internships in the United States (not software).
 | Acuity | Engineering Intern - Labs | Decatur, GA | Summer 2026 |  |  | 2026-11-25 | [Apply](https://careers.acuityinc.com/job/Decatur-Engineering-Intern-Labs-GA-30035/1453809400/?ats=successfactors) |
 | Texas Instruments | Web Marketing Intern - Digital Experience Analytics | Dallas, TX |  |  |  | 2026-11-25 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020507) |
 | 🔥 Docusign | Product Manager Intern | Seattle, WA |  | No sponsorship, US work auth | \$38–\$64/hr | 2026-11-25 | [Apply](https://careers.docusign.com/jobs/32541?icims=1&lang=en-us) |
-| SambaNova Systems | DFT Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271345004) |
 | SambaNova Systems | Physical Design Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004) |
 | SambaNova Systems | RTL Design Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271328004) |
 | SambaNova Systems | Design Verification Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271308004) |

@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**723 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 03:11 ET
+**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -79,6 +79,7 @@ Software, data, and AI co-ops and internships in the United States.
 | AMETEK | AI Automation Intern | Orange, CA, Irvine, CA |  |  |  | 2026-12-14 | [Apply](https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/?ats=successfactors) |
 | WSP | GIS Intern | Lakewood, CO |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26961) |
 | WSP | Data Science Intern | Exton, PA |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074) |
+| WSP | Safety Intern | Denver, CO |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084) |
 | WSP | GIS Intern | Lakewood, CO |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-28698) |
 | WSP | Advanced Energy Intern | Clifton Park, NY |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952) |
 | Carnival Corporation | Casino Marketing Analytics & AI Automation Intern | Seattle, WA, Miami, FL (+2) | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |

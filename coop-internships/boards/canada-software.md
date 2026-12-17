@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**151 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 03:11 ET
+**150 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -85,7 +85,6 @@ Software, data, and AI co-ops and internships in Canada.
 | McGill University | IT Assistant C – Web Development Intern | Montreal, QC, Canada | Fall 2026 |  | CA\$19/hr | 2026-12-10 | [Apply](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Stewart-Biology-Bldg/IT-Assistant-C--Web-Development-Intern-_JR0000083960) |
 | University of Ottawa | Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA | Ottawa, ON, Canada |  | Citizen/PR only | CA\$17.95–CA\$30/hr | 2026-12-10 | [Apply](https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657) |
 | Elk Valley Resources | Business Administration Co-op - Maintenance Excellence | Sparwood, BC, Canada | Summer 2027 |  | CA\$23.75–CA\$29.95/hr | 2026-12-10 | [Apply](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) |
-| 🔥 Asana | Software Engineer Intern | Vancouver, BC, Canada | Summer 2027 |  | CA\$53/hr | 2026-12-10 | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 | Standard Aero | Data Analyst Intern | Winnipeg, MB, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) |
 | DFX5 | AI Engineer Intern | Toronto, ON, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/67/) |
 | DFX5 | AWS Developer Intern | Toronto, ON, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/69/) |
