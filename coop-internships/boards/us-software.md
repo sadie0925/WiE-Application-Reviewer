@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 07:21 ET
+**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 07:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -293,7 +293,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Smartsheet | Software Engineering Intern - Vsactual | Bellevue, WA | Summer 2027 | US work auth | \$40/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) |
 | ASML | Proto Operations Engineer Intern | Wilton, CT | Summer 2027 | US work auth | \$18–\$48/hr | 2026-12-07 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449) |
 | Axcelis Technologies | Data Scientist Co-op | Beverly, MA |  |  | \$20–\$24/hr | 2026-12-07 | [Apply](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184) |
-| Baxter International | Data Science Intern | Round Lake, IL | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-07 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1) |
 | Booz Allen | Corporate Growth AI & Data Intelligence Intern | McLean, VA |  | US citizenship, No sponsorship | \$23–\$47/hr | 2026-12-07 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) |
 | Eversource Energy | GIS Intern | Springfield, MA | Summer 2027 | No sponsorship | \$21.20–\$32.30/hr | 2026-12-07 | [Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--GIS-Intern--Western-MA-_R-032636) |
 | 🔥 GEICO | TDP Software and AI Intern | Palo Alto, CA, Bethesda, MD | Summer 2027 | No sponsorship, US work auth | \$32.05–\$50.36/hr | 2026-12-07 | [Apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024) |
@@ -302,6 +301,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Leidos | Site Reliability Engineering Metrics Analyst Intern | United States |  | US clearance, US citizenship, No sponsorship | \$24–\$43/hr | 2026-12-07 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Metrics-Analyst_R-00197653) |
 | Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | Summer 2027 |  | \$23.40–\$28.60/hr | 2026-12-07 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) |
 | Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | Summer 2027 |  | \$23.40–\$28.60/hr | 2026-12-07 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460) |
+| Marmon Holdings | ERP Data Reporting Intern | Chicago, IL | Summer 2027 |  | \$23.40–\$28.60/hr | 2026-12-07 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1) |
 | Marmon Holdings | ERP Data Reporting Intern | Chicago, IL | Summer 2027 |  | \$23.40–\$28.60/hr | 2026-12-07 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462) |
 | 🔥 NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-12-07 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-07 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996) |
@@ -399,7 +399,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Johnson Controls | Digital Engineering Intern | New Freedom, PA | Summer 2027 | US citizenship | \$22–\$25.50/hr | 2026-12-02 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512) |
 | KLA | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1) |
 | KLA | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804) |
-| KLA | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2) |
 | KLA | Scanning Electron Microscopy Digital Twin Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1) |
 | KLA | Scanning Electron Microscopy Digital Twin Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805) |
 | KLA | Scanning Electron Microscopy Digital Twin Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-2) |
