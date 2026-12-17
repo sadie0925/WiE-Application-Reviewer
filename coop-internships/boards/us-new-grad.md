@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**475 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 05:51 ET
+**476 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -388,6 +388,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Ultima Genomics | Firmware Engineer 1 | Fremont, CA |  |  | \$46–\$55/hr | 2026-11-05 | [Apply](https://job-boards.greenhouse.io/ultimagenomics/jobs/6250742004) |
 | 🔥 Susquehanna International Group | Software Developer - Core Order Management System - C++ | Chicago, IL |  |  |  | 2026-11-05 | [Apply](https://careers-sig.icims.com/jobs/11068/job?mobile=true&needsRedirect=false) |
 | 🔥 Peraton | Cloud Software Engineer 1 | Fort Meade, MD |  | US clearance, No sponsorship | \$54–\$86/hr | 2026-11-05 | [Apply](https://careers-peraton.icims.com/jobs/164003/job?mobile=true&needsRedirect=false) |
+| Western & Southern Financial Group | Software Developer 1 | Cincinnati, OH |  |  |  | 2026-11-05 | [Apply](https://careers-westernsouthern.icims.com/jobs/25098/job?mobile=true&needsRedirect=false) |
 | 🔥 Everwatch | Junior Software Engineer | Annapolis Junction, MD |  | US clearance, No sponsorship | \$50.48–\$55.29/hr | 2026-11-05 | [Apply](https://everwatch-everwatchsolutions.icims.com/jobs/3573/job?mobile=true&needsRedirect=false) |
 | ASRC Federal | Associate Software Engineer | Moorestown, NJ |  | US clearance, US citizenship, No sponsorship |  | 2026-11-05 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31191) |
 | 🔥 Amazon | Software Developer Engineer 1 - Security Platform | Seattle, WA, Irvine, CA |  |  | \$53–\$89/hr | 2026-11-04 | [Apply](https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform) |

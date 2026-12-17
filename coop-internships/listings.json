@@ -1,5 +1,40 @@
 [
   {
+    "id": "b7f3dbd5-0708-4492-a111-ae3130edcc45",
+    "company_name": "Q-Block Computing",
+    "company_url": "https://simplify.jobs/c/Q-Block-Computing",
+    "title": "Embedded Systems Developer Intern",
+    "url": "https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply",
+    "locations": [
+      "Ottawa, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797504967,
+    "date_updated": 1797505029,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$18–CA$25/hr",
+    "detail_auth": [
+      "US clearance",
+      "Canadian citizen/PR"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "cd9d19c7-f330-48bf-9f7d-7595a948d952",
     "company_name": "NationsBenefits",
     "company_url": "https://simplify.jobs/c/NationsBenefits",
@@ -20706,6 +20741,44 @@
     ]
   },
   {
+    "id": "f918b7cf-2884-453c-9695-5130844682b6",
+    "company_name": "Paccar",
+    "company_url": "https://simplify.jobs/c/Paccar",
+    "title": "Product & Market Intelligence Intern",
+    "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors",
+    "locations": [
+      "Renton, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796772479,
+    "date_updated": 1797505050,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25–$30/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "afccc07a-6f90-441a-8286-988723e746f9",
     "company_name": "Williams International",
     "company_url": "https://simplify.jobs/c/Williams-International",
@@ -28151,6 +28224,41 @@
     "detail_h1b": false,
     "detail_seasons": [
       "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "a1cce1e8-815e-4d33-b41d-d412ffd281b3",
+    "company_name": "4AG Robotics",
+    "company_url": "https://simplify.jobs/c/4AG-Robotics",
+    "title": "Robotics Software Co-op",
+    "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
+    "locations": [
+      "Salmon Arm, BC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796340396,
+    "date_updated": 1796340464,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25–$31/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
     ],
     "detail_desc_terms": "",
     "functions": [
@@ -55122,6 +55230,36 @@
       "US clearance"
     ],
     "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "ce803892-6b1b-4656-8557-dade988f25b2",
+    "company_name": "Western & Southern Financial Group",
+    "company_url": "https://simplify.jobs/c/Western-Southern-Financial-Group",
+    "title": "Software Developer 1",
+    "url": "https://careers-westernsouthern.icims.com/jobs/25098/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793862552,
+    "date_updated": 1797504132,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
