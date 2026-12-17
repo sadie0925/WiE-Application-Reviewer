@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**728 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 14:11 ET
+**727 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 14:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -737,4 +737,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Falcomm | AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration | Atlanta, GA | Winter/Spring 2027 | US citizenship, US person |  | 2026-11-17 | [Apply](https://apply.workable.com/falcomm/j/64D0E86EFE/apply) |
 | Exowatt | Robotics & Physical AI Intern | Miami, FL | Winter/Spring 2027 |  |  | 2026-11-17 | [Apply](https://jobs.lever.co/exowatt/ec23e694-6716-450d-bfbb-276ca8da3d1c/apply) |
 | Constellation Energy | IT Software Developer Intern | San Diego, CA | Summer 2027 | US work auth |  | 2026-11-17 | [Apply](https://jobs.constellationenergy.com/jobs/143150?icims=1&lang=en-us) |
-| 🔥 Anduril | Machine Learning Engineer Intern | Santa Ana, CA | Summer 2027 | US person, US work auth | \$42–\$60/hr | 2026-11-17 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5274037007) |
