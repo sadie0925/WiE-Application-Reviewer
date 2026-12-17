@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**726 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 06:41 ET
+**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 07:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -302,7 +302,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Leidos | Site Reliability Engineering Metrics Analyst Intern | United States |  | US clearance, US citizenship, No sponsorship | \$24–\$43/hr | 2026-12-07 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Metrics-Analyst_R-00197653) |
 | Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | Summer 2027 |  | \$23.40–\$28.60/hr | 2026-12-07 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) |
 | Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | Summer 2027 |  | \$23.40–\$28.60/hr | 2026-12-07 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460) |
-| Marmon Holdings | ERP Data Reporting Intern | Chicago, IL | Summer 2027 |  | \$23.40–\$28.60/hr | 2026-12-07 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1) |
 | Marmon Holdings | ERP Data Reporting Intern | Chicago, IL | Summer 2027 |  | \$23.40–\$28.60/hr | 2026-12-07 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462) |
 | 🔥 NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-12-07 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-07 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996) |
