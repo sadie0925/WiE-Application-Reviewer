@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**739 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 15:11 ET
+**741 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Paccar | Software Development Intern | McKinney, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors) |
 | Resources for the Future | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC | Summer |  | \$20–\$26/hr | 2026-12-17 | [Apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
 | Synopsys | Simulation and Analysis Design Intern | Canonsburg, PA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://synopsys.avature.net/careers/JobDetail/20126) |
 | 🔥 Intuitive Surgical | Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  | \$37–\$58/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167742699) |
@@ -28,6 +29,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Camping World | Junior AI Engineer Intern | Chicago, IL | Summer 2027 |  |  | 2026-12-16 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290) |
 | Global Partners | Data Engineer Intern | Newton, MA |  |  | \$18/hr | 2026-12-16 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
 | Kontoor Brands | Data Science Intern - Demand Planning | Greensboro, NC | Summer 2027 | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
+| Monolithic Power Systems | iOS / iPadOS Engineer Intern | San Jose, CA |  |  | \$30–\$45/hr | 2026-12-16 | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) |
 | Motorola Solutions | Android Platform Software Engineer Intern | Schaumburg, IL, Plantation, FL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-16 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365) |
 | Oregon State University | Student Linux Foundation Vendor Firmware Service Web Developer Intern - CASS Software Development Group | Corvallis, OR | Winter/Spring 2026 | US citizenship |  | 2026-12-16 | [Apply](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266) |
 | RTX | Networking and Machine Learning Research Intern | Cambridge, MA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20–\$42/hr | 2026-12-16 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) |
