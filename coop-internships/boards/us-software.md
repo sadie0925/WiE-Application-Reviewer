@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**721 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 20:41 ET
+**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,12 +10,16 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Tesla | Embedded Software Engineer Intern - Silicon Development | Palo Alto, CA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://www.tesla.com/careers/search/job/289496) |
+| 🔥 Tesla | Software Engineer Intern - Service Engineering Toolbox Team | Palo Alto, CA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://www.tesla.com/careers/search/job/293239) |
+| 🔥 Tesla | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://www.tesla.com/careers/search/job/293242) |
 | University of Phoenix | Data Engineer Intern | Remote in USA | Summer 2027 |  | \$21.97–\$28.85/hr | 2026-12-16 | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
 | WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI | Summer 2027 | US citizenship, No sponsorship | \$20–\$22/hr | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
 | Synopsys | S&D Design Intern - Computational Geometry | Boulder, CO | Summer 2027 |  |  | 2026-12-16 | [Apply](https://synopsys.avature.net/careers/JobDetail/20125) |
 | Figure | Embedded Software Engineer Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
 | Figure | Middleware Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736967006) |
 | Panasonic Holdings | Data Analytics and AI Intern - Cloud Applications | Newark, NJ |  |  |  | 2026-12-16 | [Apply](https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us) |
+| Smartsheet | Software Engineer Intern - Create, Onboarding & Learning Team | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149) |
 | Keysight Technologies | R&D Software Engineer Intern | Santa Rosa, CA |  |  | \$38.31–\$44.31/hr | 2026-12-16 | [Apply](https://jobs.keysight.com/jobs/63801?icims=1&lang=en-us) |
 | Schneider Electric | Software Engineer Intern | Irvine, CA | Summer 2027 | No sponsorship, US work auth | \$23–\$27.50/hr | 2026-12-16 | [Apply](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) |
 | 🔥 Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | Summer 2027 | US person, US work auth |  | 2026-12-16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
