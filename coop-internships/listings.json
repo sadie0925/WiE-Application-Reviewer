@@ -5495,6 +5495,41 @@
     ]
   },
   {
+    "id": "66ff78e1-6e04-483e-bd87-5c4bf9e0db39",
+    "company_name": "WSP",
+    "company_url": "https://simplify.jobs/c/WSP",
+    "title": "Intelligent Grid Solutions Intern",
+    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043",
+    "locations": [
+      "Houston, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797302524,
+    "date_updated": 1797501241,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "Associate's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "1413bde4-80fe-442c-b37e-eaf80c3b797e",
     "company_name": "WSP",
     "company_url": "https://simplify.jobs/c/WSP",
@@ -38297,123 +38332,6 @@
     ]
   },
   {
-    "id": "649d2c8c-a463-47e4-a52b-2245098c3b47",
-    "company_name": "SambaNova Systems",
-    "company_url": "https://simplify.jobs/c/SambaNova-Systems",
-    "title": "Physical Design Engineer Intern",
-    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004",
-    "locations": [
-      "Austin, TX",
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795628400,
-    "date_updated": 1795650122,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Hardware Engineering",
-      "Silicon & ASIC Design"
-    ]
-  },
-  {
-    "id": "497858e5-5e3c-4444-83e7-09be20bc7f06",
-    "company_name": "SambaNova Systems",
-    "company_url": "https://simplify.jobs/c/SambaNova-Systems",
-    "title": "RTL Design Engineer Intern",
-    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271328004",
-    "locations": [
-      "Austin, TX",
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795628067,
-    "date_updated": 1795650122,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2026"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2026"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering",
-      "Silicon & ASIC Design"
-    ]
-  },
-  {
-    "id": "70dc9d9a-6f1d-45da-b109-ba366d16c2f7",
-    "company_name": "SambaNova Systems",
-    "company_url": "https://simplify.jobs/c/SambaNova-Systems",
-    "title": "Design Verification Engineer Intern",
-    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271308004",
-    "locations": [
-      "Austin, TX",
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795626859,
-    "date_updated": 1795650122,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2026"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2026"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
-    ]
-  },
-  {
     "id": "83aad2e6-dfbe-4f3a-9bb9-d31cbb28d460",
     "company_name": "SambaNova Systems",
     "company_url": "https://simplify.jobs/c/SambaNova-Systems",
@@ -52687,81 +52605,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "e832e189-e1cc-4b4f-ba16-3f62ddbf3bb7",
-    "company_name": "Sedaro",
-    "company_url": "https://simplify.jobs/c/Sedaro",
-    "title": "Compiler Intern - Simulator",
-    "url": "https://sedarotech.bamboohr.com/careers/95/",
-    "locations": [
-      "Arlington County, Arlington, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794910061,
-    "date_updated": 1794910156,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US citizenship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering",
-      "Systems Software Engineering"
-    ]
-  },
-  {
-    "id": "73c60737-21d3-447f-89c4-cacd4904932a",
-    "company_name": "Sedaro",
-    "company_url": "https://simplify.jobs/c/Sedaro",
-    "title": "Software Engineer Intern",
-    "url": "https://sedarotech.bamboohr.com/careers/97/",
-    "locations": [
-      "Arlington County, Arlington, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794910061,
-    "date_updated": 1794910156,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US citizenship",
-      "Citizen/PR only"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
     ]
   },
   {

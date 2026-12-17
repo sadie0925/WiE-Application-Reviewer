@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 04:41 ET
+**723 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 05:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -78,6 +78,7 @@ Software, data, and AI co-ops and internships in the United States.
 | AMETEK | Engineering Automation and AI Intern | San Diego, CA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors) |
 | AMETEK | AI Automation Intern | Orange, CA, Irvine, CA |  |  |  | 2026-12-14 | [Apply](https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/?ats=successfactors) |
 | WSP | GIS Intern | Lakewood, CO |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26961) |
+| WSP | Intelligent Grid Solutions Intern | Houston, TX |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043) |
 | WSP | Data Science Intern | Exton, PA |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074) |
 | WSP | Safety Intern | Denver, CO |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084) |
 | WSP | GIS Intern | Lakewood, CO |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-28698) |
@@ -732,5 +733,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Constellation Energy | IT Software Developer Intern | San Diego, CA | Summer 2027 | US work auth |  | 2026-11-17 | [Apply](https://jobs.constellationenergy.com/jobs/143150?icims=1&lang=en-us) |
 | 🔥 Anduril | Machine Learning Engineer Intern | Santa Ana, CA | Summer 2027 | US person, US work auth | \$42–\$60/hr | 2026-11-17 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5274037007) |
 | Attain Partners | Data Analytics Intern | McLean, VA | Summer 2027 | US clearance | \$17/hr | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/attainpartners/jobs/5485427008) |
-| Sedaro | Compiler Intern - Simulator | Arlington County, Arlington, VA |  | US citizenship, No sponsorship |  | 2026-11-17 | [Apply](https://sedarotech.bamboohr.com/careers/95/) |
-| Sedaro | Software Engineer Intern | Arlington County, Arlington, VA |  | US citizenship, No sponsorship |  | 2026-11-17 | [Apply](https://sedarotech.bamboohr.com/careers/97/) |
