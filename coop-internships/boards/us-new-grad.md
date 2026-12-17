@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**476 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 06:11 ET
+**478 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Steelhead Technologies | Software Engineer | Calumet, MI |  | US citizenship, US person | \$31–\$48/hr | 2026-12-17 | [Apply](https://ats.rippling.com/steelhead-technologies-inc/jobs/c21fa91c-1028-4442-9319-617d84ef64ed) |
+| 🔥 Cyngyn | Software Engineer - Multiple Teams | Mountain View, CA |  |  | \$77–\$87/hr | 2026-12-17 | [Apply](https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a) |
 | NationsBenefits | Data Engineer 1 | Plantation, FL |  |  |  | 2026-12-17 | [Apply](https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply) |
 | WhiteMatter | AI Field Developer | Remote in USA |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) |
 | 🔥 Oddball | Front End Accessibility Engineer | Remote in USA |  | US clearance, US citizenship | \$48–\$60/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/oddball/jobs/8237487003) |
