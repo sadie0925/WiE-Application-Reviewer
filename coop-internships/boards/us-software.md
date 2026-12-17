@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 07:11 ET
+**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 07:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -723,8 +723,8 @@ Software, data, and AI co-ops and internships in the United States.
 | State Street | AI Engineer Intern | Cambridge, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) |
 | State Street | Data Engineering & Product Intern | Boston, MA | Winter/Spring 2027, Summer 2027 | No sponsorship, US work auth | \$20–\$31/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274) |
 | State Street | Data Engineering & Product Intern | Quincy, MA | Winter/Spring 2027, Summer 2027 | No sponsorship, US work auth | \$20–\$31/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276) |
-| State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) |
-| State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1) |
+| State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) |
+| State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1) |
 | University of Texas at Austin | DSR Lab Data Student Assistant Intern | Austin, TX | Winter/Spring 2027 | US work auth | \$15/hr | 2026-11-17 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050078) |
 | 🔥 Toyota Research Institute | Robotics Intern - Agentic Robotics | Cambridge, MA |  |  | \$40–\$63/hr | 2026-11-17 | [Apply](https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49/apply) |
 | Texas Instruments | Analog IC Design Engineer Intern - AI/ML | Dallas, TX |  |  |  | 2026-11-17 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319) |
