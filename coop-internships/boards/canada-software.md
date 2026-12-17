@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**155 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 17:11 ET
+**154 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 17:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -13,7 +13,6 @@ Software, data, and AI co-ops and internships in Canada.
 | TechInsights | Junior Data Analyst Co-op | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$20–CA\$25/hr | 2026-12-17 | [Apply](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, BC, Canada |  |  |  | 2026-12-17 | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
 | Q-Block Computing | Embedded Systems Developer Intern | Ottawa, ON, Canada |  | US clearance, Canadian citizen/PR | CA\$18–CA\$25/hr | 2026-12-17 | [Apply](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |
-| Bank of Montreal | Global Markets Analyst Intern - Quantitative | Toronto, ON, Canada | Summer 2027 | Canadian citizen/PR, No sponsorship | CA\$48/hr | 2026-12-16 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) |
 | GE Aerospace | Programming Intern | Bromont, QC, Canada |  |  |  | 2026-12-16 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-en-programmation_R5044249-1) |
 | HUB | Student Programmer Analyst Intern | Edmonton, AB, Canada |  |  |  | 2026-12-16 | [Apply](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105) |
 | FanDuel | Research & Insights Co-op | Toronto, ON, Canada | Winter/Spring 2027, Summer 2027 |  | CA\$25–CA\$30/hr | 2026-12-16 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8496320) |

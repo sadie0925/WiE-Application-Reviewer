@@ -977,46 +977,6 @@
     ]
   },
   {
-    "id": "d5eda5e0-b40f-449a-af19-54b42a1c03f4",
-    "company_name": "Bank of Montreal",
-    "company_url": "https://simplify.jobs/c/BMO",
-    "title": "Global Markets Analyst Intern - Quantitative",
-    "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797476550,
-    "date_updated": 1797476594,
-    "category": "Quant",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "CA$48/hr",
-    "detail_auth": [
-      "Canada work auth",
-      "Canadian citizen/PR",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Quantitative Research",
-      "Quantitative Finance"
-    ]
-  },
-  {
     "id": "d40a2fdf-63c8-44e0-8dc3-7a251d2b85ae",
     "company_name": "Tesla",
     "company_url": "https://simplify.jobs/c/Tesla",
@@ -51458,39 +51418,6 @@
     "functions": [
       "Software Engineering",
       "Systems Software Engineering"
-    ]
-  },
-  {
-    "id": "4821a95a-0b10-4b1b-abd4-9329a3684260",
-    "company_name": "PsiQuantum",
-    "company_url": "https://simplify.jobs/c/PsiQuantum",
-    "title": "Quantum Architecture Intern",
-    "url": "https://www.psiquantum.com/apply?gh_jid=6536805003",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795043236,
-    "date_updated": 1795043353,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "$27.50–$47/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering"
     ]
   },
   {
