@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**259 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 14:41 ET
+**261 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -12,6 +12,7 @@ Other co-ops and internships in the United States (not software).
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | The Home Depot | Business Operations & Management Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941) |
 | Amperesand | Reliability Engineering Intern | Reno, NV | Winter/Spring 2027 | Citizen/PR only |  | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) |
+| Boston Dynamics | Systems Test Engineer Intern | Waltham, MA |  |  |  | 2026-12-16 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Intern_R3543) |
 | Draper | Contested Environment Integration & Test Intern | Cambridge, MA |  | US clearance | \$28–\$39/hr | 2026-12-16 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275) |
 | State Street | Product Intern - Data Intelligence | Boston, MA | Summer 2027 |  | \$20–\$31.25/hr | 2026-12-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
 | Ulteig | Product Management Intern | San Diego, CA, United States |  | No sponsorship, US work auth | \$20–\$22/hr | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9) |
@@ -32,6 +33,7 @@ Other co-ops and internships in the United States (not software).
 | Akamai Technologies | Product Management Intern | Remote in USA | Summer 2027 |  |  | 2026-12-15 | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) |
 | Vantage MedTech | Medical Device Electrical Engineer Intern | Olathe, KS | Summer 2026 | US work auth | \$25/hr | 2026-12-15 | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
 | 🔥 Meta | Optical Engineer Intern - AR Display Engines | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/3579602805553049) |
+| Major League Baseball | Baseball Operations Intern - Development & Analysis | Cleveland, OH | Summer 2027 |  | \$24/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
 | Infleqtion | Test Automation Engineer Intern | Louisville, CO | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) |
 | Infleqtion | Quantum Physicist Intern | Madison, WI | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/084601DB2C/apply) |
 | Infleqtion | QGG Intern | Louisville, KY | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/7AB448C2A1/apply) |
