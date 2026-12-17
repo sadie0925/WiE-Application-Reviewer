@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**478 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 14:21 ET
+**479 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| EXL | Junior Software Developer | Remote in USA |  |  | \$24–\$29/hr | 2026-12-17 | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855) |
 | Sherwin-Williams | Associate Full Stack Application Developer - Industrial Automation | Cleveland, OH |  | No sponsorship, US work auth | \$40–\$50/hr | 2026-12-17 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559) |
 | Micron Technology | AI Engineer New Grad | Boise, ID |  |  |  | 2026-12-17 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949) |
 | Gauntlet Networks | Software Engineer – Early Career | Remote in USA, Remote in Canada |  |  |  | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |

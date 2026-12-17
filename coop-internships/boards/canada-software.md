@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**153 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 14:21 ET
+**154 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| TechInsights | Junior Data Analyst Co-op | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$20–CA\$25/hr | 2026-12-17 | [Apply](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, BC, Canada |  |  |  | 2026-12-17 | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
 | Q-Block Computing | Embedded Systems Developer Intern | Ottawa, ON, Canada |  | US clearance, Canadian citizen/PR | CA\$18–CA\$25/hr | 2026-12-17 | [Apply](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |
 | Bank of Montreal | Global Markets Analyst Intern - Quantitative | Toronto, ON, Canada | Summer 2027 | Canadian citizen/PR, No sponsorship | CA\$48/hr | 2026-12-16 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) |
