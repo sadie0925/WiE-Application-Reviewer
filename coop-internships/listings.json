@@ -1,5 +1,68 @@
 [
   {
+    "id": "5dd5b412-9b68-4ecc-8a0f-45c6c2c99c7d",
+    "company_name": "Meta",
+    "company_url": "https://simplify.jobs/c/Meta",
+    "title": "Research Scientist Intern - Multimodal Sensor Foundation Models",
+    "url": "https://www.metacareers.com/jobs/1559676779328422",
+    "locations": [
+      "Burlingame, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797549127,
+    "date_updated": 1797549302,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$42–$73/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Research",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "9a5152a7-91f4-40dc-be3b-c0a28414536f",
+    "company_name": "Northwestern Medicine",
+    "company_url": "https://simplify.jobs/c/Northwestern-Medicine",
+    "title": "Software Developer Associate",
+    "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797544137,
+    "date_updated": 1797548761,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$39.64–$57.48/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "07166977-0f43-4e6b-8382-d7e51eab8091",
     "company_name": "Paccar",
     "company_url": "https://simplify.jobs/c/Paccar",
@@ -169,6 +232,41 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "a8350902-0f34-40bd-9063-886ed9f35b6e",
+    "company_name": "SpaceX",
+    "company_url": "https://simplify.jobs/c/SpaceX",
+    "title": "Software Engineer",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8980338002",
+    "locations": [
+      "Washington, DC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797536617,
+    "date_updated": 1797550021,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$60–$94/hr",
+    "detail_auth": [
+      "US work auth",
+      "US clearance",
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
       "Software Engineering"
     ]
   },
@@ -1293,6 +1391,37 @@
     ]
   },
   {
+    "id": "5f7f471b-c98a-4d5b-ad5d-bf6c27dc8ffa",
+    "company_name": "Avnet",
+    "company_url": "https://simplify.jobs/c/Avnet",
+    "title": "Digital Associate",
+    "url": "https://avnet.wd1.myworkdayjobs.com/external/job/Tempe-Arizona-United-States-Of-America/Digital-Associate_JR-025392",
+    "locations": [
+      "Tempe, AZ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797549841,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "f1b1c661-0809-4889-88e9-c4621b017968",
     "company_name": "Booz Allen",
     "company_url": "https://simplify.jobs/c/Booz-Allen",
@@ -1572,6 +1701,42 @@
     ]
   },
   {
+    "id": "72890862-8feb-41ba-958e-e09cd458a753",
+    "company_name": "Jain Global",
+    "company_url": "https://simplify.jobs/c/Jain-Global",
+    "title": "Commodities Quantitative Research Extern Intern",
+    "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684",
+    "locations": [
+      "Houston, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797549888,
+    "category": "Quant",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Quantitative Research",
+      "Quantitative Finance"
+    ]
+  },
+  {
     "id": "b5087396-d94a-46f5-a870-f6ee2ae9c2ac",
     "company_name": "Kontoor Brands",
     "company_url": "https://simplify.jobs/c/Kontoor-Brands",
@@ -1608,6 +1773,83 @@
     "functions": [
       "Data Science",
       "Data & Analytics"
+    ]
+  },
+  {
+    "id": "89e7916d-4328-4fcd-8259-a7bbcfa1a6af",
+    "company_name": "McGill University",
+    "company_url": "https://simplify.jobs/c/McGill-University",
+    "title": "Back-End Research Assistant Intern",
+    "url": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350",
+    "locations": [
+      "Québec City, QC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797550056,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25/hr",
+    "detail_auth": [
+      "Canada work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "778872a2-e614-4302-b890-a0c9409c5f29",
+    "company_name": "McGill University",
+    "company_url": "https://simplify.jobs/c/McGill-University",
+    "title": "Front-End Developer Intern",
+    "url": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Front-End-Student-RA_JR0000084345",
+    "locations": [
+      "Québec City, QC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797550069,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25/hr",
+    "detail_auth": [
+      "US work auth",
+      "Canada work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
     ]
   },
   {
@@ -1750,6 +1992,44 @@
     "detail_desc_terms": "",
     "functions": [
       "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "87b86ebb-59fa-4558-977c-f13f2c841f14",
+    "company_name": "Regal Rexnord",
+    "company_url": "https://simplify.jobs/c/Regal-Rexnord",
+    "title": "Information Technology Co-op",
+    "url": "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650",
+    "locations": [
+      "Lincoln, MO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797548848,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Associate's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$18–$20/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },
@@ -1906,6 +2186,39 @@
     "functions": [
       "Product Management",
       "Product"
+    ]
+  },
+  {
+    "id": "980ed502-f363-42b2-8a4e-e89f41783125",
+    "company_name": "Tyson Foods",
+    "company_url": "https://simplify.jobs/c/Tyson-Foods",
+    "title": "Data Engineer 1",
+    "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358",
+    "locations": [
+      "Springdale, AR"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797549877,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
     ]
   },
   {
@@ -9123,40 +9436,6 @@
     "functions": [
       "Embedded Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "7d09d6b7-8e44-4532-a634-d53d9d9c7d0d",
-    "company_name": "Pekin Insurance",
-    "company_url": "https://simplify.jobs/c/Pekin-Insurance",
-    "title": "Data Engineer 1",
-    "url": "https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a",
-    "locations": [
-      "Pekin, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797292495,
-    "date_updated": 1797292672,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$35–$47/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
     ]
   },
   {
@@ -53002,42 +53281,6 @@
     ]
   },
   {
-    "id": "50475e1d-7406-45d1-aea1-4f1ed5575cea",
-    "company_name": "Qualcomm",
-    "company_url": "https://simplify.jobs/c/Qualcomm",
-    "title": "AI/Machine Learning Intern - Interim Engineering Intern - SW",
-    "url": "https://qualcomm.eightfold.ai/careers/job/446722176432",
-    "locations": [
-      "Markham, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794958801,
-    "date_updated": 1794958966,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$26–$50/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "69645016-7c7d-4959-9550-8554616c7692",
     "company_name": "Redwire",
     "company_url": "https://simplify.jobs/c/Redwire",
@@ -53069,41 +53312,6 @@
     "functions": [
       "Embedded Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "6d1ed40d-9902-423d-a91a-5ba7748ca158",
-    "company_name": "Texas Instruments",
-    "company_url": "https://simplify.jobs/c/Texas-Instruments",
-    "title": "Analog IC Design Engineer Intern - AI/ML",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794958508,
-    "date_updated": 1794958598,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering",
-      "Silicon & ASIC Design"
     ]
   },
   {

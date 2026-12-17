@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**480 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 18:31 ET
+**483 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,8 +10,10 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Northwestern Medicine | Software Developer Associate | Chicago, IL |  |  | \$39.64–\$57.48/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005) |
 | 🔥 Amazon | Software Development Engineer - SoC HAL | Cupertino, CA |  |  | \$71/hr | 2026-12-17 | [Apply](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) |
 | Honeywell Aerospace | Software Engineer 1 | Clearwater, FL |  | US citizenship, US person |  | 2026-12-17 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131499) |
+| 🔥 SpaceX | Software Engineer | Washington, DC |  | US clearance, US citizenship, No sponsorship | \$60–\$94/hr | 2026-12-17 | [Apply](https://boards.greenhouse.io/spacex/jobs/8980338002) |
 | Evio | Associate AI Software Engineer | Remote in USA |  |  | \$41–\$48/hr | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) |
 | EXL | Junior Software Developer | Remote in USA |  |  | \$24–\$29/hr | 2026-12-17 | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855) |
 | Sherwin-Williams | Associate Full Stack Application Developer - Industrial Automation | Cleveland, OH |  | No sponsorship, US work auth | \$40–\$50/hr | 2026-12-17 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559) |
@@ -24,8 +26,10 @@ Software engineering new-grad and entry-level roles in the United States.
 | WhiteMatter | AI Field Developer | Remote in USA |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) |
 | 🔥 Oddball | Front End Accessibility Engineer | Remote in USA |  | US clearance, US citizenship | \$48–\$60/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/oddball/jobs/8237487003) |
 | Auto-Owners Insurance | Business Intelligence Developer | Lansing, MI |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099) |
+| Avnet | Digital Associate | Tempe, AZ |  |  |  | 2026-12-16 | [Apply](https://avnet.wd1.myworkdayjobs.com/external/job/Tempe-Arizona-United-States-Of-America/Digital-Associate_JR-025392) |
 | 🔥 Booz Allen | AI/ML Engineer | Arlington County, Arlington, VA |  | US clearance | \$37–\$85/hr | 2026-12-16 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1) |
 | Nike | Software Engineer 1 | Beaverton, OR |  |  |  | 2026-12-16 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041) |
+| Tyson Foods | Data Engineer 1 | Springdale, AR |  | No sponsorship |  | 2026-12-16 | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358) |
 | 🔥 SDI Presence | Junior Data Engineer | United States |  |  | \$53–\$62/hr | 2026-12-16 | [Apply](https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false) |
 | Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
 | Red Hawk Technologies | AI Engineer Entry Level | Remote in USA |  | No sponsorship, US work auth | \$40/hr | 2026-12-16 | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
@@ -84,7 +88,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Trinzic | Junior Software Engineer | Beavercreek, OH |  | US clearance | \$38–\$48/hr | 2026-12-14 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3002261) |
 | Vermeer | IT Software Engineer | Remote in USA |  |  |  | 2026-12-14 | [Apply](https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659) |
 | 🔥 Qualcomm | Engineer – Modem Technologies - Modem Technologies Software | San Diego, CA |  | No sponsorship | \$55–\$83/hr | 2026-12-14 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722650952) |
-| Pekin Insurance | Data Engineer 1 | Pekin, IL |  | No sponsorship, US work auth | \$35–\$47/hr | 2026-12-14 | [Apply](https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a) |
 | 🔥 Ryan | Full Stack AI Engineer | Houston, TX, Plano, TX (+1) |  |  | \$72–\$123/hr | 2026-12-14 | [Apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | TXSE | Core Exchange Developer | Dallas, TX |  |  |  | 2026-12-14 | [Apply](https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21/apply) |
 | Coats | Embedded Software Engineer 1 | La Vergne, TN |  | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I) |

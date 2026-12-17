@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**154 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 18:31 ET
+**155 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -15,6 +15,8 @@ Software, data, and AI co-ops and internships in Canada.
 | Q-Block Computing | Embedded Systems Developer Intern | Ottawa, ON, Canada |  | US clearance, Canadian citizen/PR | CA\$18–CA\$25/hr | 2026-12-17 | [Apply](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |
 | GE Aerospace | Programming Intern | Bromont, QC, Canada |  |  |  | 2026-12-16 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-en-programmation_R5044249-1) |
 | HUB | Student Programmer Analyst Intern | Edmonton, AB, Canada |  |  |  | 2026-12-16 | [Apply](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105) |
+| McGill University | Back-End Research Assistant Intern | Québec City, QC, Canada | Winter/Spring 2027 | Canada work auth | CA\$25/hr | 2026-12-16 | [Apply](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350) |
+| McGill University | Front-End Developer Intern | Québec City, QC, Canada | Winter/Spring 2027 | US work auth, Canada work auth | CA\$25/hr | 2026-12-16 | [Apply](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Front-End-Student-RA_JR0000084345) |
 | FanDuel | Research & Insights Co-op | Toronto, ON, Canada | Winter/Spring 2027, Summer 2027 |  | CA\$25–CA\$30/hr | 2026-12-16 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8496320) |
 | Synopsys | AI Engineering Intern | Mississauga, ON, Canada | Summer 2027 |  |  | 2026-12-16 | [Apply](https://synopsys.avature.net/careers/JobDetail/20043) |
 | Mackenzie Investments | AI Program Intern | Ontario, Canada | Summer 2027 |  | CA\$24–CA\$25/hr | 2026-12-15 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false) |
@@ -163,4 +165,3 @@ Software, data, and AI co-ops and internships in Canada.
 | Qualcomm | GPU Compiler Development Intern - Interim Engineering Intern - HW | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722198182) |
 | 🔥 Roblox | Software Engineer Intern - Engine | Vancouver, BC, Canada | Summer 2027 |  | CA\$52/hr | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | 🔥 Huawei | Researcher Intern - Recursive Self-Improvement | Montreal, QC, Canada |  |  | CA\$50–CA\$74/hr | 2026-11-18 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-recursive-self-improvement-rsi) |
-| Qualcomm | AI/Machine Learning Intern - Interim Engineering Intern - SW | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-17 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722176432) |
