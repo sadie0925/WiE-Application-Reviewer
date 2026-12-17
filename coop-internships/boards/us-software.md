@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 08:11 ET
+**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 08:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -295,7 +295,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Axcelis Technologies | Data Scientist Co-op | Beverly, MA |  |  | \$20–\$24/hr | 2026-12-07 | [Apply](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184) |
 | Booz Allen | Corporate Growth AI & Data Intelligence Intern | McLean, VA |  | US citizenship, No sponsorship | \$23–\$47/hr | 2026-12-07 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) |
 | Eversource Energy | GIS Intern | Springfield, MA | Summer 2027 | No sponsorship | \$21.20–\$32.30/hr | 2026-12-07 | [Apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/East-Springfield-MA/XMLNAME-2027-Summer--GIS-Intern--Western-MA-_R-032636) |
-| 🔥 GEICO | TDP Software and AI Intern | Palo Alto, CA, Bethesda, MD | Summer 2027 | No sponsorship, US work auth | \$32.05–\$50.36/hr | 2026-12-07 | [Apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024) |
 | Kentucky Farm Bureau | Application Programmer Analyst Intern | Louisville, KY | Summer 2027 |  | \$22/hr | 2026-12-07 | [Apply](https://careers-kyfb.icims.com/jobs/2482/job?mobile=true&needsRedirect=false) |
 | Kentucky Farm Bureau | Business Research Assistant Intern | Louisville, KY | Summer 2027 |  | \$15/hr | 2026-12-07 | [Apply](https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false) |
 | Leidos | Site Reliability Engineering Metrics Analyst Intern | United States |  | US clearance, US citizenship, No sponsorship | \$24–\$43/hr | 2026-12-07 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Metrics-Analyst_R-00197653) |
