@@ -1,5 +1,78 @@
 [
   {
+    "id": "982b1685-1a9e-499f-9fcf-11149f9625c6",
+    "company_name": "Vertiv",
+    "company_url": "https://simplify.jobs/c/Vertiv",
+    "title": "AI Intern",
+    "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
+    "locations": [
+      "Westerville, OH",
+      "Fort Lauderdale, FL",
+      "Huntsville, AL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797520787,
+    "date_updated": 1797520891,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs"
+  },
+  {
+    "id": "81fd4aa4-8dc3-46fd-986a-9b247deedee5",
+    "company_name": "Gauntlet Networks",
+    "company_url": "https://simplify.jobs/c/Gauntlet-Networks",
+    "title": "Software Engineer – Early Career",
+    "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply",
+    "locations": [
+      "Remote in USA",
+      "Remote in Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797520016,
+    "date_updated": 1797520145,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs"
+  },
+  {
+    "id": "48ac0750-66a2-4793-a39d-7214f1cf9fa6",
+    "company_name": "Clarius Mobile Health",
+    "company_url": "https://simplify.jobs/c/Clarius-Mobile-Health",
+    "title": "Software Development Co-op",
+    "url": "https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578",
+    "locations": [
+      "Vancouver, BC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797519878,
+    "date_updated": 1797520097,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs"
+  },
+  {
     "id": "5cce29f9-16d8-4287-bafc-1ae5e1cdd5ed",
     "company_name": "Steelhead Technologies",
     "company_url": "https://simplify.jobs/c/Steelhead-Technologies",
