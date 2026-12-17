@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**737 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 18:09 ET
+**735 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 18:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -745,5 +745,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Toyota Research Institute | Robotics Intern - Agentic Robotics | Cambridge, MA |  |  | \$40–\$63/hr | 2026-11-17 | [Apply](https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49/apply) |
 | Texas Instruments | Analog IC Design Engineer Intern - AI/ML | Dallas, TX |  |  |  | 2026-11-17 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319) |
 | APEX Analytix | Product Management Intern - DevOps | Greensboro, NC | Summer 2027 |  |  | 2026-11-17 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/101ae05c-1f3c-4d80-9f71-216aa078c164) |
-| Falcomm | AI/ML Software Engineer Graduate Intern - AI/CAD Integration | Atlanta, GA | Winter/Spring 2027 | US citizenship, US person, No sponsorship |  | 2026-11-17 | [Apply](https://apply.workable.com/falcomm/j/41F139E6F7/apply) |
-| Falcomm | AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration | Atlanta, GA | Winter/Spring 2027 | US citizenship, US person |  | 2026-11-17 | [Apply](https://apply.workable.com/falcomm/j/64D0E86EFE/apply) |
