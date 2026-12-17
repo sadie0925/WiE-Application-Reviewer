@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**258 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 11:41 ET
+**257 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 11:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -267,4 +267,3 @@ Other co-ops and internships in the United States (not software).
 | Axos Bank | Product Intern | San Diego, CA | Summer 2026 | US citizenship | \$17.85–\$24.15/hr | 2026-11-17 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5648) |
 | KLA | Marketing Analyst Intern | Milpitas, CA |  |  | \$25–\$28/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Marketing-Analyst-Intern_2642982) |
 | KLA | Marketing Analyst Intern | Milpitas, CA |  |  | \$25–\$28/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Marketing-Analyst-Intern_2642982-1) |
-| Schneider Electric | Offer Management Intern | Boston, MA, Foxborough, MA | Summer 2026 |  | \$23–\$27.50/hr | 2026-11-17 | [Apply](https://se.jibeapply.com/jobs/141204?icims=1&lang=en-us) |
