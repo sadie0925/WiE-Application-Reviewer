@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**269 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 18:51 ET
+**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -275,7 +275,3 @@ Other co-ops and internships in the United States (not software).
 | Canyon AeroConnect | Electrical Engineer Intern | Prescott, AZ |  |  |  | 2026-11-17 | [Apply](https://canyonaeroconnect.bamboohr.com/careers/165/) |
 | Canyon AeroConnect | Electronics Service Technician Intern - Electronics | Prescott, AZ |  | US citizenship, US person |  | 2026-11-17 | [Apply](https://canyonaeroconnect.bamboohr.com/careers/175/) |
 | Canyon AeroConnect | Test Engineer Intern | Prescott, AZ |  | US citizenship, US person |  | 2026-11-17 | [Apply](https://canyonaeroconnect.bamboohr.com/careers/166/) |
-| Analog Devices | Analog Design Engineer Intern | Dallas, TX | Summer 2027 | US citizenship |  | 2026-11-16 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Dallas-Tollway/Analog-Design-Engineering-Intern---Summer-2027_R268074) |
-| Analog Devices | Research Science Engineer Intern | Wilmington, MA | Summer 2027 | US citizenship, No sponsorship | \$22–\$41/hr | 2026-11-16 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Research-Science-Engineering-Intern---Summer-2027_R268072) |
-| Micron Technology | DRAM Customer Enablement Engineering Intern | Boise, ID |  | US work auth |  | 2026-11-16 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Customer-Enablement-Engineering_JR117268) |
-| SRI International | Electrical Engineering Co-op | Princeton, NJ |  | US citizenship, No sponsorship | \$20–\$27/hr | 2026-11-16 | [Apply](https://careers-sri.icims.com/jobs/6543/job?mobile=true&needsRedirect=false) |

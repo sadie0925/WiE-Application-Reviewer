@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**722 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 18:51 ET
+**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -715,20 +715,3 @@ Software, data, and AI co-ops and internships in the United States.
 | IPConfigure | Software Development for Video Surveillance Software Intern | Norfolk, VA |  |  |  | 2026-11-17 | [Apply](https://ipconfigure.bamboohr.com/careers/71/) |
 | All Options | Graduate Quantitative Trader Intern | Austin, TX | Winter/Spring 2027, Summer 2027 | No sponsorship, US work auth |  | 2026-11-17 | [Apply](https://alloptions.bamboohr.com/careers/85/) |
 | SecurityMetrics | Software Engineer Intern | Orem, UT |  |  |  | 2026-11-17 | [Apply](https://securitymetrics.bamboohr.com/careers/215/) |
-| Basis Research Institute | Research Intern | Cambridge, MA | Summer 2027 |  | \$48/hr | 2026-11-16 | [Apply](https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?embed=true) |
-| Camping World | AI Intern | Chicago, IL, Lincolnshire, IL | Summer 2026 |  |  | 2026-11-16 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/AI-Intern_26_09302) |
-| General Dynamics Mission Systems | Systems Engineer Intern | Pittsfield, MA |  |  |  | 2026-11-16 | [Apply](https://careers-gdms.icims.com/jobs/80617/job?mobile=true&needsRedirect=false) |
-| 🔥 Lumentum | SW Developer Support Intern - Program Management Office | San Jose, CA |  | US work auth | \$23.75–\$54.30/hr | 2026-11-16 | [Apply](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729) |
-| 🔥 Marvell | AI Infrastructure Engineer Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$34–\$68/hr | 2026-11-16 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829) |
-| McKesson | CMM Technology Intern | Columbus, OH | Summer 2027 | Citizen/PR only, No sponsorship | \$16.50–\$27.50/hr | 2026-11-16 | [Apply](https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-OH-Columbus/CMM-Technology-Intern---Summer-2027_JR0157549) |
-| Nelnet | Data Analytics Intern | Lincoln, NE |  |  |  | 2026-11-16 | [Apply](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367) |
-| Nissan Global | Battery Modeling Intern | Santa Clara, CA | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-11-16 | [Apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/Battery-Modeling-Intern---Santa-Clara--CA---Spring-2027_R00216727) |
-| State Street | Software Engineer Intern | Quincy, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236) |
-| State Street | Software Engineer Intern | Quincy, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-11-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241) |
-| State Street | Software Engineer Intern | Quincy, MA | Winter/Spring 2027 |  | \$20–\$31.25/hr | 2026-11-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801235) |
-| State Street | Software Engineer Intern | Quincy, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238) |
-| State Street | Software Engineer Intern - Jan - June 2027 | Quincy, MA | Summer 2027 |  | \$20–\$31.25/hr | 2026-11-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237) |
-| T.D. Williamson | Software Engineer Intern | Tulsa, OK | Summer 2027 |  |  | 2026-11-16 | [Apply](https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014) |
-| University of Texas at Austin | DSR Lab Data Student Assistant Intern | Austin, TX | Winter/Spring 2027 | US work auth | \$15/hr | 2026-11-16 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050038) |
-| Unum Group | IT Intern | Chattanooga, TN, Columbia, SC (+1) | Summer 2027 |  |  | 2026-11-16 | [Apply](http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795) |
-| 🔥 Toyota Research Institute | Robotics Intern - World Models - Multimodal Sensing | Cambridge, MA |  |  | \$40–\$63/hr | 2026-11-16 | [Apply](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3/apply) |
