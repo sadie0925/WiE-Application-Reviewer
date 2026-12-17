@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**719 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 02:41 ET
+**723 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 03:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -281,7 +281,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Johns Hopkins Applied Physics Laboratory | Neural Engineering Intern - Neural Engineering | Laurel, MD |  | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-12-08 | [Apply](https://careers.jhuapl.edu/jobs/61116?icims=1&lang=en-us) |
 | National Life | Data Science Intern - Summer 2027 | Montpelier, VT, Addison, TX | Summer 2027 | No sponsorship | \$19–\$28/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) |
 | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel Township, NJ, Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$28–\$34/hr | 2026-12-08 | [Apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) |
-| Innovative Defense Technologies | Tactical Software Engineer Intern | Mt Laurel Township, NJ |  | US clearance, US citizenship, No sponsorship | \$28–\$34/hr | 2026-12-08 | [Apply](https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq) |
 | Medpace | Software Development Co-op | Cincinnati, OH | Summer 2027 |  |  | 2026-12-08 | [Apply](https://careers.medpace.com/jobs/14082?icims=1&lang=en-us) |
 | Interactive Brokers | Marketing Data Analytics and Automation Intern | Greenwich, CT |  |  |  | 2026-12-08 | [Apply](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025) |
 | 🔥 Samsung | Generative AI Software Engineer Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
@@ -403,6 +402,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Life Time | Machine Learning Intern | United States |  |  | \$14.25–\$17/hr | 2026-12-02 | [Apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181) |
 | Motorola Solutions | Data Scientist Intern | Schaumburg, IL | Summer 2027 | No sponsorship, US work auth | \$20.70–\$24.10/hr | 2026-12-02 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) |
 | 🔥 Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | Palo Alto, CA, Irvine, CA | Fall 2027, Summer 2027 |  | \$40–\$51/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true) |
+| 🔥 Rivian and Volkswagen Group Technologies | Software Engineer Intern - Vehicle Controls | Palo Alto, CA, Irvine, CA | Summer 2027 |  | \$40–\$51/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4/application?embed=true) |
 | Waters | IT Intern - AI Center of Excellence | Milford, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false) |
 | Advanced Energy | Firmware Engineer Intern | Eden Prairie, MN | Winter/Spring 2027 |  | \$26–\$36/hr | 2026-12-02 | [Apply](https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors) |
 | Twin Labs | Research Engineer Intern - Core Platform | Remote in Åland Islands |  |  |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) |
@@ -425,6 +425,7 @@ Software, data, and AI co-ops and internships in the United States.
 | M&T Bank | Technology Intern | Buffalo, NY | Summer 2027 | No sponsorship | \$18–\$28/hr | 2026-12-01 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) |
 | Moog | Computer Science Intern - Data Analytics | Buffalo, NY | Winter/Spring 2027 | US work auth | \$23.50–\$31/hr | 2026-12-01 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766) |
 | RaceTrac | Operation Data and Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) |
+| 🔥 Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI & Analytics | Palo Alto, CA, Irvine, CA | Fall 2027, Summer 2027 |  | \$40–\$51/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c/application?embed=true) |
 | 🔥 Rivian and Volkswagen Group Technologies | Software Engineer Intern - Applications - Infotainment & Mobile | Palo Alto, CA, Irvine, CA | Summer 2027 |  | \$40–\$51/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true) |
 | RTX | Engineer Intern - Agile Software Development | East Hartford, CT | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-01 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) |
 | Tapestry | Data Analyst Intern | Jacksonville, FL | Summer 2027 |  | \$20/hr | 2026-12-01 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) |
@@ -579,6 +580,8 @@ Software, data, and AI co-ops and internships in the United States.
 | First PREMIER Bank | Financial Modeling & Analysis Intern | Sioux Falls, SD |  |  |  | 2026-11-22 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Financial-Modeling---Analysis-Internship_R-517-1) |
 | GrayMatter Robotics | Robotics Engineering Intern: Systems & Applications | Carson, CA | Winter/Spring 2027 | US work auth | \$30–\$40/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b/application?embed=true) |
 | Great American Insurance Company | Predictive Analytics Intern | Cincinnati, OH | Summer 2027 | No sponsorship, US work auth |  | 2026-11-22 | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904) |
+| HP Inc. | Personal Systems Engineer Intern | Spring, TX | Summer 2027 | No sponsorship, US work auth | \$29–\$35/hr | 2026-11-22 | [Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1) |
+| HP Inc. | Personal Systems Engineering Intern | Spring, TX | Summer 2027 | No sponsorship, US work auth | \$29–\$35/hr | 2026-11-22 | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404) |
 | Illinois Tool Works | Software Engineer Intern | Fairmont, MN | Summer 2027 |  | \$17.80–\$25.65/hr | 2026-11-22 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356) |
 | Illumio | Security Platforms Engineer Intern - Security Platforms | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$37/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45/application?embed=true) |
 | Jabil | IT Programmer Analyst Intern | Florence, KY |  |  |  | 2026-11-22 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386) |
@@ -640,6 +643,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Modern Woodmen of America | Data Analyst Intern | Rock Island, IL | Summer 2026 | No sponsorship, US work auth | \$20/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mod1003mwa/JobBoard/8990acfc-04f3-d65f-0565-a772e1a0157b/OpportunityDetail?opportunityId=f691b9ac-4ef9-479c-8338-1b7294ee6da1) |
 | Garmin | Software Engineer Intern - Web/Mobile | Yarmouth, ME |  |  | \$28–\$34/hr | 2026-11-20 | [Apply](https://careers.garmin.com/jobs/22650?icims=1&lang=en-us) |
 | Constellation Energy | Powerfolio Data Analyst Intern | Houston, TX | Summer 2027 |  |  | 2026-11-20 | [Apply](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) |
+| 🔥 Rivian | Software Engineer Intern - AI Platform, Autonomy | Palo Alto, CA | Summer 2027 |  | \$33–\$51/hr | 2026-11-20 | [Apply](https://careers.rivian.com/jobs/37339?icims=1&lang=en-us) |
 | Resultant | Data & Analytics Consultant Intern | Indianapolis, IN | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://jobs.smartrecruiters.com/Resultant/744000162782371) |
 | 🔥 Lucid Motors | AI/ML Intern - Vehicle Infotainment - Summer 2027 | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-11-20 | [Apply](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
 | The SilverLogic | AI Engineer/Consultant Intern | Boca Raton, FL |  |  |  | 2026-11-20 | [Apply](https://silverlogic.bamboohr.com/careers/36/) |
