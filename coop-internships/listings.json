@@ -2557,40 +2557,6 @@
     ]
   },
   {
-    "id": "2047add8-0850-4f6e-bb86-db34ceba6343",
-    "company_name": "RTX",
-    "company_url": "https://simplify.jobs/c/RTX",
-    "title": "Software Engineer 1",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/AGS-Software-Engineer-1_01895312",
-    "locations": [
-      "Cedar Rapids, IA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797379200,
-    "date_updated": 1797462507,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$28–$52/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "2867802e-39c2-4901-8fbf-db5ecb9edf66",
     "company_name": "Superhuman",
     "company_url": "https://simplify.jobs/c/Superhuman",
@@ -20098,40 +20064,6 @@
     ]
   },
   {
-    "id": "010e6455-86be-4519-b8c5-1333cb629853",
-    "company_name": "Tesla",
-    "company_url": "https://simplify.jobs/c/Tesla",
-    "title": "Automated Diagnostics Intern",
-    "url": "https://www.tesla.com/careers/search/job/292511",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796773243,
-    "date_updated": 1796773381,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "ab7db137-6bfb-44c8-b942-65fa917594d7",
     "company_name": "Viking Forest Products",
     "company_url": "https://simplify.jobs/c/Viking-Forest-Products",
@@ -22530,37 +22462,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "09b85c76-5ea9-4efa-a54a-fe5548e6c474",
-    "company_name": "Apple",
-    "company_url": "https://simplify.jobs/c/Apple",
-    "title": "Home Energy Software Engineer",
-    "url": "https://jobs.apple.com/en-us/details/200693245",
-    "locations": [
-      "Cupertino, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796687871,
-    "date_updated": 1796688001,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$72–$133/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Mobile Engineering",
-      "Software Engineering"
     ]
   },
   {
@@ -30430,42 +30331,6 @@
     "functions": [
       "Embedded Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "587fdaaa-ae51-41b4-838d-74d3631f8601",
-    "company_name": "Tesla",
-    "company_url": "https://simplify.jobs/c/Tesla",
-    "title": "Hardware Validation Engineer Intern",
-    "url": "https://www.tesla.com/careers/search/job/291638",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796180194,
-    "date_updated": 1796180258,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
     ]
   },
   {
@@ -41035,45 +40900,6 @@
     "functions": [
       "AI Application Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "3c53fcff-20c6-413f-a5dc-2c5080cdf728",
-    "company_name": "Seasats",
-    "company_url": "https://simplify.jobs/c/Seasats",
-    "title": "Electronics Engineering Intern",
-    "url": "https://seasats.breezy.hr/p/58eb0549bc6d/apply",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795475103,
-    "date_updated": 1795475162,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$30/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship",
-      "US person",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Hardware Engineering",
-      "Board & Electronics Design"
     ]
   },
   {

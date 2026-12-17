@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 19:41 ET
+**263 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 20:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -151,7 +151,6 @@ Other co-ops and internships in the United States (not software).
 | Emerson Electric | Digital Hardware Engineer Intern | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-02 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) |
 | Staples | Print & Marketing Services Intern | Framingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
 | 🔥 Tesla | Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291570) |
-| 🔥 Tesla | Hardware Validation Engineer Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291638) |
 | 🔥 Tesla | Hardware Validation Engineer Intern - Optimus | Palo Alto, CA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291556) |
 | 🔥 Tesla | Test Engineer Intern - Vehicle Engineering | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291555) |
 | Trane Technologies | Electronics Technician Intern | La Crosse, WI |  |  | \$22/hr | 2026-12-01 | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-18168) |
@@ -214,7 +213,6 @@ Other co-ops and internships in the United States (not software).
 | First PREMIER Bank | Marketing Analytics Intern | Sioux Falls, SD |  |  |  | 2026-11-23 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Marketing-Analytics-Internship_R-568-1) |
 | Pennsylvania State University | Electrical Engineer Intern | State College, PA |  | US clearance, US citizenship, No sponsorship |  | 2026-11-23 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Designer-Intern_REQ_0000084512) |
 | Legrand | Electrical Engineer Intern | Canonsburg, PA | Summer 2027 |  |  | 2026-11-23 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) |
-| Seasats | Electronics Engineering Intern | San Diego, CA | Winter/Spring 2027 | US citizenship, US person, No sponsorship | \$30/hr | 2026-11-23 | [Apply](https://seasats.breezy.hr/p/58eb0549bc6d/apply) |
 | L3Harris Technologies | Specialist, Integration/Test Engineering Intern | Greenville, TX |  | US clearance, No sponsorship |  | 2026-11-23 | [Apply](https://jobs.l3harris.com/job/Greenville-(DoD-SkillBridge),-Specialist,-IntegrationTest-Engineering-TX-75402/1452921700/?ats=successfactors) |
 | HighTower Advisors | Advisor Products and Enablement Intern | Chicago, IL | Summer 2027 | US citizenship, No sponsorship | \$24/hr | 2026-11-23 | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294) |
 | ASML | Electrical Engineer Intern | Wilton, CT | Summer 2027 | No sponsorship, US work auth | \$18–\$48/hr | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00358102) |

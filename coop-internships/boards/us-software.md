@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**722 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 19:41 ET
+**721 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 20:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -268,7 +268,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291577) |
 | 🔥 Tesla | Product Support Engineer Intern - Service Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/292388) |
 | 🔥 Tesla | Firmware Engineer Intern - New Programs Engineering | Fremont, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291785) |
-| 🔥 Tesla | Automated Diagnostics Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/292511) |
 | HRL Laboratories | GNC Embedded Software Engineer Intern Co-op | Malibu, CA |  | US clearance, US citizenship, No sponsorship | \$43–\$48/hr | 2026-12-08 | [Apply](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4/apply) |
 | Williams International | Full Stack Developer Intern | Pontiac, MI | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-08 | [Apply](https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5) |
 | Virginia Green | Applications & Analytics Intern | Richmond, VA | Summer 2027 |  | \$18–\$19/hr | 2026-12-08 | [Apply](https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply) |
