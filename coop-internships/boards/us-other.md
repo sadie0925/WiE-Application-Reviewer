@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**263 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 22:11 ET
+**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 22:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Amperesand | Reliability Engineering Intern | Reno, NV | Winter/Spring 2027 | Citizen/PR only |  | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) |
 | Ulteig | Product Management Intern | San Diego, CA, United States |  | No sponsorship, US work auth | \$20–\$22/hr | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9) |
 | SAAZ Micro | Engineer Intern | Camarillo, CA |  |  |  | 2026-12-16 | [Apply](https://saaz.bamboohr.com/careers/56/) |
 | 🔥 Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | No sponsorship |  | 2026-12-16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) |
@@ -19,6 +20,7 @@ Other co-ops and internships in the United States (not software).
 | Crane Co. | Test Engineer Intern - Electrical Test | Burbank, CA | Summer 2027 | US person | \$26–\$31/hr | 2026-12-15 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012) |
 | CrowdStrike | Marketing and Analytics Launch Intern | Redmond, WA, Sunnyvale, CA | Summer 2027 |  | \$22–\$30/hr | 2026-12-15 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600) |
 | General Dynamics Mission Systems | Electrical Engineer Intern | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$37–\$42/hr | 2026-12-15 | [Apply](https://careers-gdms.icims.com/jobs/75676/job?mobile=true&needsRedirect=false) |
+| 🔥 NVIDIA | Technical Marketing Engineer Intern | United States | Summer 2027 |  | \$20–\$71/hr | 2026-12-15 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938) |
 | 🔥 Meta | Optical Engineer Intern - Display Systems Engineering | Redmond, WA |  |  |  | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/1468763265366666) |
 | nLIGHT | Electrical Engineering Intern | Camas, WA | Summer 2027 | US citizenship, US person, No sponsorship | \$26–\$28/hr | 2026-12-15 | [Apply](https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false) |
 | Nokia | TRX Engineer Co-op | Dallas, TX | Winter/Spring 2027 |  | \$20.10–\$36.80/hr | 2026-12-15 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616) |

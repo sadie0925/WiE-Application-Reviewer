@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 22:11 ET
+**723 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 22:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -377,7 +377,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Teza Technologies | Quantitative Research Intern | Austin, TX | Summer 2027 |  |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true) |
 | University Corporation for Atmospheric Research | Student Intern | Remote in USA, Boulder, CO | Summer 2027 | No sponsorship | \$23.41–\$28.32/hr | 2026-12-03 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-NSF-Unidata-Student-Intern_REQ-2026-252-1) |
 | US Foods | Application Developer Intern | Rosemont, IL | Summer 2027 | No sponsorship |  | 2026-12-03 | [Apply](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447) |
-| Synopsys | Research and Development Intern | Marlborough, MA | Summer 2027 |  | \$34–\$38/hr | 2026-12-03 | [Apply](https://synopsys.avature.net/careers/JobDetail/19962) |
 | 🔥 Toyota Research Institute | Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics | Los Altos, CA |  |  | \$73.08–\$98.65/hr | 2026-12-03 | [Apply](https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply) |
 | Intact Insurance Specialty Solutions | Software Developer Intern | Quincy, MA | Winter/Spring 2026 |  | \$21–\$23/hr | 2026-12-03 | [Apply](https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a) |
 | Sonatype | Software Engineer Intern | Atlanta, GA | Summer 2027 | No sponsorship, US work auth | \$30/hr | 2026-12-03 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply) |

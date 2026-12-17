@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**144 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 22:11 ET
+**145 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 22:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Bank of Montreal | Global Markets Analyst Intern - Quantitative | Toronto, ON, Canada | Summer 2027 | Canadian citizen/PR, No sponsorship | CA\$48/hr | 2026-12-16 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) |
 | FanDuel | Research & Insights Co-op | Toronto, ON, Canada | Winter/Spring 2027, Summer 2027 |  | CA\$25–CA\$30/hr | 2026-12-16 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8496320) |
 | Synopsys | AI Engineering Intern | Mississauga, ON, Canada | Summer 2027 |  |  | 2026-12-16 | [Apply](https://synopsys.avature.net/careers/JobDetail/20043) |
 | Mackenzie Investments | AI Program Intern | Ontario, Canada | Summer 2027 |  | CA\$24–CA\$25/hr | 2026-12-15 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false) |
