@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**48 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 17:41 ET
+**48 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 17:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,7 +11,7 @@ Software engineering new-grad and entry-level roles in Canada.
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | Rocscience | Software Developer | Toronto, ON, Canada |  |  | CA\$41–CA\$46/hr | 2026-12-17 | [Apply](https://rocscience.bamboohr.com/careers/146/) |
-| Gauntlet Networks | Software Engineer – Early Career | Remote in USA, Remote in Canada |  |  |  | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
+| 🔥 Gauntlet Networks | Software Engineer – Early Career | Remote in USA, Remote in Canada |  |  | \$58–\$72/hr | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
 | 🔥 Roblox | Software Engineer – Early Career - Rendering | Vancouver, BC, Canada |  |  | CA\$70/hr | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
 | Scotiabank | Developer | Toronto, ON, Canada |  |  |  | 2026-12-14 | [Apply](https://jobs.scotiabank.com/job/Scarborough-Developer-ON-M1L4S2/606157917/?ats=successfactors) |
 | EUROPEAN DYNAMICS | Junior Java Web Developer with German | Remote in Åland Islands |  |  |  | 2026-12-14 | [Apply](https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply) |

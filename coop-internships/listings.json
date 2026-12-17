@@ -652,7 +652,18 @@
     "terms": [
       "Winter 2027"
     ],
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
   },
   {
     "id": "81fd4aa4-8dc3-46fd-986a-9b247deedee5",
@@ -673,7 +684,15 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$58–$72/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "48ac0750-66a2-4793-a39d-7214f1cf9fa6",
@@ -698,7 +717,16 @@
     "terms": [
       "N/A"
     ],
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "CA$22–CA$25/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "afa65129-f403-434b-b3e4-e33ef27251aa",
