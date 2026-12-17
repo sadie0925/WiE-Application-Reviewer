@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 21:41 ET
+**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-16 22:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -282,7 +282,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Johns Hopkins Applied Physics Laboratory | Neural Engineering Intern - Neural Engineering | Laurel, MD |  | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-12-08 | [Apply](https://careers.jhuapl.edu/jobs/61116?icims=1&lang=en-us) |
 | National Life | Data Science Intern - Summer 2027 | Montpelier, VT, Addison, TX | Summer 2027 | No sponsorship | \$19–\$28/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) |
 | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel Township, NJ, Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$28–\$34/hr | 2026-12-08 | [Apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) |
-| Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel Township, NJ, Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$28–\$34/hr | 2026-12-08 | [Apply](https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0?ats=pinpointhq) |
 | Innovative Defense Technologies | Tactical Software Engineer Intern | Mt Laurel Township, NJ |  | US clearance, US citizenship, No sponsorship | \$28–\$34/hr | 2026-12-08 | [Apply](https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq) |
 | Medpace | Software Development Co-op | Cincinnati, OH | Summer 2027 |  |  | 2026-12-08 | [Apply](https://careers.medpace.com/jobs/14082?icims=1&lang=en-us) |
 | Interactive Brokers | Marketing Data Analytics and Automation Intern | Greenwich, CT |  |  |  | 2026-12-08 | [Apply](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025) |
