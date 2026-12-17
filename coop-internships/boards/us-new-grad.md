@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**477 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 11:51 ET
+**480 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 12:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,12 +10,16 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Sherwin-Williams | Associate Full Stack Application Developer - Industrial Automation | Cleveland, OH |  | No sponsorship, US work auth | \$40–\$50/hr | 2026-12-17 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559) |
+| Micron Technology | AI Engineer New Grad | Boise, ID |  |  |  | 2026-12-17 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949) |
 | Gauntlet Networks | Software Engineer – Early Career | Remote in USA, Remote in Canada |  |  |  | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
+| 🔥 Boston Engineering | Embedded Software Engineer | Waltham, MA |  | US clearance, US citizenship | \$41–\$62/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629) |
 | Steelhead Technologies | Software Engineer | Calumet, MI |  | US citizenship, US person | \$31–\$48/hr | 2026-12-17 | [Apply](https://ats.rippling.com/steelhead-technologies-inc/jobs/c21fa91c-1028-4442-9319-617d84ef64ed) |
 | 🔥 Cyngyn | Software Engineer - Multiple Teams | Mountain View, CA |  |  | \$77–\$87/hr | 2026-12-17 | [Apply](https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a) |
 | NationsBenefits | Data Engineer 1 | Plantation, FL |  |  |  | 2026-12-17 | [Apply](https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply) |
 | WhiteMatter | AI Field Developer | Remote in USA |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) |
 | 🔥 Oddball | Front End Accessibility Engineer | Remote in USA |  | US clearance, US citizenship | \$48–\$60/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/oddball/jobs/8237487003) |
+| 🔥 Booz Allen | AI/ML Engineer | Arlington County, Arlington, VA |  | US clearance | \$37–\$85/hr | 2026-12-16 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1) |
 | 🔥 SDI Presence | Junior Data Engineer | United States |  |  | \$53–\$62/hr | 2026-12-16 | [Apply](https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false) |
 | Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
 | Red Hawk Technologies | AI Engineer Entry Level | Remote in USA |  | No sponsorship, US work auth | \$40/hr | 2026-12-16 | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
@@ -171,7 +175,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Johns Hopkins Applied Physics Laboratory | AI Engineer | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$48–\$118/hr | 2026-12-04 | [Apply](https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us) |
 | 🔥 Affirm | Software Engineer 1 - Backend | Remote in USA |  |  | \$55–\$87/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
 | 🔥 Applied Materials | Software Engineer New Grad - BS/MS Degree | Santa Clara, CA |  |  | \$50–\$69/hr | 2026-12-03 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1) |
-| 🔥 CACI | Early Career NASA Spacecraft Flight Software Development Engineer | Houston, TX |  | US citizenship, No sponsorship | \$31–\$61/hr | 2026-12-03 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800) |
 | 🔥 General Motors | Software Engineer AV HIL Platform and Services – Early Career | Sunnyvale, CA |  |  | \$57–\$73/hr | 2026-12-03 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) |
 | 🔥 Leidos | Software Developer - EO/IR System Algorithm Development | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$29–\$52/hr | 2026-12-03 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228) |
 | 🔥 Snap | Embedded Software Engineer - Camera - Level 3 | San Diego, CA |  |  | \$48–\$85/hr | 2026-12-03 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) |

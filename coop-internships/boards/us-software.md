@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**723 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 11:51 ET
+**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 12:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,10 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Paccar | Data Analyst Intern | McKinney, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors) |
+| Honeywell | Full Stack Software Engineer Co-op | Atlanta, GA |  |  | \$20–\$45/hr | 2026-12-17 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306) |
+| NinjaHoldings | Software Engineer Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://ninjaholdings.breezy.hr/p/23a015fea536/apply) |
+| NinjaHoldings | Data Science Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply) |
 | Vertiv | AI Intern | Westerville, OH, Fort Lauderdale, FL (+1) | Winter/Spring 2027 |  |  | 2026-12-17 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061) |
 | Steelhead Technologies | Software Engineer Co-op | Calumet, MI |  | US citizenship, US person |  | 2026-12-17 | [Apply](https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0) |
 | GreenLancer | Software Engineer Intern - Summer 2027 Internship | Detroit, MI | Summer 2027 | No sponsorship, US work auth | \$20/hr | 2026-12-17 | [Apply](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) |
@@ -18,6 +22,8 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://www.tesla.com/careers/search/job/293242) |
 | University of Phoenix | Data Engineer Intern | Remote in USA | Summer 2027 |  | \$21.97–\$28.85/hr | 2026-12-16 | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
 | WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI | Summer 2027 | US citizenship, No sponsorship | \$20–\$22/hr | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
+| Camping World | Junior AI Engineer Intern | Chicago, IL | Summer 2027 |  |  | 2026-12-16 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290) |
+| Global Partners | Data Engineer Intern | Newton, MA |  |  | \$18/hr | 2026-12-16 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
 | Synopsys | S&D Design Intern - Computational Geometry | Boulder, CO | Summer 2027 |  |  | 2026-12-16 | [Apply](https://synopsys.avature.net/careers/JobDetail/20125) |
 | Figure | Embedded Software Engineer Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
 | Figure | Middleware Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736967006) |
@@ -565,6 +571,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Draper | Simulation Engineer Intern | Cambridge, MA | Summer 2027 | US clearance | \$20–\$45/hr | 2026-11-23 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | Summer 2027 | US citizenship, No sponsorship | \$22.97–\$31.07/hr | 2026-11-23 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) |
 | Illumio | Engineering Intern - Architecture Platform | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$37/hr | 2026-11-23 | [Apply](https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application?embed=true) |
+| 🔥 Moderna | mRNA Design Co-op - mRNA Design Engineering | Cambridge, MA | Winter/Spring 2027 | US citizenship, US person, No sponsorship | \$20–\$60/hr | 2026-11-23 | [Apply](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20129) |
 | QinetiQ | Software Engineer Intern | Fort Belvoir, VA |  | US clearance | \$25/hr | 2026-11-23 | [Apply](https://careers-qinetiqus.icims.com/jobs/12880/job?mobile=true&needsRedirect=false) |
 | Culver's | Business Analytics Intern | Prairie du Sac, WI | Summer 2027 |  | \$17/hr | 2026-11-23 | [Apply](https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79) |
 | Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | Summer 2027 |  | \$17.80–\$25.65/hr | 2026-11-23 | [Apply](https://careers.itw.com/global/en/job/JR11356) |
