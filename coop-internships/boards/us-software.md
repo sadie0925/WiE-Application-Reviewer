@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**720 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 02:11 ET
+**719 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 02:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -729,4 +729,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Attain Partners | Data Analytics Intern | McLean, VA | Summer 2027 | US clearance | \$17/hr | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/attainpartners/jobs/5485427008) |
 | Sedaro | Compiler Intern - Simulator | Arlington County, Arlington, VA |  | US citizenship, No sponsorship |  | 2026-11-17 | [Apply](https://sedarotech.bamboohr.com/careers/95/) |
 | Sedaro | Software Engineer Intern | Arlington County, Arlington, VA |  | US citizenship, No sponsorship |  | 2026-11-17 | [Apply](https://sedarotech.bamboohr.com/careers/97/) |
-| IPConfigure | Software Development for Video Surveillance Software Intern | Norfolk, VA |  |  |  | 2026-11-17 | [Apply](https://ipconfigure.bamboohr.com/careers/71/) |
