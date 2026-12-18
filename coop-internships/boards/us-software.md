@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**733 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 05:41 ET
+**736 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Infleqtion | Software Engineer Intern | Madison, WI | Summer 2027 |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/762CA7A812/apply) |
+| Infleqtion | Software Engineer Intern | Boulder, CO | Summer 2027 |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/C9C9A6A200/apply) |
 | Corsair | Customer Care Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058) |
 | Corsair | Data Scientist Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063) |
 | Corsair | Data Scientist Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079) |
@@ -29,6 +31,8 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://www.tesla.com/careers/search/job/293227) |
 | 🔥 Tesla | Software Engineer Intern - Module Infrastructure, Terafab | Austin, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://www.tesla.com/careers/search/job/293401) |
 | Prosper Global | Geospatial Analytics & Mapping Intern | Remote in USA | Winter/Spring 2027 |  | \$9/hr | 2026-12-17 | [Apply](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) |
+| Northrop Grumman | Embedded Software Engineer Intern | Buffalo, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$19.50–\$43.50/hr | 2026-12-17 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765) |
+| Northrop Grumman | Software Digital Engineering Intern | Buffalo, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$19.50–\$43.50/hr | 2026-12-17 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805) |
 | 🔥 Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern) |
 | Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/EDCu7Y3KW7/5064-Firmware-Engineer-Intern) |
 | Whisker | Consumer Insights Intern | Auburn Hills, MI | Summer 2027 |  |  | 2026-12-17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
@@ -43,6 +47,7 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Intuitive Surgical | Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  | \$37–\$58/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167742699) |
 | Paccar | Data Analyst Intern | McKinney, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors) |
 | Honeywell | Full Stack Software Engineer Co-op | Atlanta, GA |  |  | \$20–\$45/hr | 2026-12-17 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306) |
+| Veolia | Manufacturing Software Engineer Intern | Boulder, CO | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/Veolia/744000167701749) |
 | NinjaHoldings | Software Engineer Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://ninjaholdings.breezy.hr/p/23a015fea536/apply) |
 | NinjaHoldings | Data Science Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply) |
 | Vertiv | AI Intern | Westerville, OH, Fort Lauderdale, FL (+1) | Winter/Spring 2027 |  |  | 2026-12-17 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061) |
@@ -239,7 +244,6 @@ Software, data, and AI co-ops and internships in the United States.
 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Associate Intern | Falls Church, VA | Summer 2026 | US citizenship, No sponsorship | \$25.50–\$34.50/hr | 2026-12-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1) |
 | Philadelphia Gas Works | Data Science Intern - Engineering Services | Philadelphia, PA | Summer 2027 |  | \$16–\$21/hr | 2026-12-10 | [Apply](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) |
 | Rescale | Software Engineer Intern - Agent Platform | Remote in USA |  |  | \$48.35/hr | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true) |
-| T-Mobile | Fintech Platforms Software Engineer Intern | Frisco, TX | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-10 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594) |
 | T-Mobile | Software Engineer Intern | Overland Park, KS | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-10 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171) |
 | The Clearing House | Chips Tech Intern | Winston-Salem, NC | Summer 2027 |  | \$23–\$25/hr | 2026-12-10 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) |
 | The Clearing House | Data & AI Intern | Winston-Salem, NC | Summer 2027 |  | \$23–\$25/hr | 2026-12-10 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251) |
@@ -515,7 +519,6 @@ Software, data, and AI co-ops and internships in the United States.
 | RaceTrac | Retail Technologies Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
 | S&P Global | Summer Intern - Index Design | Dallas, TX | Summer | US work auth | \$20–\$25/hr | 2026-11-30 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) |
 | State of Wisconsin Investment Board | Data Scientist Intern | Madison, WI | Summer 2027 |  |  | 2026-11-30 | [Apply](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331) |
-| State Street | Enterprise Risk Management – Interest Rate Risk Intern | Boston, MA | Summer 2027 |  | \$20–\$31.25/hr | 2026-11-30 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Interest-Rate-Risk-Internship---Summer-2027_R-801738) |
 | University of Virginia | Undergraduate / Graduate Research Assistant Intern - VR/AR Developer | Charlottesville, VA |  |  | \$18–\$25/hr | 2026-11-30 | [Apply](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451) |
 | Vanguard | Investment Management Fintech Strategies Intern | Malvern, PA |  | Sponsors |  | 2026-11-30 | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Investment-Management-Fintech-Strategies--IMFS--Internship_183331) |
 | 🔥 Wayve | Intern | Sunnyvale, CA | Summer 2027 |  | \$106/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true) |

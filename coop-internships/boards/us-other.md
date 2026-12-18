@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**261 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 05:41 ET
+**263 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Infleqtion | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL (+1) | Summer 2027 |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/08C5925B21/apply) |
+| Infleqtion | QGG Intern | Louisville, KY | Summer 2027 |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/7AB448C2A1/apply) |
 | Lux Aeterna | Electrical Engineer Intern | Denver, CO | Summer 2027 | US person, US work auth |  | 2026-12-17 | [Apply](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) |
 | Barracuda Networks | Marketing Data Intern | Campbell, CA | Summer 2027 | No sponsorship, US work auth | \$25–\$36/hr | 2026-12-17 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false) |
 | 🔥 Roblox | Analytics Data Product Intern | San Mateo, CA |  | No sponsorship | \$62/hr | 2026-12-17 | [Apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
