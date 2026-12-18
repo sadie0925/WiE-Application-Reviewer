@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**266 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 15:31 ET
+**268 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -22,6 +22,8 @@ Other co-ops and internships in the United States (not software).
 | Brookhaven Lab | Student Assistant Intern - High-Frequency ASIC Design | Upton, Brookhaven, NY | Winter/Spring 2027 | No sponsorship | \$19.25–\$30.25/hr | 2026-12-17 | [Apply](https://bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849) |
 | Learfield Amplify | Marketing Data & Analyst Intern | Irvine, CA | Summer 2027 |  | \$16.90/hr | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1) |
 | 🔥 Marvell | Digital IC Design Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$30–\$59/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) |
+| 🔥 Marvell | Digital IC Design Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$30–\$59/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853) |
+| Moog | Design Engineer Intern - Embedded Systems | Blacksburg, VA | Summer 2027 |  | \$23.42–\$28.92/hr | 2026-12-17 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) |
 | Northrop Grumman | Hardware Electronics Engineer Intern | Buffalo, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$19.50–\$43.50/hr | 2026-12-17 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833) |
 | 🔥 Toshiba America Electronic Components | Servo Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) |
 | Extant Aerospace | Test Engineer Intern | Melbourne, FL | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://extantaero.bamboohr.com/careers/206/) |
