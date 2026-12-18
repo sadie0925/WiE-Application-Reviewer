@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**727 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 22:11 ET
+**728 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 22:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Lux Aeterna | Software Engineer Intern - Ground & Operations | Denver, CO | Summer 2027 | US person, US work auth |  | 2026-12-17 | [Apply](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations) |
 | Corsair | Data Scientist Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-17 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) |
 | 🔥 Tesla | Mobile Applications Intern - Automated Diagnostics | Palo Alto, CA | Summer 2027 | Work auth required |  | 2026-12-17 | [Apply](https://www.tesla.com/careers/search/job/292512) |
 | 🔥 Tesla | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://www.tesla.com/careers/search/job/293227) |
