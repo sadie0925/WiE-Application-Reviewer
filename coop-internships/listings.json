@@ -3827,46 +3827,6 @@
     ]
   },
   {
-    "id": "0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3",
-    "company_name": "TerraPower",
-    "company_url": "https://simplify.jobs/c/TerraPower",
-    "title": "AI Developer Intern",
-    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797452921,
-    "date_updated": 1797465241,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$23.15–$40.22/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "9c31e718-abfb-4e7f-9e46-bc6ab62ae0a4",
     "company_name": "Ulteig",
     "company_url": "https://simplify.jobs/c/Ulteig",
@@ -8335,43 +8295,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "1413bde4-80fe-442c-b37e-eaf80c3b797e",
-    "company_name": "WSP",
-    "company_url": "https://simplify.jobs/c/WSP",
-    "title": "Data Science Intern",
-    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074",
-    "locations": [
-      "Exton, PA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797302523,
-    "date_updated": 1797302702,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD",
-      "Associate's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
     ]
   },
   {
@@ -17403,42 +17326,6 @@
       "Bachelor's",
       "Master's"
     ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$27–$50/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "121bdbde-b703-4178-82fe-b3c1ba1023b6",
-    "company_name": "T-Mobile",
-    "company_url": "https://simplify.jobs/c/T-Mobile",
-    "title": "Software Engineer Intern",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796947200,
-    "date_updated": 1797030570,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
     "track": "intern",
     "terms": [
       "Summer 2027"
