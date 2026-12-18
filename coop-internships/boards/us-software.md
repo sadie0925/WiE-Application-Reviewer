@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 10:11 ET
+**735 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,10 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Continental Properties | Data Governance Intern | Menomonee Falls, WI | Summer 2027 |  | \$19–\$22/hr | 2026-12-18 | [Apply](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699) |
+| Teknor Apex Company | Customer Service Intern | Pawtucket, RI | Winter/Spring 2027 |  |  | 2026-12-18 | [Apply](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=51631550-1015-420c-a009-8941f4f7761b) |
+| Teknor Apex Company | Analytics Engineer Co-op | Pawtucket, RI | Winter/Spring 2027 |  |  | 2026-12-18 | [Apply](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) |
+| AECOM | Project Support Intern | Austin, TX | Winter/Spring 2027 | US citizenship, No sponsorship | \$16.05–\$25/hr | 2026-12-18 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167898229) |
 | Infleqtion | Software Engineer Intern | Madison, WI | Summer 2027 |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/762CA7A812/apply) |
 | Infleqtion | Software Engineer Intern | Boulder, CO | Summer 2027 |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/C9C9A6A200/apply) |
 | Corsair | Customer Care Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058) |
@@ -31,8 +35,11 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://www.tesla.com/careers/search/job/293227) |
 | 🔥 Tesla | Software Engineer Intern - Module Infrastructure, Terafab | Austin, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://www.tesla.com/careers/search/job/293401) |
 | Prosper Global | Geospatial Analytics & Mapping Intern | Remote in USA | Winter/Spring 2027 |  | \$9/hr | 2026-12-17 | [Apply](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) |
+| Copart | Software Engineer Intern - ERP | Dallas, TX |  | US citizenship |  | 2026-12-17 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) |
+| Learfield | Partner Intelligence Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1) |
 | Northrop Grumman | Embedded Software Engineer Intern | Buffalo, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$19.50–\$43.50/hr | 2026-12-17 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765) |
 | Northrop Grumman | Software Digital Engineering Intern | Buffalo, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$19.50–\$43.50/hr | 2026-12-17 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805) |
+| SIDEARM Sports | Partner Intelligence Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680) |
 | 🔥 Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern) |
 | Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/EDCu7Y3KW7/5064-Firmware-Engineer-Intern) |
 | Whisker | Consumer Insights Intern | Auburn Hills, MI | Summer 2027 |  |  | 2026-12-17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
@@ -537,7 +544,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Aptima | AI Engineer Intern | Woburn, MA | Summer 2027 | US clearance | \$25–\$27/hr | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571) |
 | SPLC | Development Intern - Systems & Data Integrity | Atlanta, GA, Montgomery, AL | Summer 2027 |  | \$18.40/hr | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002) |
 | 🔥 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007) |
-| Garmin | Embedded Software Engineer Intern - Audio Products | Portland, OR |  |  |  | 2026-11-30 | [Apply](https://careers.garmin.com/jobs/19887?icims=1&lang=en-us) |
 | Arkansas Blue Cross | Federal Employee Program Developer Intern | Little Rock, AR | Summer 2026 |  |  | 2026-11-29 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890) |
 | Bank of Montreal | Regulatory Data Analyst Co-op Intern | Chicago, IL | Summer 2027 |  | \$22–\$46/hr | 2026-11-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
 | Conning | Investment Data Analyst Intern | Hartford, CT | Summer 2027 |  | \$25/hr | 2026-11-29 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
@@ -681,7 +687,6 @@ Software, data, and AI co-ops and internships in the United States.
 | GTI Energy | Data Science Intern | Des Plaines, IL | Summer 2027 | No sponsorship, US work auth | \$17–\$28/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/GAS1003/JobBoard/6eb19b1f-4963-9bbd-eff5-d321e7265519/OpportunityDetail?opportunityId=52b782dd-a1b7-4a41-8bde-a39d265fc776) |
 | John Deere | Data Analytics Student Intern - Data and Analytics | Des Moines, IA, Waterloo, IA (+1) |  | No sponsorship, US work auth | \$15–\$40/hr | 2026-11-20 | [Apply](https://johndeere.eightfold.ai/careers/job/137484575742) |
 | Modern Woodmen of America | Data Analyst Intern | Rock Island, IL | Summer 2026 | No sponsorship, US work auth | \$20/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mod1003mwa/JobBoard/8990acfc-04f3-d65f-0565-a772e1a0157b/OpportunityDetail?opportunityId=f691b9ac-4ef9-479c-8338-1b7294ee6da1) |
-| Garmin | Software Engineer Intern - Web/Mobile | Yarmouth, ME |  |  | \$28–\$34/hr | 2026-11-20 | [Apply](https://careers.garmin.com/jobs/22650?icims=1&lang=en-us) |
 | Constellation Energy | Powerfolio Data Analyst Intern | Houston, TX | Summer 2027 |  |  | 2026-11-20 | [Apply](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) |
 | 🔥 Rivian | Software Engineer Intern - AI Platform, Autonomy | Palo Alto, CA | Summer 2027 |  | \$33–\$51/hr | 2026-11-20 | [Apply](https://careers.rivian.com/jobs/37339?icims=1&lang=en-us) |
 | Resultant | Data & Analytics Consultant Intern | Indianapolis, IN | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://jobs.smartrecruiters.com/Resultant/744000162782371) |
