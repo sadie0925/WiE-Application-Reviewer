@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**739 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 12:41 ET
+**738 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -313,7 +313,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Baxter International | Digital Applications SW-Systems Intern | Raleigh, NC | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-08 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) |
 | 🔥 Bose | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 |  | \$40–\$51.25/hr | 2026-12-08 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) |
 | Caterpillar | Corporate Intern - Autonomy & Intelligent Systems Engineering | Irving, TX, Tucson, AZ | Summer 2027 | No sponsorship | \$25–\$43/hr | 2026-12-08 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) |
-| Cerebras | System Engineer Intern | Sunnyvale, CA |  |  |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b/application?embed=true) |
 | EPRI | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | Summer 2027 | US work auth | \$16–\$36/hr | 2026-12-08 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
 | General Dynamics Mission Systems | Engineer Intern | Scottsdale, AZ |  | US citizenship, No sponsorship | \$29.25/hr | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/85035/job?mobile=true&needsRedirect=false) |
 | General Dynamics Mission Systems | Software Engineer Intern | Dedham, MA |  |  | \$27.50/hr | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/88962/job?mobile=true&needsRedirect=false) |
