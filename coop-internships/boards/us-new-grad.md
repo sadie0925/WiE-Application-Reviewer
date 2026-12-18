@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**483 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 21:11 ET
+**482 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 21:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -102,7 +102,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Weekday AI | Software Engineer - AI Expert | Remote in USA |  | No sponsorship | \$40–\$140/hr | 2026-12-14 | [Apply](https://apply.workable.com/weekday-1/j/06CE642BF0/apply) |
 | 🔥 Leidos | Software Developer | Eagan, MN |  | US citizenship, No sponsorship | \$29–\$52/hr | 2026-12-13 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) |
 | 🔥 Northrop Grumman | Associate Software Systems Engineer - Engineering Knowledge Systems | Linthicum Heights, MD |  | US clearance, US citizenship, No sponsorship | \$36–\$54/hr | 2026-12-13 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117) |
-| 🔥 Procore Technologies | Software Engineer - UIAM Permissions | Austin, TX |  |  | \$46–\$63/hr | 2026-12-13 | [Apply](https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205) |
 | Rocket Companies | Software Engineer 1 | Detroit, MI |  |  |  | 2026-12-13 | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858) |
 | 🔥 Oracle | Software Engineer - Core Infrastructure | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) |
 | 🔥 Oracle | Software Engineer - Core Infrastructure Engineer | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971) |

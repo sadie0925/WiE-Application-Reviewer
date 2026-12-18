@@ -1,5 +1,76 @@
 [
   {
+    "id": "87787d35-0687-4c78-9abb-3dc51c952331",
+    "company_name": "Prosper Global",
+    "company_url": "https://simplify.jobs/c/Prosper-Global",
+    "title": "Geospatial Analytics & Mapping Intern",
+    "url": "https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797559575,
+    "date_updated": 1797559751,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$9/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "909d9e12-b66a-4567-b92e-363a972fd500",
+    "company_name": "Roblox",
+    "company_url": "https://simplify.jobs/c/Roblox",
+    "title": "Analytics Data Product Intern",
+    "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797553386,
+    "date_updated": 1797560807,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$62/hr",
+    "detail_auth": [],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "7d3680c2-fa54-464b-bb20-68b1ed6f880e",
     "company_name": "Toshiba America Electronic Components",
     "company_url": "https://simplify.jobs/c/Toshiba-America-Electronic-Components",
@@ -12741,37 +12812,6 @@
     "functions": [
       "Hardware Engineering",
       "Hardware Systems Integration"
-    ]
-  },
-  {
-    "id": "1a35e96e-0626-456d-9ada-a84cb1c66009",
-    "company_name": "Procore Technologies",
-    "company_url": "https://simplify.jobs/c/Procore-Technologies",
-    "title": "Software Engineer - UIAM Permissions",
-    "url": "https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Software-Engineer_R0019205",
-    "locations": [
-      "Austin, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797206400,
-    "date_updated": 1797290115,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$46–$63/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
     ]
   },
   {

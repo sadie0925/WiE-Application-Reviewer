@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**261 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 21:11 ET
+**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 21:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Roblox | Analytics Data Product Intern | San Mateo, CA |  | No sponsorship | \$62/hr | 2026-12-17 | [Apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
 | 🔥 Toshiba America Electronic Components | Servo Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) |
 | Extant Aerospace | Test Engineer Intern | Melbourne, FL | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://extantaero.bamboohr.com/careers/206/) |
 | The Home Depot | Business Operations & Management Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941) |
