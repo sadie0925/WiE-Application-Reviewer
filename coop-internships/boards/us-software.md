@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**736 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 11:11 ET
+**740 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 11:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| GM Financial | Software Engineer Intern | Irving, TX | Summer 2027 |  |  | 2026-12-18 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) |
+| GM Financial | Data Engineer Intern | Fort Worth, TX | Summer 2027 | No sponsorship |  | 2026-12-18 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) |
+| Medical Associates Clinic & Health Plans | IT AI Development Intern | Dubuque, IA | Summer 2027 |  |  | 2026-12-18 | [Apply](https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false) |
 | Continental Properties | Data Governance Intern | Menomonee Falls, WI | Summer 2027 |  | \$19–\$22/hr | 2026-12-18 | [Apply](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699) |
 | Teknor Apex Company | Customer Service Intern | Pawtucket, RI | Winter/Spring 2027 |  |  | 2026-12-18 | [Apply](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=51631550-1015-420c-a009-8941f4f7761b) |
 | Teknor Apex Company | Analytics Engineer Co-op | Pawtucket, RI | Winter/Spring 2027 |  |  | 2026-12-18 | [Apply](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) |
@@ -35,6 +38,7 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://www.tesla.com/careers/search/job/293227) |
 | 🔥 Tesla | Software Engineer Intern - Module Infrastructure, Terafab | Austin, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://www.tesla.com/careers/search/job/293401) |
 | Prosper Global | Geospatial Analytics & Mapping Intern | Remote in USA | Winter/Spring 2027 |  | \$9/hr | 2026-12-17 | [Apply](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) |
+| Boston Dynamics | Software Intern - Multiple Teams | Waltham, MA | Summer 2027 |  | \$32–\$37/hr | 2026-12-17 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1) |
 | Copart | Software Engineer Intern - ERP | Dallas, TX |  | US citizenship |  | 2026-12-17 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) |
 | Envita Solutions | Data Analyst Intern - Operations | United States |  |  | \$18–\$21/hr | 2026-12-17 | [Apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
 | Learfield | Partner Intelligence Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1) |

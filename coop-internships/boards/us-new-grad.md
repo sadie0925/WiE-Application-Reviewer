@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**469 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 11:11 ET
+**470 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 11:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 BNY | Associate Full-Stack Engineer | Jersey City, NJ |  |  | \$35–\$60/hr | 2026-12-18 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367) |
 | 🔥 Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL |  | No sponsorship | \$70–\$82/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
 | Trafigura | Associate Forward Deployed Engineer | Houston, TX |  |  |  | 2026-12-17 | [Apply](https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223) |
 | 🔥 Northwestern Medicine | Software Developer Associate | Chicago, IL |  |  | \$39.64–\$57.48/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005) |

@@ -9120,7 +9120,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797611431,
+"page_checked": 1797612031,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -9817,6 +9817,28 @@
 "pay": "",
 "pay_src": "",
 "seasons": [],
+"sponsors_h1b": null,
+"v": 4
+},
+"43bd0e8c-ddb3-484b-a69b-e2cc6506260a": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1797612030,
+"functions": [
+"AI Application Engineering",
+"Software Engineering"
+],
+"page_checked": 1797612030,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Summer 2027"
+],
 "sponsors_h1b": null,
 "v": 4
 },
@@ -16944,7 +16966,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797611431,
+"page_checked": 1797612031,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -19737,7 +19759,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797611431,
+"page_checked": 1797612031,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20158,6 +20180,30 @@
 "Summer 2027"
 ],
 "sponsors_h1b": null,
+"v": 4
+},
+"87ff846f-2317-4355-86dc-a8b10e6d92ec": {
+"auth": [
+"No sponsorship"
+],
+"desc_terms": "",
+"fetched": 1797612030,
+"functions": [
+"Data Engineering",
+"Data & Analytics"
+],
+"page_checked": 1797612030,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": false,
 "v": 4
 },
 "8805197a-09eb-4fc7-9b76-01d7283a84f1": {
@@ -21706,7 +21752,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797611431,
+"page_checked": 1797612030,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -21847,6 +21893,27 @@
 "pay_src": "fields",
 "seasons": [
 "Fall 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
+"91ecd9dd-6975-4776-a11f-118077135d45": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1797612030,
+"functions": [
+"Software Engineering"
+],
+"page_checked": 1797612030,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Summer 2027"
 ],
 "sponsors_h1b": null,
 "v": 4
@@ -26453,6 +26520,26 @@
 "pay_src": "",
 "seasons": [],
 "sponsors_h1b": false,
+"v": 4
+},
+"ae9dd466-2e6b-4902-a67b-c2ff7e7b75c4": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1797612030,
+"functions": [
+"Full-Stack Engineering",
+"Software Engineering"
+],
+"page_checked": 1797612030,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$35–$60/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": null,
 "v": 4
 },
 "aeaab060-7a4f-416c-b880-15a875365837": {
@@ -33162,6 +33249,28 @@
 "sponsors_h1b": false,
 "v": 4
 },
+"d64c7214-941a-40e9-b008-f75b9cc41364": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1797612030,
+"functions": [
+"Applied Machine Learning",
+"AI & Machine Learning"
+],
+"page_checked": 1797612030,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$32–$37/hr",
+"pay_src": "fields",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
 "d652a6ec-f5ba-492d-8d33-a78eec19f57a": {
 "auth": [
 "No sponsorship"
@@ -34103,7 +34212,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797611434,
+"page_checked": 1797612032,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -35217,7 +35326,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797611431,
+"page_checked": 1797612031,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
