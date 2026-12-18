@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**263 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 06:11 ET
+**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -78,7 +78,6 @@ Other co-ops and internships in the United States (not software).
 | Hyundai Motor Company | Network/Electrical Validation Engineer Intern | Superior Township, MI | Summer 2027 | US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457637500/?ats=successfactors) |
 | ABB | Computer Engineering Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth | \$20–\$34/hr | 2026-12-09 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) |
 | Analog Devices | Design Verification Engineer Intern | Wilmington, MA, Durham, NC |  | US citizenship |  | 2026-12-09 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966) |
-| CrowdStrike | IT Launch Intern | Austin, TX, Redmond, WA (+1) | Summer 2027 | US work auth | \$22–\$30/hr | 2026-12-09 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046) |
 | Etched | Datapath Architecture Intern | San Jose, CA | Winter/Spring 2027, Summer 2027 | US work auth |  | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187/application?embed=true) |
 | 🔥 Micron Technology | Design Engineer Intern | San Jose, CA |  | US work auth | \$40.62–\$55.82/hr | 2026-12-09 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379) |
 | Micron Technology | DRAM Product Engineer Intern | Boise, ID |  | US work auth |  | 2026-12-09 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Product-Engineer_JR119794) |

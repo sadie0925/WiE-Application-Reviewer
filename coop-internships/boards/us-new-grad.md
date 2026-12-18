@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**472 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 06:11 ET
+**471 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -83,7 +83,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$52–\$99/hr | 2026-12-14 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2) |
 | 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$52–\$99/hr | 2026-12-14 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-1) |
 | 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$52–\$99/hr | 2026-12-14 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196) |
-| 🔥 MiniMed | Software Engineer 1 - Mobile Apps | San Diego, CA |  |  | \$34–\$65/hr | 2026-12-14 | [Apply](https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) |
 | Motorola Solutions | Embedded Software Engineer | Schaumburg, IL |  | US clearance, US citizenship, No sponsorship | \$32–\$46/hr | 2026-12-14 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Embedded-Software-Engineer_R71727) |
 | Peraton | Physical Scientist/Software Developer | John C. Stennis Space Center, MS |  | US clearance, US citizenship, No sponsorship | \$25–\$39/hr | 2026-12-14 | [Apply](https://careers-peraton.icims.com/jobs/184572/job?mobile=true&needsRedirect=false) |
 | 🔥 Tandem Diabetes Care | Embedded Software Engineer 1 | United States |  | No sponsorship, US work auth | \$40.38–\$50.53/hr | 2026-12-14 | [Apply](https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1) |

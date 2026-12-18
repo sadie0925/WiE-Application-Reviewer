@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**736 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 06:11 ET
+**732 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -244,7 +244,6 @@ Software, data, and AI co-ops and internships in the United States.
 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Associate Intern | Falls Church, VA | Summer 2026 | US citizenship, No sponsorship | \$25.50–\$34.50/hr | 2026-12-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1) |
 | Philadelphia Gas Works | Data Science Intern - Engineering Services | Philadelphia, PA | Summer 2027 |  | \$16–\$21/hr | 2026-12-10 | [Apply](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) |
 | Rescale | Software Engineer Intern - Agent Platform | Remote in USA |  |  | \$48.35/hr | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true) |
-| T-Mobile | Software Engineer Intern | Overland Park, KS | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-10 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171) |
 | The Clearing House | Chips Tech Intern | Winston-Salem, NC | Summer 2027 |  | \$23–\$25/hr | 2026-12-10 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) |
 | The Clearing House | Data & AI Intern | Winston-Salem, NC | Summer 2027 |  | \$23–\$25/hr | 2026-12-10 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251) |
 | The Clearing House | Real-Time Payments Intern | Winston-Salem, NC | Summer 2027 |  |  | 2026-12-10 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259) |
@@ -283,7 +282,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Menasha | Data Analyst Intern | Neenah, WI |  |  |  | 2026-12-09 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500) |
 | Menasha | Data Analytics Intern | Neenah, WI | Winter/Spring 2027, Summer 2027 |  |  | 2026-12-09 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535) |
 | Motorola Solutions | Embedded Software Intern | Schaumburg, IL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) |
-| RTX | Networking Research Engineer Intern | Cambridge, MA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20–\$42/hr | 2026-12-09 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546) |
 | Emerson Collective | Data Intern | Chicago, IL | Summer 2027 |  | \$25/hr | 2026-12-09 | [Apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
 | Westinghouse Electric Company | Summer Intern - Reporting & Analytics | Cranberry Township, PA | Summer |  | \$25.40–\$29/hr | 2026-12-09 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) |
 | Aptima | Software Engineer Intern | Fairborn, OH | Summer 2027 | US clearance | \$23–\$25/hr | 2026-12-09 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662) |
@@ -664,8 +662,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Southern Farm Bureau Life Insurance | Data Engineer Intern | Jackson, MS |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=87bde30a-d527-4d94-880d-db1a93afa941) |
 | Southern Farm Bureau Life Insurance | Data Governance Intern | Jackson, MS | Summer 2026 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=7107f61e-7371-4aa5-9a00-9a03e33b19bc) |
 | Calamos Investments | Application Development Intern | Naperville, IL | Summer 2026 |  | \$22/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=63353a2a-47a7-4b97-9015-c34af4213bcf) |
-| Calamos Investments | Information Technology Research Development Intern | Naperville, IL |  |  | \$22/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487) |
-| Calamos Investments | Data Engineer Intern | Naperville, IL | Summer 2026 |  | \$22/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=fcc43164-f08a-4252-aa1b-4707337a92d4) |
 | SSR | GIS Intern | Nashville, TN |  |  |  | 2026-11-20 | [Apply](https://pickleball2995.rec.pro.ukg.net/smi1011ssri/JobBoard/6c2be1d2-d622-4447-ad94-13b6b3d9d57a/OpportunityDetail?opportunityId=2892cf81-2f87-4811-9cba-04287da0d2e2) |
 | Southwest Power Pool | Market Monitoring Intern | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=053a469a-5814-43e3-aff9-af40031df83d) |
 | Southwest Power Pool | Operations Developer Intern | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=51168e8a-cd42-4169-9c50-0019367a9d83) |
