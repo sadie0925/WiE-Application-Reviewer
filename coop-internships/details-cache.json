@@ -9178,7 +9178,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797636027,
+"page_checked": 1797636632,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -17070,7 +17070,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797636027,
+"page_checked": 1797636632,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -18519,11 +18519,11 @@
 "Data Science",
 "Data & Analytics"
 ],
-"page_checked": 1797615032,
+"page_checked": 1797636632,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 19,
+"page_tries": 20,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -19817,7 +19817,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797636027,
+"page_checked": 1797636632,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -21814,7 +21814,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797636027,
+"page_checked": 1797636632,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -35300,7 +35300,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797636027,
+"page_checked": 1797636632,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -36627,27 +36627,6 @@
 "pay_src": "fields",
 "seasons": [],
 "sponsors_h1b": false,
-"v": 4
-},
-"ed7434b9-376e-4899-b642-573225c9c7c9": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796873674,
-"functions": [
-"Software Engineering"
-],
-"page_checked": 1796874640,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$38–$41/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
 "v": 4
 },
 "edb65559-9a2a-4966-85a2-16f1d9b37f51": {

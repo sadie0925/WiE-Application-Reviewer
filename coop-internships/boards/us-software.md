@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**750 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 18:11 ET
+**749 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 18:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -759,4 +759,3 @@ Software, data, and AI co-ops and internships in the United States.
 | PTC | Full-Stack Engineer Intern - Cloud Data Management - CAD | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$36/hr | 2026-11-18 | [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015) |
 | Samsung | Business Operations & Data Analytics Intern | Plano, TX |  | No sponsorship |  | 2026-11-18 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135) |
 | TransUnion | Data Science and Analytics Intern | Chicago, IL | Summer 2027 |  |  | 2026-11-18 | [Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450) |
-| Goldman Sachs | Summer Analyst Intern - Multiple Teams | Albany, NY | Summer |  | \$38–\$41/hr | 2026-11-18 | [Apply](https://higher.gs.com/roles/189373?type=students) |
