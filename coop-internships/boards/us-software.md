@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**756 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 16:41 ET
+**754 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 17:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -393,8 +393,6 @@ Software, data, and AI co-ops and internships in the United States.
 | GM Financial | Robotic Process Automation Intern | Irving, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
 | AbbVie | RDQA External Partner Oversight Intern | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
 | RAVE Aerospace | Engineering Analytics Intern | Brea, CA |  |  | \$28–\$29/hr | 2026-12-07 | [Apply](https://apply.workable.com/raveaerospace/j/181611F66A/apply) |
-| Smartsheet | Software Engineering Intern - Subscriptions Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) |
-| Smartsheet | Product Management Intern - AI Experiences Team | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) |
 | 🔥 Pinterest | Software Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$48–\$63/hr | 2026-12-07 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | Textron | Software Engineer 1 Intern | Hunt Valley, Cockeysville, MD |  | US clearance, US citizenship, No sponsorship |  | 2026-12-07 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600) |
 | 🔥 Microsoft | Software Engineer Intern - CoreAI | Redmond, WA | Summer 2027 |  | \$32.83–\$70.67/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |

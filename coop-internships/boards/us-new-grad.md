@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**467 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 16:41 ET
+**465 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 17:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -171,7 +171,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Microsoft | Software Engineering - CoreAI | United States | Summer 2027 |  | \$41–\$88/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114914) |
 | Deluxe | Associate Data Engineer | Atlanta, GA |  |  |  | 2026-12-06 | [Apply](https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD) |
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  |  | \$35–\$53/hr | 2026-12-06 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835) |
-| 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2) |
 | 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1) |
 | Amentum | C/C++ GUI Developer | Houston, TX |  | US citizenship | \$30/hr | 2026-12-04 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3) |
 | Global Lending Services | Data Developer | Greenville, SC |  | US work auth |  | 2026-12-04 | [Apply](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply) |
@@ -353,7 +352,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Amazon | Software Development Engineer Early Career - Amazon Dedicated Cloud | Seattle, WA, Jessup, MD (+3) |  | US clearance, US citizenship, No sponsorship | \$62/hr | 2026-11-10 | [Apply](https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc) |
 | Bask Health | Product Builder, Early Career | Remote in USA |  |  |  | 2026-11-10 | [Apply](https://apply.workable.com/bask-health-1/j/854A2D27D1/apply) |
 | Allegion | Full Stack Software Engineer | Carmel, IN |  |  |  | 2026-11-10 | [Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Carmel-IN/Full-Stack-Software-Engineer_JR38204) |
-| CDK Global | Associate Software Engineer | Austin, TX |  | No sponsorship, US work auth | \$41–\$46/hr | 2026-11-10 | [Apply](https://cdk.wd1.myworkdayjobs.com/en-US/CDK/job/Austin-TX-USA/Associate-Software-Engineer_JR9345-1) |
 | 🔥 CDPHP | AI Engineer | Rochester, NY, De Witt, NY (+4) |  |  | \$31–\$68/hr | 2026-11-10 | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/AI-Engineer-I-II_JR103556) |
 | 🔥 Salesforce | Software Engineer New Grad | Palo Alto, CA, Seattle, WA (+3) |  |  | \$55–\$74/hr | 2026-11-10 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047) |
 | 🔥 Salesforce | Software Engineering AMTS New Grad | Palo Alto, CA, Seattle, WA (+3) |  |  | \$55–\$74/hr | 2026-11-10 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) |

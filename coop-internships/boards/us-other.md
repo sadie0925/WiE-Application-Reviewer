@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**266 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 16:41 ET
+**265 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 17:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -203,7 +203,6 @@ Other co-ops and internships in the United States (not software).
 | Lattice Semiconductor | Product Engineer Intern | Hillsboro, OR |  | No sponsorship, US work auth |  | 2026-11-29 | [Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Hillsboro-OR/Intern---Product-Engineering_R-103601) |
 | Philips | Upstream Marketing MBA Intern | San Diego, CA | Summer 2027 | No sponsorship, US work auth | \$33–\$46/hr | 2026-11-29 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) |
 | Rambus | System Validation Engineering Intern | San Jose, CA |  |  |  | 2026-11-29 | [Apply](https://careers-rambus.icims.com/jobs/23431/job?mobile=true&needsRedirect=false) |
-| Rockwell Automation | Hardware Engineer Intern - Power Motion | Mequon, WI, Eden Prairie, MN |  | No sponsorship, US work auth | \$22–\$40/hr | 2026-11-29 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-1) |
 | Trimble | Electrical Engineer Intern | Dayton, OH |  |  | \$21.39–\$26.73/hr | 2026-11-29 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162) |
 | General Dynamics Mission Systems | Electrical Design Engineer-Hardware Intern | Pittsfield, MA |  | US clearance, US citizenship, No sponsorship | \$26–\$29.25/hr | 2026-11-27 | [Apply](https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false) |
 | Total Quality Logistics | Product Management Intern | Cincinnati, OH | Summer 2027 | No sponsorship | \$17/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) |
