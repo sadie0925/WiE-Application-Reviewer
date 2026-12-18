@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**48 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 08:41 ET
+**46 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 09:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -45,7 +45,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | Flexspring | AI Model Training and Deployment Developer New Grad | Montreal, QC, Canada |  |  |  | 2026-11-17 | [Apply](https://flexspring.bamboohr.com/careers/71/) |
 | Valsoft | AI Software Developer - Research & Development | Montreal, QC, Canada |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/valsoft-corp/j/EE42775BE3/apply) |
 | 🔥 Amazon | Software Developer Engineer | Toronto, ON, Canada |  |  | CA\$57/hr | 2026-11-11 | [Apply](https://amazon.jobs/en/jobs/10589122/software-dev-engineer) |
-| 🔥 Ciena | Embedded Software Engineer New Grad | Ottawa, ON, Canada |  |  | CA\$35–CA\$55/hr | 2026-11-10 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1) |
 | Valsoft | AI Engineer 1 | Montreal, QC, Canada |  |  |  | 2026-11-06 | [Apply](https://apply.workable.com/valsoft-corp/j/D0C585CAB5/apply) |
 | 🔥 Qualcomm | AI and DSP Applications Software Engineer - Machine Learning Engineering | Markham, ON, Canada |  |  | CA\$50–CA\$74/hr | 2026-11-06 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722003218) |
 | Lumentum | Process Automation Software Engineer - MEMS | Ottawa, ON, Canada |  |  | CA\$34–CA\$49/hr | 2026-11-05 | [Apply](https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Process-Automation-Software-Engineer---MEMS_20261527) |
@@ -55,6 +54,5 @@ Software engineering new-grad and entry-level roles in Canada.
 | 🔥 Amazon | Software Development Engineer – Early Career | Vancouver, BC, Canada |  |  | CA\$57/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10583004/software-development-engineer-early-career-2027-can) |
 | Analog Devices | Associate Engineer - SDK and Tools Development | Vancouver, BC, Canada |  | US citizenship |  | 2026-10-22 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Vancouver/Associate-Engineer---SDK-and-Tools-Development_R266973-1) |
 | DraftKings | Software Engineer | Remote in Canada |  |  |  | 2026-10-22 | [Apply](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Remote---Canada/Software-Engineer--December-2026-Grads-_JR15324) |
-| Aptiv | Associate Cloud Engineer | Kanata, Ottawa, ON, Canada |  |  | CA\$31–CA\$38/hr | 2026-10-21 | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Associate-Engineer---Cloud---CD1_J000701887) |
 | 🔥 Zurich Insurance | Machine Learning Engineer | Toronto, ON, Canada |  |  | CA\$44–CA\$73/hr | 2026-10-20 | [Apply](https://www.careers.zurich.com/job/Waterloo-Machine-Learning-Engineer-ON/1375404257/?ats=successfactors) |
 | 🔥 Quora | Full Stack Software Engineer New Grad | Remote in USA, Remote in Canada |  |  | \$47–\$67/hr | 2026-10-20 | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52/application?embed=true) |

@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 08:41 ET
+**261 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 09:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -185,7 +185,6 @@ Other co-ops and internships in the United States (not software).
 | Podium | Product Intern | Lehi, UT | Winter/Spring 2027, Summer 2027 |  |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930) |
 | United Educators | Product Management Intern | Bethesda, MD |  |  | \$24/hr | 2026-12-01 | [Apply](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007) |
 | 🔥 Anduril | Optical Engineer Intern | Waltham, MA, Boulder, CO | Summer 2027 | US person, No sponsorship, US work auth | \$28–\$45/hr | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
-| ASML | Test Bench Automation Intern | San Diego, CA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232) |
 | Lennox International | Product Management Intern | Richardson, TX |  |  | \$22.50–\$25/hr | 2026-11-30 | [Apply](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) |
 | Micron Technology | Mask Technology Intern | Boise, ID |  | US work auth |  | 2026-11-30 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347) |
 | Trimble | Product Management Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$34.04/hr | 2026-11-30 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296) |
