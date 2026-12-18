@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**752 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 15:12 ET
+**751 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 15:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -761,4 +761,3 @@ Software, data, and AI co-ops and internships in the United States.
 | TransUnion | Data Science and Analytics Intern | Chicago, IL | Summer 2027 |  |  | 2026-11-18 | [Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450) |
 | Goldman Sachs | Summer Analyst Intern - Multiple Teams | Albany, NY | Summer |  | \$38–\$41/hr | 2026-11-18 | [Apply](https://higher.gs.com/roles/189373?type=students) |
 | 🔥 Samsung | SSD Firmware Engineer Intern | San Jose, CA | Summer 2026 |  | \$28–\$68/hr | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) |
-| Truveta | Software Engineer Intern | Seattle, WA | Winter/Spring 2027 | No sponsorship, US work auth | \$20/hr | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004) |
