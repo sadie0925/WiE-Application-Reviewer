@@ -1,5 +1,161 @@
 [
   {
+    "id": "0d8c708b-71a8-4682-8683-b4a31c7cf0c0",
+    "company_name": "Extant Aerospace",
+    "company_url": "https://simplify.jobs/c/ExtantAerospace",
+    "title": "Test Engineer Intern",
+    "url": "https://extantaero.bamboohr.com/careers/206/",
+    "locations": [
+      "Melbourne, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797551748,
+    "date_updated": 1797551844,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "2fa972aa-086f-4cfd-9a78-c7e1001cfa3d",
+    "company_name": "Whisker",
+    "company_url": "https://simplify.jobs/c/Whisker",
+    "title": "Consumer Insights Intern",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764",
+    "locations": [
+      "Auburn Hills, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797551231,
+    "date_updated": 1797551365,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "a6cbd1a0-739d-4e07-b3a9-3fe8fb768cad",
+    "company_name": "Dominion Energy",
+    "company_url": "https://simplify.jobs/c/Dominion-Energy",
+    "title": "Data Platform Engineer Intern",
+    "url": "https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors",
+    "locations": [
+      "Richmond, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797550962,
+    "date_updated": 1797551117,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2028",
+      "Summer 2029",
+      "Summer 2030"
+    ],
+    "program": "cs",
+    "detail_pay": "$24–$28/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2028",
+      "Summer 2029",
+      "Summer 2030"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "2d4909d4-b476-4275-8974-01f3f9dfa0b4",
+    "company_name": "Honeywell",
+    "company_url": "https://simplify.jobs/c/Honeywell",
+    "title": "Cybersecurity Data Engineering & AI/Analytics Intern",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797550619,
+    "date_updated": 1797550742,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "5dd5b412-9b68-4ecc-8a0f-45c6c2c99c7d",
     "company_name": "Meta",
     "company_url": "https://simplify.jobs/c/Meta",
@@ -60,6 +216,81 @@
     "functions": [
       "Full-Stack Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "9529a7dc-c90c-43ba-b059-32271cfbd095",
+    "company_name": "Schonfeld",
+    "company_url": "https://simplify.jobs/c/Schonfeld",
+    "title": "Software Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498389",
+    "locations": [
+      "Greenwich, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797540143,
+    "date_updated": 1797551311,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$43–$58/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "90f5907b-e007-4572-af9e-29c793be6379",
+    "company_name": "Schonfeld",
+    "company_url": "https://simplify.jobs/c/Schonfeld",
+    "title": "Quantitative Research Intern",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498386",
+    "locations": [
+      "Greenwich, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797540114,
+    "date_updated": 1797551321,
+    "category": "Quant",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$43–$58/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Quantitative Research",
+      "Quantitative Finance"
     ]
   },
   {
@@ -1358,6 +1589,79 @@
     ]
   },
   {
+    "id": "f17d9204-ef75-4703-8b8d-074411490f9b",
+    "company_name": "3M",
+    "company_url": "https://simplify.jobs/c/3M",
+    "title": "MBA Product Management Intern - Transportation & Electronics Business Group, TEBG",
+    "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747",
+    "locations": [
+      "Maplewood, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797551843,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "MBA"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "689ad122-ae50-4900-b5d1-2256e25eb65a",
+    "company_name": "Amentum",
+    "company_url": "https://simplify.jobs/c/Amentum",
+    "title": "Software Engineer 1",
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1",
+    "locations": [
+      "Hanover, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797551642,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Associate's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$70–$75/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "0b645f23-7900-420a-bcc7-d2ddc4fda146",
     "company_name": "Auto-Owners Insurance",
     "company_url": "https://simplify.jobs/c/Auto-Owners-Insurance",
@@ -1564,6 +1868,40 @@
     ]
   },
   {
+    "id": "921fef39-a66c-4962-8788-205f5e2316fa",
+    "company_name": "Empower",
+    "company_url": "https://simplify.jobs/c/Empower-Advisory-Group",
+    "title": "Associate Software Engineer",
+    "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797551113,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$32–$45/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "abdb3b1a-cea1-4a8a-a847-0881d06d77a2",
     "company_name": "GE Aerospace",
     "company_url": "https://simplify.jobs/c/GE-Aerospace",
@@ -1734,6 +2072,70 @@
     "functions": [
       "Quantitative Research",
       "Quantitative Finance"
+    ]
+  },
+  {
+    "id": "58920c10-b04f-49e1-97ab-2494f4bd3f75",
+    "company_name": "KLA",
+    "company_url": "https://simplify.jobs/c/KLA",
+    "title": "Product Development Engineer Intern",
+    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797551836,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$35–$58/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "cb3e30ec-4fe8-4260-96d5-8532b1913e66",
+    "company_name": "KLA",
+    "company_url": "https://simplify.jobs/c/KLA",
+    "title": "Product Development Engineer Intern",
+    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-intern_2643797",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797551336,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$35–$58/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
     ]
   },
   {
@@ -2034,6 +2436,77 @@
     ]
   },
   {
+    "id": "d6ae1c65-3f4b-4166-b260-10f074529239",
+    "company_name": "Rocket Companies",
+    "company_url": "https://simplify.jobs/c/Rocket-Companies",
+    "title": "Marketing Application Developer Intern",
+    "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398",
+    "locations": [
+      "Detroit, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797550381,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "c29d50be-dd12-4b90-8c79-29f69406e007",
+    "company_name": "Royal Bank of Canada",
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "title": "AI & Data Scientist Intern",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797550617,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "a026ff30-a5ad-47ea-af68-2534019944e3",
     "company_name": "RTX",
     "company_url": "https://simplify.jobs/c/RTX",
@@ -2222,6 +2695,75 @@
     ]
   },
   {
+    "id": "c1f06b6d-f87f-44c1-acaf-b2805bccbbcc",
+    "company_name": "USAA",
+    "company_url": "https://simplify.jobs/c/USAA",
+    "title": "Full-Stack Software Engineer",
+    "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830",
+    "locations": [
+      "Plano, TX",
+      "San Antonio, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797550945,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$31–$58/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "a32b719e-b507-4ecd-a63c-bf1fe1fb9826",
+    "company_name": "Vanderlande Industries",
+    "company_url": "https://simplify.jobs/c/Vanderlande-Industries",
+    "title": "Controls Support Engineer Intern",
+    "url": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797551368,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Desktop Application Development",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "e82c5659-e5c8-46fe-91d2-57693d4a4f90",
     "company_name": "VELCO",
     "company_url": "https://simplify.jobs/c/VELCO",
@@ -2257,6 +2799,37 @@
     "detail_desc_terms": "",
     "functions": [
       "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "6bffde57-eadd-479a-a932-d6e0d43430e1",
+    "company_name": "Wawa",
+    "company_url": "https://simplify.jobs/c/Wawa",
+    "title": "Associate Data Engineer",
+    "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072",
+    "locations": [
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1797550921,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
       "Data & Analytics"
     ]
   },
@@ -30541,44 +31114,6 @@
     ]
   },
   {
-    "id": "4d983fc4-cb1d-4620-8477-d1ebed7446d2",
-    "company_name": "Blue Cross Blue Shield of Massachusetts",
-    "company_url": "https://simplify.jobs/c/Blue-Cross-Blue-Shield-Of-Massachusetts",
-    "title": "Healthcare Data Analytics & Cost Reporting Intern",
-    "url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112",
-    "locations": [
-      "Hingham, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796256000,
-    "date_updated": 1796341577,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
     "id": "2319d4da-2427-470b-8a60-d20b403641b7",
     "company_name": "Cambridge Associates",
     "company_url": "https://simplify.jobs/c/Cambridge-Associates",
@@ -51657,6 +52192,40 @@
     ]
   },
   {
+    "id": "4821a95a-0b10-4b1b-abd4-9329a3684260",
+    "company_name": "PsiQuantum",
+    "company_url": "https://simplify.jobs/c/PsiQuantum",
+    "title": "Quantum Architecture Intern",
+    "url": "https://www.psiquantum.com/apply?gh_jid=6536805003",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795043236,
+    "date_updated": 1795043353,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$27.50–$47/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Research",
+      "AI & Machine Learning"
+    ]
+  },
+  {
     "id": "e0a4ae5b-f142-4d19-802f-89beac33b2da",
     "company_name": "Samsung",
     "company_url": "https://simplify.jobs/c/Samsung",
@@ -56854,6 +57423,39 @@
     "functions": [
       "Software Engineering",
       "Systems Software Engineering"
+    ]
+  },
+  {
+    "id": "f0518227-634a-49fb-8e4e-eba9d347a10e",
+    "company_name": "Morningstar",
+    "company_url": "https://simplify.jobs/c/Morningstar",
+    "title": "Associate Software Engineer - Central Tech AI",
+    "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793232000,
+    "date_updated": 1793313541,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$44/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
     ]
   },
   {

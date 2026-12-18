@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**479 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 19:01 ET
+**484 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -25,11 +25,15 @@ Software engineering new-grad and entry-level roles in the United States.
 | NationsBenefits | Data Engineer 1 | Plantation, FL |  |  |  | 2026-12-17 | [Apply](https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply) |
 | WhiteMatter | AI Field Developer | Remote in USA |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) |
 | 🔥 Oddball | Front End Accessibility Engineer | Remote in USA |  | US clearance, US citizenship | \$48–\$60/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/oddball/jobs/8237487003) |
+| 🔥 Amentum | Software Engineer 1 | Hanover, MD |  | US clearance, No sponsorship | \$70–\$75/hr | 2026-12-16 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1) |
 | Auto-Owners Insurance | Business Intelligence Developer | Lansing, MI |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099) |
 | Avnet | Digital Associate | Tempe, AZ |  |  |  | 2026-12-16 | [Apply](https://avnet.wd1.myworkdayjobs.com/external/job/Tempe-Arizona-United-States-Of-America/Digital-Associate_JR-025392) |
 | 🔥 Booz Allen | AI/ML Engineer | Arlington County, Arlington, VA |  | US clearance | \$37–\$85/hr | 2026-12-16 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1) |
+| Empower | Associate Software Engineer | Remote in USA |  | No sponsorship, US work auth | \$32–\$45/hr | 2026-12-16 | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1) |
 | Nike | Software Engineer 1 | Beaverton, OR |  |  |  | 2026-12-16 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041) |
 | Tyson Foods | Data Engineer 1 | Springdale, AR |  | No sponsorship |  | 2026-12-16 | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358) |
+| 🔥 USAA | Full-Stack Software Engineer | Plano, TX, San Antonio, TX |  | No sponsorship, US work auth | \$31–\$58/hr | 2026-12-16 | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830) |
+| Wawa | Associate Data Engineer | United States |  |  |  | 2026-12-16 | [Apply](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072) |
 | 🔥 SDI Presence | Junior Data Engineer | United States |  |  | \$53–\$62/hr | 2026-12-16 | [Apply](https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false) |
 | Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
 | Red Hawk Technologies | AI Engineer Entry Level | Remote in USA |  | No sponsorship, US work auth | \$40/hr | 2026-12-16 | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
@@ -444,6 +448,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Isembard | Forward Deployed Engineer | Dallas, TX |  |  |  | 2026-10-28 | [Apply](https://jobs.ashbyhq.com/isembard/c676e261-3792-4564-96f7-934a696fc104/application?embed=true) |
 | 🔥 KLA | System Software Engineer - Distributed Computing | Milpitas, CA |  |  | \$55–\$94/hr | 2026-10-28 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Software-Engineer---Distributed-Computing_2642720) |
 | 🔥 KLA Corporation | System Software Engineer - Distributed Computing | Milpitas, CA |  |  | \$55–\$94/hr | 2026-10-28 | [Apply](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/System-Software-Engineer---Distributed-Computing_2642720-1) |
+| Morningstar | Associate Software Engineer - Central Tech AI | Chicago, IL |  | US work auth | \$44/hr | 2026-10-28 | [Apply](https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108) |
 | 🔥 TSC | Junior Software Engineer | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$39–\$56/hr | 2026-10-28 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Arlington-VA/Junior-Software-Engineer--UAS-_JR2896) |
 | 🔥 AMD | Distributed Systems Software Engineer - Collectives | Austin, TX, San Jose, CA |  | No sponsorship | \$72–\$124/hr | 2026-10-28 | [Apply](https://careers.amd.com/jobs/93894?icims=1) |
 | 🔥 Oxbridge Health | AI Engineer | Norwalk, CT |  |  | \$38–\$53/hr | 2026-10-28 | [Apply](https://ats.rippling.com/oxbridge-health/jobs/196c59b6-8360-4766-a205-f873a3d2c2f4) |
