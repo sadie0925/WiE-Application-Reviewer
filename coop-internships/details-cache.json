@@ -9155,7 +9155,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797600632,
+"page_checked": 1797601226,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -10039,11 +10039,11 @@
 "Software Engineering",
 "Systems Software Engineering"
 ],
-"page_checked": 1797579038,
+"page_checked": 1797601228,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 35,
+"page_tries": 36,
 "page_v": 3,
 "pay": "$41–$46/hr",
 "pay_src": "fields",
@@ -16979,7 +16979,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797600632,
+"page_checked": 1797601226,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -17232,11 +17232,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797579037,
+"page_checked": 1797601227,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 15,
+"page_tries": 16,
 "page_v": 3,
 "pay": "$46–$93/hr",
 "pay_src": "fields",
@@ -17411,11 +17411,11 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1797579037,
+"page_checked": 1797601227,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 16,
+"page_tries": 17,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -18834,11 +18834,11 @@
 "Computer Vision",
 "AI & Machine Learning"
 ],
-"page_checked": 1797579039,
+"page_checked": 1797601228,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 35,
+"page_tries": 36,
 "page_v": 3,
 "pay": "$29–$50/hr",
 "pay_src": "fields",
@@ -19751,7 +19751,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797600632,
+"page_checked": 1797601226,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20008,11 +20008,11 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1797579035,
+"page_checked": 1797601226,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 16,
+"page_tries": 17,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -21720,7 +21720,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797600632,
+"page_checked": 1797601226,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -26279,11 +26279,11 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797579626,
+"page_checked": 1797601228,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 35,
+"page_tries": 36,
 "page_v": 3,
 "pay": "CA$29–CA$53/hr",
 "pay_src": "fields",
@@ -27220,11 +27220,11 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1797579036,
+"page_checked": 1797601227,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 16,
+"page_tries": 17,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -33886,28 +33886,6 @@
 "sponsors_h1b": false,
 "v": 4
 },
-"dcf16908-e66c-4f4c-b085-9891a9fe7a09": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1797036030,
-"functions": [
-"Product Management",
-"Product"
-],
-"page_checked": 1797037231,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 3,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
 "dcf17323-0656-475d-9893-e4d37fbd3720": {
 "auth": [
 "Canada work auth"
@@ -34024,7 +34002,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797600635,
+"page_checked": 1797601229,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$52/hr",
@@ -35092,7 +35070,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797600632,
+"page_checked": 1797601226,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
