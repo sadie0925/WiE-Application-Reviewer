@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**721 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 19:11 ET
+**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern) |
+| Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/EDCu7Y3KW7/5064-Firmware-Engineer-Intern) |
 | Whisker | Consumer Insights Intern | Auburn Hills, MI | Summer 2027 |  |  | 2026-12-17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
 | Dominion Energy | Data Platform Engineer Intern | Richmond, VA | Summer 2028, Summer 2029, Summer 2030 | No sponsorship | \$24–\$28/hr | 2026-12-17 | [Apply](https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors) |
 | Honeywell | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC |  | US citizenship, No sponsorship |  | 2026-12-17 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200) |
@@ -36,6 +38,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Global Partners | Data Engineer Intern | Newton, MA |  |  | \$18/hr | 2026-12-16 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
 | Jain Global | Commodities Quantitative Research Extern Intern | Houston, TX |  |  |  | 2026-12-16 | [Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684) |
 | Kontoor Brands | Data Science Intern - Demand Planning | Greensboro, NC | Summer 2027 | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
+| Lozier | Enterprise Analytics Intern | Omaha, NE | Summer 2027 |  |  | 2026-12-16 | [Apply](https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420) |
 | Monolithic Power Systems | iOS / iPadOS Engineer Intern | San Jose, CA |  |  | \$30–\$45/hr | 2026-12-16 | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) |
 | Motorola Solutions | Android Platform Software Engineer Intern | Schaumburg, IL, Plantation, FL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-16 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365) |
 | Oregon State University | Student Linux Foundation Vendor Firmware Service Web Developer Intern - CASS Software Development Group | Corvallis, OR | Winter/Spring 2026 | US citizenship |  | 2026-12-16 | [Apply](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266) |
@@ -43,6 +46,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Rocket Companies | Marketing Application Developer Intern | Detroit, MI | Summer 2027 |  |  | 2026-12-16 | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398) |
 | RTX | Networking and Machine Learning Research Intern | Cambridge, MA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20–\$42/hr | 2026-12-16 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) |
 | RTX | Software Engineer Intern | Cedar Rapids, IA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-16 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1) |
+| SPS Commerce | Software Engineer Intern | Minneapolis, MN | Summer 2027 |  | \$27/hr | 2026-12-16 | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) |
 | Vanderlande Industries | Controls Support Engineer Intern | Remote in USA |  |  |  | 2026-12-16 | [Apply](https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1) |
 | VELCO | GIS Intern | Rutland, VT | Summer 2027 | US work auth | \$15–\$22/hr | 2026-12-16 | [Apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
 | Synopsys | S&D Design Intern - Computational Geometry | Boulder, CO | Summer 2027 |  |  | 2026-12-16 | [Apply](https://synopsys.avature.net/careers/JobDetail/20125) |
