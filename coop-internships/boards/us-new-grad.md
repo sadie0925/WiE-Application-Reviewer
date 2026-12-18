@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**460 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 17:51 ET
+**459 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 18:05 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -267,7 +267,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Daikin Comfort | Data Engineer 1 | Waller, TX |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/goo1038gomn/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=0ed8d9f2-0ee7-4ce3-b41e-34a935f42532) |
 | Vertex Service Partners | Junior AI Engineer | Charlotte, NC |  |  |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009) |
 | 🔥 STR | Software Engineer | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$53–\$67/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727237006) |
-| 🔥 Zscaler | Software Development Engineer | Santa Clara, CA |  |  | \$49–\$70/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5283494007) |
 | Further | Analytics Developer New Grad | Cleveland, OH |  | No sponsorship | \$31–\$33/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002) |
 | Further | Entry-Level AI/Data Engineer | Cleveland, OH |  | No sponsorship | \$31–\$33/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002) |
 | Further | Entry Level Developer New Grad | Dallas, TX |  | No sponsorship | \$33–\$34/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002) |
