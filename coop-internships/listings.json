@@ -3978,42 +3978,6 @@
     ]
   },
   {
-    "id": "f73c85c4-ae49-4e55-92aa-1e7465fd69b2",
-    "company_name": "SAAZ Micro",
-    "company_url": "https://simplify.jobs/c/SAAZ-Micro",
-    "title": "Engineer Intern",
-    "url": "https://saaz.bamboohr.com/careers/56/",
-    "locations": [
-      "Camarillo, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797450619,
-    "date_updated": 1797450698,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering",
-      "Board & Electronics Design"
-    ]
-  },
-  {
     "id": "9298478b-5d9a-4b79-a9e7-db848af3782b",
     "company_name": "Microsoft",
     "company_url": "https://simplify.jobs/c/Microsoft",
@@ -27191,37 +27155,6 @@
     ]
   },
   {
-    "id": "5ec9284f-4b9b-4f01-b29a-def23e687837",
-    "company_name": "Machina Cognita Technologies",
-    "company_url": "https://simplify.jobs/c/Machina-Cognita-Technologies",
-    "title": "Junior Software Engineer",
-    "url": "https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true",
-    "locations": [
-      "Lafayette, IN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796601600,
-    "date_updated": 1796686921,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "71a7a688-6ade-46fc-86fe-cd61259fc66c",
     "company_name": "Marvell",
     "company_url": "https://simplify.jobs/c/Marvell",
@@ -32959,42 +32892,6 @@
     "functions": [
       "Data Engineering",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "9cfa9844-5aa1-4ef4-ab64-634600a09544",
-    "company_name": "Garmin",
-    "company_url": "https://simplify.jobs/c/Garmin",
-    "title": "Software Engineer Intern",
-    "url": "https://careers.garmin.com/jobs/23236?icims=1&lang=en-us",
-    "locations": [
-      "Olathe, KS"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796238660,
-    "date_updated": 1796253133,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
     ]
   },
   {
