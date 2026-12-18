@@ -9893,40 +9893,6 @@
     ]
   },
   {
-    "id": "1ea2543c-14cb-4fba-afc1-0597c23918f7",
-    "company_name": "Acumatica",
-    "company_url": "https://simplify.jobs/c/Acumatica",
-    "title": "Developer Intern",
-    "url": "https://jobs.smartrecruiters.com/Acumatica/744000167242234",
-    "locations": [
-      "Montreal, QC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797347539,
-    "date_updated": 1797348997,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "014a0753-8367-4357-9e47-3b0b76e3cc97",
     "company_name": "Canadian Strategic Missions",
     "company_url": "https://simplify.jobs/c/Canadian-Strategic-Missions",
@@ -32084,45 +32050,6 @@
     ]
   },
   {
-    "id": "08b77727-ec34-4ef2-84fb-becb7b69ef11",
-    "company_name": "Rivian and Volkswagen Group Technologies",
-    "company_url": "https://simplify.jobs/c/Rivian-And-Volkswagen-Group-Technologies",
-    "title": "Mechanical Lab Engineering Intern",
-    "url": "https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796342400,
-    "date_updated": 1796427726,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027",
-      "Fall 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$45–$51/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027",
-      "Fall 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
-    ]
-  },
-  {
     "id": "2d87d735-d33b-4a2f-9a1c-24a9656869f9",
     "company_name": "Snap",
     "company_url": "https://simplify.jobs/c/Snap",
@@ -34700,37 +34627,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "8ad9e3e1-8643-45f2-9720-8299198971f7",
-    "company_name": "Tesla",
-    "company_url": "https://simplify.jobs/c/Tesla",
-    "title": "Firmware Software Development Engineer - SI Hardware",
-    "url": "https://www.tesla.com/careers/search/job/291734",
-    "locations": [
-      "Austin, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796252772,
-    "date_updated": 1796252949,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
       "Software Engineering"
     ]
   },
@@ -40687,44 +40583,6 @@
     "source": "simplify",
     "date_posted": 1795996800,
     "date_updated": 1796080091,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "$22–$40/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering",
-      "Board & Electronics Design"
-    ]
-  },
-  {
-    "id": "1e40d42b-78af-4ade-9855-6808a15b3996",
-    "company_name": "Rockwell Automation",
-    "company_url": "https://simplify.jobs/c/Rockwell-Automation",
-    "title": "Hardware Engineer Intern - Power Motion",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-2",
-    "locations": [
-      "Mequon, WI",
-      "Eden Prairie, MN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795996800,
-    "date_updated": 1796083093,
     "category": "Hardware",
     "sponsorship": "Other",
     "degrees": [

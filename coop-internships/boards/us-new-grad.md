@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**468 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 15:41 ET
+**467 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -197,7 +197,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Red Arch Solutions | Junior Software Engineer | Annapolis Junction, MD |  | US clearance, No sponsorship | \$43–\$50/hr | 2026-12-02 | [Apply](https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer) |
 | Marcus Thomas | Associate Data Engineer | Cleveland, OH |  | No sponsorship, US work auth | \$31–\$36/hr | 2026-12-02 | [Apply](https://ats.rippling.com/marcus-thomas-careers/jobs/59d4c6f9-0547-4c73-9832-2e467f01ff92) |
 | 🔥 Microsoft | Software Engineer | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-02 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113257) |
-| 🔥 Tesla | Firmware Software Development Engineer - SI Hardware | Austin, TX |  |  |  | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291734) |
 | Air | Data Engineer | Pittsburgh, PA |  | US clearance, US citizenship, No sponsorship |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/air/jobs/4531343009) |
 | 🔥 Qualcomm | Software Engineer - Software Engineering | Santa Clara, CA |  | No sponsorship | \$54–\$82/hr | 2026-12-01 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722449905) |
 | 🔥 ByteDance | Software Engineer Graduate - Infrastructure Distributed Storage | San Jose, CA |  |  | \$62–\$152/hr | 2026-12-01 | [Apply](https://jobs.bytedance.com/en/position/7714132455716948277/detail) |

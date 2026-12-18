@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**151 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 15:41 ET
+**150 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -33,7 +33,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Royal Bank of Canada | Technical Systems Analyst Co-op | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-15 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1) |
 | 🔥 Superhuman | Machine Learning Research Intern | Toronto, ON, Canada |  |  | CA\$55–CA\$72/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true) |
 | Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-15 | [Apply](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) |
-| Acumatica | Developer Intern | Montreal, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/Acumatica/744000167242234) |
 | Celestica | Engineering AI Development Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$23–CA\$30/hr | 2026-12-14 | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors) |
 | Celestica | Engineering Data Analytics Intern | Toronto, ON, Canada | Summer 2027 | Canadian citizen/PR | CA\$23–CA\$30/hr | 2026-12-14 | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) |
 | Celestica | Student Intern - Analytics Centre of Excellence | Toronto, ON, Canada | Summer 2027 |  | CA\$24–CA\$30/hr | 2026-12-14 | [Apply](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors) |

@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**268 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 15:41 ET
+**266 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -160,7 +160,6 @@ Other co-ops and internships in the United States (not software).
 | Littelfuse | Engineering Intern - Industrial Fuses | Champaign, IL |  |  |  | 2026-12-03 | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129-1) |
 | Marmon Holdings | Fiber Optics Engineer Intern | Norfolk, VA |  | US citizenship, US person, No sponsorship | \$23–\$27/hr | 2026-12-03 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Norfolk-VA/Fiber-Optics-Engineering-Intern_JR0000047399) |
 | REGENT | Product Strategy Intern | North Kingstown, RI |  |  |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1/application?embed=true) |
-| 🔥 Rivian and Volkswagen Group Technologies | Mechanical Lab Engineering Intern | Palo Alto, CA | Fall 2027, Summer 2027 |  | \$45–\$51/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true) |
 | Honeywell | Product Management Intern | Richardson, TX |  | US citizenship, No sponsorship | \$20–\$45/hr | 2026-12-03 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) |
 | TE Connectivity | Product Management Intern | Middletown, PA | Summer 2027 | US citizenship, US person, No sponsorship | \$20.91–\$45.04/hr | 2026-12-03 | [Apply](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) |
 | Texas Instruments | Product/Test Engineer Intern - Atd | Dallas, TX |  | No sponsorship, US work auth |  | 2026-12-03 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016) |
@@ -205,7 +204,6 @@ Other co-ops and internships in the United States (not software).
 | Philips | Upstream Marketing MBA Intern | San Diego, CA | Summer 2027 | No sponsorship, US work auth | \$33–\$46/hr | 2026-11-29 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) |
 | Rambus | System Validation Engineering Intern | San Jose, CA |  |  |  | 2026-11-29 | [Apply](https://careers-rambus.icims.com/jobs/23431/job?mobile=true&needsRedirect=false) |
 | Rockwell Automation | Hardware Engineer Intern - Power Motion | Mequon, WI, Eden Prairie, MN |  | No sponsorship, US work auth | \$22–\$40/hr | 2026-11-29 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-1) |
-| Rockwell Automation | Hardware Engineer Intern - Power Motion | Mequon, WI, Eden Prairie, MN |  | No sponsorship, US work auth | \$22–\$40/hr | 2026-11-29 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-2) |
 | Trimble | Electrical Engineer Intern | Dayton, OH |  |  | \$21.39–\$26.73/hr | 2026-11-29 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162) |
 | General Dynamics Mission Systems | Electrical Design Engineer-Hardware Intern | Pittsfield, MA |  | US clearance, US citizenship, No sponsorship | \$26–\$29.25/hr | 2026-11-27 | [Apply](https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false) |
 | Total Quality Logistics | Product Management Intern | Cincinnati, OH | Summer 2027 | No sponsorship | \$17/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) |
