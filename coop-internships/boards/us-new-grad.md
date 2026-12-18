@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**471 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 07:11 ET
+**470 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 07:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -30,7 +30,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Auto-Owners Insurance | Business Intelligence Developer | Lansing, MI |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099) |
 | Avnet | Digital Associate | Tempe, AZ |  |  |  | 2026-12-16 | [Apply](https://avnet.wd1.myworkdayjobs.com/external/job/Tempe-Arizona-United-States-Of-America/Digital-Associate_JR-025392) |
 | 🔥 Booz Allen | AI/ML Engineer | Arlington County, Arlington, VA |  | US clearance | \$37–\$85/hr | 2026-12-16 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1) |
-| Empower | Associate Software Engineer | Remote in USA |  | No sponsorship, US work auth | \$32–\$45/hr | 2026-12-16 | [Apply](https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1) |
 | Nike | Software Engineer 1 | Beaverton, OR |  |  |  | 2026-12-16 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041) |
 | Tyson Foods | Data Engineer 1 | Springdale, AR |  | No sponsorship |  | 2026-12-16 | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358) |
 | 🔥 USAA | Full-Stack Software Engineer | Plano, TX, San Antonio, TX |  | No sponsorship, US work auth | \$31–\$58/hr | 2026-12-16 | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830) |
