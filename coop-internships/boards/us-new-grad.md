@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**465 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 14:11 ET
+**463 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 14:39 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -119,7 +119,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Apple | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA |  |  | \$62–\$94/hr | 2026-12-10 | [Apply](https://jobs.apple.com/en-us/details/200698930) |
 | 🔥 Snap | Software Engineer 3 - Augmented Reality | Sunnyvale, CA |  |  | \$48–\$85/hr | 2026-12-10 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1) |
 | 🔥 Snap | Software Engineer 3 - Augmented Reality | Sunnyvale, CA |  |  | \$48–\$85/hr | 2026-12-10 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766) |
-| 🔥 Trinzic | Entry Level Software Engineer - Flight Software and Computer Vision | Mountain View, CA |  |  | \$39–\$58/hr | 2026-12-10 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1) |
 | University of Chicago | Software Engineer | Chicago, IL |  |  | \$31–\$40/hr | 2026-12-10 | [Apply](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052) |
 | University of Wisconsin-Madison | Data Engineer | Madison, WI |  | Citizen/PR only, No sponsorship, US work auth | \$26/hr | 2026-12-10 | [Apply](https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126) |
 | Internet Brands | Associate AI Software Engineer | El Segundo, CA |  |  | \$29/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/internetbrands/job/oLz8AfwM?nl=1&nl=1&fr=false) |
@@ -167,7 +166,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Microsoft | Software Engineering - CoreAI | United States | Summer 2027 |  | \$41–\$88/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114914) |
 | Deluxe | Associate Data Engineer | Atlanta, GA |  |  |  | 2026-12-06 | [Apply](https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD) |
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  |  | \$35–\$53/hr | 2026-12-06 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835) |
-| 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528) |
 | 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2) |
 | 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1) |
 | Amentum | C/C++ GUI Developer | Houston, TX |  | US citizenship | \$30/hr | 2026-12-04 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3) |
