@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**149 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 14:39 ET
+**151 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Eaton | Software Engineering Intern - Research & Development Engineering | Burlington, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$25–CA\$30/hr | 2026-12-18 | [Apply](https://eaton.eightfold.ai/careers/job/687240420337) |
+| Royal Bank of Canada | Wealth Management Summer Data Analyst Intern | Richmond Hill, ON, Canada | Summer |  |  | 2026-12-17 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) |
 | TechInsights | Junior Data Analyst Co-op | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$20–CA\$25/hr | 2026-12-17 | [Apply](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, BC, Canada |  |  | CA\$22–CA\$25/hr | 2026-12-17 | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
 | Q-Block Computing | Embedded Systems Developer Intern | Ottawa, ON, Canada |  | US clearance, Canadian citizen/PR | CA\$18–CA\$25/hr | 2026-12-17 | [Apply](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |

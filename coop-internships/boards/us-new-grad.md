@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**463 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 14:39 ET
+**467 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,8 +10,12 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Scotiabank | Associate AI Engineer | Dallas, TX |  |  |  | 2026-12-18 | [Apply](https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors) |
+| Jack Henry | Software Engineer | Allen, TX, Louisville, KY (+6) |  | No sponsorship, US work auth |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17794) |
 | 🔥 BNY | Associate Full-Stack Engineer | Jersey City, NJ |  |  | \$35–\$60/hr | 2026-12-18 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367) |
 | 🔥 Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL |  | No sponsorship | \$70–\$82/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
+| Johnson Controls | Nextgen Software Engineer | Milwaukee, WI, Westford, MA |  | No sponsorship, US work auth | \$38/hr | 2026-12-17 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273) |
+| 🔥 Procter & Gamble | Data Engineer | Cincinnati, OH |  | No sponsorship, US work auth | \$44–\$59/hr | 2026-12-17 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031) |
 | Trafigura | Associate Forward Deployed Engineer | Houston, TX |  |  |  | 2026-12-17 | [Apply](https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223) |
 | 🔥 Northwestern Medicine | Software Developer Associate | Chicago, IL |  |  | \$39.64–\$57.48/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005) |
 | 🔥 Amazon | Software Development Engineer - SoC HAL | Cupertino, CA |  |  | \$71/hr | 2026-12-17 | [Apply](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) |
@@ -279,6 +283,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Lattice Semiconductor | Junior BMC Firmware Engineer | Duluth, GA |  | US citizenship, No sponsorship |  | 2026-11-19 | [Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309) |
 | 🔥 Microsoft | Software Engineer | United States |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-11-19 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075456) |
 | Red Arch Solutions | Junior Software Engineer | Annapolis Junction, MD |  | US clearance, No sponsorship | \$43–\$50/hr | 2026-11-19 | [Apply](https://redarchsolutions.applytojob.com/apply/SjXMZVX4He/Jr-Software-Engineer) |
+| 🔥 Koch Industries | Software Engineer - AI Agents | Fremont, CA |  |  | \$53–\$58/hr | 2026-11-19 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197657) |
 | 🔥 MetaPhase | Junior Forward Deployed Engineer | Reston, VA |  | US citizenship, No sponsorship | \$41–\$55/hr | 2026-11-19 | [Apply](https://jobs.jobvite.com/metaphaseconsulting/job/oaR7Afws?nl=1&nl=1&fr=false) |
 | 🔥 Intelliforce-IT Solutions Group | Junior Software Engineer - Prime | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$49–\$62/hr | 2026-11-19 | [Apply](https://intelliforceitsolutionsgroup.applytojob.com/apply/kocWKm5EhT/Junior-Software-Engineer-Prime) |
 | 🔥 Formlabs | Embedded Software Engineer | Boston, MA |  |  | \$53–\$67/hr | 2026-11-19 | [Apply](https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093) |
@@ -472,4 +477,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Amazon | Software Engineer – Early Career | Madison, WI, Boston, MA (+7) |  |  | \$62–\$71/hr | 2026-10-19 | [Apply](https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us) |
 | Node.Digital | Junior AI/ML Engineer | Herndon, VA |  | US citizenship |  | 2026-10-19 | [Apply](https://apply.workable.com/node/j/2E183FDDB9/apply) |
 | 🔥 C3.ai | Forward Deployed Engineer New Grad - Federal | Tysons, VA |  | US clearance, US citizenship, No sponsorship | \$58–\$72/hr | 2026-10-19 | [Apply](https://c3.ai/job-description/8900477002?gh_jid=8900477002) |
-| 🔥 HP Inc. | Linux/Android Embedded Firmware Developer - Poly | Austin, TX |  |  | \$53–\$72/hr | 2026-10-19 | [Apply](https://job-boards.greenhouse.io/hp/jobs/6228640004) |

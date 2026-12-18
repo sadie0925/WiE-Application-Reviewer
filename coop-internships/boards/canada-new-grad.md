@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**45 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 14:39 ET
+**46 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Amazon | Software Development Engineer – Early Career - Robotics | Toronto, ON, Canada |  |  | CA\$57/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) |
 | InstaLILY | Software Engineer 1 | Toronto, ON, Canada |  |  | CA\$34–CA\$43/hr | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/instalilyai/jobs/4421635009) |
 | Rocscience | Software Developer | Toronto, ON, Canada |  |  | CA\$41–CA\$46/hr | 2026-12-17 | [Apply](https://rocscience.bamboohr.com/careers/146/) |
 | 🔥 Gauntlet Networks | Software Engineer – Early Career | Remote in USA, Remote in Canada |  |  | \$58–\$72/hr | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |

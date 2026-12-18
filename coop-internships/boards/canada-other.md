@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**25 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 14:39 ET
+**26 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in Canada (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Marvell | Silicon Photonics & Validation Intern | Ottawa, ON, Canada |  | US citizenship | CA\$40–CA\$54/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620) |
 | Canada Rocket Company | Avionics Intern - Avionics | Toronto, ON, Canada | Winter/Spring 2027 | Canadian citizen/PR |  | 2026-12-17 | [Apply](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) |
 | Intel | High Speed SerDes Logic Design Intern | Toronto, ON, Canada |  | No sponsorship, Canada work auth |  | 2026-12-16 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) |
 | Intel | High Speed Serdes Post-Silicon Validation PEY Intern | Toronto, ON, Canada |  | No sponsorship, Canada work auth |  | 2026-12-15 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125) |
