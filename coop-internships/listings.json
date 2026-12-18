@@ -17324,41 +17324,6 @@
     ]
   },
   {
-    "id": "e9aa5347-e131-46a3-a156-d061f23525c2",
-    "company_name": "Avanade",
-    "company_url": "https://simplify.jobs/c/Avanade",
-    "title": "Data Engineer New Grad",
-    "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Data-Engineer--Graduate-Opportunity_R00381289",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796947200,
-    "date_updated": 1797331366,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "CA$31–CA$37/hr",
-    "detail_auth": [
-      "Canada work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "8fa29852-0880-499e-bf0e-1891690bd635",
     "company_name": "Barr",
     "company_url": "https://simplify.jobs/c/Barr",
@@ -17797,40 +17762,6 @@
     ],
     "detail_desc_terms": "Summer 2027",
     "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "cf673e2e-0be8-4ce1-a80f-88c03f1f3b52",
-    "company_name": "McGill University",
-    "company_url": "https://simplify.jobs/c/McGill-University",
-    "title": "IT Assistant C – Web Development Intern",
-    "url": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Stewart-Biology-Bldg/IT-Assistant-C--Web-Development-Intern-_JR0000083960",
-    "locations": [
-      "Montreal, QC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796947200,
-    "date_updated": 1797033790,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Fall 2026"
-    ],
-    "program": "cs",
-    "detail_pay": "$19/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Fall 2026"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Frontend Engineering",
       "Software Engineering"
     ]
   },
@@ -22746,38 +22677,6 @@
     "detail_desc_terms": "Summer 2027",
     "functions": [
       "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "efee75cd-293e-41fa-ace8-8a948c284608",
-    "company_name": "Intel",
-    "company_url": "https://simplify.jobs/c/Intel",
-    "title": "Software Application Development Engineer",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887",
-    "locations": [
-      "Hillsboro, OR"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796774400,
-    "date_updated": 1796858485,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$41–$80/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },
@@ -46573,6 +46472,42 @@
     "functions": [
       "Backend Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "fcad26d5-da99-4a4a-afb0-bff921831aec",
+    "company_name": "Calamos Investments",
+    "company_url": "https://simplify.jobs/c/Calamos-Investments",
+    "title": "Data Engineer Intern",
+    "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=fcc43164-f08a-4252-aa1b-4707337a92d4",
+    "locations": [
+      "Naperville, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795217290,
+    "date_updated": 1795217445,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2026"
+    ],
+    "program": "cs",
+    "detail_pay": "$25/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
     ]
   },
   {

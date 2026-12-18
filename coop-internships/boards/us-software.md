@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**729 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 10:01 ET
+**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 10:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -661,6 +661,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Southern Farm Bureau Life Insurance | Data Engineer Intern | Jackson, MS |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=87bde30a-d527-4d94-880d-db1a93afa941) |
 | Southern Farm Bureau Life Insurance | Data Governance Intern | Jackson, MS | Summer 2026 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=7107f61e-7371-4aa5-9a00-9a03e33b19bc) |
 | Calamos Investments | Application Development Intern | Naperville, IL | Summer 2026 |  | \$22/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=63353a2a-47a7-4b97-9015-c34af4213bcf) |
+| Calamos Investments | Data Engineer Intern | Naperville, IL | Summer 2027 |  | \$25/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=fcc43164-f08a-4252-aa1b-4707337a92d4) |
 | SSR | GIS Intern | Nashville, TN |  |  |  | 2026-11-20 | [Apply](https://pickleball2995.rec.pro.ukg.net/smi1011ssri/JobBoard/6c2be1d2-d622-4447-ad94-13b6b3d9d57a/OpportunityDetail?opportunityId=2892cf81-2f87-4811-9cba-04287da0d2e2) |
 | Southwest Power Pool | Market Monitoring Intern | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=053a469a-5814-43e3-aff9-af40031df83d) |
 | Southwest Power Pool | Operations Developer Intern | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=51168e8a-cd42-4169-9c50-0019367a9d83) |
