@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**470 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 11:51 ET
+**469 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 12:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -475,7 +475,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Mendix | Enterprise AI Engineer - Americas - Intelligence Center X | United States |  |  | \$60–\$161/hr | 2026-10-20 | [Apply](https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf/apply) |
 | Magna | Junior AI Engineer | Troy, MI |  | No sponsorship |  | 2026-10-19 | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Troy-Michigan-US/Junior-AI-Enigneer_R00266828-1) |
 | 🔥 Oshkosh | Software Engineer | Oshkosh, WI |  | US citizenship, US person, Canadian citizen/PR | \$33–\$52/hr | 2026-10-19 | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Engineer---Software_R50645) |
-| Texas A&M University System | Programmer 1 | Laredo, TX |  |  | \$16.83/hr | 2026-10-19 | [Apply](https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/Laredo-TX/Programmer-I_R-098117) |
 | 🔥 Amazon | Software Engineer – Early Career | Madison, WI, Boston, MA (+7) |  |  | \$62–\$71/hr | 2026-10-19 | [Apply](https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us) |
 | Node.Digital | Junior AI/ML Engineer | Herndon, VA |  | US citizenship |  | 2026-10-19 | [Apply](https://apply.workable.com/node/j/2E183FDDB9/apply) |
 | 🔥 C3.ai | Forward Deployed Engineer New Grad - Federal | Tysons, VA |  | US clearance, US citizenship, No sponsorship | \$58–\$72/hr | 2026-10-19 | [Apply](https://c3.ai/job-description/8900477002?gh_jid=8900477002) |

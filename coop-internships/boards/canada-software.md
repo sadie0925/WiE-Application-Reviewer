@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**151 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 11:51 ET
+**150 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 12:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -160,4 +160,3 @@ Software, data, and AI co-ops and internships in Canada.
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | Summer 2027 |  | CA\$26/hr | 2026-11-18 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718) |
 | Qualcomm | GPU Compiler Development Intern - Interim Engineering Intern - HW | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722198182) |
 | 🔥 Roblox | Software Engineer Intern - Engine | Vancouver, BC, Canada | Summer 2027 |  | CA\$52/hr | 2026-11-18 | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
-| 🔥 Huawei | Researcher Intern - Recursive Self-Improvement | Montreal, QC, Canada |  |  | CA\$50–CA\$74/hr | 2026-11-18 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-recursive-self-improvement-rsi) |

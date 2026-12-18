@@ -52698,38 +52698,6 @@
     ]
   },
   {
-    "id": "397e2ca3-eeaa-4a65-971c-9d9fe87e2af9",
-    "company_name": "Huawei",
-    "company_url": "https://simplify.jobs/c/Huawei-Tech",
-    "title": "Researcher Intern - Recursive Self-Improvement",
-    "url": "https://huaweicanada.recruitee.com/o/intern-researcher-recursive-self-improvement-rsi",
-    "locations": [
-      "Montreal, QC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795023554,
-    "date_updated": 1795045171,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$50–$74/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Research",
-      "AI & Machine Learning"
-    ]
-  },
-  {
     "id": "3f41f4ba-396e-475d-9a5c-3a7ee8e5470f",
     "company_name": "Cummins",
     "company_url": "https://simplify.jobs/c/Cummins",
@@ -59091,37 +59059,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "1e99ce76-876f-4aad-ac27-ba16227e5aaf",
-    "company_name": "Texas A&M University System",
-    "company_url": "https://simplify.jobs/c/Texas-AM-University-System",
-    "title": "Programmer 1",
-    "url": "https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/Laredo-TX/Programmer-I_R-098117",
-    "locations": [
-      "Laredo, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792454400,
-    "date_updated": 1792506352,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Incomplete"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$16.83/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   },
