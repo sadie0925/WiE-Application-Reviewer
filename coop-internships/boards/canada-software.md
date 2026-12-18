@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**154 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 07:41 ET
+**152 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 08:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -102,8 +102,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Mackenzie Investments | Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering | Ontario, Canada | Summer 2027 |  | CA\$33–CA\$38/hr | 2026-12-09 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false) |
 | Mackenzie Investments | Summer Intern - Multiple Teams | Winnipeg, MB, Canada, Toronto, ON, Canada | Summer |  | CA\$24–CA\$25/hr | 2026-12-09 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false) |
 | Proofpoint | AI Integration Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131) |
-| Rockwell Automation | Robotics Integration & Development Co-op | Waterloo, ON, Canada | Winter/Spring 2027 | No sponsorship, Canada work auth | CA\$20–CA\$32/hr | 2026-12-09 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443) |
-| Rockwell Automation | Robotics Integration & Development Co-op | Waterloo, ON, Canada | Winter/Spring 2027 | No sponsorship, Canada work auth | CA\$20–CA\$32/hr | 2026-12-09 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1) |
 | Rockwell Automation | Robotics Research Co-op - Computer Vision | Waterloo, ON, Canada | Summer 2027 | No sponsorship, US work auth | CA\$20–CA\$32/hr | 2026-12-09 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111) |
 | Rockwell Automation | Robotics Research Co-op - Computer Vision | Waterloo, ON, Canada | Summer 2027 | No sponsorship, US work auth | CA\$20–CA\$32/hr | 2026-12-09 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1) |
 | Royal Bank of Canada | Wealth Management Data Analyst Intern | Toronto, ON, Canada, Vancouver, BC, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759) |

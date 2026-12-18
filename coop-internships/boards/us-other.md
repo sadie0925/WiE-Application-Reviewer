@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 07:41 ET
+**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 08:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -15,6 +15,7 @@ Other co-ops and internships in the United States (not software).
 | Lux Aeterna | Electrical Engineer Intern | Denver, CO | Summer 2027 | US person, US work auth |  | 2026-12-17 | [Apply](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) |
 | Barracuda Networks | Marketing Data Intern | Campbell, CA | Summer 2027 | No sponsorship, US work auth | \$25–\$36/hr | 2026-12-17 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false) |
 | 🔥 Roblox | Analytics Data Product Intern | San Mateo, CA |  | No sponsorship | \$62/hr | 2026-12-17 | [Apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
+| Northrop Grumman | Hardware Electronics Engineer Intern | Buffalo, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$19.50–\$43.50/hr | 2026-12-17 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833) |
 | 🔥 Toshiba America Electronic Components | Servo Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) |
 | Extant Aerospace | Test Engineer Intern | Melbourne, FL | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://extantaero.bamboohr.com/careers/206/) |
 | The Home Depot | Business Operations & Management Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941) |
@@ -187,7 +188,6 @@ Other co-ops and internships in the United States (not software).
 | ASML | Test Bench Automation Intern | San Diego, CA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232) |
 | Lennox International | Product Management Intern | Richardson, TX |  |  | \$22.50–\$25/hr | 2026-11-30 | [Apply](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) |
 | Micron Technology | Mask Technology Intern | Boise, ID |  | US work auth |  | 2026-11-30 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347) |
-| State Street | Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations | Boston, MA | Summer 2027 |  | \$20–\$31/hr | 2026-11-30 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735) |
 | Trimble | Product Management Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$34.04/hr | 2026-11-30 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296) |
 | Trimble | Product Management Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$34.04/hr | 2026-11-30 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295) |
 | Veradigm | Product Management Intern | Raleigh, NC | Winter/Spring 2027 | No sponsorship, US work auth, Canada work auth |  | 2026-11-30 | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) |

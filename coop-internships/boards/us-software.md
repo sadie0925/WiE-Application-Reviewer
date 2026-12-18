@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 07:41 ET
+**729 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 08:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -708,7 +708,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Melaleuca | Software Development Intern | Idaho Falls, ID | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail?opportunityId=da1623df-5176-4008-9b62-c1c59dda63bf) |
 | Southern Mississippi Trading | AI and Business Analytics Intern | Waynesboro, MS |  |  |  | 2026-11-19 | [Apply](https://southernmississippitradingllc.applytojob.com/apply/jIkpJ1ZhDo/AI-Business-Analytics-Intern) |
 | 🔥 Lucid Motors | Infotainment Software Intern | Newark, CA | Fall 2027, Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-11-19 | [Apply](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) |
-| First Bank & Trust | Data Analyst Intern | Brookings, SD, Sioux Falls, SD |  | No sponsorship |  | 2026-11-19 | [Apply](https://bankeasy.wd5.myworkdayjobs.com/bank-easy-job-openings/job/Brookings-SD-East/Data-Analyst-Intern_R-100864) |
 | First PREMIER Bank | Analytics Intern | Sioux Falls, SD |  |  |  | 2026-11-19 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Analytics-Internship_R-507-1) |
 | GlobalFoundries | Fab Systems Setup & Routing Intern | Essex Junction, VT | Summer 2027 |  | \$20–\$40/hr | 2026-11-19 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641) |
 | Gorbel | Front-End Web Developer Co-op | Victor, NY |  |  | \$23–\$25/hr | 2026-11-19 | [Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1) |
