@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**468 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 13:51 ET
+**465 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 14:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -36,7 +36,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Tyson Foods | Data Engineer 1 | Springdale, AR |  | No sponsorship |  | 2026-12-16 | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358) |
 | 🔥 USAA | Full-Stack Software Engineer | Plano, TX, San Antonio, TX |  | No sponsorship, US work auth | \$31–\$58/hr | 2026-12-16 | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830) |
 | Wawa | Associate Data Engineer | United States |  |  |  | 2026-12-16 | [Apply](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072) |
-| 🔥 SDI Presence | Junior Data Engineer | United States |  |  | \$53–\$62/hr | 2026-12-16 | [Apply](https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false) |
 | Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
 | Red Hawk Technologies | AI Engineer Entry Level | Remote in USA |  | No sponsorship, US work auth | \$40/hr | 2026-12-16 | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
 | 🔥 Microsoft | Software Engineer Security | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-16 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557054037) |
@@ -286,7 +285,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Intelliforce-IT Solutions Group | Junior Software Engineer - Prime | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$49–\$62/hr | 2026-11-19 | [Apply](https://intelliforceitsolutionsgroup.applytojob.com/apply/kocWKm5EhT/Junior-Software-Engineer-Prime) |
 | 🔥 Formlabs | Embedded Software Engineer | Boston, MA |  |  | \$53–\$67/hr | 2026-11-19 | [Apply](https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093) |
 | 🔥 Qualcomm | Embedded Audio Software Engineer - Software Engineering | San Diego, CA |  | No sponsorship | \$48–\$72/hr | 2026-11-18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722197774) |
-| Bracco | Software Engineer 1 | Eden Prairie, MN |  |  | \$43–\$50/hr | 2026-11-18 | [Apply](https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Software-Engineer-I---Bracco-Medical-Technologies_JR100481) |
 | 🔥 GE Vernova | Embedded Software Engineer | Roanoke, VA |  | No sponsorship, US work auth | \$35–\$52/hr | 2026-11-18 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Roanoke-US-VA-3/Embedded-Software-Engineer_R5059206-2) |
 | 🔥 GE Vernova | Embedded Software Engineer | Roanoke, VA |  | No sponsorship, US work auth | \$35–\$52/hr | 2026-11-18 | [Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Roanoke-US-VA-3/Embedded-Software-Engineer_R5059206-1) |
 | Specialized | Early Career Data Engineer | Morgan Hill, CA |  |  | \$37–\$50/hr | 2026-11-18 | [Apply](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Data-Engineer_R0012117) |
@@ -371,7 +369,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Markon | Software Engineer Level 0 | Annapolis Junction, MD |  | US clearance, No sponsorship | \$58–\$67/hr | 2026-11-09 | [Apply](https://markonsolutions.jibeapply.com/jobs/8806?icims=1&lang=en-us) |
 | Planview | Software Engineer 1 | Austin, TX |  |  |  | 2026-11-09 | [Apply](https://careers.planview.com/jobs/5149?icims=1&lang=en-us) |
 | Wolverine Trading | C++ Software Engineer New Grad | Chicago, IL |  | No sponsorship, US work auth |  | 2026-11-09 | [Apply](https://wolve.pinpointhq.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c?ats=pinpointhq) |
-| CSI | Software Engineer 1 - C#/.NET | Paducah, KY, Valparaiso, IN |  | No sponsorship, US work auth |  | 2026-11-08 | [Apply](https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Paducah-KY-Corporate/Software-Engineer-I---C--NET---Hybrid---Paducah--KY_R-100739) |
 | M&T Bank | Technology Development Program - Software Engineering - Data & API Engineering | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-07 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Data---API-Engineering-_R92036) |
 | M&T Bank | Technology Development Program - Software Engineering - Enterprise & Wealth Application Development | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-07 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Enterprise---Wealth-Application-Development-_R92035) |
 | 🔥 Shield AI | Engineer 1 New Grad - Software - Autonomous Pilot Integration | Washington, DC |  | US clearance |  | 2026-11-07 | [Apply](https://jobs.ashbyhq.com/shield/29917792-e504-4cb5-9e70-9d74212d3b1f/application?embed=true) |

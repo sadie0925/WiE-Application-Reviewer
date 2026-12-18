@@ -4746,37 +4746,6 @@
     ]
   },
   {
-    "id": "9f703ad6-b751-4ff2-be04-d920f0df3fa2",
-    "company_name": "SDI Presence",
-    "company_url": "https://simplify.jobs/c/SDI-Presence",
-    "title": "Junior Data Engineer",
-    "url": "https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false",
-    "locations": [
-      "United States"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797464758,
-    "date_updated": 1797464882,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$53–$62/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "a851d90e-5032-4be5-8103-3e3ee49bb2ab",
     "company_name": "Martin Sprocket & Gear",
     "company_url": "https://simplify.jobs/c/Martin-Sprocket-Gear",
@@ -51485,37 +51454,6 @@
     ]
   },
   {
-    "id": "c75637aa-6849-4815-bba3-1f0781fc2d13",
-    "company_name": "Bracco",
-    "company_url": "https://simplify.jobs/c/Bracco",
-    "title": "Software Engineer 1",
-    "url": "https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Software-Engineer-I---Bracco-Medical-Technologies_JR100481",
-    "locations": [
-      "Eden Prairie, MN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795046400,
-    "date_updated": 1795826449,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$43–$50/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "2f9d52bb-ed7d-407a-b2db-ba4eaffe95b9",
     "company_name": "Cadence Design Systems",
     "company_url": "https://simplify.jobs/c/Cadence-Design-Systems",
@@ -55223,39 +55161,6 @@
       "Bachelor's",
       "Master's"
     ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "c9bf7f60-3f8a-4f23-b201-c9ded51a2835",
-    "company_name": "CSI",
-    "company_url": "https://simplify.jobs/c/CSI",
-    "title": "Software Engineer 1 - C#/.NET",
-    "url": "https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Paducah-KY-Corporate/Software-Engineer-I---C--NET---Hybrid---Paducah--KY_R-100739",
-    "locations": [
-      "Paducah, KY",
-      "Valparaiso, IN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794182400,
-    "date_updated": 1794267964,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
     "track": "new_grad",
     "program": "cs",
     "detail_pay": "",
