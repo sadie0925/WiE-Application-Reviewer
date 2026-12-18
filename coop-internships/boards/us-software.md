@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**728 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 01:41 ET
+**727 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 02:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -416,7 +416,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Intact Insurance Specialty Solutions | Software Developer Intern | Quincy, MA | Winter/Spring 2026 |  | \$21–\$23/hr | 2026-12-03 | [Apply](https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a) |
 | Sonatype | Software Engineer Intern | Atlanta, GA | Summer 2027 | No sponsorship, US work auth | \$30/hr | 2026-12-03 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply) |
 | 🔥 Meta | Research Scientist Intern - Agentic Robot Policy | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-03 | [Apply](https://www.metacareers.com/jobs/2145755106044175) |
-| Vertiv | Software Engineering Intern - Summer 2027 | Austin, TX | Summer 2027 |  |  | 2026-12-03 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087) |
 | Hyundai Motor Company | ADAS Software Engineer Intern | Superior Township, MI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-03 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors) |
 | Pacific Defense | Software Engineer Intern | Mukilteo, WA |  | US citizenship, No sponsorship | \$25–\$27/hr | 2026-12-03 | [Apply](https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply) |
 | Mill | Data Infrastructure Intern - Spring 2027 | San Bruno, CA | Winter/Spring 2027 | No sponsorship, US work auth | \$35–\$45/hr | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005) |
