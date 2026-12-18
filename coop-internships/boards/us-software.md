@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**732 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 06:41 ET
+**730 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 07:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -606,7 +606,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Draper | Simulation Engineer Intern | Cambridge, MA | Summer 2027 | US clearance | \$20–\$45/hr | 2026-11-23 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | Summer 2027 | US citizenship, No sponsorship | \$22.97–\$31.07/hr | 2026-11-23 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) |
 | Illumio | Engineering Intern - Architecture Platform | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$37/hr | 2026-11-23 | [Apply](https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application?embed=true) |
-| 🔥 Moderna | mRNA Design Co-op - mRNA Design Engineering | Cambridge, MA | Winter/Spring 2027 | US citizenship, US person, No sponsorship | \$20–\$60/hr | 2026-11-23 | [Apply](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20129) |
 | QinetiQ | Software Engineer Intern | Fort Belvoir, VA |  | US clearance | \$25/hr | 2026-11-23 | [Apply](https://careers-qinetiqus.icims.com/jobs/12880/job?mobile=true&needsRedirect=false) |
 | Culver's | Business Analytics Intern | Prairie du Sac, WI | Summer 2027 |  | \$17/hr | 2026-11-23 | [Apply](https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79) |
 | Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | Summer 2027 |  | \$17.80–\$25.65/hr | 2026-11-23 | [Apply](https://careers.itw.com/global/en/job/JR11356) |
@@ -737,7 +736,6 @@ Software, data, and AI co-ops and internships in the United States.
 | PTC | Full-Stack Engineer Intern - Cloud Data Management - CAD | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$36/hr | 2026-11-18 | [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015) |
 | Samsung | Business Operations & Data Analytics Intern | Plano, TX |  | No sponsorship |  | 2026-11-18 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135) |
 | TransUnion | Data Science and Analytics Intern | Chicago, IL | Summer 2027 |  |  | 2026-11-18 | [Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450) |
-| Trimble | Workplace Experience Data and Automation Intern | Westminster, CO | Summer 2026 |  | \$22.69–\$34.04/hr | 2026-11-18 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1) |
 | Goldman Sachs | Summer Analyst Intern - Multiple Teams | Albany, NY | Summer |  | \$38–\$41/hr | 2026-11-18 | [Apply](https://higher.gs.com/roles/189373?type=students) |
 | 🔥 Samsung | SSD Firmware Engineer Intern | San Jose, CA | Summer 2026 |  | \$28–\$68/hr | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) |
 | Truveta | Software Engineer Intern | Seattle, WA | Winter/Spring 2027 | No sponsorship, US work auth | \$20/hr | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004) |
