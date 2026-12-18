@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**48 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 21:40 ET
+**49 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 22:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| InstaLILY | Software Engineer 1 | Toronto, ON, Canada |  |  | CA\$34–CA\$43/hr | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/instalilyai/jobs/4421635009) |
 | Rocscience | Software Developer | Toronto, ON, Canada |  |  | CA\$41–CA\$46/hr | 2026-12-17 | [Apply](https://rocscience.bamboohr.com/careers/146/) |
 | 🔥 Gauntlet Networks | Software Engineer – Early Career | Remote in USA, Remote in Canada |  |  | \$58–\$72/hr | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
 | 🔥 Roblox | Software Engineer – Early Career - Rendering | Vancouver, BC, Canada |  |  | CA\$70/hr | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) |
