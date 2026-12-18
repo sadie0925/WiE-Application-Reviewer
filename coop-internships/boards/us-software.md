@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**740 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 11:41 ET
+**739 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 11:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -749,4 +749,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Goldman Sachs | Summer Analyst Intern - Multiple Teams | Albany, NY | Summer |  | \$38–\$41/hr | 2026-11-18 | [Apply](https://higher.gs.com/roles/189373?type=students) |
 | 🔥 Samsung | SSD Firmware Engineer Intern | San Jose, CA | Summer 2026 |  | \$28–\$68/hr | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) |
 | Truveta | Software Engineer Intern | Seattle, WA | Winter/Spring 2027 | No sponsorship, US work auth | \$20/hr | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004) |
-| 🔥 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 | US person, US work auth | \$28–\$45/hr | 2026-11-18 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007) |
