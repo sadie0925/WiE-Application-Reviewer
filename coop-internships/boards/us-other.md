@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**261 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 18:41 ET
+**255 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -265,9 +265,3 @@ Other co-ops and internships in the United States (not software).
 | Motorola Solutions | Electrical Engineer Intern | Plantation, FL | Summer 2027 |  |  | 2026-11-18 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Electrical-Engineering-Intern-Summer-2027_R70793-1) |
 | Regal Rexnord | Electronics Co-op | Fort Wayne, IN | Summer 2027 |  |  | 2026-11-18 | [Apply](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Fort-Wayne-Indiana-United-States/Electronics-Co-Op--Summer-2027-_R26_06205) |
 | Acuity | Electrical Engineer Intern | Decatur, GA | Summer 2026 | US work auth, Sponsors |  | 2026-11-18 | [Apply](https://careers.acuityinc.com/job/Decatur-Intern-Electrical-Engineer-GA-30035/1451786900/?ats=successfactors) |
-| Analog Devices | Analog Design Engineer Intern | San Jose, CA |  | US citizenship | \$22–\$41/hr | 2026-11-17 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Analog-Design-Engineer-Intern_R269549) |
-| Analog Devices | Design Evaluation Engineer Intern | Wilmington, MA |  | US citizenship | \$22–\$41/hr | 2026-11-17 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern_R269550-1) |
-| Analog Devices | Product Applications Engineer Intern | San Jose, CA, Canada (+1) |  | US citizenship | \$22–\$41/hr | 2026-11-17 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications-Intern_R269555) |
-| Axos Bank | Product Intern | San Diego, CA | Summer 2026 | US citizenship | \$17.85–\$24.15/hr | 2026-11-17 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5648) |
-| KLA | Marketing Analyst Intern | Milpitas, CA |  |  | \$25–\$28/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Marketing-Analyst-Intern_2642982) |
-| KLA | Marketing Analyst Intern | Milpitas, CA |  |  | \$25–\$28/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Marketing-Analyst-Intern_2642982-1) |

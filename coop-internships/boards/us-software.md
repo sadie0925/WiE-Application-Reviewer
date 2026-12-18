@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**736 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 18:41 ET
+**715 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -725,24 +725,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Samsung | SSD Firmware Engineer Intern | San Jose, CA | Summer 2026 |  | \$28–\$68/hr | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) |
 | Truveta | Software Engineer Intern | Seattle, WA | Winter/Spring 2027 | No sponsorship, US work auth | \$20/hr | 2026-11-18 | [Apply](https://job-boards.greenhouse.io/truveta/jobs/6249810004) |
 | 🔥 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 | US person, US work auth | \$28–\$45/hr | 2026-11-18 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007) |
-| Analog Devices | Embedded Software Engineer Intern | Austin, TX |  | US citizenship |  | 2026-11-17 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Austin-Plaza-on-the-Lake/Embedded-Software-Engineer-Intern_R269548) |
-| Camping World | BI & AI Analyst Intern | Chicago, IL | Summer 2027 |  |  | 2026-11-17 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/BI---AI-Analyst-Intern_26_09294) |
-| Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-11-17 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR112072-1) |
-| Delta Dental | Application Development Intern | Okemos, MI |  |  |  | 2026-11-17 | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship--Application-Development_JR101534) |
-| Great American Insurance Company | Data Engineer Intern | Cincinnati, OH | Summer 2027 |  |  | 2026-11-17 | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919) |
-| HUB International | AI Product Analyst Intern | Chicago, IL | Summer 2026 |  | \$22/hr | 2026-11-17 | [Apply](https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/AI-Product-Analyst-Intern_R0039542) |
-| HUB International | Power BI Developer Intern | Chicago, IL | Summer 2026 |  | \$22/hr | 2026-11-17 | [Apply](https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/Power-BI-Intern_R0039471) |
-| KLA | PROLITH Applications Intern | Austin, TX |  |  | \$29.75–\$47.60/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/PROLITH-Applications-Intern_2643111-1) |
-| KLA | PROLITH Applications Intern | Austin, TX |  |  | \$29.75–\$47.60/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/PROLITH-Applications-Intern_2643111-2) |
-| KLA | Software Applications Engineer Intern | Milpitas, CA |  |  | \$37–\$49/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337) |
-| KLA | Software Applications Engineer Intern | Milpitas, CA |  |  | \$37–\$49/hr | 2026-11-17 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1) |
-| Revelyst | IT AI Process Innovation Intern - Business Intelligence | Irvine, CA | Summer 2027 |  | \$35/hr | 2026-11-17 | [Apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666) |
-| Sallie Mae | Data Lifecycle and Governance Intern | Newark, DE | Summer 2027 |  |  | 2026-11-17 | [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697) |
-| State Street | Agentic AI Engineer Intern | Quincy, MA, Burlington, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277) |
-| State Street | AI Engineer Intern | Cambridge, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273) |
-| State Street | Data Engineering & Product Intern | Boston, MA | Winter/Spring 2027, Summer 2027 | No sponsorship, US work auth | \$20–\$31/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274) |
-| State Street | Data Engineering & Product Intern | Quincy, MA | Winter/Spring 2027, Summer 2027 | No sponsorship, US work auth | \$20–\$31/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276) |
-| State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) |
-| State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-11-17 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1) |
-| University of Texas at Austin | DSR Lab Data Student Assistant Intern | Austin, TX | Winter/Spring 2027 | US work auth | \$15/hr | 2026-11-17 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/DSR-Lab-Data-Student-Assistant--Open-to-Work-Study-and-Non-Work-Study-_R_00050078) |
-| 🔥 Toyota Research Institute | Robotics Intern - Agentic Robotics | Cambridge, MA |  |  | \$40–\$63/hr | 2026-11-17 | [Apply](https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49/apply) |

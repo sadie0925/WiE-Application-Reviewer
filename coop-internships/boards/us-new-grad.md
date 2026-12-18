@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**483 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 18:41 ET
+**479 open** · newest first · removed when closed or after 60 days · Updated 2026-12-17 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -489,7 +489,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | Node.Digital | Junior AI/ML Engineer | Herndon, VA |  | US citizenship |  | 2026-10-19 | [Apply](https://apply.workable.com/node/j/2E183FDDB9/apply) |
 | 🔥 C3.ai | Forward Deployed Engineer New Grad - Federal | Tysons, VA |  | US clearance, US citizenship, No sponsorship | \$58–\$72/hr | 2026-10-19 | [Apply](https://c3.ai/job-description/8900477002?gh_jid=8900477002) |
 | 🔥 HP Inc. | Linux/Android Embedded Firmware Developer - Poly | Austin, TX |  |  | \$53–\$72/hr | 2026-10-19 | [Apply](https://job-boards.greenhouse.io/hp/jobs/6228640004) |
-| Acxiom | Associate Solution Developer | Conway, AR |  | No sponsorship, US work auth |  | 2026-10-18 | [Apply](https://acxiomllc.wd5.myworkdayjobs.com/AcxiomUSA/job/Conway/Associate-Solution-Developer_JR014611) |
-| ERMCO Distribution Transformers | Software Design Engineer 2 | Dyersburg, TN |  |  |  | 2026-10-18 | [Apply](https://careers-ermcoeci.icims.com/jobs/6987/job?mobile=true&needsRedirect=false) |
-| HP Inc. | Software Applications Engineer | Fort Collins, CO |  | No sponsorship, US work auth | \$32–\$49/hr | 2026-10-18 | [Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Fort-Collins-Colorado-United-States-of-America/Software-Applications-Engineer_UNI4485-1) |
-| HP Inc. | Software Applications Engineer | Fort Collins, CO |  | No sponsorship, US work auth | \$32–\$49/hr | 2026-10-18 | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Fort-Collins-Colorado-United-States-of-America/Software-Applications-Engineer_UNI4485) |
