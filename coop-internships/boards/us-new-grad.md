@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**464 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 17:31 ET
+**460 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 17:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -24,7 +24,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 SpaceX | Software Engineer | Washington, DC |  | US clearance, US citizenship, No sponsorship | \$60–\$94/hr | 2026-12-17 | [Apply](https://boards.greenhouse.io/spacex/jobs/8980338002) |
 | Evio | Associate AI Software Engineer | Remote in USA |  |  | \$41–\$48/hr | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) |
 | EXL | Junior Software Developer | Remote in USA |  |  | \$24–\$29/hr | 2026-12-17 | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855) |
-| Sherwin-Williams | Associate Full Stack Application Developer - Industrial Automation | Cleveland, OH |  | No sponsorship, US work auth | \$40–\$50/hr | 2026-12-17 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559) |
 | Micron Technology | AI Engineer New Grad | Boise, ID |  |  |  | 2026-12-17 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949) |
 | 🔥 Gauntlet Networks | Software Engineer – Early Career | Remote in USA, Remote in Canada |  |  | \$58–\$72/hr | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
 | 🔥 Boston Engineering | Embedded Software Engineer | Waltham, MA |  | US clearance, US citizenship | \$41–\$62/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629) |
@@ -171,7 +170,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Microsoft | Software Engineering - CoreAI | United States | Summer 2027 |  | \$41–\$88/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114914) |
 | Deluxe | Associate Data Engineer | Atlanta, GA |  |  |  | 2026-12-06 | [Apply](https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD) |
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  |  | \$35–\$53/hr | 2026-12-06 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835) |
-| 🔥 Hewlett Packard Enterprise | Cloud Software Developer | Sunnyvale, CA |  |  | \$46–\$93/hr | 2026-12-05 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1) |
 | Amentum | C/C++ GUI Developer | Houston, TX |  | US citizenship | \$30/hr | 2026-12-04 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3) |
 | Global Lending Services | Data Developer | Greenville, SC |  | US work auth |  | 2026-12-04 | [Apply](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply) |
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-04 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113844) |
@@ -472,5 +470,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Mendix | Enterprise AI Engineer - Americas - Intelligence Center X | United States |  |  | \$60–\$161/hr | 2026-10-20 | [Apply](https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf/apply) |
 | Magna | Junior AI Engineer | Troy, MI |  | No sponsorship |  | 2026-10-19 | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Troy-Michigan-US/Junior-AI-Enigneer_R00266828-1) |
 | 🔥 Oshkosh | Software Engineer | Oshkosh, WI |  | US citizenship, US person, Canadian citizen/PR | \$33–\$52/hr | 2026-10-19 | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Engineer---Software_R50645) |
-| 🔥 Amazon | Software Engineer – Early Career | Madison, WI, Boston, MA (+7) |  |  | \$62–\$71/hr | 2026-10-19 | [Apply](https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us) |
-| Node.Digital | Junior AI/ML Engineer | Herndon, VA |  | US citizenship |  | 2026-10-19 | [Apply](https://apply.workable.com/node/j/2E183FDDB9/apply) |

@@ -2230,40 +2230,6 @@
     ]
   },
   {
-    "id": "9e6fa736-fe5b-4174-816a-284789434b62",
-    "company_name": "Group 1001",
-    "company_url": "https://simplify.jobs/c/Group-1001",
-    "title": "Quantitative Analysis Intern",
-    "url": "https://group1001wd.wd5.myworkdayjobs.com/careers/job/Stamford-Connecticut/Quantitative-Analysis-Intern_R26_0627-1",
-    "locations": [
-      "Stamford, CT"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797552000,
-    "date_updated": 1797622561,
-    "category": "Quant",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Quantitative Research",
-      "Quantitative Finance"
-    ]
-  },
-  {
     "id": "7cf39dca-4da5-4076-93e9-afea6cc3271c",
     "company_name": "Johnson Controls",
     "company_url": "https://simplify.jobs/c/Johnson-Controls",
@@ -3912,41 +3878,6 @@
     "functions": [
       "Hardware Engineering",
       "Board & Electronics Design"
-    ]
-  },
-  {
-    "id": "76fa624a-2b6a-498f-97a9-93961a5be77a",
-    "company_name": "Sherwin-Williams",
-    "company_url": "https://simplify.jobs/c/Sherwin-Williams",
-    "title": "Associate Full Stack Application Developer - Industrial Automation",
-    "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559",
-    "locations": [
-      "Cleveland, OH"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797527802,
-    "date_updated": 1797527888,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$40–$50/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship",
-      "Work auth required"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
     ]
   },
   {
@@ -7989,38 +7920,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Robotics & Autonomous Systems",
-      "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "9bb00230-34b2-4a7d-b9d2-c3d2869f9acf",
-    "company_name": "PHI Air Medical",
-    "company_url": "https://simplify.jobs/c/PHI-Air-Medical",
-    "title": "Safety (HSEQ) Intern",
-    "url": "https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Safety-Intern_REQ002619",
-    "locations": [
-      "Phoenix, AZ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797379200,
-    "date_updated": 1797448381,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Computer Vision",
       "AI & Machine Learning"
     ]
   },
@@ -18357,46 +18256,6 @@
     ]
   },
   {
-    "id": "83573d40-cd49-4819-9f67-a60a0baa4dd9",
-    "company_name": "Allianz",
-    "company_url": "https://simplify.jobs/c/Allianz",
-    "title": "AIM Hedging Analyst Intern",
-    "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors",
-    "locations": [
-      "Minneapolis, MN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796985801,
-    "date_updated": 1796985980,
-    "category": "Quant",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$31–$35/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Quantitative Finance",
-      "Quantitative Risk"
-    ]
-  },
-  {
     "id": "730ce06f-ec41-4a45-8e33-811f8f1aefcb",
     "company_name": "Allianz",
     "company_url": "https://simplify.jobs/c/Allianz",
@@ -26581,44 +26440,6 @@
     ]
   },
   {
-    "id": "a42361e1-3b85-4ba7-bcc8-13f27e565342",
-    "company_name": "Smartsheet",
-    "company_url": "https://simplify.jobs/c/Smartsheet",
-    "title": "Software Engineering Intern - Vsactual",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796688194,
-    "date_updated": 1796696479,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$40/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "03cdd392-654a-4971-938f-f6e941666ffe",
     "company_name": "ASML",
     "company_url": "https://simplify.jobs/c/ASML",
@@ -29771,38 +29592,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "75965faf-21b6-4861-8e75-df5246075c1c",
-    "company_name": "Hewlett Packard Enterprise",
-    "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
-    "title": "Cloud Software Developer",
-    "url": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-1",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796515200,
-    "date_updated": 1797312601,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$46–$93/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
       "Software Engineering"
     ]
   },
@@ -59712,78 +59501,6 @@
     "functions": [
       "Embedded Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "9c9ff27f-75fd-4c1b-b076-e687f7e08f74",
-    "company_name": "Amazon",
-    "company_url": "https://simplify.jobs/c/Amazon",
-    "title": "Software Engineer – Early Career",
-    "url": "https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us",
-    "locations": [
-      "Madison, WI",
-      "Boston, MA",
-      "Seattle, WA",
-      "Austin, TX",
-      "Detroit, MI",
-      "Santa Clara, CA",
-      "Arlington County, Arlington, VA",
-      "Minneapolis, MN",
-      "Denver, CO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792449569,
-    "date_updated": 1792449796,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$62–$71/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "facdc66b-349d-47ae-94f8-cfdd1ffdb70f",
-    "company_name": "Node.Digital",
-    "company_url": "https://simplify.jobs/c/Node-Digital",
-    "title": "Junior AI/ML Engineer",
-    "url": "https://apply.workable.com/node/j/2E183FDDB9/apply",
-    "locations": [
-      "Herndon, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792449284,
-    "date_updated": 1792449433,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US citizenship"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
     ]
   }
 ]
