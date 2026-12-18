@@ -1,5 +1,39 @@
 [
   {
+    "id": "d86007a2-41a4-4d02-a8bf-9ae9bc9a63f8",
+    "company_name": "Evolve Technology",
+    "company_url": "https://simplify.jobs/c/Evolve-Technology",
+    "title": "Front-End Software Engineer Intern",
+    "url": "https://apply.workable.com/evolv-technology/j/164E81E772/apply",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797633146,
+    "date_updated": 1797633261,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20–$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "edb74af8-fbc4-4e89-a811-629ec275fa84",
     "company_name": "Corning",
     "company_url": "https://simplify.jobs/c/Corning",
@@ -4936,39 +4970,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "abdb3b1a-cea1-4a8a-a847-0881d06d77a2",
-    "company_name": "GE Aerospace",
-    "company_url": "https://simplify.jobs/c/GE-Aerospace",
-    "title": "Programming Intern",
-    "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-en-programmation_R5044249-1",
-    "locations": [
-      "Bromont, QC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797465600,
-    "date_updated": 1797527791,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Associate's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
     ]
   },
   {
@@ -53100,76 +53101,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "9f405c95-b573-4414-9ce3-fc0fcd2d7b2b",
-    "company_name": "Qualcomm",
-    "company_url": "https://simplify.jobs/c/Qualcomm",
-    "title": "GPU Compiler Development Intern - Interim Engineering Intern - HW",
-    "url": "https://qualcomm.eightfold.ai/careers/job/446722198182",
-    "locations": [
-      "Markham, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795043367,
-    "date_updated": 1795043554,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Incomplete"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$26–$50/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering",
-      "Systems Software Engineering"
-    ]
-  },
-  {
-    "id": "4821a95a-0b10-4b1b-abd4-9329a3684260",
-    "company_name": "PsiQuantum",
-    "company_url": "https://simplify.jobs/c/PsiQuantum",
-    "title": "Quantum Architecture Intern",
-    "url": "https://www.psiquantum.com/apply?gh_jid=6536805003",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795043236,
-    "date_updated": 1795043353,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "$27.50–$47/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Research",
-      "AI & Machine Learning"
     ]
   },
   {

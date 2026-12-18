@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**749 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 18:05 ET
+**750 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Evolve Technology | Front-End Software Engineer Intern | Waltham, MA | Summer 2027 |  | \$20–\$27/hr | 2026-12-18 | [Apply](https://apply.workable.com/evolv-technology/j/164E81E772/apply) |
 | Corning | Software Engineer Intern | Fairport, NY | Summer 2027 | No sponsorship | \$20.44–\$39.81/hr | 2026-12-18 | [Apply](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) |
 | Vertiv | Technical Innovation Intern | Columbus, OH | Summer 2027 |  |  | 2026-12-18 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288) |
 | E Ink | Epaper Display Co-op | Billerica, MA |  |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) |

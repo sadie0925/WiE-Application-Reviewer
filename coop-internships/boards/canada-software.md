@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**150 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 18:05 ET
+**148 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -15,7 +15,6 @@ Software, data, and AI co-ops and internships in Canada.
 | TechInsights | Junior Data Analyst Co-op | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$20–CA\$25/hr | 2026-12-17 | [Apply](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, BC, Canada |  |  | CA\$22–CA\$25/hr | 2026-12-17 | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
 | Q-Block Computing | Embedded Systems Developer Intern | Ottawa, ON, Canada |  | US clearance, Canadian citizen/PR | CA\$18–CA\$25/hr | 2026-12-17 | [Apply](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |
-| GE Aerospace | Programming Intern | Bromont, QC, Canada |  |  |  | 2026-12-16 | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Bromont/Stagiaire-en-programmation_R5044249-1) |
 | HUB | Student Programmer Analyst Intern | Edmonton, AB, Canada |  |  |  | 2026-12-16 | [Apply](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105) |
 | McGill University | Back-End Research Assistant Intern | Québec City, QC, Canada | Winter/Spring 2027 | Canada work auth | CA\$25/hr | 2026-12-16 | [Apply](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350) |
 | McGill University | Front-End Developer Intern | Québec City, QC, Canada | Winter/Spring 2027 | US work auth, Canada work auth | CA\$25/hr | 2026-12-16 | [Apply](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Front-End-Student-RA_JR0000084345) |
@@ -159,4 +158,3 @@ Software, data, and AI co-ops and internships in Canada.
 | Horizon Trading Solutions | Java Developer Intern | Montreal, QC, Canada |  |  |  | 2026-11-19 | [Apply](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101) |
 | Canadian Solar | Data Engineer Intern | Kitchener, ON, Canada |  |  | CA\$20–CA\$25/hr | 2026-11-18 | [Apply](https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603) |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | Summer 2027 |  | CA\$26/hr | 2026-11-18 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718) |
-| Qualcomm | GPU Compiler Development Intern - Interim Engineering Intern - HW | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-18 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722198182) |
