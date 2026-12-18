@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**729 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 09:11 ET
+**729 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 10:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -409,7 +409,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Bloom Nutrition | Influencer Marketing Data Analyst Intern | Austin, TX | Winter/Spring 2027 |  |  | 2026-12-03 | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429) |
 | Bloomberg Industry Group | Engineering Intern - News Automation | Arlington County, Arlington, VA |  |  |  | 2026-12-03 | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017) |
 | Crane Co. | Software Engineer Intern | Lynnwood, WA | Summer 2027 | US person, US work auth | \$26–\$31/hr | 2026-12-03 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) |
-| First Financial Bank | Advanced Analytics & Product Delivery Intern | Cincinnati, OH | Summer 2027 |  |  | 2026-12-03 | [Apply](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461) |
+| First Financial Bank | Advanced Analytics & Product Delivery Intern | Cincinnati, OH | Summer 2027 |  | \$20/hr | 2026-12-03 | [Apply](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461) |
 | Jones Lang LaSalle | Data Analytics Intern | Atlanta, GA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-03 | [Apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) |
 | Marmon Holdings | Data Science and Business Analytics Intern | Manchester, NH |  |  | \$22–\$26/hr | 2026-12-03 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415) |
 | Marmon Holdings | Data Scientist Intern | Hartselle, AL |  |  | \$22–\$26/hr | 2026-12-03 | [Apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Hartselle-AL/Data-Scientist-Intern_JR0000047387) |
