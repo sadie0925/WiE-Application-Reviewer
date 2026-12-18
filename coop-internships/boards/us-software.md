@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 19:41 ET
+**723 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 20:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -147,7 +147,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Content Integration Engineer Intern - Vehicle Firmware | Palo Alto, CA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://www.tesla.com/careers/search/job/292993) |
 | Ralliant | Firmware Engineer Co-op | Solon, OH | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505) |
 | CoServ | Software Engineer Intern | Corinth, TX | Summer 2027 |  |  | 2026-12-14 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) |
-| 🔥 CVS Health | Data Engineer Intern | Hartford, CT, Woonsocket, RI (+1) |  | Sponsors | \$33–\$71/hr | 2026-12-14 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224) |
 | DMC Engineering | Test Systems Engineer Intern | Seattle, WA | Summer 2027 |  | \$30–\$32/hr | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008) |
 | Keyfactor | Software Development Intern - Analytics & AI | Remote in USA |  | US work auth |  | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004) |
 | Panasonic Holdings | Data Analytics Intern | Newark, NJ |  | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://careers.na.panasonic.com/jobs/56139?icims=1&lang=en-us) |
@@ -643,7 +642,6 @@ Software, data, and AI co-ops and internships in the United States.
 | VT Industries | Software Development Intern | Holstein, IA |  |  |  | 2026-11-20 | [Apply](https://vtindustries.rec.pro.ukg.net/VTI1500VTIN/JobBoard/674339ab-9285-4ba2-80bd-aa3503cae1b2/OpportunityDetail?opportunityId=c6ed6034-a946-447b-bc0f-46cf40fe4367) |
 | LJA Engineering | GIS Intern | Chattanooga, TN | Summer 2026 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/LJA1000LIAE/JobBoard/d412e071-8074-41d9-90fd-4429decd075e/OpportunityDetail?opportunityId=1bc56821-99e6-47f5-96f8-affcbb91c769) |
 | Werner Electric Supply | AI Intern | Appleton, WI | Summer 2027 |  | \$19/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/WER1000WERE/JobBoard/9cc9fbca-288f-4c69-99d7-b81d31b89844/OpportunityDetail?opportunityId=48ee1836-bd71-4533-a83a-a5170a0e984d) |
-| 🔥 Tesla | Software Engineer Intern - SI Hardware Architecture Simulation | Palo Alto, CA | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://www.tesla.com/careers/search/job/290756) |
 | Applied Research Associates | Software Engineer Intern | Baton Rouge, LA |  | US citizenship, No sponsorship |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8) |
 | Mesirow | Software Developer Intern - IT | Chicago, IL | Summer 2027 |  | \$20/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/mes1003mfac/JobBoard/69451223-cdce-4faf-9407-23a2cd5ac83b/OpportunityDetail?opportunityId=fff73393-2657-4159-86d3-5a04f5767214) |
 | Southern Farm Bureau Life Insurance | Applications Development Intern | Jackson, MS | Summer 2026 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=65805e52-4d2d-43bb-a7bb-7c7ae1ea8f25) |
