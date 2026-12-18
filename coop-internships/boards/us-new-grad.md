@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**465 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 17:11 ET
+**464 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 17:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -474,4 +474,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Oshkosh | Software Engineer | Oshkosh, WI |  | US citizenship, US person, Canadian citizen/PR | \$33–\$52/hr | 2026-10-19 | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Engineer---Software_R50645) |
 | 🔥 Amazon | Software Engineer – Early Career | Madison, WI, Boston, MA (+7) |  |  | \$62–\$71/hr | 2026-10-19 | [Apply](https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us) |
 | Node.Digital | Junior AI/ML Engineer | Herndon, VA |  | US citizenship |  | 2026-10-19 | [Apply](https://apply.workable.com/node/j/2E183FDDB9/apply) |
-| 🔥 C3.ai | Forward Deployed Engineer New Grad - Federal | Tysons, VA |  | US clearance, US citizenship, No sponsorship | \$58–\$72/hr | 2026-10-19 | [Apply](https://c3.ai/job-description/8900477002?gh_jid=8900477002) |

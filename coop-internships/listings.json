@@ -59785,41 +59785,5 @@
       "Applied Machine Learning",
       "AI & Machine Learning"
     ]
-  },
-  {
-    "id": "de1eceed-6782-43c0-9b0f-1d732c38d6d4",
-    "company_name": "C3.ai",
-    "company_url": "https://simplify.jobs/c/C3ai",
-    "title": "Forward Deployed Engineer New Grad - Federal",
-    "url": "https://c3.ai/job-description/8900477002?gh_jid=8900477002",
-    "locations": [
-      "Tysons, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792448909,
-    "date_updated": 1792449076,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$58–$72/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
   }
 ]
