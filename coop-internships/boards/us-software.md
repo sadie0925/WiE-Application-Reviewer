@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**723 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 20:41 ET
+**722 open** · newest first · removed when closed or after 30 days · Updated 2026-12-17 21:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -34,7 +34,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://www.tesla.com/careers/search/job/293242) |
 | University of Phoenix | Data Engineer Intern | Remote in USA | Summer 2027 |  | \$21.97–\$28.85/hr | 2026-12-16 | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
 | WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI | Summer 2027 | US citizenship, No sponsorship | \$20–\$22/hr | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
-| Camping World | Junior AI Engineer Intern | Chicago, IL | Summer 2027 |  |  | 2026-12-16 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290) |
 | Global Partners | Data Engineer Intern | Newton, MA |  |  | \$18/hr | 2026-12-16 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
 | Jain Global | Commodities Quantitative Research Extern Intern | Houston, TX |  |  |  | 2026-12-16 | [Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684) |
 | Kontoor Brands | Data Science Intern - Demand Planning | Greensboro, NC | Summer 2027 | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
