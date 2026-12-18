@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**722 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 04:41 ET
+**719 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 05:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -80,7 +80,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Alexion | Statistical Programming Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$39–\$41/hr | 2026-12-15 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
 | ASML | E-Beam Inspection Algorithm Intern | San Jose, CA |  | US work auth |  | 2026-12-15 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---E-Beam-Inspection-Algorithm_J-00360937) |
 | ASML | Engineering Intern - Data Science & Computer Vision | San Diego, CA |  | No sponsorship, US work auth |  | 2026-12-15 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796) |
-| Bloomberg Industry Group | Data Analyst Intern | Arlington County, Arlington, VA |  |  |  | 2026-12-15 | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Data-Analyst-Intern_145487) |
 | 🔥 Collaborative Robotics | AI Research Engineer Intern | Seattle, WA | Summer 2027 | No sponsorship, US work auth | \$50–\$55/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) |
 | Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | US work auth | \$35–\$40/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true) |
 | Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true) |
@@ -285,7 +284,6 @@ Software, data, and AI co-ops and internships in the United States.
 | AstraZeneca | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA | Summer 2027 | No sponsorship, US work auth | \$37–\$39/hr | 2026-12-08 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) |
 | Baxter International | Digital Applications SW-Systems Intern | Raleigh, NC | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-08 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) |
 | 🔥 Bose | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 |  | \$40–\$51.25/hr | 2026-12-08 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) |
-| Callaway Golf | Business Data Reporting and Analytics Intern | Carlsbad, CA | Summer 2027 | No sponsorship, US work auth | \$23–\$25/hr | 2026-12-08 | [Apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) |
 | Caterpillar | Corporate Intern - Autonomy & Intelligent Systems Engineering | Irving, TX, Tucson, AZ | Summer 2027 | No sponsorship | \$25–\$43/hr | 2026-12-08 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) |
 | Cerebras | System Engineer Intern | Sunnyvale, CA |  |  |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b/application?embed=true) |
 | EPRI | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | Summer 2027 | US work auth | \$16–\$36/hr | 2026-12-08 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
@@ -356,7 +354,6 @@ Software, data, and AI co-ops and internships in the United States.
 | CNX Resources | AI Intern | Canonsburg, PA |  |  |  | 2026-12-07 | [Apply](https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630) |
 | AeroVironment | Data Analytics and GenAI Intern | Albuquerque, NM | Summer 2027 | US citizenship, US person | \$31/hr | 2026-12-06 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) |
 | AeroVironment | Data Analytics and Generative AI Intern | Simi Valley, CA | Summer 2027 | US citizenship, US person | \$31/hr | 2026-12-06 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) |
-| ASML | Data Engineer Co-op Intern | San Diego, CA |  |  |  | 2026-12-06 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239) |
 | Cooper Standard | AI & Digital Tools Intern - Fluids Product Development | Northville, MI | Summer 2027 |  |  | 2026-12-06 | [Apply](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594) |
 | Crane Co. | Software Engineer Intern | Saddle Brook, NJ |  |  | \$25/hr | 2026-12-06 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045) |
 | Firefly Aerospace | Software Engineering Intern | Cedar Park, TX | Summer 2027 | US citizenship, US person |  | 2026-12-06 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491) |

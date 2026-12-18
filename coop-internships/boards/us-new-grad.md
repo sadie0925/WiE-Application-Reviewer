@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**475 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 04:41 ET
+**473 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 05:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -77,7 +77,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Amentum | Entry Level Software Engineer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$43–\$53/hr | 2026-12-14 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177711-1) |
 | 🔥 Amentum | Entry Level Software Engineer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$43–\$53/hr | 2026-12-14 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177713) |
 | 🔥 Amentum | Entry Level Software Engineer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$43–\$53/hr | 2026-12-14 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0177709) |
-| Caterpillar | IT Generalist Apprentice | Nashville, TN |  | No sponsorship |  | 2026-12-14 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729) |
 | 🔥 Draper | Hardware Embedded Software Engineer | Cambridge, MA |  | US clearance | \$30–\$67/hr | 2026-12-14 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251) |
 | General Dynamics Mission Systems | AI Innovator | Pittsfield, MA |  | US clearance, US citizenship, No sponsorship | \$37–\$42/hr | 2026-12-14 | [Apply](https://careers-gdms.icims.com/jobs/91570/job?mobile=true&needsRedirect=false) |
 | 🔥 Hewlett Packard Enterprise | Storage Systems/Software Engineer | Andover, MA |  |  | \$52–\$99/hr | 2026-12-14 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2) |
@@ -162,7 +161,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Little Caesars Enterprises | Applied AI Engineer 1 | Detroit, MI |  | US work auth |  | 2026-12-07 | [Apply](https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639) |
 | 🔥 Peraton | Software Engineer Associate | Herndon, VA |  | US clearance, US citizenship, No sponsorship | \$32–\$51/hr | 2026-12-07 | [Apply](https://careers-peraton.icims.com/jobs/182597/job?mobile=true&needsRedirect=false) |
 | Nebo | Entry-Level Full Stack Engineering | Atlanta, GA |  |  |  | 2026-12-07 | [Apply](https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship) |
-| State of Montana | Software Developer | Helena, MT |  |  |  | 2026-12-07 | [Apply](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142998) |
 | 🔥 SpaceX | Full Stack Software Engineer - Components - Software Tools | Hawthorne, CA |  | US citizenship, US person | \$60–\$94/hr | 2026-12-07 | [Apply](https://boards.greenhouse.io/spacex/jobs/8974631002) |
 | 🔥 Built Technologies | Software Engineer 1 - Internal Tooling | Nashville, TN |  |  | \$41–\$55/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/getbuilt/jobs/4761399005) |
 | 🔥 Astera Labs | Platform Software Diagnostics Engineer | San Jose, CA |  |  | \$67–\$77/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724097005) |

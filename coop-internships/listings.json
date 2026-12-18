@@ -4697,40 +4697,6 @@
     ]
   },
   {
-    "id": "24451540-973e-4777-9834-52e526326255",
-    "company_name": "Bloomberg Industry Group",
-    "company_url": "https://simplify.jobs/c/Bloomberg-Industry-Group",
-    "title": "Data Analyst Intern",
-    "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Data-Analyst-Intern_145487",
-    "locations": [
-      "Arlington County, Arlington, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797379200,
-    "date_updated": 1797434642,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "8e76389a-6a21-4523-8cad-550f01073fd8",
     "company_name": "Collaborative Robotics",
     "company_url": "https://simplify.jobs/c/Collaborative-Robotics",
@@ -8973,36 +8939,6 @@
     "detail_desc_terms": "Summer 2026, Summer 2027",
     "functions": [
       "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "1de6871b-dbe7-4d36-8156-1d3a7fe37010",
-    "company_name": "Caterpillar",
-    "company_url": "https://simplify.jobs/c/Caterpillar-Inc",
-    "title": "IT Generalist Apprentice",
-    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729",
-    "locations": [
-      "Nashville, TN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797292800,
-    "date_updated": 1797361750,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   },
@@ -21815,45 +21751,6 @@
     ]
   },
   {
-    "id": "2247704b-93b0-4876-ad62-d4f545683157",
-    "company_name": "Callaway Golf",
-    "company_url": "https://simplify.jobs/c/Callaway-Golf",
-    "title": "Business Data Reporting and Analytics Intern",
-    "url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991",
-    "locations": [
-      "Carlsbad, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796774400,
-    "date_updated": 1796860643,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$23–$25/hr",
-    "detail_auth": [
-      "US work auth",
-      "Work auth required"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "f3605420-1abe-4a36-9a71-adf4c1d8f364",
     "company_name": "Caterpillar",
     "company_url": "https://simplify.jobs/c/Caterpillar-Inc",
@@ -25587,37 +25484,6 @@
     ]
   },
   {
-    "id": "4b3c6758-4e4f-445e-b36a-3708176b147a",
-    "company_name": "State of Montana",
-    "company_url": "https://simplify.jobs/c/State-Of-Montana",
-    "title": "Software Developer",
-    "url": "https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142998",
-    "locations": [
-      "Helena, MT"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796684925,
-    "date_updated": 1796684945,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Associate's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "4ad6e24a-801f-4437-af92-316b097fbc33",
     "company_name": "GM Financial",
     "company_url": "https://simplify.jobs/c/GM-Financial",
@@ -26360,40 +26226,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "211b58dc-9583-41b0-b9d1-8c227427969e",
-    "company_name": "ASML",
-    "company_url": "https://simplify.jobs/c/ASML",
-    "title": "Data Engineer Co-op Intern",
-    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-op--Data-Engineer_J-00360239",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796601600,
-    "date_updated": 1796686602,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
     ]
   },
   {
