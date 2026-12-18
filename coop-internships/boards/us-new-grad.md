@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**469 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 10:41 ET
+**469 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,6 +11,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | 🔥 Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL |  | No sponsorship | \$70–\$82/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
+| Trafigura | Associate Forward Deployed Engineer | Houston, TX |  |  |  | 2026-12-17 | [Apply](https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223) |
 | 🔥 Northwestern Medicine | Software Developer Associate | Chicago, IL |  |  | \$39.64–\$57.48/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005) |
 | 🔥 Amazon | Software Development Engineer - SoC HAL | Cupertino, CA |  |  | \$71/hr | 2026-12-17 | [Apply](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) |
 | Honeywell Aerospace | Software Engineer 1 | Clearwater, FL |  | US citizenship, US person |  | 2026-12-17 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131499) |
@@ -265,7 +266,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Oracle | Software Engineer New Grad - Oracle Cloud Infrastructure | Nashville, TN |  | Citizen/PR only, No sponsorship, US work auth | \$36–\$71/hr | 2026-11-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824) |
 | Encore | Associate Application Developer | Schiller Park, IL |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=bf6ce5bb-f991-46de-a0cb-50f4f9577ee9) |
 | Daikin Comfort | Data Engineer 1 | Waller, TX |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/goo1038gomn/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=0ed8d9f2-0ee7-4ce3-b41e-34a935f42532) |
-| Garmin | Software Engineer 1 | Salem, OR |  |  |  | 2026-11-20 | [Apply](https://careers.garmin.com/jobs/21486?icims=1&lang=en-us) |
 | Vertex Service Partners | Junior AI Engineer | Charlotte, NC |  |  |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009) |
 | 🔥 STR | Software Engineer | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$53–\$67/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727237006) |
 | 🔥 Zscaler | Software Development Engineer | Santa Clara, CA |  |  | \$49–\$70/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5283494007) |
