@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**719 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 05:10 ET
+**733 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,19 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Corsair | Customer Care Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058) |
+| Corsair | Data Scientist Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063) |
+| Corsair | Data Scientist Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079) |
+| Corsair | Data Scientist Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062) |
+| Corsair | Software Engineer Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069) |
+| Corsair | AI & Automation Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) |
+| Corsair | AI Innovation Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) |
+| Corsair | E-commerce Data Analytics Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038) |
+| Corsair | HR Data Analytics Intern | Milpitas, CA | Summer 2027 | US work auth | \$25/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
+| Corsair | Junior Front-End Developer Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) |
+| Corsair | Software Engineer Intern: Web Platform | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) |
+| Corsair | Software Engineering: Ecommerce Platform Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065) |
+| Corsair | Systems Analytics Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047) |
 | Lux Aeterna | Software Engineer Intern - Ground & Operations | Denver, CO | Summer 2027 | US person, US work auth |  | 2026-12-17 | [Apply](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations) |
 | Corsair | Data Scientist Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-17 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) |
 | 🔥 Tesla | Mobile Applications Intern - Automated Diagnostics | Palo Alto, CA | Summer 2027 | Work auth required |  | 2026-12-17 | [Apply](https://www.tesla.com/careers/search/job/292512) |
@@ -245,6 +258,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Legend Biotech | Data Science, Omics Intern | Somerset County, NJ |  | US work auth |  | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) |
 | Smartsheet | Software Engineer Intern - Resource Management Team | Bellevue, WA | Summer 2027 | US work auth | \$40/hr | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
 | Rivian | Data Analytics Intern | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-10 | [Apply](https://careers.rivian.com/jobs/41266?icims=1&lang=en-us) |
+| City of Philadelphia | Mixed Income Housing Intern | Philadelphia, PA | Winter/Spring 2027 |  | \$17.63/hr | 2026-12-10 | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167730049) |
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us) |
 | 🔥 Nokia | Quantum Information Research Intern | New Providence, NJ | Summer 2027 |  | \$20.10–\$70.40/hr | 2026-12-10 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
