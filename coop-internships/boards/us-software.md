@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**758 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 19:41 ET
+**757 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 20:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -95,7 +95,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Intuitive Surgical | Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  | \$37–\$58/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167742699) |
 | Paccar | Data Analyst Intern | McKinney, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors) |
 | Honeywell | Full Stack Software Engineer Co-op | Atlanta, GA |  |  | \$20–\$45/hr | 2026-12-17 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306) |
-| Veolia | Manufacturing Software Engineer Intern | Boulder, CO | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/Veolia/744000167701749) |
 | NinjaHoldings | Software Engineer Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://ninjaholdings.breezy.hr/p/23a015fea536/apply) |
 | NinjaHoldings | Data Science Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply) |
 | Vertiv | AI Intern | Westerville, OH, Fort Lauderdale, FL (+1) | Winter/Spring 2027 |  |  | 2026-12-17 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061) |

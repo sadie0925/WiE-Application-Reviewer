@@ -4075,30 +4075,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"1c0b3a83-e4a4-411d-b934-aa145c6d33c9": {
-"auth": [
-"US work auth",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1797592228,
-"functions": [
-"Software Engineering"
-],
-"page_checked": 1797592228,
-"page_pay": "$20–$25/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$20–$25/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": false,
-"v": 4
-},
 "1c2c0fd1-4c1b-4a1b-a756-0b7d56e7aea3": {
 "auth": [
 "US citizenship",
@@ -5720,11 +5696,11 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1797622260,
+"page_checked": 1797644429,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 18,
+"page_tries": 19,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -8744,11 +8720,11 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1797622258,
+"page_checked": 1797644427,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 18,
+"page_tries": 19,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -9142,7 +9118,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797643833,
+"page_checked": 1797644426,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -15801,11 +15777,11 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1797622260,
+"page_checked": 1797644429,
 "page_pay": "",
 "page_src": "",
-"page_status": 429,
-"page_tries": 18,
+"page_status": 200,
+"page_tries": 19,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -17215,7 +17191,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797643833,
+"page_checked": 1797644426,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -19228,11 +19204,11 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1797622259,
+"page_checked": 1797644428,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 18,
+"page_tries": 19,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -20011,7 +19987,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797643833,
+"page_checked": 1797644426,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -22053,7 +22029,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797643833,
+"page_checked": 1797644426,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -28960,11 +28936,11 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1797622257,
+"page_checked": 1797644426,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 18,
+"page_tries": 19,
 "page_v": 3,
 "pay": "$21–$23/hr",
 "pay_src": "fields",
@@ -29092,11 +29068,11 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1797622258,
+"page_checked": 1797644427,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 18,
+"page_tries": 19,
 "page_v": 3,
 "pay": "$21–$23/hr",
 "pay_src": "fields",
@@ -30922,11 +30898,11 @@
 "Computer Vision",
 "AI & Machine Learning"
 ],
-"page_checked": 1797622261,
+"page_checked": 1797644430,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 8,
+"page_tries": 9,
 "page_v": 3,
 "pay": "$20–$32/hr",
 "pay_src": "fields",
@@ -35645,7 +35621,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797643833,
+"page_checked": 1797644426,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -38160,11 +38136,11 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1797622256,
+"page_checked": 1797644426,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 18,
+"page_tries": 19,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -39554,11 +39530,11 @@
 "Hardware Engineering",
 "Board & Electronics Design"
 ],
-"page_checked": 1797622256,
+"page_checked": 1797644426,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "$19.50–$43.50/hr",
 "pay_src": "fields",
