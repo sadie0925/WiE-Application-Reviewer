@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**753 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 04:41 ET
+**753 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 05:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -276,7 +276,6 @@ Software, data, and AI co-ops and internships in the United States.
 | BNSF Railway | Tech Intern | Remote in USA, Fort Worth, TX | Summer 2027 | No sponsorship, US work auth | \$38/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) |
 | Indianapolis Colts | Business Analytics Intern | Indianapolis, IN |  | US work auth |  | 2026-12-11 | [Apply](https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221) |
 | BioMarin | Data Management Science Intern | Remote in USA | Summer 2027 |  | \$24–\$50/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) |
-| Hologic | Software Engineer Co-op | Marlborough, MA | Winter/Spring 2027 |  | \$26–\$28/hr | 2026-12-10 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) |
 | 🔥 Lucid Motors | ADAS Product Benchmarking & Analytics Intern | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-12-10 | [Apply](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) |
 | ASML | EUV End to End Industrialization Intern | Hillsboro, OR |  |  |  | 2026-12-10 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929) |
 | 🔥 ASML | EUV Software Engineer Intern | San Diego, CA |  |  | \$17–\$53/hr | 2026-12-10 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) |
@@ -347,6 +346,7 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Bose | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 |  | \$40–\$51.25/hr | 2026-12-08 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) |
 | Caterpillar | Corporate Intern - Autonomy & Intelligent Systems Engineering | Irving, TX, Tucson, AZ | Summer 2027 | No sponsorship | \$25–\$43/hr | 2026-12-08 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) |
 | EPRI | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | Summer 2027 | US work auth | \$16–\$36/hr | 2026-12-08 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
+| GE Vernova | Decarbonization Analyst Intern - Scope 3 Category, SBTi | Washington, DC |  | US work auth | \$25–\$50/hr | 2026-12-08 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) |
 | General Dynamics Mission Systems | Engineer Intern | Scottsdale, AZ |  | US citizenship, No sponsorship | \$29.25/hr | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/85035/job?mobile=true&needsRedirect=false) |
 | General Dynamics Mission Systems | Software Engineer Intern | Dedham, MA |  |  | \$27.50/hr | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/88962/job?mobile=true&needsRedirect=false) |
 | Goaly | Applied AI Engineer Intern | Palo Alto, CA | Summer 2027 | Sponsors |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true) |
