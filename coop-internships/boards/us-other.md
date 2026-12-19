@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**259 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 10:41 ET
+**258 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 10:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -268,4 +268,3 @@ Other co-ops and internships in the United States (not software).
 | Ralliant | Electrical Design Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-11-19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11169) |
 | Ralliant | System Level Verification Engineer Intern | United States | Summer 2027 | US citizenship |  | 2026-11-19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168) |
 | V2X | Electrical Engineer Production Support Intern | Indianapolis, IN | Summer 2027 | US clearance |  | 2026-11-19 | [Apply](https://careers.gov2x.com/jobs/63954?icims=1&lang=en-us) |
-| 🔥 L3Harris Technologies | Associate Optical Engineer Intern | Rochester, NY |  |  | \$32–\$59/hr | 2026-11-19 | [Apply](https://jobs.l3harris.com/job/Rochester-Associate,-Optical-Engineer-NY-14606/1422807100/?ats=successfactors) |
