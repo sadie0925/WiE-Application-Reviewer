@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**750 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 18:11 ET
+**749 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 18:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -759,4 +759,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Vertiv | AI Intern | Westerville, OH, Fort Lauderdale, FL (+1) | Summer 2027 |  |  | 2026-11-19 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620) |
 | Vertiv | AI Intern | Westerville, OH, Fort Lauderdale, FL (+1) | Summer 2027 |  |  | 2026-11-19 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621) |
 | Pivotal Software | Autonomy Intern - Autonomy - Path Planning | Palo Alto, CA | Summer 2027 | US work auth | \$30–\$35/hr | 2026-11-19 | [Apply](https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067/apply) |
-| 🔥 Lucid Motors | Embedded Software Intern | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-11-19 | [Apply](https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007) |

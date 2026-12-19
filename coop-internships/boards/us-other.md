@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**256 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 18:11 ET
+**255 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 18:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -265,4 +265,3 @@ Other co-ops and internships in the United States (not software).
 | First PREMIER Bank | Digital Innovation & Strategy Intern | Sioux Falls, SD |  |  |  | 2026-11-19 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Digital-Innovation---Strategy-Internship_R-551-1) |
 | Littelfuse | R&D Engineering Intern | Rapid City, SD | Summer 2027 |  |  | 2026-11-19 | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Rapid-City/R-D-Engineering-Intern_JR-112833-1) |
 | The Aerospace Corporation | Electronic Components Lab Intern | El Segundo, CA |  | US clearance, US citizenship, No sponsorship | \$25–\$30/hr | 2026-11-19 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electronic-Components-Lab-Undergrad-Intern_R017285) |
-| 🔥 Zoox | Process Improvement Intern - Customer Support | Foster City, CA | Summer 2027 |  | \$31.73–\$54.81/hr | 2026-11-19 | [Apply](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply) |
