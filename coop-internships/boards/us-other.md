@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**258 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 11:51 ET
+**257 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 13:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -267,4 +267,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Zoox | Process Improvement Intern - Customer Support | Foster City, CA | Summer 2027 |  | \$31.73–\$54.81/hr | 2026-11-19 | [Apply](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply) |
 | Ralliant | Electrical Design Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-11-19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11169) |
 | Ralliant | System Level Verification Engineer Intern | United States | Summer 2027 | US citizenship |  | 2026-11-19 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168) |
-| V2X | Electrical Engineer Production Support Intern | Indianapolis, IN | Summer 2027 | US clearance |  | 2026-11-19 | [Apply](https://careers.gov2x.com/jobs/63954?icims=1&lang=en-us) |
