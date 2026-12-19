@@ -59486,34 +59486,5 @@
       "Full-Stack Engineering",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "b8cadc1a-cb85-4ed0-ade2-88bb9969ffb7",
-    "company_name": "Mendix",
-    "company_url": "https://simplify.jobs/c/Mendix",
-    "title": "Enterprise AI Engineer - Americas - Intelligence Center X",
-    "url": "https://jobs.lever.co/mendix/cd55ab39-b30a-4b90-8881-52b8811c9dcf/apply",
-    "locations": [
-      "United States"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792488317,
-    "date_updated": 1796207581,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$60–$161/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
   }
 ]
