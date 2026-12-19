@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**753 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 05:10 ET
+**754 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | Summer 2027 |  |  | 2026-12-19 | [Apply](https://www.tesla.com/careers/search/job/293527) |
 | 🔥 Uber | Software Engineer Intern | Seattle, WA, Sunnyvale, CA |  |  |  | 2026-12-18 | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) |
 | 🔥 Redwood Research | Empirical Research Intern | Berkeley, CA |  |  | \$100/hr | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true) |
 | 🔥 Cisco | Software Engineer Full Stack / Backend 1 Intern | San Jose, CA | Summer 2027 |  | \$21–\$89/hr | 2026-12-18 | [Apply](https://careers.cisco.com/global/en/job/2025924) |

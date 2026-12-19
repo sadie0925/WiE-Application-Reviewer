@@ -1,5 +1,41 @@
 [
   {
+    "id": "a01b6daa-fc16-4e66-891f-ca5ed57862c4",
+    "company_name": "Tesla",
+    "company_url": "https://simplify.jobs/c/Tesla",
+    "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+    "url": "https://www.tesla.com/careers/search/job/293527",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797675202,
+    "date_updated": 1797675353,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "283d8903-1e6c-4f2a-b30a-604085849933",
     "company_name": "Uber",
     "company_url": "https://simplify.jobs/c/Uber",
@@ -49826,40 +49862,6 @@
     ]
   },
   {
-    "id": "c339b2ee-361c-42dc-9a66-57e89474841d",
-    "company_name": "STR",
-    "company_url": "https://simplify.jobs/c/STR",
-    "title": "Software Engineer",
-    "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727237006",
-    "locations": [
-      "Arlington County, Arlington, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795197345,
-    "date_updated": 1795216045,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$53–$67/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "f5b09d18-9b94-4cce-b6c8-840474b2c52d",
     "company_name": "Rivian",
     "company_url": "https://simplify.jobs/c/Rivian",
@@ -52489,6 +52491,44 @@
     "functions": [
       "Embedded Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "c50f8113-f8bd-4266-889a-e07717669d69",
+    "company_name": "Zoox",
+    "company_url": "https://simplify.jobs/c/Zoox",
+    "title": "Process Improvement Intern - Customer Support",
+    "url": "https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply",
+    "locations": [
+      "Foster City, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795129922,
+    "date_updated": 1797676049,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$31.73–$54.81/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
     ]
   },
   {
