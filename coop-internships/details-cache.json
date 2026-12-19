@@ -9118,7 +9118,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797645633,
+"page_checked": 1797646223,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -11239,29 +11239,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"4cd81082-8d61-4caa-8c93-17619bd07af0": {
-"auth": [],
-"desc_terms": "Winter/Spring 2027",
-"fetched": 1796819768,
-"functions": [
-"Hardware Validation & Testing",
-"Hardware Engineering",
-"Hardware Systems Integration"
-],
-"page_checked": 1796819791,
-"page_pay": "$35/hr",
-"page_src": "structured",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$35/hr",
-"pay_src": "fields",
-"seasons": [
-"Spring 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
 "4cf0547a-6780-4728-9b65-56c110255b83": {
 "auth": [
 "US work auth"
@@ -13235,31 +13212,6 @@
 "pay": "$15/hr",
 "pay_src": "fields",
 "seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
-"5aab5318-e814-4aa2-bbfc-a3ed397d3b67": {
-"auth": [
-"US work auth",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1796949624,
-"functions": [
-"Computer Vision",
-"AI & Machine Learning"
-],
-"page_checked": 1797586826,
-"page_pay": "$20–$32/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 32,
-"page_v": 3,
-"pay": "$20–$32/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
 "sponsors_h1b": false,
 "v": 4
 },
@@ -17191,7 +17143,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797645633,
+"page_checked": 1797646223,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -19987,7 +19939,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797645633,
+"page_checked": 1797646223,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -22029,7 +21981,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797645633,
+"page_checked": 1797646223,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -35621,7 +35573,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797645633,
+"page_checked": 1797646223,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
