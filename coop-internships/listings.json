@@ -1,5 +1,44 @@
 [
   {
+    "id": "7ff96ed3-be01-4f9c-8a9a-a08acf9f9411",
+    "company_name": "Exowatt",
+    "company_url": "https://simplify.jobs/c/Exowatt",
+    "title": "Physical Systems & AI Intern - Austin",
+    "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply",
+    "locations": [
+      "Austin, TX",
+      "Miami, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797693631,
+    "date_updated": 1797693709,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "Winter/Spring 2027",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "a01b6daa-fc16-4e66-891f-ca5ed57862c4",
     "company_name": "Tesla",
     "company_url": "https://simplify.jobs/c/Tesla",
