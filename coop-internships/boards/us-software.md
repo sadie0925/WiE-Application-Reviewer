@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**754 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 04:31 ET
+**753 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -341,7 +341,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$23–\$33/hr | 2026-12-09 | [Apply](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) |
 | Schneider Electric | Firmware/Software Engineer Intern | Cedar Rapids, IA | Summer 2027 | No sponsorship, US work auth | \$23–\$47.50/hr | 2026-12-09 | [Apply](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us) |
 | Emerson Electric | Cloud Software Engineer Intern | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-09 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) |
-| Propio Language Services | Data Analytics Intern | Overland Park, KS | Summer 2027 | No sponsorship, US work auth |  | 2026-12-08 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158) |
 | American University | OMA Program Assistant Intern - Data - Student | Washington, DC | Winter/Spring 2027 |  | \$20/hr | 2026-12-08 | [Apply](https://american.wd1.myworkdayjobs.com/au/job/Main-Campus-Washington-DC/OMA-Program-Assistant--Data--Student-_R5273) |
 | AstraZeneca | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA | Summer 2027 | No sponsorship, US work auth | \$37–\$39/hr | 2026-12-08 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) |
 | Baxter International | Digital Applications SW-Systems Intern | Raleigh, NC | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-08 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) |
