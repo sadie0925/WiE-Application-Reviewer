@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**467 open** · newest first · removed when closed or after 60 days · Updated 2026-12-19 16:41 ET
+**466 open** · newest first · removed when closed or after 60 days · Updated 2026-12-19 17:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -476,4 +476,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | Garmin | Software Engineer 1 - C++ MEC Maptech | Olathe, KS |  |  |  | 2026-10-20 | [Apply](https://careers.garmin.com/jobs/20439?icims=1) |
 | EBSCO | Software Developer Engineer 1 | Birmingham, AL |  |  | \$33–\$47/hr | 2026-10-20 | [Apply](https://careers-ebscoind.icims.com/jobs/2112/job?mobile=true&needsRedirect=false) |
 | All Lines Technology | Application Developer | Cranberry Township, PA |  |  |  | 2026-10-20 | [Apply](https://alllinestechnology.applytojob.com/apply/Wrf3CfpaGL/Application-Developer) |
-| 🔥 Quora | Full Stack Software Engineer New Grad | Remote in USA, Remote in Canada |  |  | \$47–\$67/hr | 2026-10-20 | [Apply](https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52/application?embed=true) |
