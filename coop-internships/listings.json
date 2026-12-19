@@ -1,5 +1,43 @@
 [
   {
+    "id": "cd733658-4163-47e0-b14d-0574aa81bb28",
+    "company_name": "Astera Labs",
+    "company_url": "https://simplify.jobs/c/AsteraLabs",
+    "title": "Signal Integrity Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797709935,
+    "date_updated": 1797710052,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Fall 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$35–$55/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "Fall 2027",
+    "functions": [
+      "Hardware Engineering",
+      "Board & Electronics Design"
+    ]
+  },
+  {
     "id": "7ff96ed3-be01-4f9c-8a9a-a08acf9f9411",
     "company_name": "Exowatt",
     "company_url": "https://simplify.jobs/c/Exowatt",
