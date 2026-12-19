@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**457 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 19:01 ET
+**465 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,13 +10,20 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| TriNet | Associate Front-End Developer | Remote in USA, Atlanta, GA |  |  | \$25–\$43/hr | 2026-12-18 | [Apply](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547) |
+| 🔥 SteerBridge | Junior Software Engineer | Vienna, VA |  | US clearance, US citizenship, No sponsorship | \$36–\$53/hr | 2026-12-18 | [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply) |
+| 🔥 Amazon | Software Development Engineer | Seattle, WA, Cupertino, CA |  |  | \$62–\$71/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10508336/software-development-engineer) |
+| 🔥 Amazon | Software Development Engineer New Grad - Product Knowledge Store | Seattle, WA |  |  | \$69–\$93/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) |
+| Jack Henry | Software Engineer Early Career | Monett, MO, Springfield, MO |  | No sponsorship |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17462) |
 | Scotiabank | Associate AI Engineer | Dallas, TX |  |  |  | 2026-12-18 | [Apply](https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors) |
 | Jack Henry | Software Engineer | Allen, TX, Louisville, KY (+6) |  | No sponsorship, US work auth |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17794) |
 | 🔥 BNY | Associate Full-Stack Engineer | Jersey City, NJ |  |  | \$35–\$60/hr | 2026-12-18 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367) |
 | 🔥 Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL |  | No sponsorship | \$70–\$82/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
+| 🔥 AssetMark | Junior Calculations Software Engineer | Austin, TX |  | No sponsorship, US work auth | \$48–\$53/hr | 2026-12-17 | [Apply](https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115) |
 | Johnson Controls | Nextgen Software Engineer | Milwaukee, WI, Westford, MA |  | No sponsorship, US work auth | \$38/hr | 2026-12-17 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273) |
 | 🔥 Mastercard | Software Engineer 1 | O'Fallon, MO |  |  | \$35–\$55/hr | 2026-12-17 | [Apply](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725) |
 | 🔥 Procter & Gamble | Data Engineer | Cincinnati, OH |  | No sponsorship, US work auth | \$44–\$59/hr | 2026-12-17 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031) |
+| Q2 | Software Engineer | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193) |
 | Trafigura | Associate Forward Deployed Engineer | Houston, TX |  |  |  | 2026-12-17 | [Apply](https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223) |
 | 🔥 Northwestern Medicine | Software Developer Associate | Chicago, IL |  |  | \$39.64–\$57.48/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005) |
 | 🔥 Amazon | Software Development Engineer - SoC HAL | Cupertino, CA |  |  | \$71/hr | 2026-12-17 | [Apply](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) |
@@ -48,6 +55,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | SAIC | Software Engineer | Chantilly, VA |  | US clearance, No sponsorship |  | 2026-12-15 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073) |
 | CoorsTek | Data Engineer 1 | Golden, CO |  |  |  | 2026-12-15 | [Apply](https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845) |
 | 🔥 Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI (+1) |  |  | \$36–\$82/hr | 2026-12-15 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1) |
+| Horizon Intelligence Labs | AI Software Engineer | Cambridge, MA |  |  |  | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7/application?embed=true) |
 | 🔥 Leidos | Software Engineer | Bethesda, MD |  | US clearance, No sponsorship | \$29–\$52/hr | 2026-12-15 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Software-Engineer_R-00199385) |
 | 🔥 Northrop Grumman | Associate Software Engineer/Software Engineer | Manhattan Beach, CA |  | US clearance, US citizenship, No sponsorship | \$38–\$68/hr | 2026-12-15 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670) |
 | 🔥 Northrop Grumman | Associate Software Engineer/Software Engineer | Manhattan Beach, CA |  | US clearance, US citizenship, No sponsorship | \$38–\$68/hr | 2026-12-15 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666) |
