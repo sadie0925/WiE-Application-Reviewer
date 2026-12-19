@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**260 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 21:41 ET
+**260 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 22:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Revolution Medicines | R&D Information Operations Intern - Research Informatics | Redwood City, CA | Summer 2027 |  | \$32–\$39/hr | 2026-12-18 | [Apply](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
 | 🔥 DensityAI | Technical Intern | Mountain View, CA | Fall 2027, Summer 2027 | US person, US work auth | \$59–\$60/hr | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/densityai/jobs/4435621009) |
 | 🔥 Rubrik | Product Management Intern - Identity Resilience | Palo Alto, CA | Summer 2027 |  | \$60–\$67/hr | 2026-12-18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
 | Monarch Quantum | Technology Track Intern | Boston, MA, San Diego, CA | Summer 2027 | US person, No sponsorship, US work auth | \$23–\$45/hr | 2026-12-18 | [Apply](https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply) |
@@ -213,7 +214,6 @@ Other co-ops and internships in the United States (not software).
 | OpenSesame | Product Intern | Remote in USA | Summer 2027 |  | \$20/hr | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418204) |
 | QuEra Computing | Technical Product Management Intern | Boston, MA |  |  |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
 | Acuity | Engineering Intern - Labs | Decatur, GA | Summer 2026 |  |  | 2026-11-25 | [Apply](https://careers.acuityinc.com/job/Decatur-Engineering-Intern-Labs-GA-30035/1453809400/?ats=successfactors) |
-| Texas Instruments | Web Marketing Intern - Digital Experience Analytics | Dallas, TX |  |  |  | 2026-11-25 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020507) |
 | 🔥 Docusign | Product Manager Intern | Seattle, WA |  | No sponsorship, US work auth | \$38–\$64/hr | 2026-11-25 | [Apply](https://careers.docusign.com/jobs/32541?icims=1&lang=en-us) |
 | SambaNova Systems | RTL Design Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271328004) |
 | SambaNova Systems | Design Verification Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271308004) |
