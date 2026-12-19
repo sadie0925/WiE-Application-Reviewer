@@ -15283,37 +15283,6 @@
     ]
   },
   {
-    "id": "d22dbb51-a4fc-4ec2-95bc-c4b4194cda64",
-    "company_name": "EUROPEAN DYNAMICS",
-    "company_url": "https://simplify.jobs/c/EUROPEAN-DYNAMICS",
-    "title": "Junior Java Web Developer with German",
-    "url": "https://apply.workable.com/european-dynamics/j/FB5FEAB4D8/apply",
-    "locations": [
-      "Remote in Åland Islands"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797262291,
-    "date_updated": 1797262382,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "82875514-d862-4925-bc6c-5dfbaf007231",
     "company_name": "Tampa International Forest Products",
     "company_url": "https://simplify.jobs/c/Tampa-International-Forest-Products",
@@ -49858,6 +49827,41 @@
     "functions": [
       "AI Application Engineering",
       "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "c9493f89-1c40-4684-9275-70da7b4765a6",
+    "company_name": "STR",
+    "company_url": "https://simplify.jobs/c/STR",
+    "title": "Software Engineer",
+    "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727235006",
+    "locations": [
+      "Woburn, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795197343,
+    "date_updated": 1797676223,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$53–$67/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
       "Software Engineering"
     ]
   },
