@@ -9156,7 +9156,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797698427,
+"page_checked": 1797699025,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -10482,11 +10482,11 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797676828,
+"page_checked": 1797699025,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 23,
+"page_tries": 24,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -11029,26 +11029,6 @@
 "Data & Analytics"
 ],
 "page_checked": 1796874641,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
-"4b186364-72dd-445a-aa47-b26731004b25": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796873674,
-"functions": [
-"Backend Engineering",
-"Software Engineering"
-],
-"page_checked": 1796874636,
 "page_pay": "",
 "page_src": "",
 "page_status": 200,
@@ -17136,7 +17116,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797698427,
+"page_checked": 1797699025,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -19957,7 +19937,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797698427,
+"page_checked": 1797699025,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -22041,7 +22021,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797698427,
+"page_checked": 1797699025,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -35527,7 +35507,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797698427,
+"page_checked": 1797699025,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
