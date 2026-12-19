@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**754 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 06:41 ET
+**755 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 07:40 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -348,6 +348,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Caterpillar | Corporate Intern - Autonomy & Intelligent Systems Engineering | Irving, TX, Tucson, AZ | Summer 2027 | No sponsorship | \$25–\$43/hr | 2026-12-08 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) |
 | EPRI | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | Summer 2027 | US work auth | \$16–\$36/hr | 2026-12-08 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
 | GE Vernova | Decarbonization Analyst Intern - Scope 3 Category, SBTi | Washington, DC |  | US work auth | \$25–\$50/hr | 2026-12-08 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) |
+| GE Vernova | Decarbonization Analyst Intern - Scope 3 Category, SBTi | Washington, DC |  | US work auth | \$25–\$50/hr | 2026-12-08 | [Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-1) |
 | General Dynamics Mission Systems | Engineer Intern | Scottsdale, AZ |  | US citizenship, No sponsorship | \$29.25/hr | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/85035/job?mobile=true&needsRedirect=false) |
 | General Dynamics Mission Systems | Software Engineer Intern | Dedham, MA |  |  | \$27.50/hr | 2026-12-08 | [Apply](https://careers-gdms.icims.com/jobs/88962/job?mobile=true&needsRedirect=false) |
 | Goaly | Applied AI Engineer Intern | Palo Alto, CA | Summer 2027 | Sponsors |  | 2026-12-08 | [Apply](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true) |
