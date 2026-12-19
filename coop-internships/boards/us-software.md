@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**755 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 22:41 ET
+**754 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -418,7 +418,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 KLA | AI and Machine Learning Engineering Intern - Multiple Teams | Milpitas, CA |  |  | \$37–\$58/hr | 2026-12-06 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389) |
 | 🔥 KLA | AI and Machine Learning Engineering Intern - Multiple Teams | Milpitas, CA |  |  | \$37–\$58/hr | 2026-12-06 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985) |
-| OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989) |

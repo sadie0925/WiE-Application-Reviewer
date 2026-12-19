@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**470 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 22:41 ET
+**468 open** · newest first · removed when closed or after 60 days · Updated 2026-12-19 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -49,7 +49,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Avnet | Digital Associate | Tempe, AZ |  |  |  | 2026-12-16 | [Apply](https://avnet.wd1.myworkdayjobs.com/external/job/Tempe-Arizona-United-States-Of-America/Digital-Associate_JR-025392) |
 | 🔥 Booz Allen | AI/ML Engineer | Arlington County, Arlington, VA |  | US clearance | \$37–\$85/hr | 2026-12-16 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1) |
 | Nike | Software Engineer 1 | Beaverton, OR |  |  |  | 2026-12-16 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041) |
-| Tyson Foods | Data Engineer 1 | Springdale, AR |  | No sponsorship |  | 2026-12-16 | [Apply](https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358) |
 | 🔥 USAA | Full-Stack Software Engineer | Plano, TX, San Antonio, TX |  | No sponsorship, US work auth | \$31–\$58/hr | 2026-12-16 | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830) |
 | Wawa | Associate Data Engineer | United States |  |  |  | 2026-12-16 | [Apply](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072) |
 | Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
@@ -115,7 +114,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Johns Hopkins Applied Physics Laboratory | Quantum Software Engineer New Grad | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$79/hr | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us) |
 | 🔥 Weekday AI | Software Engineer - AI Expert | Remote in USA |  | No sponsorship | \$40–\$140/hr | 2026-12-14 | [Apply](https://apply.workable.com/weekday-1/j/06CE642BF0/apply) |
 | 🔥 Leidos | Software Developer | Eagan, MN |  | US citizenship, No sponsorship | \$29–\$52/hr | 2026-12-13 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) |
-| 🔥 Northrop Grumman | Associate Software Systems Engineer - Engineering Knowledge Systems | Linthicum Heights, MD |  | US clearance, US citizenship, No sponsorship | \$36–\$54/hr | 2026-12-13 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117) |
 | Rocket Companies | Software Engineer 1 | Detroit, MI |  |  |  | 2026-12-13 | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858) |
 | 🔥 Oracle | Software Engineer - Core Infrastructure | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) |
 | 🔥 Oracle | Software Engineer - Core Infrastructure Engineer | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971) |
