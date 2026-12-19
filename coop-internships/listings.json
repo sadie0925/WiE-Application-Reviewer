@@ -1,5 +1,36 @@
 [
   {
+    "id": "fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1",
+    "company_name": "Apple",
+    "company_url": "https://simplify.jobs/c/Apple",
+    "title": "Systems Software Engineer",
+    "url": "https://jobs.apple.com/en-us/details/200700499",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797645882,
+    "date_updated": 1797645964,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$53–$89/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
+  },
+  {
     "id": "d3724099-f566-449c-b3a1-6c9c2e3fadf3",
     "company_name": "GM Financial",
     "company_url": "https://simplify.jobs/c/GM-Financial",
@@ -23783,39 +23814,6 @@
     ]
   },
   {
-    "id": "82f23e33-f34f-4332-ba57-6fa10b080641",
-    "company_name": "Amazon",
-    "company_url": "https://simplify.jobs/c/Amazon",
-    "title": "Robotics Software Development Engineer Intern",
-    "url": "https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796858738,
-    "date_updated": 1796858862,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "CA$48/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "edb6c91f-a9bd-4c37-845b-ee36e97b561f",
     "company_name": "Amazon",
     "company_url": "https://simplify.jobs/c/Amazon",
@@ -24156,42 +24154,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "9a126aca-463b-4744-8972-b948f678f227",
-    "company_name": "Waymo",
-    "company_url": "https://simplify.jobs/c/Waymo",
-    "title": "Software Engineer Intern - Multiple Teams",
-    "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
-    "locations": [
-      "Mountain View, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796845110,
-    "date_updated": 1796861194,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$60/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
     ]
   },
   {
@@ -53207,38 +53169,6 @@
     "functions": [
       "Hardware Engineering",
       "Silicon & ASIC Design"
-    ]
-  },
-  {
-    "id": "e8bbf313-db80-4a1b-b1fd-6c7cb8eb3583",
-    "company_name": "Meta",
-    "company_url": "https://simplify.jobs/c/Meta",
-    "title": "Research Scientist Intern - Physics-Grounded Multimodal Robot Learning",
-    "url": "https://www.metacareers.com/jobs/994911809842621",
-    "locations": [
-      "Redmond, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795055981,
-    "date_updated": 1795056141,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$44–$73/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Research",
-      "AI & Machine Learning"
     ]
   },
   {
