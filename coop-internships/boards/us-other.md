@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**260 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 01:41 ET
+**259 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 03:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -269,4 +269,3 @@ Other co-ops and internships in the United States (not software).
 | V2X | Electrical Engineer Production Support Intern | Indianapolis, IN | Summer 2027 | US clearance |  | 2026-11-19 | [Apply](https://careers.gov2x.com/jobs/63954?icims=1&lang=en-us) |
 | 🔥 L3Harris Technologies | Associate Optical Engineer Intern | Rochester, NY |  |  | \$32–\$59/hr | 2026-11-19 | [Apply](https://jobs.l3harris.com/job/Rochester-Associate,-Optical-Engineer-NY-14606/1422807100/?ats=successfactors) |
 | MSA Safety | Electrical Engineering Intern/Co-op | Cranberry Township, PA | Summer 2027 |  |  | 2026-11-19 | [Apply](https://careers.msasafety.com/jobs/10586?icims=1&lang=en-us) |
-| Eridu AI | ASIC Architecture Intern | Saratoga, CA |  |  |  | 2026-11-19 | [Apply](https://ats.rippling.com/eridu-ai/jobs/681e2e82-20b9-4145-b235-38196a64097f) |
