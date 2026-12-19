@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**753 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 19:11 ET
+**758 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -18,9 +18,12 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Computer Vision Engineer Intern - Cell Qualification | Palo Alto, CA | Summer 2027 |  |  | 2026-12-18 | [Apply](https://www.tesla.com/careers/search/job/293236) |
 | 🔥 Tesla | Software Integration Engineer Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-12-18 | [Apply](https://www.tesla.com/careers/search/job/292366) |
 | Evolve Technology | Front-End Software Engineer Intern | Waltham, MA | Summer 2027 |  | \$20–\$27/hr | 2026-12-18 | [Apply](https://apply.workable.com/evolv-technology/j/164E81E772/apply) |
+| Forward Networks | UI Engineer Intern | Santa Clara, CA | Summer 2027 |  | \$40/hr | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
 | Apex Clean Energy | Performance Engineering Summer Associate Intern | Charlottesville, VA | Summer |  | \$19–\$29/hr | 2026-12-18 | [Apply](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964129) |
+| Ambiq | MCU Software Security Intern | Austin, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) |
 | Corning | Software Engineer Intern | Fairport, NY | Summer 2027 | No sponsorship | \$20.44–\$39.81/hr | 2026-12-18 | [Apply](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) |
 | Vertiv | Technical Innovation Intern | Columbus, OH | Summer 2027 |  |  | 2026-12-18 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288) |
+| 🔥 Rubrik | Software Engineer Intern - Summer 2027 | Palo Alto, CA | Summer 2027 |  | \$60–\$63/hr | 2026-12-18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334) |
 | E Ink | Epaper Display Co-op | Billerica, MA |  |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) |
 | Investure | Software Engineer Intern | Charlottesville, VA | Summer 2027 |  |  | 2026-12-18 | [Apply](https://investure.bamboohr.com/careers/87/) |
 | Lucid Motors | Advanced Manufacturing Technology Intern - Tech Development | Phoenix, AZ |  |  |  | 2026-12-18 | [Apply](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
@@ -74,6 +77,8 @@ Software, data, and AI co-ops and internships in the United States.
 | MillerKnoll | Product Data Intern | Holland, MI | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
 | Northrop Grumman | Embedded Software Engineer Intern | Buffalo, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$19.50–\$43.50/hr | 2026-12-17 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765) |
 | Northrop Grumman | Software Digital Engineering Intern | Buffalo, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$19.50–\$43.50/hr | 2026-12-17 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805) |
+| Proofpoint | Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) |
+| Santander | Data & Analytics Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) |
 | SIDEARM Sports | Partner Intelligence Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680) |
 | Tokio Marine North America Services | Software Engineer Intern - Application Development | Bala Cynwyd, PA |  |  |  | 2026-12-17 | [Apply](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236) |
 | 🔥 Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern) |

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**465 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 19:11 ET
+**469 open** · newest first · removed when closed or after 60 days · Updated 2026-12-18 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,20 +10,24 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| GM Financial | Software Development Engineer 1 - Multiple Teams | Irving, TX |  | No sponsorship |  | 2026-12-18 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498) |
 | TriNet | Associate Front-End Developer | Remote in USA, Atlanta, GA |  |  | \$25–\$43/hr | 2026-12-18 | [Apply](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547) |
 | 🔥 SteerBridge | Junior Software Engineer | Vienna, VA |  | US clearance, US citizenship, No sponsorship | \$36–\$53/hr | 2026-12-18 | [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply) |
 | 🔥 Amazon | Software Development Engineer | Seattle, WA, Cupertino, CA |  |  | \$62–\$71/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10508336/software-development-engineer) |
 | 🔥 Amazon | Software Development Engineer New Grad - Product Knowledge Store | Seattle, WA |  |  | \$69–\$93/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) |
 | Jack Henry | Software Engineer Early Career | Monett, MO, Springfield, MO |  | No sponsorship |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17462) |
+| 🔥 Nintendo | Associate Engineer | Redmond, WA |  | No sponsorship, US work auth | \$52–\$83/hr | 2026-12-18 | [Apply](https://careers.nintendo.com/?gh_jid=4557423009) |
 | Scotiabank | Associate AI Engineer | Dallas, TX |  |  |  | 2026-12-18 | [Apply](https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors) |
 | Jack Henry | Software Engineer | Allen, TX, Louisville, KY (+6) |  | No sponsorship, US work auth |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17794) |
 | 🔥 BNY | Associate Full-Stack Engineer | Jersey City, NJ |  |  | \$35–\$60/hr | 2026-12-18 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367) |
 | 🔥 Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL |  | No sponsorship | \$70–\$82/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
+| Amentum | Entry Level Software Engineer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$38–\$48/hr | 2026-12-17 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0178908) |
 | 🔥 AssetMark | Junior Calculations Software Engineer | Austin, TX |  | No sponsorship, US work auth | \$48–\$53/hr | 2026-12-17 | [Apply](https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115) |
 | Johnson Controls | Nextgen Software Engineer | Milwaukee, WI, Westford, MA |  | No sponsorship, US work auth | \$38/hr | 2026-12-17 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273) |
 | 🔥 Mastercard | Software Engineer 1 | O'Fallon, MO |  |  | \$35–\$55/hr | 2026-12-17 | [Apply](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725) |
 | 🔥 Procter & Gamble | Data Engineer | Cincinnati, OH |  | No sponsorship, US work auth | \$44–\$59/hr | 2026-12-17 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031) |
 | Q2 | Software Engineer | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193) |
+| The Home Depot | Data Engineer 2 | Atlanta, GA |  | US work auth |  | 2026-12-17 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/PENNANT-PARK-ATLANTA---9141/Data-Engineer-II_Req201437) |
 | Trafigura | Associate Forward Deployed Engineer | Houston, TX |  |  |  | 2026-12-17 | [Apply](https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223) |
 | 🔥 Northwestern Medicine | Software Developer Associate | Chicago, IL |  |  | \$39.64–\$57.48/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005) |
 | 🔥 Amazon | Software Development Engineer - SoC HAL | Cupertino, CA |  |  | \$71/hr | 2026-12-17 | [Apply](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) |
