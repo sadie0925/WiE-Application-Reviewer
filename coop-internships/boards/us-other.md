@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**263 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 18:41 ET
+**256 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -266,10 +266,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 L3Harris Technologies | Associate Optical Engineer Intern | Rochester, NY |  |  | \$32–\$59/hr | 2026-11-19 | [Apply](https://jobs.l3harris.com/job/Rochester-Associate,-Optical-Engineer-NY-14606/1422807100/?ats=successfactors) |
 | MSA Safety | Electrical Engineering Intern/Co-op | Cranberry Township, PA | Summer 2027 |  |  | 2026-11-19 | [Apply](https://careers.msasafety.com/jobs/10586?icims=1&lang=en-us) |
 | Eridu AI | ASIC Architecture Intern | Saratoga, CA |  |  |  | 2026-11-19 | [Apply](https://ats.rippling.com/eridu-ai/jobs/681e2e82-20b9-4145-b235-38196a64097f) |
-| Hewlett Packard Enterprise | Electrical Engineer Intern | Chippewa Falls, WI |  |  | \$35–\$41/hr | 2026-11-18 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Electrical-Engineer-Intern_1213420) |
-| Hewlett Packard Enterprise | Product Line Manager Intern - Photonics & Optical Networking | Westford, MA |  |  | \$35–\$41/hr | 2026-11-18 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Westford-Massachusetts-United-States-of-America/Product-Line-Manager-Intern---Photonics---Optical-Networking_1214207) |
-| KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$47/hr | 2026-11-18 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineer-Intern_2643570) |
-| KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$47/hr | 2026-11-18 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineer-Intern_2643570-1) |
-| Megger | Product Manager Intern | Dallas, TX |  |  |  | 2026-11-18 | [Apply](https://megger.wd3.myworkdayjobs.com/MeggerCareers/job/Dallas-United-States/Product-Manager-Intern_JR100870) |
-| Motorola Solutions | Electrical Engineer Intern | Plantation, FL | Summer 2027 |  |  | 2026-11-18 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Electrical-Engineering-Intern-Summer-2027_R70793-1) |
-| Regal Rexnord | Electronics Co-op | Fort Wayne, IN | Summer 2027 |  |  | 2026-11-18 | [Apply](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Fort-Wayne-Indiana-United-States/Electronics-Co-Op--Summer-2027-_R26_06205) |

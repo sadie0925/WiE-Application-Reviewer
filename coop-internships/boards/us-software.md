@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**757 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 18:41 ET
+**750 open** · newest first · removed when closed or after 30 days · Updated 2026-12-18 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -760,10 +760,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Publicis Groupe | Identity Analytics Intern | Chicago, IL | Summer 2027 |  | \$27/hr | 2026-11-19 | [Apply](https://careers.publicisgroupe.com/jobs/182970?icims=1&lang=en-us) |
 | Publicis Groupe | Identity Analytics Intern | Chicago, IL | Summer 2027 |  | \$27/hr | 2026-11-19 | [Apply](https://publicisgroupe.jibeapply.com/jobs/182970?icims=1&lang=en-us) |
 | 🔥 Meta | Research Scientist Intern - Physics-Grounded Multimodal Robot Learning | Redmond, WA |  |  | \$44–\$73/hr | 2026-11-18 | [Apply](https://www.metacareers.com/jobs/994911809842621) |
-| 🔥 Cadence Design Systems | Software Engineer Intern - Circuit Simulation infrastructure | San Jose, CA |  |  | \$31.63–\$58.75/hr | 2026-11-18 | [Apply](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254) |
-| 🔥 Cadence Design Systems | Software Engineer Intern - Circuit Simulation infrastructure | San Jose, CA |  |  | \$31.63–\$58.75/hr | 2026-11-18 | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1) |
-| Compassion International | Summer Intern - Data and Software Engineering | Colorado Springs, CO | Summer | No sponsorship, US work auth | \$19.76–\$23.21/hr | 2026-11-18 | [Apply](https://compassion.wd5.myworkdayjobs.com/compassioncareers/job/USA---Global-Ministry-Center/XMLNAME-2027-Summer-Internship---Data-and-Software-Engineering_R8840) |
-| DraftKings | Data Engineer Intern | Boston, MA | Summer 2027 |  |  | 2026-11-18 | [Apply](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Engineer-Intern--Summer-2027-_JR15464) |
-| PTC | Full-Stack Engineer Intern - Cloud Data Management - CAD | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$36/hr | 2026-11-18 | [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015) |
-| Samsung | Business Operations & Data Analytics Intern | Plano, TX |  | No sponsorship |  | 2026-11-18 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135) |
-| TransUnion | Data Science and Analytics Intern | Chicago, IL | Summer 2027 |  |  | 2026-11-18 | [Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450) |
