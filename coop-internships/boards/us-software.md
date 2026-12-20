@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**732 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 02:21 ET
+**726 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 02:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -736,9 +736,3 @@ Software, data, and AI co-ops and internships in the United States.
 | CAS | Cheminformatics Scientist Intern | Columbus, OH | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=2225e962-d694-4585-a937-82c9c01b6337) |
 | CAS | Technology Intern - Databases | Columbus, OH | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=8b5cdf5c-af19-431d-b135-9f2c62c4d002) |
 | CAS | Technology Intern - Software Engineering | Columbus, OH | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f9b67716-a1c1-489e-8c95-ed52ab2ca846) |
-| Honeywell Aerospace | AI Software Engineer Intern | United States | Summer 2027 | US citizenship, No sponsorship | \$26–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119880) |
-| Honeywell Aerospace | AI Software Engineer Intern | United States | Summer 2027 | No sponsorship, US work auth | \$26–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119899) |
-| Honeywell Aerospace | Information Systems Data Science Intern - IT | United States | Summer 2027 | No sponsorship, US work auth | \$23–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120471) |
-| Honeywell Aerospace | Software Engineer Intern | United States | Summer 2027 | US citizenship, No sponsorship | \$26–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119718) |
-| Honeywell Aerospace | Software Engineer Intern | United States | Summer 2027 | No sponsorship, US work auth | \$26–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119821) |
-| Honeywell Aerospace | Information Systems Data Science Intern | United States | Summer 2027 | US citizenship, No sponsorship | \$23–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120238) |

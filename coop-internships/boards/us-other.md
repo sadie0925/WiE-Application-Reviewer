@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**248 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 02:21 ET
+**244 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 02:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -254,7 +254,3 @@ Other co-ops and internships in the United States (not software).
 | Watchfire Signs | Electrical Engineer Intern | Danville, IL | Summer 2026 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://watchfiresigns.rec.pro.ukg.net/WAT1501WFSI/JobBoard/d3278620-b590-426f-899b-eb88c1096ad9/OpportunityDetail?opportunityId=b1767d7f-6f93-4aaf-b6cd-f7835e4d032d) |
 | CAS | Chemist Intern - Content Operations | Columbus, OH | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=edd053a0-276c-4c40-895a-a28c09759e93) |
 | CAS | Product Management Intern | Columbus, OH | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336) |
-| Honeywell Aerospace | Embedded Engineer Intern | United States | Summer 2027 | No sponsorship, US work auth | \$25–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120770) |
-| Honeywell Aerospace | Embedded Engineer Intern | United States | Summer 2027 | US citizenship, No sponsorship | \$25–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119843) |
-| Honeywell Aerospace | Semiconductor Engineer Intern | United States | Summer 2027 | No sponsorship, US work auth | \$25–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888) |
-| Honeywell Aerospace | Semiconductor Engineer Intern | United States | Summer 2027 | US citizenship, No sponsorship | \$25–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119865) |
