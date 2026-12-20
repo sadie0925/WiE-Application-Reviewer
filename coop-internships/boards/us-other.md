@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**249 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 20:31 ET
+**248 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 21:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -258,4 +258,3 @@ Other co-ops and internships in the United States (not software).
 | Honeywell Aerospace | Embedded Engineer Intern | United States | Summer 2027 | US citizenship, No sponsorship | \$25–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119843) |
 | Honeywell Aerospace | Semiconductor Engineer Intern | United States | Summer 2027 | No sponsorship, US work auth | \$25–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888) |
 | Honeywell Aerospace | Semiconductor Engineer Intern | United States | Summer 2027 | US citizenship, No sponsorship | \$25–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119865) |
-| Tarana Wireless | Hardware Test Engineer Intern | Milpitas, CA | Winter/Spring 2027 |  | \$35–\$45/hr | 2026-11-19 | [Apply](https://taranawireless.applytojob.com/apply/qLnpfwLHew/Hardware-Test-Engineer-Intern) |
