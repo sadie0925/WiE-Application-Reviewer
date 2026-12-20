@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**710 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 17:51 ET
+**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -715,8 +715,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Watchfire Signs | Software Engineering Intern | Danville, IL | Summer 2026 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://watchfiresigns.rec.pro.ukg.net/WAT1501WFSI/JobBoard/d3278620-b590-426f-899b-eb88c1096ad9/OpportunityDetail?opportunityId=b1838552-e606-4247-a3ce-2ce25d11e732) |
 | Encore | IT Application Development Intern - Summer 2027 | Schiller Park, IL | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=542e34a6-1977-4fcb-a173-6f32705efcb8) |
 | Encore | IT Data Analyst Intern | Schiller Park, IL | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=00243c22-9228-4aab-8146-9699c52b1fa0) |
-| Daikin Comfort | Data Analyst Intern | Waller, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/goo1038gomn/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=016d2b83-b435-4bb0-bb74-cb0555970a87) |
-| Welltower | Capital Project Analyst Intern | Frisco, TX |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/WEL1008WLLT/JobBoard/30969ce4-3b7e-40a6-b86c-34d3616fe0ed/OpportunityDetail?opportunityId=3e5dcdce-d089-4ad7-9650-7ea364be57a9) |
-| GTI Energy | Data Science Intern | Des Plaines, IL | Summer 2027 | No sponsorship, US work auth | \$17–\$28/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/GAS1003/JobBoard/6eb19b1f-4963-9bbd-eff5-d321e7265519/OpportunityDetail?opportunityId=52b782dd-a1b7-4a41-8bde-a39d265fc776) |
-| John Deere | Data Analytics Student Intern - Data and Analytics | Des Moines, IA, Waterloo, IA (+1) |  | No sponsorship, US work auth | \$15–\$40/hr | 2026-11-20 | [Apply](https://johndeere.eightfold.ai/careers/job/137484575742) |
-| Modern Woodmen of America | Data Analyst Intern | Rock Island, IL | Summer 2026 | No sponsorship, US work auth | \$20/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mod1003mwa/JobBoard/8990acfc-04f3-d65f-0565-a772e1a0157b/OpportunityDetail?opportunityId=f691b9ac-4ef9-479c-8338-1b7294ee6da1) |
