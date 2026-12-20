@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**461 open** · newest first · removed when closed or after 60 days · Updated 2026-12-20 03:11 ET
+**460 open** · newest first · removed when closed or after 60 days · Updated 2026-12-20 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -212,7 +212,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-01 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189210) |
 | 🔥 RTX | Associate Software Engineer 1 - CDS - Engine System Software | East Hartford, CT |  | US clearance, US citizenship | \$28–\$52/hr | 2026-12-01 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Associate-Software-Engineer-I---CDS---Engine-System-Software---Onsite_01884098) |
 | 🔥 ATA Engineering | Engineering Software Programmer | Lakewood, CO, Huntsville, AL (+1) |  | US citizenship, US person | \$41–\$60/hr | 2026-12-01 | [Apply](https://ataengineering.applytojob.com/apply/EvvzVh9qKF/Engineering-Software-Programmer) |
-| 🔥 NewsBreak | Data Infrastructure Engineer New Grad | Mountain View, CA |  |  | \$65–\$77/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006) |
 | Resultant | Junior Data Engineer - Databricks | Indianapolis, IN |  |  |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Resultant/744000164646320) |
 | 🔥 Verkada | Embedded Software Engineer New Grad | San Mateo, CA |  | Sponsors | \$58–\$67/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5298961007) |
 | Sparksoft | Junior Software Engineer | Columbia, MD |  |  | \$29–\$31/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007) |

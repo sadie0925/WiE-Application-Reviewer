@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**719 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 03:11 ET
+**718 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -15,7 +15,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Uber | Software Engineer Intern | Seattle, WA, Sunnyvale, CA |  |  |  | 2026-12-18 | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) |
 | 🔥 Redwood Research | Empirical Research Intern | Berkeley, CA |  |  | \$100/hr | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true) |
 | 🔥 Cisco | Software Engineer Full Stack / Backend 1 Intern | San Jose, CA | Summer 2027 |  | \$21–\$89/hr | 2026-12-18 | [Apply](https://careers.cisco.com/global/en/job/2025924) |
-| 🔥 Cisco | Software Engineer Full Stack / Backend 1 Intern | Research Triangle Park, Durham, NC, Milpitas, CA (+1) | Summer 2027 |  | \$21–\$89/hr | 2026-12-18 | [Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) |
 | 🔥 Tesla | Software Engineer Intern - Vehicle UI Development | Palo Alto, CA | Summer 2027 |  |  | 2026-12-18 | [Apply](https://www.tesla.com/careers/search/job/283995) |
 | 🔥 Tesla | Software Engineer Intern - Robotaxi Experience | Palo Alto, CA | Summer 2027 |  |  | 2026-12-18 | [Apply](https://www.tesla.com/careers/search/job/293427) |
 | 🔥 Tesla | Software Engineer Intern - Linux Update Systems | Palo Alto, CA | Summer 2027 |  |  | 2026-12-18 | [Apply](https://www.tesla.com/careers/search/job/293388) |

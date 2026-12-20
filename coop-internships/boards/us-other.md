@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**242 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 03:11 ET
+**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -59,7 +59,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Meta | Optical Engineer Intern - AR Display Engines | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/3579602805553049) |
 | Major League Baseball | Baseball Operations Intern - Development & Analysis | Cleveland, OH | Summer 2027 |  | \$24/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
 | Infleqtion | Test Automation Engineer Intern | Louisville, CO | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) |
-| Infleqtion | Quantum Physicist Intern | Madison, WI | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/084601DB2C/apply) |
 | Infleqtion | QGG Intern | Louisville, KY | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/7AB448C2A1/apply) |
 | Twenty-Six Defense | Electrical Engineer Intern | Roanoke, VA | Summer 2027 | US clearance |  | 2026-12-15 | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753) |
 | Infleqtion | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL (+1) | Summer 2027 |  | \$25–\$35/hr | 2026-12-14 | [Apply](https://apply.workable.com/coldquanta/j/08C5925B21/apply) |
