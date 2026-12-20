@@ -56603,40 +56603,5 @@
       "Desktop Application Development",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "a06a1856-cdbd-4ca1-a106-b34bbefe114b",
-    "company_name": "Affirm",
-    "company_url": "https://simplify.jobs/c/Affirm",
-    "title": "Analyst – Early Career - Full Stack",
-    "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792621833,
-    "date_updated": 1792621984,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$55/hr",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
   }
 ]
