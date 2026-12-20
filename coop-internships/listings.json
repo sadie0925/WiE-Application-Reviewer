@@ -467,43 +467,6 @@
     ]
   },
   {
-    "id": "424007a8-1e92-408d-be25-6e8e99672fb8",
-    "company_name": "Cisco",
-    "company_url": "https://simplify.jobs/c/Cisco",
-    "title": "Software Engineer Full Stack / Backend 1 Intern",
-    "url": "https://careers.cisco.com/global/en/job/2025924",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797636733,
-    "date_updated": 1797636793,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Associate's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$21–$89/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "51d48261-01f8-4ec1-86ff-726615139a8c",
     "company_name": "Tesla",
     "company_url": "https://simplify.jobs/c/Tesla",
@@ -11513,40 +11476,6 @@
     ]
   },
   {
-    "id": "3110c179-5239-40a6-a1e8-ba315e63e819",
-    "company_name": "Infleqtion",
-    "company_url": "https://simplify.jobs/c/Infleqtion",
-    "title": "QGG Intern",
-    "url": "https://apply.workable.com/coldquanta/j/7AB448C2A1/apply",
-    "locations": [
-      "Louisville, KY"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797312630,
-    "date_updated": 1797312921,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$25–$35/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
-    ]
-  },
-  {
     "id": "cec7d9d3-36df-4897-bc6d-17553405e2fc",
     "company_name": "Twenty-Six Defense",
     "company_url": "https://simplify.jobs/c/Twenty-Six-Defense",
@@ -21636,6 +21565,39 @@
     "detail_desc_terms": "",
     "functions": [
       "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "13b25bb9-c043-488d-bf92-dee6acd1ef7a",
+    "company_name": "Asana",
+    "company_url": "https://simplify.jobs/c/Asana",
+    "title": "Software Engineer Intern",
+    "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+    "locations": [
+      "Vancouver, BC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796934291,
+    "date_updated": 1797032164,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$53/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Software Engineering"
     ]
   },
   {
