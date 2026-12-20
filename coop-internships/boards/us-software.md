@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**718 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 04:41 ET
+**721 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 05:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -131,6 +131,7 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | Summer 2027 | US person, US work auth |  | 2026-12-16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
 | Red Bull | Data Analytics & CRM Intern - Data Analytics & CRM | Harrison, NJ | Summer 2027 |  |  | 2026-12-16 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
 | Red Bull | RBII Team Analysis Intern | Morristown, NJ | Summer 2027 |  |  | 2026-12-16 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167520410) |
+| TerraPower | AI Developer Intern | Bellevue, WA | Summer 2027 | US citizenship | \$23.15–\$40.22/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | CoServ | GIS Real Estate Intern | Corinth, TX | Summer 2027 |  |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) |
 | Barracuda Networks | Data Engineer Intern | Campbell, CA | Summer 2027 | No sponsorship | \$30–\$40/hr | 2026-12-16 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false) |
 | 🔥 TikTok | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-12-16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
@@ -179,6 +180,7 @@ Software, data, and AI co-ops and internships in the United States.
 | AMETEK | AI Automation Intern | Orange, CA, Irvine, CA |  |  |  | 2026-12-14 | [Apply](https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/?ats=successfactors) |
 | WSP | GIS Intern | Lakewood, CO |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26961) |
 | WSP | Intelligent Grid Solutions Intern | Houston, TX |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043) |
+| WSP | Data Science Intern | Exton, PA |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074) |
 | WSP | Safety Intern | Denver, CO |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084) |
 | WSP | GIS Intern | Lakewood, CO |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-28698) |
 | WSP | Advanced Energy Intern | Clifton Park, NY |  |  |  | 2026-12-14 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952) |
@@ -699,6 +701,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Southern Farm Bureau Life Insurance | Data Engineer Intern | Jackson, MS |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=87bde30a-d527-4d94-880d-db1a93afa941) |
 | Southern Farm Bureau Life Insurance | Data Governance Intern | Jackson, MS | Summer 2026 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=7107f61e-7371-4aa5-9a00-9a03e33b19bc) |
 | Calamos Investments | Application Development Intern | Naperville, IL | Summer 2026 |  | \$22/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=63353a2a-47a7-4b97-9015-c34af4213bcf) |
+| Calamos Investments | Information Technology Research Development Intern | Naperville, IL |  |  | \$25/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487) |
 | Calamos Investments | Data Engineer Intern | Naperville, IL | Summer 2027 |  | \$25/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=fcc43164-f08a-4252-aa1b-4707337a92d4) |
 | SSR | GIS Intern | Nashville, TN |  |  |  | 2026-11-20 | [Apply](https://pickleball2995.rec.pro.ukg.net/smi1011ssri/JobBoard/6c2be1d2-d622-4447-ad94-13b6b3d9d57a/OpportunityDetail?opportunityId=2892cf81-2f87-4811-9cba-04287da0d2e2) |
 | Southwest Power Pool | Market Monitoring Intern | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=053a469a-5814-43e3-aff9-af40031df83d) |
