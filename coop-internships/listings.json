@@ -51706,47 +51706,6 @@
     ]
   },
   {
-    "id": "8cf12030-dee3-49e9-baaa-ea5dfb834537",
-    "company_name": "Lucid Motors",
-    "company_url": "https://simplify.jobs/c/Lucid-Motors",
-    "title": "Infotainment Software Intern",
-    "url": "https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007",
-    "locations": [
-      "Newark, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795138046,
-    "date_updated": 1795140455,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027",
-      "Fall 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$53–$72/hr",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": true,
-    "detail_seasons": [
-      "Summer 2027",
-      "Fall 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Mobile Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "0806705f-44b1-4c91-a264-9d64f360e6b8",
     "company_name": "Lattice Semiconductor",
     "company_url": "https://simplify.jobs/c/Lattice-Semiconductor",
@@ -58280,36 +58239,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "d5d8614a-7ce0-4912-94fe-5f1e220860d4",
-    "company_name": "Garmin",
-    "company_url": "https://simplify.jobs/c/Garmin",
-    "title": "Software Engineer 1 - C++ MEC Maptech",
-    "url": "https://careers.garmin.com/jobs/20439?icims=1",
-    "locations": [
-      "Olathe, KS"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792545900,
-    "date_updated": 1793868483,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   }

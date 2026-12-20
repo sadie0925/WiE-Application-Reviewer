@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**464 open** · newest first · removed when closed or after 60 days · Updated 2026-12-19 19:41 ET
+**463 open** · newest first · removed when closed or after 60 days · Updated 2026-12-19 20:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -473,4 +473,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Affirm | Analyst – Early Career - Full Stack | Remote in USA |  | No sponsorship | \$55/hr | 2026-10-21 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8039471003) |
 | Storable | Software Development Engineer | Seattle, WA |  | No sponsorship, US work auth | \$50/hr | 2026-10-21 | [Apply](https://www.storable.com/about-us/culture/careers/?gh_jid=6230578004) |
 | Rhoda AI | Software Engineer - Rhoda Platform | Mountain View, CA |  |  |  | 2026-10-21 | [Apply](https://jobs.ashbyhq.com/rhoda-ai/36a82229-5cab-48a7-99b6-ec9007c5b460/application?embed=true) |
-| Garmin | Software Engineer 1 - C++ MEC Maptech | Olathe, KS |  |  |  | 2026-10-20 | [Apply](https://careers.garmin.com/jobs/20439?icims=1) |
