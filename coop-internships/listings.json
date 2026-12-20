@@ -56504,42 +56504,5 @@
       "Applied Machine Learning",
       "AI & Machine Learning"
     ]
-  },
-  {
-    "id": "e5234582-3d6d-4fef-b252-f20d885c21f4",
-    "company_name": "Apple",
-    "company_url": "https://simplify.jobs/c/Apple",
-    "title": "Software Engineer - SoC Level Validation Engineer",
-    "url": "https://jobs.apple.com/en-us/details/200690790",
-    "locations": [
-      "Austin, TX",
-      "Beaverton, OR",
-      "Waltham, MA",
-      "Cupertino, CA",
-      "San Diego, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792622503,
-    "date_updated": 1792622529,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$59–$89/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
-    ]
   }
 ]

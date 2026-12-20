@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**457 open** · newest first · removed when closed or after 60 days · Updated 2026-12-20 17:41 ET
+**456 open** · newest first · removed when closed or after 60 days · Updated 2026-12-20 17:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -466,4 +466,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Amazon | Robotics Embedded Software Development Engineer | North Reading, MA, Westborough, MA |  |  | \$62/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10522935/robotics-embedded-software-development-engineer) |
 | ASRC Federal | Associate Software Engineer | Moorestown, NJ |  | US clearance, US citizenship, No sponsorship |  | 2026-10-22 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30399) |
 | 🔥 Draper | Software Machine Learning Engineer - GNSS - Software Defined Radio | Cambridge, MA |  | US clearance | \$30–\$67/hr | 2026-10-21 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Mach-Learn-Engr--GNSS--Software-Defined-Radio-_JR003064) |
-| 🔥 Apple | Software Engineer - SoC Level Validation Engineer | Austin, TX, Beaverton, OR (+3) |  |  | \$59–\$89/hr | 2026-10-21 | [Apply](https://jobs.apple.com/en-us/details/200690790) |
