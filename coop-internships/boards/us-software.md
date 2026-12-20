@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**726 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 02:41 ET
+**719 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 02:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -729,10 +729,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Smule | Applied Research Scientist Intern | Salt Lake City, UT |  |  |  | 2026-11-20 | [Apply](https://smule.bamboohr.com/careers/29/) |
 | Smule | Machine Learning Engineer Intern | Salt Lake City, UT |  |  |  | 2026-11-20 | [Apply](https://smule.bamboohr.com/careers/31/) |
 | Smule | Research Engineer Intern | Salt Lake City, UT |  |  |  | 2026-11-20 | [Apply](https://smule.bamboohr.com/careers/30/) |
-| Park National Bank | Business Intelligence Intern | Newark, OH |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/par1025pnatb/JobBoard/78198a68-8e94-4f76-b970-3a27214b2ee3/OpportunityDetail?opportunityId=c0ff78ff-35ff-41dc-ac4e-e5915f9735a4) |
-| Park National Bank | Data Engineering/Data Science Intern | Newark, OH |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/par1025pnatb/JobBoard/78198a68-8e94-4f76-b970-3a27214b2ee3/OpportunityDetail?opportunityId=06b7fd8f-690d-4645-a0ff-a1900cef7bb1) |
-| Centralized Supply Chain Services | Data Quality Intern | Lenexa, KS |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/INF1006CSCSV/JobBoard/cfbf4143-cfd9-45da-b8f8-e9d4ef4379a5/OpportunityDetail?opportunityId=a2ce0cf6-5514-4817-976f-974dcc0ca215) |
-| Centralized Supply Chain Services | Engineering Intern | Lenexa, KS |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/INF1006CSCSV/JobBoard/cfbf4143-cfd9-45da-b8f8-e9d4ef4379a5/OpportunityDetail?opportunityId=37bcf213-e2be-4f42-9935-303281746ec0) |
-| CAS | Cheminformatics Scientist Intern | Columbus, OH | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=2225e962-d694-4585-a937-82c9c01b6337) |
-| CAS | Technology Intern - Databases | Columbus, OH | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=8b5cdf5c-af19-431d-b135-9f2c62c4d002) |
-| CAS | Technology Intern - Software Engineering | Columbus, OH | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f9b67716-a1c1-489e-8c95-ed52ab2ca846) |
