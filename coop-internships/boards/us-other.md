@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**255 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 18:51 ET
+**251 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -261,7 +261,3 @@ Other co-ops and internships in the United States (not software).
 | Tarana Wireless | Hardware Test Engineer Intern | Milpitas, CA | Winter/Spring 2027 |  | \$35–\$45/hr | 2026-11-19 | [Apply](https://taranawireless.applytojob.com/apply/qLnpfwLHew/Hardware-Test-Engineer-Intern) |
 | 🔥 Lucid Motors | ADAS Systems Integration Intern | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-11-19 | [Apply](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) |
 | Lawrence Livermore National Laboratory (LLNL) | Engineering Intern | Livermore, CA | Summer 2027 | US clearance, US citizenship | \$23.26–\$31.62/hr | 2026-11-19 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990016986011) |
-| Centier Bank | Marketing Analyst Intern | Merrillville, IN |  |  | \$19/hr | 2026-11-19 | [Apply](https://centier.wd501.myworkdayjobs.com/centierbankcareers/job/Merrillville-IN/Marketing-Analyst-Intern_R2999) |
-| First PREMIER Bank | Digital Innovation & Strategy Intern | Sioux Falls, SD |  |  |  | 2026-11-19 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Digital-Innovation---Strategy-Internship_R-551-1) |
-| Littelfuse | R&D Engineering Intern | Rapid City, SD | Summer 2027 |  |  | 2026-11-19 | [Apply](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Rapid-City/R-D-Engineering-Intern_JR-112833-1) |
-| The Aerospace Corporation | Electronic Components Lab Intern | El Segundo, CA |  | US clearance, US citizenship, No sponsorship | \$25–\$30/hr | 2026-11-19 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Electronic-Components-Lab-Undergrad-Intern_R017285) |

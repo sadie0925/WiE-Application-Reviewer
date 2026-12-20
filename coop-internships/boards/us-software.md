@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**745 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 18:51 ET
+**736 open** · newest first · removed when closed or after 30 days · Updated 2026-12-19 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -746,12 +746,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Melaleuca | Software Development Intern | Idaho Falls, ID | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail?opportunityId=da1623df-5176-4008-9b62-c1c59dda63bf) |
 | Southern Mississippi Trading | AI and Business Analytics Intern | Waynesboro, MS |  |  |  | 2026-11-19 | [Apply](https://southernmississippitradingllc.applytojob.com/apply/jIkpJ1ZhDo/AI-Business-Analytics-Intern) |
 | 🔥 Lucid Motors | Infotainment Software Intern | Newark, CA | Fall 2027, Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-11-19 | [Apply](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) |
-| First PREMIER Bank | Analytics Intern | Sioux Falls, SD |  |  |  | 2026-11-19 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Analytics-Internship_R-507-1) |
-| GlobalFoundries | Fab Systems Setup & Routing Intern | Essex Junction, VT | Summer 2027 |  | \$20–\$40/hr | 2026-11-19 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641) |
-| Gorbel | Front-End Web Developer Co-op | Victor, NY |  |  | \$23–\$25/hr | 2026-11-19 | [Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1) |
-| NASA Jet Propulsion Laboratory | Business Administration Intern | Pasadena, CA |  | US citizenship | \$21–\$26.50/hr | 2026-11-19 | [Apply](https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Business-Administration-Academic-Part-time-Intern_R6311) |
-| Plains All American Pipeline | Operations Management System Intern - Digital & AI Innovation | Houston, TX | Summer 2027 | No sponsorship, US work auth, Canada work auth |  | 2026-11-19 | [Apply](https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1) |
-| Sierra Space | Software Engineering Intern - Software Engineering | Madison, WI, Centennial, CO (+3) | Summer 2027 | US clearance, US citizenship, No sponsorship | \$29.75–\$38.50/hr | 2026-11-19 | [Apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1) |
-| Trener Robotics | Robotics Engineer / Lab Technician Intern | San Jose, CA |  |  |  | 2026-11-19 | [Apply](https://jobs.ashbyhq.com/trener-robotics/49c2c8a6-7016-4c54-895e-9a3a4a060a74/application?embed=true) |
-| UMB | Artificial Intelligence Intern | Kansas City, MO |  | No sponsorship, US work auth | \$16–\$24/hr | 2026-11-19 | [Apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/AI-Intern_R-9796) |
-| Ford Motor Company | Vehicle Access System Engineering Intern - Advanced EV | Allen Park, MI |  | No sponsorship, US work auth |  | 2026-11-19 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74636) |
