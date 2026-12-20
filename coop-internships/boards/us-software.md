@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**688 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:31 ET
+**677 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-20 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 | Exowatt | Physical Systems & AI Intern - Austin | Austin, TX, Miami, FL | Winter/Spring 2027 |  |  | 2026-12-19 | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
 | 🔥 Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | Summer 2027 |  |  | 2026-12-19 | [Apply](https://www.tesla.com/careers/search/job/293527) |
 | 🔥 Uber | Software Engineer Intern | Seattle, WA, Sunnyvale, CA |  |  |  | 2026-12-18 | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) |
@@ -686,15 +687,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Trimont | Research Intern | Atlanta, GA |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/TRI1039TRES/JobBoard/551314d5-926b-4475-808f-39d0e0248aed/OpportunityDetail?opportunityId=d8a1f727-d49d-4e7c-b75b-cc27c1f105e8) |
 | Bennett Thrasher | IT AI & Automation Intern | Atlanta, GA |  |  |  | 2026-11-20 | [Apply](https://btcpa.rec.pro.ukg.net/BEN1022BTLL/JobBoard/702a70c1-c1f7-4971-8626-bb99571a35a2/OpportunityDetail?opportunityId=4d519358-fb57-46be-8018-838c26e1bf4a) |
 | TCOM | Software Engineer Intern | Sioux Falls, SD |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/TCO1001TCOM/JobBoard/74e57e92-4355-44d7-8471-3c6eecfda9ef/OpportunityDetail?opportunityId=e8df2c4d-5bfd-4b2c-9dc2-d1f4713497f5) |
-| EP Wealth Advisors | Data AI Engineer Intern | Austin, TX, Torrance, CA | Summer 2027 |  | \$25/hr | 2026-11-20 | [Apply](https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply) |
-| VT Industries | Software Development Intern | Holstein, IA |  |  |  | 2026-11-20 | [Apply](https://vtindustries.rec.pro.ukg.net/VTI1500VTIN/JobBoard/674339ab-9285-4ba2-80bd-aa3503cae1b2/OpportunityDetail?opportunityId=c6ed6034-a946-447b-bc0f-46cf40fe4367) |
-| LJA Engineering | GIS Intern | Chattanooga, TN | Summer 2026 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/LJA1000LIAE/JobBoard/d412e071-8074-41d9-90fd-4429decd075e/OpportunityDetail?opportunityId=1bc56821-99e6-47f5-96f8-affcbb91c769) |
-| Werner Electric Supply | AI Intern | Appleton, WI | Summer 2027 |  | \$19/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/WER1000WERE/JobBoard/9cc9fbca-288f-4c69-99d7-b81d31b89844/OpportunityDetail?opportunityId=48ee1836-bd71-4533-a83a-a5170a0e984d) |
-| Applied Research Associates | Software Engineer Intern | Baton Rouge, LA |  | US citizenship, No sponsorship |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8) |
-| Mesirow | Software Developer Intern - IT | Chicago, IL | Summer 2027 |  | \$20/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/mes1003mfac/JobBoard/69451223-cdce-4faf-9407-23a2cd5ac83b/OpportunityDetail?opportunityId=fff73393-2657-4159-86d3-5a04f5767214) |
-| Southern Farm Bureau Life Insurance | Applications Development Intern | Jackson, MS | Summer 2026 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=65805e52-4d2d-43bb-a7bb-7c7ae1ea8f25) |
-| Southern Farm Bureau Life Insurance | Applications Development Co-op | Jackson, MS |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=c3ad5eba-757e-447a-957b-a5ab8fb34c7b) |
-| Southern Farm Bureau Life Insurance | Business Intelligence/Data Insights Intern | Jackson, MS |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=e98034f4-8629-4425-8007-7f5446ca3e39) |
-| Southern Farm Bureau Life Insurance | Data Engineer Intern | Jackson, MS | Summer 2026 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=91614058-520c-4ce3-8ac5-51b3a3b42a8f) |
-| Southern Farm Bureau Life Insurance | Data Engineer Intern | Jackson, MS |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=87bde30a-d527-4d94-880d-db1a93afa941) |
-| Southern Farm Bureau Life Insurance | Data Governance Intern | Jackson, MS | Summer 2026 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=7107f61e-7371-4aa5-9a00-9a03e33b19bc) |
