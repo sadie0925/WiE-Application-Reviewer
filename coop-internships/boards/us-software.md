@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**734 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 02:11 ET
+**732 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 02:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -742,5 +742,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Honeywell Aerospace | Software Engineer Intern | United States | Summer 2027 | US citizenship, No sponsorship | \$26–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119718) |
 | Honeywell Aerospace | Software Engineer Intern | United States | Summer 2027 | No sponsorship, US work auth | \$26–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119821) |
 | Honeywell Aerospace | Information Systems Data Science Intern | United States | Summer 2027 | US citizenship, No sponsorship | \$23–\$44.85/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120238) |
-| EFI Foundation | Research Intern/Fellow | Washington, DC | Winter/Spring 2027 | US work auth | \$20–\$27/hr | 2026-11-20 | [Apply](https://efifoundation.bamboohr.com/careers/43/) |
-| Melaleuca | Software Development Intern | Idaho Falls, ID | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail?opportunityId=da1623df-5176-4008-9b62-c1c59dda63bf) |
