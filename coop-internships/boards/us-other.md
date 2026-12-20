@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**243 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 06:31 ET
+**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -58,9 +58,7 @@ Other co-ops and internships in the United States (not software).
 | Vantage MedTech | Medical Device Electrical Engineer Intern | Olathe, KS | Summer 2026 | US work auth | \$25/hr | 2026-12-15 | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
 | 🔥 Meta | Optical Engineer Intern - AR Display Engines | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/3579602805553049) |
 | Major League Baseball | Baseball Operations Intern - Development & Analysis | Cleveland, OH | Summer 2027 |  | \$24/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
-| Infleqtion | Test Automation Engineer Intern | Louisville, CO | Summer 2027 |  | \$25–\$35/hr | 2026-12-15 | [Apply](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) |
 | Twenty-Six Defense | Electrical Engineer Intern | Roanoke, VA | Summer 2027 | US clearance |  | 2026-12-15 | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753) |
-| Infleqtion | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL (+1) | Summer 2027 |  | \$25–\$35/hr | 2026-12-14 | [Apply](https://apply.workable.com/coldquanta/j/08C5925B21/apply) |
 | AMETEK | FPGA Engineer Intern | San Diego, CA |  |  | \$26–\$30/hr | 2026-12-14 | [Apply](https://jobs.ametek.com/job/San-Diego-FPGA-Engineering-Intern-CA-92121/1457438700/?ats=successfactors) |
 | AMETEK | Electrical Engineer Intern | Franklin, MA |  |  |  | 2026-12-14 | [Apply](https://jobs.ametek.com/job/Franklin-Electrical-Engineering-Intern-MA-02038/1458447100/?ats=successfactors) |
 | Carnival Corporation | Ecommerce Product Intern | Fort Lauderdale, FL | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
