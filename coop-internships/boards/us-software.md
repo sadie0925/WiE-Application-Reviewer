@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**717 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 05:51 ET
+**716 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 06:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -726,4 +726,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Resultant | Data & Analytics Consultant Intern | Indianapolis, IN | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://jobs.smartrecruiters.com/Resultant/744000162782371) |
 | 🔥 Lucid Motors | AI/ML Intern - Vehicle Infotainment - Summer 2027 | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-11-20 | [Apply](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
 | The SilverLogic | AI Engineer/Consultant Intern | Boca Raton, FL |  |  |  | 2026-11-20 | [Apply](https://silverlogic.bamboohr.com/careers/36/) |
-| Wurl | Data Engineer Intern | Remote in USA |  |  | \$30/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/wurljobs/jobs/4731130006) |
