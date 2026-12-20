@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**463 open** · newest first · removed when closed or after 60 days · Updated 2026-12-19 21:41 ET
+**461 open** · newest first · removed when closed or after 60 days · Updated 2026-12-20 01:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -471,5 +471,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Twitch | Software Engineer 1 | Seattle, WA |  |  | \$53–\$77/hr | 2026-10-21 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8906750002) |
 | 🔥 Graham Capital Management | Trading Technology Software Developer | Norwalk, CT |  |  | \$48–\$77/hr | 2026-10-21 | [Apply](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4745292005) |
 | 🔥 Affirm | Analyst – Early Career - Full Stack | Remote in USA |  | No sponsorship | \$55/hr | 2026-10-21 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8039471003) |
-| Storable | Software Development Engineer | Seattle, WA |  | No sponsorship, US work auth | \$50/hr | 2026-10-21 | [Apply](https://www.storable.com/about-us/culture/careers/?gh_jid=6230578004) |
-| Rhoda AI | Software Engineer - Rhoda Platform | Mountain View, CA |  |  |  | 2026-10-21 | [Apply](https://jobs.ashbyhq.com/rhoda-ai/36a82229-5cab-48a7-99b6-ec9007c5b460/application?embed=true) |
