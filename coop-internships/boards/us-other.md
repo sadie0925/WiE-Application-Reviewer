@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:21 ET
+**233 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -243,5 +243,3 @@ Other co-ops and internships in the United States (not software).
 | Etched | Signal Integrity and Power Integrity Intern | San Jose, CA | Summer 2027 |  |  | 2026-11-20 | [Apply](https://jobs.ashbyhq.com/etched/45639738-0414-43e2-a5e7-b4acc928d62d/application?embed=true) |
 | 🔥 RosaicLabs | CPU Architecture & Performance Engineer Intern | Austin, TX, Santa Clara, CA |  |  | \$30–\$55/hr | 2026-11-20 | [Apply](https://jobs.lever.co/rosaiclabs/5c1436d6-6bb3-4978-8e3e-bdd103cbbcab/apply) |
 | Skyworks | Radio Frequency Application Co-op | Woburn, MA | Summer 2027 |  | \$23–\$49/hr | 2026-11-20 | [Apply](https://careers.skyworksinc.com/job/Woburn-RF-Application-SummerFall-Co-op-MA-01801/1452636200/?ats=successfactors) |
-| Calamos Investments | IT Architecture & Sales Systems Intern | Naperville, IL |  |  | \$25/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=d9cbb719-b68a-42b7-b40d-d8bf44caec64) |
-| Würth Elektronik | Lab Test Engineer Intern | Plano, TX |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/wur1001wgna/JobBoard/e869ce68-a921-45eb-9467-2c7d2f5970a6/OpportunityDetail?opportunityId=2b9b8743-fa69-4c19-af25-d087061762ae) |
