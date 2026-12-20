@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:11 ET
+**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -245,9 +245,3 @@ Other co-ops and internships in the United States (not software).
 | Skyworks | Radio Frequency Application Co-op | Woburn, MA | Summer 2027 |  | \$23–\$49/hr | 2026-11-20 | [Apply](https://careers.skyworksinc.com/job/Woburn-RF-Application-SummerFall-Co-op-MA-01801/1452636200/?ats=successfactors) |
 | Calamos Investments | IT Architecture & Sales Systems Intern | Naperville, IL |  |  | \$25/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=d9cbb719-b68a-42b7-b40d-d8bf44caec64) |
 | Würth Elektronik | Lab Test Engineer Intern | Plano, TX |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/wur1001wgna/JobBoard/e869ce68-a921-45eb-9467-2c7d2f5970a6/OpportunityDetail?opportunityId=2b9b8743-fa69-4c19-af25-d087061762ae) |
-| Jewelers Mutual Group | Product Intern | Neenah, WI | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=73e636fd-4bf6-45be-9b83-3f5d3a9315ea) |
-| Koch Industries | Electrical Engineer Intern | Grafton, MA |  |  | \$23–\$28/hr | 2026-11-20 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/198114) |
-| Avista | Fleet Operations Data Intern - Multiple Teams | Spokane, WA |  |  | \$19.51–\$32.13/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/avi1000amast/JobBoard/362abf68-95c3-4b17-a39d-76a6efe5ff18/OpportunityDetail?opportunityId=99b68bca-853c-4512-a758-80fa46bf30b5) |
-| SIG SAUER | Electrical Engineer Intern | Exeter, NH | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=17fa465e-b4ef-4e7e-bbcb-d55fe5bddb1e) |
-| SIG SAUER | Electrical/Computer Engineering Intern - Uncrewed Systems | Sanford, NC | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=3af1fb9e-2e3d-4fd9-89f0-d2b9bc090053) |
-| Watchfire Signs | Electrical Engineer Intern | Danville, IL | Summer 2026 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://watchfiresigns.rec.pro.ukg.net/WAT1501WFSI/JobBoard/d3278620-b590-426f-899b-eb88c1096ad9/OpportunityDetail?opportunityId=b1767d7f-6f93-4aaf-b6cd-f7835e4d032d) |

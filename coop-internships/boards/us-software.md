@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:11 ET
+**694 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -704,14 +704,3 @@ Software, data, and AI co-ops and internships in the United States.
 | SSR | GIS Intern | Nashville, TN |  |  |  | 2026-11-20 | [Apply](https://pickleball2995.rec.pro.ukg.net/smi1011ssri/JobBoard/6c2be1d2-d622-4447-ad94-13b6b3d9d57a/OpportunityDetail?opportunityId=2892cf81-2f87-4811-9cba-04287da0d2e2) |
 | Southwest Power Pool | Market Monitoring Intern | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=053a469a-5814-43e3-aff9-af40031df83d) |
 | Southwest Power Pool | Operations Developer Intern | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=51168e8a-cd42-4169-9c50-0019367a9d83) |
-| 🔥 Amazon | Design Technologist Intern | Seattle, WA, United States | Summer 2026 |  | \$41/hr | 2026-11-20 | [Apply](https://amazon.jobs/en/jobs/10610836/design-technologist-intern-fy2027-summer) |
-| Jewelers Mutual Group | Behavioral Analytics Intern | Raleigh, NC | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=ee5ca626-0eea-4cb4-95ce-735ab0ebca6e) |
-| Ralliant | Software Design Engineer Intern | Beaverton, OR | Summer 2027 | US citizenship |  | 2026-11-20 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154) |
-| Ralliant | Software Engineering Intern - AI Building | Beaverton, OR | Summer 2027 |  |  | 2026-11-20 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324) |
-| Jewelers Mutual Group | Business Intelligence Intern | Neenah, WI | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=58e2b100-19b0-4b86-9204-6e04fc06943f) |
-| Jewelers Mutual Group | Data Science Intern | Neenah, WI | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=31935864-401f-416a-9671-92af3d294895) |
-| AFL | Business Intelligence Co-op | Duncan, SC | Winter/Spring 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=33f4e729-d1f6-4137-a95a-4ac8b27a9453) |
-| AFL | Web Design/Development Intern | Duncan, SC | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80) |
-| Watchfire Signs | Software Engineering Intern | Danville, IL | Summer 2026 | No sponsorship, US work auth |  | 2026-11-20 | [Apply](https://watchfiresigns.rec.pro.ukg.net/WAT1501WFSI/JobBoard/d3278620-b590-426f-899b-eb88c1096ad9/OpportunityDetail?opportunityId=b1838552-e606-4247-a3ce-2ce25d11e732) |
-| Encore | IT Application Development Intern - Summer 2027 | Schiller Park, IL | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=542e34a6-1977-4fcb-a173-6f32705efcb8) |
-| Encore | IT Data Analyst Intern | Schiller Park, IL | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=00243c22-9228-4aab-8146-9699c52b1fa0) |
