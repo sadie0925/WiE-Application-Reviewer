@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**711 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 16:11 ET
+**710 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 16:39 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -423,7 +423,6 @@ Software, data, and AI co-ops and internships in the United States.
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989) |
 | Parspec | Application Engineer Intern | San Mateo, CA | Summer 2027 |  |  | 2026-12-06 | [Apply](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application?embed=true) |
-| PNC Financial Services | Data, Modeling, and Analytics Intern - Modeling | Tysons, VA, Pittsburgh, PA (+1) | Summer 2027 | No sponsorship | \$18–\$35/hr | 2026-12-06 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1) |
 | Proofpoint | Software Engineer Intern | Toronto, ON, Canada, Pittsburgh, PA (+1) | Summer 2027 |  |  | 2026-12-06 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) |
 | Underwriters Laboratories | Data Science Intern | Remote in USA | Summer 2027 |  |  | 2026-12-06 | [Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) |
 | RTX | Statistics & Data Analytics Intern | East Hartford, CT | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-05 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) |
