@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**460 open** · newest first · removed when closed or after 60 days · Updated 2026-12-20 10:51 ET
+**461 open** · newest first · removed when closed or after 60 days · Updated 2026-12-20 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Oracle | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN |  | No sponsorship | \$36–\$71/hr | 2026-12-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594) |
 | 🔥 Apple | Systems Software Engineer | San Diego, CA |  |  | \$53–\$89/hr | 2026-12-18 | [Apply](https://jobs.apple.com/en-us/details/200700499) |
 | General Dynamics Information Technology | AI Engineer Associate | Falls Church, VA |  | US clearance, US citizenship, No sponsorship | \$46/hr | 2026-12-18 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) |
 | GM Financial | Software Development Engineer 1 - Multiple Teams | Irving, TX |  | No sponsorship |  | 2026-12-18 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498) |

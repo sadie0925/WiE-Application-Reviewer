@@ -1,5 +1,35 @@
 [
   {
+    "id": "385fd0f8-e3ce-4283-a3d2-9aacbd7c6ef9",
+    "company_name": "Oracle",
+    "company_url": "https://simplify.jobs/c/Oracle",
+    "title": "Oracle NetSuite Cash & Treasury - Application Software Engineer 2",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797782082,
+    "date_updated": 1797782234,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$36–$71/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "a5cb8f45-0faa-41ca-9868-b2fe30f4acf0",
     "company_name": "iA Financial Group",
     "company_url": "https://simplify.jobs/c/IA-Financial-Group",
