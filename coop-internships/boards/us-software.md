@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**677 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:41 ET
+**676 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -686,4 +686,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Great Southern Wood Preserving | Engineering Intern - Data Analyst | Abbeville, AL | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1) |
 | Trimont | Research Intern | Atlanta, GA |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/TRI1039TRES/JobBoard/551314d5-926b-4475-808f-39d0e0248aed/OpportunityDetail?opportunityId=d8a1f727-d49d-4e7c-b75b-cc27c1f105e8) |
 | Bennett Thrasher | IT AI & Automation Intern | Atlanta, GA |  |  |  | 2026-11-20 | [Apply](https://btcpa.rec.pro.ukg.net/BEN1022BTLL/JobBoard/702a70c1-c1f7-4971-8626-bb99571a35a2/OpportunityDetail?opportunityId=4d519358-fb57-46be-8018-838c26e1bf4a) |
-| TCOM | Software Engineer Intern | Sioux Falls, SD |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/TCO1001TCOM/JobBoard/74e57e92-4355-44d7-8471-3c6eecfda9ef/OpportunityDetail?opportunityId=e8df2c4d-5bfd-4b2c-9dc2-d1f4713497f5) |

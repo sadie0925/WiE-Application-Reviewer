@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**233 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:41 ET
+**231 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -241,5 +241,3 @@ Other co-ops and internships in the United States (not software).
 | Illumio | Technical Product Management Intern | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$37/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af/application?embed=true) |
 | Micron Technology | DRAM Product Engineering Intern | Manassas, VA |  |  | \$34.89–\$46.52/hr | 2026-11-22 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/DRAM-PE-Intern_JR117440) |
 | Etched | Signal Integrity and Power Integrity Intern | San Jose, CA | Summer 2027 |  |  | 2026-11-20 | [Apply](https://jobs.ashbyhq.com/etched/45639738-0414-43e2-a5e7-b4acc928d62d/application?embed=true) |
-| 🔥 RosaicLabs | CPU Architecture & Performance Engineer Intern | Austin, TX, Santa Clara, CA |  |  | \$30–\$55/hr | 2026-11-20 | [Apply](https://jobs.lever.co/rosaiclabs/5c1436d6-6bb3-4978-8e3e-bdd103cbbcab/apply) |
-| Skyworks | Radio Frequency Application Co-op | Woburn, MA | Summer 2027 |  | \$23–\$49/hr | 2026-11-20 | [Apply](https://careers.skyworksinc.com/job/Woburn-RF-Application-SummerFall-Co-op-MA-01801/1452636200/?ats=successfactors) |
