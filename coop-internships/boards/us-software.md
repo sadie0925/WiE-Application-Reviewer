@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**713 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 12:11 ET
+**712 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 12:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -722,4 +722,3 @@ Software, data, and AI co-ops and internships in the United States.
 | John Deere | Data Analytics Student Intern - Data and Analytics | Des Moines, IA, Waterloo, IA (+1) |  | No sponsorship, US work auth | \$15–\$40/hr | 2026-11-20 | [Apply](https://johndeere.eightfold.ai/careers/job/137484575742) |
 | Modern Woodmen of America | Data Analyst Intern | Rock Island, IL | Summer 2026 | No sponsorship, US work auth | \$20/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mod1003mwa/JobBoard/8990acfc-04f3-d65f-0565-a772e1a0157b/OpportunityDetail?opportunityId=f691b9ac-4ef9-479c-8338-1b7294ee6da1) |
 | Constellation Energy | Powerfolio Data Analyst Intern | Houston, TX | Summer 2027 |  |  | 2026-11-20 | [Apply](https://jobs.constellationenergy.com/jobs/143909?icims=1&lang=en-us) |
-| 🔥 Rivian | Software Engineer Intern - AI Platform, Autonomy | Palo Alto, CA | Summer 2027 |  | \$33–\$51/hr | 2026-11-20 | [Apply](https://careers.rivian.com/jobs/37339?icims=1&lang=en-us) |
