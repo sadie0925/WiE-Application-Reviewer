@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**454 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 08:41 ET
+**453 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 09:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -463,4 +463,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 SpaceX | Software Engineer - Linux Kernel - Starlink | Redmond, WA |  | US citizenship, US person | \$60–\$96/hr | 2026-10-22 | [Apply](https://boards.greenhouse.io/spacex/jobs/8852114002) |
 | 🔥 SpaceX | Software Engineer, Linux Kernel - Linux Kernel | Bellevue, WA |  | US citizenship, US person, No sponsorship | \$60–\$96/hr | 2026-10-22 | [Apply](https://boards.greenhouse.io/spacex/jobs/8852121002) |
 | 🔥 Rendezvous Robotics | Flight Software Engineer – Early Career | Golden, CO |  | US citizenship, US person | \$41–\$55/hr | 2026-10-22 | [Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4464270009) |
-| Aerotech | Software Engineer - Embedded Development | Pittsburgh, PA |  | No sponsorship, US work auth |  | 2026-10-22 | [Apply](https://aerotech.applytojob.com/apply/qvl9WUuH2i/Software-Engineer-Embedded-Development) |
