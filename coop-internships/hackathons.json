@@ -119,6 +119,19 @@
     "source": "mlh"
   },
   {
+    "name": "DragonHacks",
+    "location": "Philadelphia, Pennsylvania",
+    "url": "https://dragonhacks.xyz",
+    "starts_at": "2027-01-16T01:11:11Z",
+    "ends_at": "2027-01-17T20:00:00Z",
+    "deadline_at": "",
+    "deadline_kind": "",
+    "when": "JAN 16 - 17",
+    "status": "Upcoming",
+    "tier": "major",
+    "source": "mlh"
+  },
+  {
     "name": "DataHacks",
     "location": "La Jolla, California",
     "url": "https://datahacks.ds3ucsd.com",

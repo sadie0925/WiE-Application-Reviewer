@@ -2,7 +2,7 @@
 
 Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline** is when applications close (blank if the organizer hasn't posted one). Events are removed once applications close or the event starts.
 
-**20 upcoming** · 1 Waterloo · 19 other Canada/US · Updated 2026-12-21 15:41 ET
+**21 upcoming** · 1 Waterloo · 20 other Canada/US · Updated 2026-12-21 16:31 ET
 
 [All boards](../README.md)
 
@@ -24,6 +24,7 @@ Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline*
 | Cruzhacks | Santa Cruz, California | 2027-01-15 |  | [Open](https://cruzhacks.com) |
 | UofTHacks | Toronto, Ontario | 2027-01-15 |  | [Open](https://uofthacks.com/) |
 | uOttaHack 9 | Ottawa, Ontario  | 2027-01-15 |  | [Open](https://2027.uottahack.ca/) |
+| DragonHacks | Philadelphia, Pennsylvania | 2027-01-15 |  | [Open](https://dragonhacks.xyz) |
 | DataHacks | La Jolla, California | 2027-01-16 |  | [Open](https://datahacks.ds3ucsd.com) |
 | McHacks 14 | Montreal, Quebec | 2027-01-16 |  | [Open](https://mchacks.ca/) |
 | HackBI X | Alexandria, Virginia | 2027-01-16 |  | [Open](https://hackbi.org/) |
