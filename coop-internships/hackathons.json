@@ -1,18 +1,31 @@
 [
   {
+    "name": "CXC - Waterloo's Largest AI Hackathon",
+    "location": "University of Waterloo",
+    "url": "https://cxc.uwdatascience.ca",
+    "starts_at": "2027-02-01T00:00:00-05:00",
+    "ends_at": "",
     "deadline_at": "",
     "deadline_kind": "",
-    "ends_at": "",
-    "location": "University of Waterloo",
+    "when": "February 2027",
     "month_only": true,
-    "name": "CXC - Waterloo's Largest AI Hackathon",
-    "organizer": "UW Data Science Club",
-    "source": "club-linktree",
-    "starts_at": "2027-02-01T00:00:00-05:00",
     "status": "Upcoming",
     "tier": "uw",
-    "url": "https://cxc.uwdatascience.ca",
-    "when": "February 2027"
+    "source": "club-linktree",
+    "organizer": "UW Data Science Club"
+  },
+  {
+    "name": "BrébeufHx 10.0",
+    "location": "Montreal, Quebec",
+    "url": "https://brebeufhackathon.com/",
+    "starts_at": "2027-01-08T21:30:00Z",
+    "ends_at": "2027-01-09T23:30:00Z",
+    "deadline_at": "",
+    "deadline_kind": "",
+    "when": "JAN 08 - 09",
+    "status": "Upcoming",
+    "tier": "major",
+    "source": "mlh"
   },
   {
     "name": "Hack Canada 2027",
@@ -244,19 +257,6 @@
     "deadline_at": "",
     "deadline_kind": "",
     "when": "JAN 29 - 31",
-    "status": "Upcoming",
-    "tier": "major",
-    "source": "mlh"
-  },
-  {
-    "name": "RoseHack",
-    "location": "Riverside, California",
-    "url": "https://rosehackucr.com/",
-    "starts_at": "2027-01-30T13:00:00Z",
-    "ends_at": "2027-01-31T23:59:59Z",
-    "deadline_at": "",
-    "deadline_kind": "",
-    "when": "JAN 30 - 31",
     "status": "Upcoming",
     "tier": "major",
     "source": "mlh"
