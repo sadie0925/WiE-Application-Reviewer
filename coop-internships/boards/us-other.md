@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**231 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 12:41 ET
+**230 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -51,7 +51,6 @@ Other co-ops and internships in the United States (not software).
 | General Dynamics Mission Systems | Electrical Engineer Intern | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$37–\$42/hr | 2026-12-15 | [Apply](https://careers-gdms.icims.com/jobs/75676/job?mobile=true&needsRedirect=false) |
 | 🔥 NVIDIA | Technical Marketing Engineer Intern | United States | Summer 2027 |  | \$20–\$71/hr | 2026-12-15 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938) |
 | 🔥 Meta | Optical Engineer Intern - Display Systems Engineering | Redmond, WA |  |  |  | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/1468763265366666) |
-| nLIGHT | Electrical Engineering Intern | Camas, WA | Summer 2027 | US citizenship, US person, No sponsorship | \$26–\$28/hr | 2026-12-15 | [Apply](https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false) |
 | Nokia | TRX Engineer Co-op | Dallas, TX | Winter/Spring 2027 |  | \$20.10–\$36.80/hr | 2026-12-15 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616) |
 | Neptune Medical | FPGA and Embedded Vision Engineer Co-op | Burlingame, CA | Winter/Spring 2027 |  | \$38–\$50/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005) |
 | Pacific Northwest National Laboratory | NSIP Undergraduate Intern - Physical Detection Systems & Deployment | Seattle, WA, Richland, WA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$17.13–\$27.02/hr | 2026-12-15 | [Apply](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us) |

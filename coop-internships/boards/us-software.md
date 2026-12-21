@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**669 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 12:41 ET
+**667 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -230,7 +230,6 @@ Software, data, and AI co-ops and internships in the United States.
 | City of Greeley | AI Development and Testing Intern 2-3 | Greeley, CO |  |  | \$18.40–\$25/hr | 2026-12-14 | [Apply](https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857) |
 | BioMarin | AI Data Scientist Intern | Remote in USA | Summer 2027 |  | \$24–\$50/hr | 2026-12-14 | [Apply](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false) |
 | Tampa International Forest Products | AI & Business Systems Development Intern | Tampa, FL |  |  |  | 2026-12-14 | [Apply](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) |
-| Quest Analytics | Data Engineer Intern - Summer 2027 | Overland Park, KS | Summer 2027 | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply) |
 | Medpace | Data Engineer Intern | Cincinnati, OH | Summer 2027 |  |  | 2026-12-14 | [Apply](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us) |
 | Johns Hopkins Applied Physics Laboratory | Quantum Computing Research Intern | Laurel, MD | Summer 2027 | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us) |
 | Airbus | Engineering Applications Developer Intern | Wichita, KS |  | No sponsorship, US work auth |  | 2026-12-13 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) |
@@ -472,7 +471,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Solidigm | AI Software Engineer Intern | Longmont, CO |  |  | \$32/hr | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000165085689) |
 | First Citizens BancShares | Model Risk/Validation Intern - Model Risk Management/Validation | Raleigh, NC | Summer 2027 |  |  | 2026-12-03 | [Apply](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) |
 | Arkansas Blue Cross | Data Engineer Intern | Little Rock, AR | Summer 2027 |  | \$16–\$18/hr | 2026-12-02 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) |
-| Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
 | Environmental Defense Fund | Flood Resilience Intern | New Orleans, LA, Remote in USA | Summer 2027 |  | \$18/hr | 2026-12-02 | [Apply](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801) |
 | General Dynamics Information Technology | Technical Writer / Data Analytics Analyst Intern | Bossier City, LA | Summer 2027 | US citizenship, No sponsorship | \$18.22–\$24.15/hr | 2026-12-02 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170) |
 | General Dynamics Mission Systems | Data Engineering and Analytics Intern | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$29.25/hr | 2026-12-02 | [Apply](https://careers-gdms.icims.com/jobs/78113/job?mobile=true&needsRedirect=false) |
