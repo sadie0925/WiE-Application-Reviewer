@@ -54433,37 +54433,5 @@
       "Embedded Engineering",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "f970364b-ba46-4607-8459-05ce7311e1b5",
-    "company_name": "Amazon",
-    "company_url": "https://simplify.jobs/c/Amazon",
-    "title": "Robotics Embedded Software Development Engineer",
-    "url": "https://amazon.jobs/en/jobs/10522935/robotics-embedded-software-development-engineer",
-    "locations": [
-      "North Reading, MA",
-      "Westborough, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792649751,
-    "date_updated": 1792649924,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$62/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
   }
 ]

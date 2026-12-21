@@ -8538,7 +8538,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797833426,
+"page_checked": 1797834028,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -13766,11 +13766,11 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1797811835,
+"page_checked": 1797834028,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 28,
+"page_tries": 29,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -15795,7 +15795,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797833426,
+"page_checked": 1797834028,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -18434,7 +18434,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797833426,
+"page_checked": 1797834028,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20356,7 +20356,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797833426,
+"page_checked": 1797834028,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -32707,7 +32707,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797833426,
+"page_checked": 1797834028,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -35772,26 +35772,6 @@
 "Winter 2027"
 ],
 "sponsors_h1b": false,
-"v": 4
-},
-"f970364b-ba46-4607-8459-05ce7311e1b5": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796874356,
-"functions": [
-"Embedded Engineering",
-"Software Engineering"
-],
-"page_checked": 1796875826,
-"page_pay": "$62/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$62/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": null,
 "v": 4
 },
 "f99113e1-f288-4983-b8bd-49e4b32664be": {
