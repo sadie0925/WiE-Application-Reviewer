@@ -1,5 +1,232 @@
 [
   {
+    "id": "6ba2912d-8625-48b9-ae53-ac85fd6a6d59",
+    "company_name": "Tesla",
+    "company_url": "https://simplify.jobs/c/Tesla",
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://www.tesla.com/careers/search/job/293546",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797882271,
+    "date_updated": 1797882339,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "edfda659-124a-4204-9b83-4520d98dc2ba",
+    "company_name": "SportsMed Physical Therapy",
+    "company_url": "https://simplify.jobs/c/SportsMed-Physical-Therapy",
+    "title": "Data & Reporting Analyst Intern",
+    "url": "https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply",
+    "locations": [
+      "Glen Rock, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797882097,
+    "date_updated": 1797882172,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$27–$30/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "00f745db-8d23-438c-9a96-300500538297",
+    "company_name": "Tastylive",
+    "company_url": "https://simplify.jobs/c/Tastylive",
+    "title": "Junior Software Engineer",
+    "url": "https://job-boards.greenhouse.io/tastylive/jobs/6303684004",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797881676,
+    "date_updated": 1797882689,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$43–$55/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "a53a0a6c-340c-4412-b269-dfcc7d3edae2",
+    "company_name": "tastytrade",
+    "company_url": "https://simplify.jobs/c/Tastytrade",
+    "title": "Junior Software Engineer",
+    "url": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797881674,
+    "date_updated": 1797883088,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$43–$55/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "b4f52e3b-9a54-4ce0-bbb1-d59d075d0962",
+    "company_name": "The Wonderful Company",
+    "company_url": "https://simplify.jobs/c/The-Wonderful-Company",
+    "title": "CSR Intern - Health and Wellness Data and Analytics",
+    "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968",
+    "locations": [
+      "Shafter, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797881446,
+    "date_updated": 1797881806,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$19/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "3da26818-1a48-4c7d-b9fa-43aa62f2eb58",
+    "company_name": "CenturyLink",
+    "company_url": "https://simplify.jobs/c/CenturyLink",
+    "title": "Software Engineer 2",
+    "url": "https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797881376,
+    "date_updated": 1797881470,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$32–$43/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "f73cca89-9c40-48ab-8aa4-7b5236ab70b5",
+    "company_name": "CenturyLink",
+    "company_url": "https://simplify.jobs/c/CenturyLink",
+    "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
+    "url": "https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797881376,
+    "date_updated": 1797881469,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$32–$43/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "a1c24723-2ba8-44cf-99e7-69e7c0cc8523",
     "company_name": "PURIS",
     "company_url": "https://simplify.jobs/c/PURIS",
@@ -140,6 +367,114 @@
     ]
   },
   {
+    "id": "a166b813-81bc-4e1d-ac14-cb827b65978b",
+    "company_name": "Henry Ford Health",
+    "company_url": "https://simplify.jobs/c/Henry-Ford-Health",
+    "title": "College Intern Data Analytics",
+    "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686",
+    "locations": [
+      "Troy, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797876726,
+    "date_updated": 1797882150,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "faf608e8-3f9e-446c-94c5-aeb8a6db9995",
+    "company_name": "Henry Ford Health",
+    "company_url": "https://simplify.jobs/c/Henry-Ford-Health",
+    "title": "Product Operations Intern - Government Products",
+    "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436",
+    "locations": [
+      "Remote in USA",
+      "Troy, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797874386,
+    "date_updated": 1797882149,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "401b8778-b65a-4b91-a0dd-a26190244dad",
+    "company_name": "Motional",
+    "company_url": "https://simplify.jobs/c/Motional",
+    "title": "2027 Engineer Intern - Infrastructure, Onboard Operating System",
+    "url": "https://motional.com/open-positions/?gh_jid=8240616003#/8240616003",
+    "locations": [
+      "Boston, MA",
+      "Pittsburgh, PA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797872097,
+    "date_updated": 1797881988,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
+  },
+  {
     "id": "6dc0a0e8-53c0-41df-a270-c5d405da82d1",
     "company_name": "Westinghouse Electric Company",
     "company_url": "https://simplify.jobs/c/Westinghouse-Electric-Company",
@@ -207,6 +542,40 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "fa3ce49f-ef89-46cd-8204-bb9c672ef46d",
+    "company_name": "Kelvion",
+    "company_url": "https://simplify.jobs/c/Kelvion",
+    "title": "People Analytics Intern",
+    "url": "https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949",
+    "locations": [
+      "Catoosa, OK"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797868413,
+    "date_updated": 1797883021,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
     ]
   },
   {
@@ -498,6 +867,40 @@
     ]
   },
   {
+    "id": "912f8dfd-8fee-4a12-8ff3-cae7718ecec5",
+    "company_name": "ASML",
+    "company_url": "https://simplify.jobs/c/ASML",
+    "title": "Algorithm Apps Engineer Intern",
+    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797811200,
+    "date_updated": 1797883060,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "aec81702-3c69-42aa-8d18-d847c755ec19",
     "company_name": "Copart",
     "company_url": "https://simplify.jobs/c/Copart",
@@ -642,6 +1045,43 @@
     ]
   },
   {
+    "id": "f060c63e-ef9c-48b0-8255-783d27279ad9",
+    "company_name": "Jonas Software",
+    "company_url": "https://simplify.jobs/c/Jonas-Software",
+    "title": "AI Software Engineer Intern",
+    "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
+    "locations": [
+      "Markham, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797811200,
+    "date_updated": 1797881598,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "bdd75a77-6d20-49b1-919b-e56d1602efa4",
     "company_name": "Keyera",
     "company_url": "https://simplify.jobs/c/Keyera",
@@ -673,6 +1113,98 @@
     "functions": [
       "Data Analysis",
       "Data & Analytics"
+    ]
+  },
+  {
+    "id": "8e62e238-1dff-487c-b792-5ab6cac7b99a",
+    "company_name": "Royal Bank of Canada",
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "title": "Credit Modeling Intern - Credit Modeling & Methodology",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797811200,
+    "date_updated": 1797881432,
+    "category": "Quant",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Quantitative Finance",
+      "Quantitative Risk"
+    ]
+  },
+  {
+    "id": "7104859a-80dc-4601-8224-e62bd8616757",
+    "company_name": "Royal Bank of Canada",
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "title": "Data Engineer New Grad",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797811200,
+    "date_updated": 1797883061,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "bb608cf4-eb86-4168-8c92-f6089b9f9ea6",
+    "company_name": "Royal Bank of Canada",
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "title": "Machine Learning Software Engineer New Grad",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033",
+    "locations": [
+      "Montreal, QC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797811200,
+    "date_updated": 1797883061,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
     ]
   },
   {
@@ -744,6 +1276,34 @@
     ]
   },
   {
+    "id": "798f3950-6df1-439f-a2a4-ed815c89e2b3",
+    "company_name": "Royal Bank of Canada",
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "title": "Software Engineer New Grad",
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Software-Engineer---New-Grad_R-0000195493",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797811200,
+    "date_updated": 1797883063,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "f67c0acf-97b3-4183-90bb-1cae790e81e3",
     "company_name": "RTX",
     "company_url": "https://simplify.jobs/c/RTX",
@@ -776,6 +1336,84 @@
     "functions": [
       "Backend Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "ec8f1998-d05d-44ab-b189-9a32593a651a",
+    "company_name": "Santander",
+    "company_url": "https://simplify.jobs/c/Santander",
+    "title": "Digital Product Management Intern",
+    "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797811200,
+    "date_updated": 1797882705,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "962d93b8-178b-45c1-bf3a-0855ed093a4f",
+    "company_name": "Santander",
+    "company_url": "https://simplify.jobs/c/Santander",
+    "title": "Risk Model Development Intern",
+    "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797811200,
+    "date_updated": 1797882703,
+    "category": "Quant",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Quantitative Finance",
+      "Quantitative Risk"
     ]
   },
   {
@@ -51708,6 +52346,37 @@
     "detail_desc_terms": "",
     "functions": [
       "Desktop Application Development",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "d443fe25-1d32-477b-ac73-07787d1cc05a",
+    "company_name": "Ciena",
+    "company_url": "https://simplify.jobs/c/Ciena",
+    "title": "Software Design/Engineer New Grad",
+    "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Design-Engineer---New-Grad_R032059",
+    "locations": [
+      "Ottawa, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793836800,
+    "date_updated": 1793893339,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$35–$55/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
       "Software Engineering"
     ]
   },

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 14:41 ET
+**454 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,10 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Tastylive | Junior Software Engineer | Chicago, IL |  |  | \$43–\$55/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) |
+| 🔥 tastytrade | Junior Software Engineer | Chicago, IL |  |  | \$43–\$55/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) |
+| CenturyLink | Software Engineer 2 | San Jose, CA |  |  | \$32–\$43/hr | 2026-12-21 | [Apply](https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors) |
+| CenturyLink | Software Engineer 2 - AI-Native Development & Rapid Prototyping | Remote in USA |  |  | \$32–\$43/hr | 2026-12-21 | [Apply](https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors) |
 | PURIS | Business Intelligence Developer | Minneapolis, MN |  |  | \$33–\$41/hr | 2026-12-21 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) |
 | ION Group | Software Developer - 2027 Leadership Development Program | Uniondale, NY |  | No sponsorship, US work auth | \$38–\$43/hr | 2026-12-21 | [Apply](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply) |
 | 🔥 Weekday AI | Associate Forward Deployed Engineer | Remote in USA |  |  | \$40–\$60/hr | 2026-12-21 | [Apply](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |

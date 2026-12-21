@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**137 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 14:41 ET
+**139 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,7 +10,9 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Jonas Software | AI Software Engineer Intern | Markham, ON, Canada | Winter/Spring 2027 |  |  | 2026-12-20 | [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1) |
 | Keyera | Leak Detection Co-op | Calgary, AB, Canada |  |  |  | 2026-12-20 | [Apply](https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018) |
+| Royal Bank of Canada | Credit Modeling Intern - Credit Modeling & Methodology | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-20 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1) |
 | Royal Bank of Canada | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-20 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) |
 | Royal Bank of Canada | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-20 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1) |
 | iA Financial Group | Investment Data Management and Governance Analyst Student Intern | Montreal, QC, Canada, Québec City, QC, Canada |  |  |  | 2026-12-19 | [Apply](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) |
