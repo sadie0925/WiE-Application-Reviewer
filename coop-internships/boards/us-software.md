@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**669 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 17:31 ET
+**667 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 17:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -88,7 +88,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Boston Dynamics | Software Engineer Intern - Multiple Teams | Waltham, MA | Summer 2027 |  | \$32–\$37/hr | 2026-12-17 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
 | Boston Dynamics | Software Engineer Intern - Multiple Teams | Waltham, MA | Summer 2027 |  | \$32–\$37/hr | 2026-12-17 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547) |
 | Boston Dynamics | Software Intern - Multiple Teams | Waltham, MA | Summer 2027 |  | \$32–\$37/hr | 2026-12-17 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1) |
-| CCC Intelligent Solutions | R&D & Data Science Intern | Chicago, IL | Winter/Spring 2027 |  | \$20–\$43/hr | 2026-12-17 | [Apply](https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/R-D---Data-Science-Internship-Spring-2027_0015098) |
 | Copart | Software Engineer Intern - ERP | Dallas, TX |  | US citizenship |  | 2026-12-17 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) |
 | Elevance Health | Data Analytics Intern | Indianapolis, IN | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613) |
 | Envita Solutions | Data Analyst Intern - Operations | United States |  |  | \$18–\$21/hr | 2026-12-17 | [Apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
@@ -344,7 +343,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Westinghouse Electric Company | Summer Intern - Reporting & Analytics | Cranberry Township, PA | Summer |  | \$25.40–\$29/hr | 2026-12-09 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) |
 | Aptima | Software Engineer Intern | Fairborn, OH | Summer 2027 | US clearance | \$23–\$25/hr | 2026-12-09 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662) |
 | International | Engineer Intern | Lisle, IL |  | US citizenship, No sponsorship | \$27–\$32/hr | 2026-12-09 | [Apply](https://careers.international.com/jobs/62132?icims=1&lang=en-us) |
-| Smartsheet | Software Engineer Intern - Agent Engineering | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
 | Post Holdings | Applied Analytics Intern | St. Louis, MO | Summer 2027 |  |  | 2026-12-09 | [Apply](https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us) |
 | Forward Networks | Productivity Engineering Intern | Santa Clara, CA | Summer 2027 |  | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) |
 | Forward Networks | Software Engineer Intern - Java - Apps Team | Santa Clara, CA | Summer 2027 |  | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) |

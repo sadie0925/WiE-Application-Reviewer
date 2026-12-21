@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**45 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 17:31 ET
+**44 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 17:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -12,7 +12,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | Royal Bank of Canada | Data Engineer New Grad | Toronto, ON, Canada |  |  |  | 2026-12-20 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) |
 | Royal Bank of Canada | Machine Learning Software Engineer New Grad | Montreal, QC, Canada |  |  |  | 2026-12-20 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033) |
-| Royal Bank of Canada | Software Engineer New Grad | Toronto, ON, Canada |  |  |  | 2026-12-20 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Software-Engineer---New-Grad_R-0000195493) |
 | 🔥 Amazon | Software Development Engineer – Early Career - Robotics | Toronto, ON, Canada |  |  | CA\$57/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) |
 | InstaLILY | Software Engineer 1 | Toronto, ON, Canada |  |  | CA\$34–CA\$43/hr | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/instalilyai/jobs/4421635009) |
 | Rocscience | Software Developer | Toronto, ON, Canada |  |  | CA\$41–CA\$46/hr | 2026-12-17 | [Apply](https://rocscience.bamboohr.com/careers/146/) |
