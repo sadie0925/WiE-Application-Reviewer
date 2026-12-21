@@ -54579,38 +54579,5 @@
       "Embedded Engineering",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "bcedcc59-7078-4cdc-adc7-3a47db4c7898",
-    "company_name": "ASRC Federal",
-    "company_url": "https://simplify.jobs/c/ASRC-Federal",
-    "title": "Associate Software Engineer",
-    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30399",
-    "locations": [
-      "Moorestown, NJ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792641600,
-    "date_updated": 1797272830,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
   }
 ]

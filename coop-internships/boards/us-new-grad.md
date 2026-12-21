@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**455 open** · newest first · removed when closed or after 60 days · Updated 2026-12-20 19:01 ET
+**454 open** · newest first · removed when closed or after 60 days · Updated 2026-12-20 23:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -464,4 +464,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Rendezvous Robotics | Flight Software Engineer – Early Career | Golden, CO |  | US citizenship, US person | \$41–\$55/hr | 2026-10-22 | [Apply](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4464270009) |
 | Aerotech | Software Engineer - Embedded Development | Pittsburgh, PA |  | No sponsorship, US work auth |  | 2026-10-22 | [Apply](https://aerotech.applytojob.com/apply/qvl9WUuH2i/Software-Engineer-Embedded-Development) |
 | 🔥 Amazon | Robotics Embedded Software Development Engineer | North Reading, MA, Westborough, MA |  |  | \$62/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10522935/robotics-embedded-software-development-engineer) |
-| ASRC Federal | Associate Software Engineer | Moorestown, NJ |  | US clearance, US citizenship, No sponsorship |  | 2026-10-22 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30399) |
