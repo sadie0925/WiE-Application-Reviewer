@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 10:11 ET
+**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,6 +11,8 @@ Software engineering new-grad and entry-level roles in the United States.
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | 🔥 Weekday AI | Associate Forward Deployed Engineer | Remote in USA |  |  | \$40–\$60/hr | 2026-12-21 | [Apply](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
+| State of Georgia | Data Engineer 1 | Atlanta, GA |  |  | \$28–\$35/hr | 2026-12-20 | [Apply](https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528) |
+| Texas A&M University - College Station | Software Applications Developer 1 | College Station, TX |  |  | \$28/hr | 2026-12-20 | [Apply](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2) |
 | 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950) |
 | 🔥 Oracle | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN |  | No sponsorship | \$36–\$71/hr | 2026-12-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594) |
 | 🔥 Apple | Systems Software Engineer | San Diego, CA |  |  | \$53–\$89/hr | 2026-12-18 | [Apply](https://jobs.apple.com/en-us/details/200700499) |
@@ -307,7 +309,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Booz Allen | Data Engineer | Huntsville, AL |  | US clearance, No sponsorship | \$23–\$47/hr | 2026-11-17 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---Data-Engineer_R0253754) |
 | 🔥 Booz Allen | Full-Stack Developer | Huntsville, AL |  | US clearance, No sponsorship | \$25–\$52/hr | 2026-11-17 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---Full-Stack-Developer_R0253758) |
 | 🔥 GrayMatter Robotics | Forward Deployed Engineer | Remote in USA |  | US citizenship, No sponsorship | \$43–\$144/hr | 2026-11-17 | [Apply](https://jobs.ashbyhq.com/graymatter-robotics/7f806a1c-2874-4a0b-a64c-d8e8e87822bf/application?embed=true) |
-| 🔥 Hewlett Packard Enterprise | Linux Software Engineer | Roseville, CA |  |  | \$40–\$82/hr | 2026-11-17 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876-2) |
 | 🔥 Walmart | Software Engineer 3 | Seattle, WA, Denver, CO |  |  | \$48–\$104/hr | 2026-11-17 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VIZIO-SERVICES-DENVER-CO-DENVER-Home-Office/XMLNAME--USA--Software-Engineer-III_R-2674054-1) |
 | 🔥 Utilidata | Embedded Firmware Engineer | Remote in USA |  |  | \$58–\$77/hr | 2026-11-17 | [Apply](https://karman.applytojob.com/apply/ZATv9CJjd9/Embedded-Firmware-Engineer) |
 | 🔥 Fortinet | Early Careers Software Developer | Sunnyvale, CA |  | No sponsorship, US work auth | \$44–\$67/hr | 2026-11-17 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983) |
@@ -331,6 +332,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Fortinet | Early Careers: Software Engineer | Sunnyvale, CA |  | No sponsorship, US work auth | \$44–\$73/hr | 2026-11-16 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960) |
 | 🔥 Fortinet | Embedded Software Engineer - Early Careers | Sunnyvale, CA |  | No sponsorship, US work auth | \$47–\$57/hr | 2026-11-16 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969) |
 | 🔥 CrossCountry Consulting | Junior Forward Deployed Software Engineer | McLean, VA |  | No sponsorship, US work auth | \$43–\$60/hr | 2026-11-16 | [Apply](https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe/apply) |
+| 🔥 Symbotic | Software Engineer - Core Systems & Platform Services | Wilmington, MA |  |  | \$45–\$66/hr | 2026-11-15 | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer--Core-Systems---Platform-Services_R8392) |
 | 🔥 Integrated Biosciences | Software Engineer - Robotics | Redwood City, CA |  | Sponsors | \$67–\$111/hr | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009) |
 | Cone Health | Analytic Developer | Greensboro, NC |  |  |  | 2026-11-13 | [Apply](https://careers.conehealth.com/us/en/job/JR155338) |
 | Everest | Information Technology Rotational Development Program | Warren, NJ |  | No sponsorship, US work auth | \$36–\$41/hr | 2026-11-12 | [Apply](https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2026-Underwriting-Rotational-Development-Program_R6900) |
