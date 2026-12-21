@@ -1,5 +1,34 @@
 [
   {
+    "id": "543b0d2b-5053-41c6-b370-5165047f095c",
+    "company_name": "Weekday AI",
+    "company_url": "https://simplify.jobs/c/Weekday-AI",
+    "title": "Associate Forward Deployed Engineer",
+    "url": "https://apply.workable.com/weekday-1/j/F7299B70B0/apply",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797841913,
+    "date_updated": 1797841981,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$40–$60/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "1ebf7262-59a4-436a-b566-852705123aaa",
     "company_name": "AbbVie",
     "company_url": "https://simplify.jobs/c/AbbVie",
