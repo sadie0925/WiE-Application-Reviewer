@@ -262,19 +262,6 @@
     "source": "mlh"
   },
   {
-    "name": "PolyHacks 2027",
-    "location": "Montreal, Quebec",
-    "url": "https://polyhacks.io",
-    "starts_at": "2027-01-30T14:00:00Z",
-    "ends_at": "2027-01-31T23:00:00Z",
-    "deadline_at": "",
-    "deadline_kind": "",
-    "when": "JAN 30 - 31",
-    "status": "Upcoming",
-    "tier": "major",
-    "source": "mlh"
-  },
-  {
     "name": "TAMUhack 2027",
     "location": "College Station, TX",
     "url": "https://th27.tamuhack.org/",
