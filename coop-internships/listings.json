@@ -5935,43 +5935,6 @@
     ]
   },
   {
-    "id": "01ce7f88-56bc-4b03-a1be-e09a93c6f5df",
-    "company_name": "Canada Rocket Company",
-    "company_url": "https://simplify.jobs/c/Canada-Rocket-Company",
-    "title": "Avionics Intern - Avionics",
-    "url": "https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797527895,
-    "date_updated": 1797528083,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [
-      "Canada work auth",
-      "Canadian citizen/PR"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Hardware Engineering",
-      "Board & Electronics Design"
-    ]
-  },
-  {
     "id": "8a5da3a8-9d5d-4f5b-8bd3-fdfafdd0bc9b",
     "company_name": "Paccar",
     "company_url": "https://simplify.jobs/c/Paccar",
@@ -15430,36 +15393,6 @@
     "detail_seasons": [
       "Summer 2027"
     ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "127c2c68-37d3-4f23-9b36-558d6f11ae5b",
-    "company_name": "NetJets",
-    "company_url": "https://simplify.jobs/c/NetJets",
-    "title": "Software Engineer",
-    "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineer,-Associate-(NJUS)-OH-43219/1452541200/?ats=successfactors",
-    "locations": [
-      "Columbus, OH"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797272509,
-    "date_updated": 1797272642,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
@@ -33911,45 +33844,6 @@
     ]
   },
   {
-    "id": "2319d4da-2427-470b-8a60-d20b403641b7",
-    "company_name": "Cambridge Associates",
-    "company_url": "https://simplify.jobs/c/Cambridge-Associates",
-    "title": "Data Science & AI Engineer Intern",
-    "url": "https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493",
-    "locations": [
-      "Boston, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796256000,
-    "date_updated": 1796341162,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "aa04f716-ba64-4c51-98d2-011762d2b46a",
     "company_name": "Environmental Defense Fund",
     "company_url": "https://simplify.jobs/c/Environmental-Defense-Fund",
@@ -39137,42 +39031,6 @@
       "AI Application Engineering",
       "Backend Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "1de88da3-9849-47b8-b2bf-7ca023a49967",
-    "company_name": "State of Wisconsin Investment Board",
-    "company_url": "https://simplify.jobs/c/State-Of-Wisconsin-Investment-Board",
-    "title": "Data Scientist Intern",
-    "url": "https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331",
-    "locations": [
-      "Madison, WI"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796083200,
-    "date_updated": 1796166902,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
     ]
   },
   {
