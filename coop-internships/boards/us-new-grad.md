@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 17:11 ET
+**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 17:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -460,5 +460,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Amazon | Software Development Engineer 1 Early Career - Annapurna Labs | Seattle, WA, Austin, TX (+1) |  |  | \$62–\$71/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027) |
 | 🔥 Amazon | System Development Engineer - Region Reliability Engineering | Denver, CO |  | US clearance, No sponsorship | \$48–\$77/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10550753/system-development-engineer-region-reliability-engineering) |
 | 🔥 Citi | Technology Analyst - Application Development | Irving, TX |  | No sponsorship, US work auth | \$38–\$55/hr | 2026-10-22 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Technology--Application-Development--Full-Time-Analyst--Irving---USA--2027_261004387) |
-| 🔥 SpaceX | Software Engineer - Linux Kernel - Starlink | Redmond, WA |  | US citizenship, US person | \$60–\$96/hr | 2026-10-22 | [Apply](https://boards.greenhouse.io/spacex/jobs/8852114002) |
-| 🔥 SpaceX | Software Engineer, Linux Kernel - Linux Kernel | Bellevue, WA |  | US citizenship, US person, No sponsorship | \$60–\$96/hr | 2026-10-22 | [Apply](https://boards.greenhouse.io/spacex/jobs/8852121002) |
