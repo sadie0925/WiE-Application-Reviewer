@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**675 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 16:31 ET
+**671 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -115,7 +115,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Paccar | Software Development Intern | McKinney, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors) |
 | Resources for the Future | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC | Summer |  | \$20–\$26/hr | 2026-12-17 | [Apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
 | Synopsys | Simulation and Analysis Design Intern | Canonsburg, PA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://synopsys.avature.net/careers/JobDetail/20126) |
-| 🔥 Intuitive Surgical | Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  | \$37–\$58/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167742699) |
 | Paccar | Data Analyst Intern | McKinney, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors) |
 | Honeywell | Full Stack Software Engineer Co-op | Atlanta, GA |  |  | \$20–\$45/hr | 2026-12-17 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306) |
 | NinjaHoldings | Software Engineer Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://ninjaholdings.breezy.hr/p/23a015fea536/apply) |
@@ -142,7 +141,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Figure | Embedded Software Engineer Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
 | Figure | Middleware Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736967006) |
 | Panasonic Holdings | Data Analytics and AI Intern - Cloud Applications | Newark, NJ |  |  |  | 2026-12-16 | [Apply](https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us) |
-| Smartsheet | Software Engineer Intern - Create, Onboarding & Learning Team | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149) |
 | Keysight Technologies | R&D Software Engineer Intern | Santa Rosa, CA |  |  | \$38.31–\$44.31/hr | 2026-12-16 | [Apply](https://jobs.keysight.com/jobs/63801?icims=1&lang=en-us) |
 | Schneider Electric | Software Engineer Intern | Irvine, CA | Summer 2027 | No sponsorship, US work auth | \$23–\$27.50/hr | 2026-12-16 | [Apply](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) |
 | 🔥 Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | Summer 2027 | US person, US work auth |  | 2026-12-16 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
@@ -154,7 +152,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 TikTok | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-12-16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
 | Amtrak | System Engineer Intern | Wilmington, DE | Summer 2027 |  | \$18–\$35/hr | 2026-12-16 | [Apply](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) |
 | 🔥 Meta | Robotics Intern | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-12-16 | [Apply](https://www.metacareers.com/jobs/1019098644606906) |
-| The Wonderful Company | Corporate Social Responsibility Intern - Health and Wellness Data and Analytics | Shafter, CA | Summer 2027 |  | \$19/hr | 2026-12-16 | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518) |
 | Arthrex | 3D Application Developer Intern | Naples, FL | Summer 2027 |  |  | 2026-12-16 | [Apply](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) |
 | CareSource | AI Healthcare Operations Intern | Remote in USA | Summer 2027 |  | \$20–\$32/hr | 2026-12-16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | Keysight Technologies | Application Engineer Intern | Santa Rosa, CA |  | No sponsorship | \$32.03–\$34.49/hr | 2026-12-16 | [Apply](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) |
@@ -342,7 +339,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Hewlett Packard Enterprise | Cloud Developer Intern | Sunnyvale, CA |  |  | \$35–\$46/hr | 2026-12-09 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) |
-| Menasha | Data Analyst Intern | Neenah, WI |  |  |  | 2026-12-09 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500) |
 | Motorola Solutions | Embedded Software Intern | Schaumburg, IL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) |
 | Emerson Collective | Data Intern | Chicago, IL | Summer 2027 |  | \$25/hr | 2026-12-09 | [Apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
 | Westinghouse Electric Company | Summer Intern - Reporting & Analytics | Cranberry Township, PA | Summer |  | \$25.40–\$29/hr | 2026-12-09 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) |

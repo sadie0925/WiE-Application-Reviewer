@@ -6911,43 +6911,6 @@
     ]
   },
   {
-    "id": "2dac3902-ab3f-4775-960e-cc8997e15bc2",
-    "company_name": "Intuitive Surgical",
-    "company_url": "https://simplify.jobs/c/Intuitive-Surgical",
-    "title": "Software Engineer Intern",
-    "url": "https://jobs.smartrecruiters.com/Intuitive/744000167742699",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797534285,
-    "date_updated": 1797536014,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$37–$58/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Desktop Application Development",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "8a5da3a8-9d5d-4f5b-8bd3-fdfafdd0bc9b",
     "company_name": "Paccar",
     "company_url": "https://simplify.jobs/c/Paccar",
@@ -8854,44 +8817,6 @@
     ]
   },
   {
-    "id": "239ceb8f-5634-4723-b9f3-14df2d753a9b",
-    "company_name": "Smartsheet",
-    "company_url": "https://simplify.jobs/c/Smartsheet",
-    "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797462934,
-    "date_updated": 1797474261,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$40/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "ed630fe4-1dba-4e5c-b050-e63d4a0628d9",
     "company_name": "Keysight Technologies",
     "company_url": "https://simplify.jobs/c/Keysight-Technologies-Inc",
@@ -9428,40 +9353,6 @@
     "functions": [
       "AI Research",
       "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "048f06f7-cfb7-4d36-a4ed-f717dd172112",
-    "company_name": "The Wonderful Company",
-    "company_url": "https://simplify.jobs/c/The-Wonderful-Company",
-    "title": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
-    "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518",
-    "locations": [
-      "Shafter, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797445586,
-    "date_updated": 1797449436,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$19/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
     ]
   },
   {
@@ -24038,41 +23929,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "03bfadc3-faae-4852-b6ac-694b1e535ce6",
-    "company_name": "Menasha",
-    "company_url": "https://simplify.jobs/c/Menasha-Corporation",
-    "title": "Data Analyst Intern",
-    "url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500",
-    "locations": [
-      "Neenah, WI"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796860800,
-    "date_updated": 1796945048,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
       "Data & Analytics"
     ]
   },
@@ -45274,37 +45130,6 @@
     "functions": [
       "AI Application Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "25cd8e49-d652-4af4-bc04-405430bb8cad",
-    "company_name": "Syntronic",
-    "company_url": "https://simplify.jobs/c/Syntronic",
-    "title": "RF Test Developer",
-    "url": "https://jobs.lever.co/syntronic/3dc9b782-0ba9-4e59-a9ac-9567c81794b0/apply",
-    "locations": [
-      "Gatineau, QC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795532943,
-    "date_updated": 1795533124,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
     ]
   },
   {
