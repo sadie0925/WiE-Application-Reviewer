@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**667 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 13:11 ET
+**666 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 13:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -309,7 +309,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Bosch Home Comfort | AI Integration Intern | Albion, IN |  | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) |
 | Legend Biotech | Master Data Management & Governance Intern | Raritan, NJ |  | US work auth |  | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762592005) |
 | Legend Biotech | Data Science, Omics Intern | Somerset County, NJ |  | US work auth |  | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) |
-| Smartsheet | Software Engineer Intern - Resource Management Team | Bellevue, WA | Summer 2027 | US work auth | \$40/hr | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
 | Rivian | Data Analytics Intern | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-10 | [Apply](https://careers.rivian.com/jobs/41266?icims=1&lang=en-us) |
 | City of Philadelphia | Mixed Income Housing Intern | Philadelphia, PA | Winter/Spring 2027 |  | \$17.63/hr | 2026-12-10 | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167730049) |
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |

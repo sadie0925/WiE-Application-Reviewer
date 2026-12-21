@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**230 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 13:11 ET
+**228 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 13:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -23,7 +23,6 @@ Other co-ops and internships in the United States (not software).
 | PODS | Marketing Analytics/Business Intelligence Intern | Clearwater, FL | Summer 2027 |  |  | 2026-12-18 | [Apply](https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a) |
 | Infleqtion | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL (+1) | Summer 2027 |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/08C5925B21/apply) |
 | Infleqtion | QGG Intern | Louisville, KY | Summer 2027 |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/7AB448C2A1/apply) |
-| Lux Aeterna | Electrical Engineer Intern | Denver, CO | Summer 2027 | US person, US work auth |  | 2026-12-17 | [Apply](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) |
 | Barracuda Networks | Marketing Data Intern | Campbell, CA | Summer 2027 | No sponsorship, US work auth | \$25–\$36/hr | 2026-12-17 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false) |
 | 🔥 Roblox | Analytics Data Product Intern | San Mateo, CA |  | No sponsorship | \$62/hr | 2026-12-17 | [Apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
 | ASML | Optical Engineer Co-op Intern | Wilton, CT |  | US work auth | \$18–\$48/hr | 2026-12-17 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357271) |
@@ -42,7 +41,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-intern_2643797) |
 | State Street | Product Intern - Data Intelligence | Boston, MA | Summer 2027 |  | \$20–\$31.25/hr | 2026-12-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
 | Trimble | Product Management Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$26.97–\$33.70/hr | 2026-12-16 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1) |
-| Ulteig | Product Management Intern | San Diego, CA, United States |  | No sponsorship, US work auth | \$20–\$22/hr | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9) |
 | 🔥 Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | No sponsorship |  | 2026-12-16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) |
 | 🔥 Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | No sponsorship |  | 2026-12-16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
 | Ambiq | Validation Intern | Austin, TX |  | US work auth |  | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |
