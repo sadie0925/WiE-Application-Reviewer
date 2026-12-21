@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**669 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 01:41 ET
+**668 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 02:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -119,7 +119,6 @@ Software, data, and AI co-ops and internships in the United States.
 | SPS Commerce | Software Engineer Intern | Minneapolis, MN | Summer 2027 |  | \$27/hr | 2026-12-16 | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) |
 | Vanderlande Industries | Controls Support Engineer Intern | Remote in USA |  |  |  | 2026-12-16 | [Apply](https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1) |
 | VELCO | GIS Intern | Rutland, VT | Summer 2027 | US work auth | \$15–\$22/hr | 2026-12-16 | [Apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
-| Synopsys | S&D Design Intern - Computational Geometry | Boulder, CO | Summer 2027 |  |  | 2026-12-16 | [Apply](https://synopsys.avature.net/careers/JobDetail/20125) |
 | Figure | Embedded Software Engineer Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
 | Figure | Middleware Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736967006) |
 | Panasonic Holdings | Data Analytics and AI Intern - Cloud Applications | Newark, NJ |  |  |  | 2026-12-16 | [Apply](https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us) |
