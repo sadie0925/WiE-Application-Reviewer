@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**232 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 17:41 ET
+**233 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -38,6 +38,7 @@ Other co-ops and internships in the United States (not software).
 | Santander | Digital Product Management & Transformation Intern | Miami, FL | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
 | 🔥 Toshiba America Electronic Components | Servo Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) |
 | Extant Aerospace | Test Engineer Intern | Melbourne, FL | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://extantaero.bamboohr.com/careers/206/) |
+| WEG | Product Management Intern | Duluth, GA | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-12-17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) |
 | Amperesand | Reliability Engineering Intern | Reno, NV | Winter/Spring 2027 | Citizen/PR only |  | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) |
 | 3M | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Summer 2027 | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) |
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1) |

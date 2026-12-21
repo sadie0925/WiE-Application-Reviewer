@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**44 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 17:41 ET
+**43 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -48,7 +48,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | Valsoft | AI Engineer 1 | Montreal, QC, Canada |  |  |  | 2026-11-06 | [Apply](https://apply.workable.com/valsoft-corp/j/D0C585CAB5/apply) |
 | 🔥 Qualcomm | AI and DSP Applications Software Engineer - Machine Learning Engineering | Markham, ON, Canada |  |  | CA\$50–CA\$74/hr | 2026-11-06 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722003218) |
 | Lumentum | Process Automation Software Engineer - MEMS | Ottawa, ON, Canada |  |  | CA\$34–CA\$49/hr | 2026-11-05 | [Apply](https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Process-Automation-Software-Engineer---MEMS_20261527) |
-| 🔥 Ciena | Software Design/Engineer New Grad | Ottawa, ON, Canada |  |  | CA\$35–CA\$55/hr | 2026-11-04 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Design-Engineer---New-Grad_R032059) |
 | DraftKings | Software Engineer | Remote in Canada |  |  |  | 2026-10-29 | [Apply](https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Remote---Canada/Software-Engineer--December-2026-Grads-_JR15324-1) |
 | 🔥 Ciena | Routing/IP Software Engineer New Grad | Ottawa, ON, Canada |  |  | CA\$35–CA\$55/hr | 2026-10-27 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006) |
 | 🔥 Amazon | Software Development Engineer – Early Career | Vancouver, BC, Canada |  |  | CA\$57/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10583004/software-development-engineer-early-career-2027-can) |
