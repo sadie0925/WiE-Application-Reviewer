@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**676 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:51 ET
+**671 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -681,8 +681,3 @@ Software, data, and AI co-ops and internships in the United States.
 | The Toro Company | Data Science Intern | Bloomington, MN | Summer 2027 | No sponsorship, US work auth | \$22–\$28/hr | 2026-11-22 | [Apply](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932) |
 | University of Texas at Austin | Analytics Intern | Austin, TX |  | US work auth |  | 2026-11-22 | [Apply](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Analytics-Intern--Texas-Institute-for-Electronics_R_00050136) |
 | Kentucky Science and Technology Corporation | Data Management Intern | Lexington, KY | Winter/Spring 2026 |  | \$16.50–\$20.50/hr | 2026-11-21 | [Apply](https://thekentuckyscienceandtechnologycorporation.applytojob.com/apply/ISJX57K0S9/Data-Management-Intern) |
-| Acuity Insurance | Software Engineer Intern | Remote in USA, Sheboygan, WI | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217) |
-| Blue Bird | Data Analytics Intern | Macon, GA | Summer 2026 | US citizenship, No sponsorship |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/BLU1004BBBC/JobBoard/1dfd3da7-cc1c-4f67-a1ca-2de669150f8c/OpportunityDetail?opportunityId=040f49cf-a6dd-406f-958c-bd411122159a) |
-| Great Southern Wood Preserving | Engineering Intern - Data Analyst | Abbeville, AL | Summer 2027 |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1) |
-| Trimont | Research Intern | Atlanta, GA |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/TRI1039TRES/JobBoard/551314d5-926b-4475-808f-39d0e0248aed/OpportunityDetail?opportunityId=d8a1f727-d49d-4e7c-b75b-cc27c1f105e8) |
-| Bennett Thrasher | IT AI & Automation Intern | Atlanta, GA |  |  |  | 2026-11-20 | [Apply](https://btcpa.rec.pro.ukg.net/BEN1022BTLL/JobBoard/702a70c1-c1f7-4971-8626-bb99571a35a2/OpportunityDetail?opportunityId=4d519358-fb57-46be-8018-838c26e1bf4a) |

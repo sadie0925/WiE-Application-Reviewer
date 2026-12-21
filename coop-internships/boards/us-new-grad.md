@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**456 open** · newest first · removed when closed or after 60 days · Updated 2026-12-20 18:51 ET
+**455 open** · newest first · removed when closed or after 60 days · Updated 2026-12-20 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -465,4 +465,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | Aerotech | Software Engineer - Embedded Development | Pittsburgh, PA |  | No sponsorship, US work auth |  | 2026-10-22 | [Apply](https://aerotech.applytojob.com/apply/qvl9WUuH2i/Software-Engineer-Embedded-Development) |
 | 🔥 Amazon | Robotics Embedded Software Development Engineer | North Reading, MA, Westborough, MA |  |  | \$62/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10522935/robotics-embedded-software-development-engineer) |
 | ASRC Federal | Associate Software Engineer | Moorestown, NJ |  | US clearance, US citizenship, No sponsorship |  | 2026-10-22 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/30399) |
-| 🔥 Draper | Software Machine Learning Engineer - GNSS - Software Defined Radio | Cambridge, MA |  | US clearance | \$30–\$67/hr | 2026-10-21 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Mach-Learn-Engr--GNSS--Software-Defined-Radio-_JR003064) |

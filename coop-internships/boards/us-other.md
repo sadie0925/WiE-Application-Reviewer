@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**231 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 18:51 ET
+**230 open** · newest first · removed when closed or after 30 days · Updated 2026-12-20 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -240,4 +240,3 @@ Other co-ops and internships in the United States (not software).
 | Illumio | Product Manager Intern | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$47/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3/application?embed=true) |
 | Illumio | Technical Product Management Intern | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$37/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af/application?embed=true) |
 | Micron Technology | DRAM Product Engineering Intern | Manassas, VA |  |  | \$34.89–\$46.52/hr | 2026-11-22 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/DRAM-PE-Intern_JR117440) |
-| Etched | Signal Integrity and Power Integrity Intern | San Jose, CA | Summer 2027 |  |  | 2026-11-20 | [Apply](https://jobs.ashbyhq.com/etched/45639738-0414-43e2-a5e7-b4acc928d62d/application?embed=true) |
