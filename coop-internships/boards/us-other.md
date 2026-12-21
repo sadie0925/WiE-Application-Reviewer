@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**228 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 09:31 ET
+**227 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 09:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -34,7 +34,6 @@ Other co-ops and internships in the United States (not software).
 | Extant Aerospace | Test Engineer Intern | Melbourne, FL | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://extantaero.bamboohr.com/careers/206/) |
 | Amperesand | Reliability Engineering Intern | Reno, NV | Winter/Spring 2027 | Citizen/PR only |  | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) |
 | 3M | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Summer 2027 | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) |
-| Draper | Contested Environment Integration & Test Intern | Cambridge, MA |  | US clearance | \$28–\$39/hr | 2026-12-16 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275) |
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1) |
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-intern_2643797) |
 | State Street | Product Intern - Data Intelligence | Boston, MA | Summer 2027 |  | \$20–\$31.25/hr | 2026-12-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
