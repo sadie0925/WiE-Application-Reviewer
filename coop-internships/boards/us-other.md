@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**230 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 11:11 ET
+**231 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 11:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Westinghouse Electric Company | Summer Intern - Advanced Sensors | Churchill, PA | Summer |  | \$25.40–\$29/hr | 2026-12-21 | [Apply](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
 | Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | Summer 2027 |  | \$25–\$30/hr | 2026-12-21 | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 | SharkNinja | Product Development Intern | Needham, MA | Summer 2027 |  | \$27–\$33/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
 | Danaher | Hardware Engineer Intern | Vista, CA |  |  | \$25–\$35/hr | 2026-12-20 | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Hardware-Engineering-Intern_R1324660) |

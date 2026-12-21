@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**669 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 11:11 ET
+**671 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 11:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -16,6 +16,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Marsh | Government Health Consulting Financial Intern | Seattle, WA, Phoenix, AZ (+1) | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-12-21 | [Apply](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
 | Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
 | Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-12-20 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) |
+| General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | Summer 2027 | US citizenship | \$22.70–\$27/hr | 2026-12-20 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) |
 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-20 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 | Exowatt | Physical Systems & AI Intern - Austin | Austin, TX, Miami, FL | Winter/Spring 2027 |  |  | 2026-12-19 | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
 | 🔥 Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | Summer 2027 |  |  | 2026-12-19 | [Apply](https://www.tesla.com/careers/search/job/293527) |
@@ -645,6 +646,7 @@ Software, data, and AI co-ops and internships in the United States.
 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | Summer 2027 | US citizenship, No sponsorship | \$22.97–\$31.07/hr | 2026-11-23 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) |
 | Illumio | Engineering Intern - Architecture Platform | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$37/hr | 2026-11-23 | [Apply](https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application?embed=true) |
 | QinetiQ | Software Engineer Intern | Fort Belvoir, VA |  | US clearance | \$25/hr | 2026-11-23 | [Apply](https://careers-qinetiqus.icims.com/jobs/12880/job?mobile=true&needsRedirect=false) |
+| RTX | Systems Engineer Co-op - Summer/Fall 2027 | Cedar Rapids, IA | Summer, Fall 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-11-23 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127) |
 | Culver's | Business Analytics Intern | Prairie du Sac, WI | Summer 2027 |  | \$17/hr | 2026-11-23 | [Apply](https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79) |
 | Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | Summer 2027 |  | \$17.80–\$25.65/hr | 2026-11-23 | [Apply](https://careers.itw.com/global/en/job/JR11356) |
 | Blueprint AI (Mental Health) | Product Engineering Intern | Remote in USA |  |  | \$25/hr | 2026-11-23 | [Apply](https://apply.workable.com/blueprint-health/j/6C902886A5/apply) |

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 11:11 ET
+**456 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 11:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,9 +10,13 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| ION Group | Software Developer - 2027 Leadership Development Program | Uniondale, NY |  | No sponsorship, US work auth | \$38–\$43/hr | 2026-12-21 | [Apply](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply) |
 | 🔥 Weekday AI | Associate Forward Deployed Engineer | Remote in USA |  |  | \$40–\$60/hr | 2026-12-21 | [Apply](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
+| Elliott Davis | Associate Data Engineer | Nashville, TN, Remote in USA (+6) |  |  |  | 2026-12-20 | [Apply](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) |
+| 🔥 RTX | Software Engineer New Grad | Annapolis, MD |  | US clearance, US citizenship, No sponsorship | \$30–\$58/hr | 2026-12-20 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
 | State of Georgia | Data Engineer 1 | Atlanta, GA |  |  | \$28–\$35/hr | 2026-12-20 | [Apply](https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528) |
 | Texas A&M University - College Station | Software Applications Developer 1 | College Station, TX |  |  | \$28/hr | 2026-12-20 | [Apply](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2) |
+| Texas A&M University System | Software Applications Developer 1 | College Station, TX |  |  | \$28/hr | 2026-12-20 | [Apply](https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1) |
 | 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950) |
 | 🔥 Oracle | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN |  | No sponsorship | \$36–\$71/hr | 2026-12-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594) |
 | 🔥 Apple | Systems Software Engineer | San Diego, CA |  |  | \$53–\$89/hr | 2026-12-18 | [Apply](https://jobs.apple.com/en-us/details/200700499) |
