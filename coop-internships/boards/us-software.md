@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**671 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 16:41 ET
+**669 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 17:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -439,7 +439,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Honeywell | Data Engineer Intern - Data Engineering | Atlanta, GA |  | US citizenship, US person |  | 2026-12-04 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289) |
 | McKinstry | AI Intern | Seattle, WA | Summer 2027 | US work auth | \$26/hr | 2026-12-04 | [Apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false) |
 | 🔥 Tesla | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-04 | [Apply](https://www.tesla.com/careers/search/job/292179) |
-| North Carolina's Electric Cooperatives | Data Analyst Intern | Raleigh, NC |  | No sponsorship, US work auth |  | 2026-12-04 | [Apply](https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354) |
 | Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) |
 | Tactile Medical | Digital Firmware Engineer Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) |
 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | Summer 2027 | US citizenship | \$23.15–\$40.22/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
@@ -470,7 +469,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Toyota Research Institute | Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics | Los Altos, CA |  |  | \$73.08–\$98.65/hr | 2026-12-03 | [Apply](https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply) |
 | Intact Insurance Specialty Solutions | Software Developer Intern | Quincy, MA | Winter/Spring 2026 |  | \$21–\$23/hr | 2026-12-03 | [Apply](https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a) |
 | Hyundai Motor Company | ADAS Software Engineer Intern | Superior Township, MI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-03 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors) |
-| Pacific Defense | Software Engineer Intern | Mukilteo, WA |  | US citizenship, No sponsorship | \$25–\$27/hr | 2026-12-03 | [Apply](https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply) |
 | Mill | Data Infrastructure Intern - Spring 2027 | San Bruno, CA | Winter/Spring 2027 | No sponsorship, US work auth | \$35–\$45/hr | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005) |
 | Solidigm | AI Software Engineer Intern | Longmont, CO |  |  | \$32/hr | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000165085689) |
 | First Citizens BancShares | Model Risk/Validation Intern - Model Risk Management/Validation | Raleigh, NC | Summer 2027 |  |  | 2026-12-03 | [Apply](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) |
