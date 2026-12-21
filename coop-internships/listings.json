@@ -1039,40 +1039,6 @@
     ]
   },
   {
-    "id": "d47aed2b-a792-486b-be48-a1105a9843bd",
-    "company_name": "General Dynamics Information Technology",
-    "company_url": "https://simplify.jobs/c/GDIT",
-    "title": "AI Engineer Associate",
-    "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
-    "locations": [
-      "Falls Church, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797638400,
-    "date_updated": 1797678368,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$46/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
-    ]
-  },
-  {
     "id": "860eb396-9db2-4e40-bdff-8096c0e54d00",
     "company_name": "Redwood Research",
     "company_url": "https://simplify.jobs/c/Redwood-Research",
@@ -3263,46 +3229,6 @@
     ],
     "detail_desc_terms": "",
     "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "ccdddf21-e63b-47b2-9b27-10fffabb6a4d",
-    "company_name": "Lux Aeterna",
-    "company_url": "https://simplify.jobs/c/Lux-Aeterna",
-    "title": "Software Engineer Intern - Ground & Operations",
-    "url": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations",
-    "locations": [
-      "Denver, CO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797563248,
-    "date_updated": 1797563384,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "US person"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Backend Engineering",
       "Software Engineering"
     ]
   },
@@ -7499,41 +7425,6 @@
     ]
   },
   {
-    "id": "c1f06b6d-f87f-44c1-acaf-b2805bccbbcc",
-    "company_name": "USAA",
-    "company_url": "https://simplify.jobs/c/USAA",
-    "title": "Full-Stack Software Engineer",
-    "url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830",
-    "locations": [
-      "Plano, TX",
-      "San Antonio, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797465600,
-    "date_updated": 1797550945,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$31–$58/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "a32b719e-b507-4ecd-a63c-bf1fe1fb9826",
     "company_name": "Vanderlande Industries",
     "company_url": "https://simplify.jobs/c/Vanderlande-Industries",
@@ -8016,44 +7907,6 @@
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "b0d2486a-524f-4ad0-b5b7-ccdc23e2a5bb",
-    "company_name": "FanDuel",
-    "company_url": "https://simplify.jobs/c/FanDuel",
-    "title": "Research & Insights Co-op",
-    "url": "https://boards.greenhouse.io/embed/job_app?token=8496320",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797453699,
-    "date_updated": 1797464915,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027",
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "CA$25–CA$30/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027",
       "Summer 2027"
     ],
     "detail_desc_terms": "",
@@ -18856,44 +18709,6 @@
     ]
   },
   {
-    "id": "cd4aa004-b8d9-4360-b2ab-fc2f4aef187c",
-    "company_name": "Smartsheet",
-    "company_url": "https://simplify.jobs/c/Smartsheet",
-    "title": "Software Engineer Intern - AI Experience Team",
-    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797016627,
-    "date_updated": 1797031654,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$40–$45/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "c8b0881d-e7d4-41f3-9254-1465a13224a3",
     "company_name": "DMC Engineering",
     "company_url": "https://simplify.jobs/c/DMC-Engineering",
@@ -23102,45 +22917,6 @@
     "functions": [
       "Data Analysis",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "cc258de9-07c9-46c3-bf22-59d8a3ef0d34",
-    "company_name": "Menasha",
-    "company_url": "https://simplify.jobs/c/Menasha-Corporation",
-    "title": "Data Analytics Intern",
-    "url": "https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535",
-    "locations": [
-      "Neenah, WI"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796860800,
-    "date_updated": 1796945048,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027",
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027",
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics",
-      "Business Intelligence"
     ]
   },
   {
@@ -28214,39 +27990,6 @@
     ]
   },
   {
-    "id": "c1f7b36b-b147-403c-8dd8-ca6a1c1c8bce",
-    "company_name": "RAVE Aerospace",
-    "company_url": "https://simplify.jobs/c/RAVE-Aerospace",
-    "title": "Software Engineering Intern",
-    "url": "https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply",
-    "locations": [
-      "Brea, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796687552,
-    "date_updated": 1796687670,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$30–$31/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "4011d1ab-ce83-4fc4-a7e7-c0f923a2ad52",
     "company_name": "Trace3",
     "company_url": "https://simplify.jobs/c/Trace3",
@@ -28550,40 +28293,6 @@
     "detail_seasons": [
       "Summer 2027"
     ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
-    "id": "c751ffe5-8fde-4dba-b733-68eb474d0e66",
-    "company_name": "RAVE Aerospace",
-    "company_url": "https://simplify.jobs/c/RAVE-Aerospace",
-    "title": "Engineering Analytics Intern",
-    "url": "https://apply.workable.com/raveaerospace/j/181611F66A/apply",
-    "locations": [
-      "Brea, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796675812,
-    "date_updated": 1796679382,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$28–$29/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
       "Data & Analytics",
@@ -53425,39 +53134,6 @@
     "functions": [
       "Data Engineering",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "b5b550d8-07b7-48d1-a1ba-9aa09a1cc8c1",
-    "company_name": "Intuit",
-    "company_url": "https://simplify.jobs/c/Intuit",
-    "title": "Software Developer 1",
-    "url": "https://jobs.intuit.com/job/toronto/software-developer-1/27595/102521439744",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793140378,
-    "date_updated": 1793140461,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$45–$61/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Full-Stack Engineering",
-      "Software Engineering"
     ]
   },
   {

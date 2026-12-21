@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**666 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 13:41 ET
+**661 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 14:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -60,7 +60,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Corsair | Systems Analytics Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-18 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047) |
 | Oil-Dri Corporation of America | Application Delivery Intern | Chicago, IL | Summer 2027 |  | \$18–\$22/hr | 2026-12-18 | [Apply](https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876) |
 | Oil-Dri Corporation of America | Application Delivery Intern | Chicago, IL | Summer 2027 |  | \$18–\$22/hr | 2026-12-18 | [Apply](https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878) |
-| Lux Aeterna | Software Engineer Intern - Ground & Operations | Denver, CO | Summer 2027 | US person, US work auth |  | 2026-12-17 | [Apply](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations) |
 | Corsair | Data Scientist Intern | Milpitas, CA | Summer 2027 | US work auth | \$30/hr | 2026-12-17 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) |
 | 🔥 Tesla | Mobile Applications Intern - Automated Diagnostics | Palo Alto, CA | Summer 2027 | Work auth required |  | 2026-12-17 | [Apply](https://www.tesla.com/careers/search/job/292512) |
 | 🔥 Tesla | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://www.tesla.com/careers/search/job/293227) |
@@ -265,7 +264,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Lawrence Berkeley National Laboratory | Environmental Data Management Student Assistant Intern | Berkeley, CA | Winter/Spring 2027 | No sponsorship, US work auth | \$19.61–\$51.69/hr | 2026-12-11 | [Apply](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107993) |
 | Nokia | Optical Sensing Hardware Developer Co-op | New Providence, NJ | Summer 2027 |  | \$22.25–\$43.70/hr | 2026-12-11 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) |
 | APEX Analytix | Application Developer Intern | Greensboro, NC | Summer 2027 |  |  | 2026-12-11 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) |
-| Smartsheet | Software Engineer Intern - AI Experience Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) |
 | Rocket Lab Corporation | Flight Software Intern | Long Beach, CA | Summer 2027 | US citizenship, US person | \$30/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
 | Space Kinetic | Software Engineer Intern - Firmware - Engineering Development Program | El Segundo, CA | Summer 2027 | US clearance, US citizenship | \$30–\$42/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) |
 | Space Kinetic | Software Engineering Development Program Intern - 3 Months - Path to Hire | El Segundo, CA | Summer 2027 | US citizenship, US person | \$30–\$42/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008) |
@@ -329,7 +327,6 @@ Software, data, and AI co-ops and internships in the United States.
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) |
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) |
 | Menasha | Data Analyst Intern | Neenah, WI |  |  |  | 2026-12-09 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500) |
-| Menasha | Data Analytics Intern | Neenah, WI | Winter/Spring 2027, Summer 2027 |  |  | 2026-12-09 | [Apply](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535) |
 | Motorola Solutions | Embedded Software Intern | Schaumburg, IL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) |
 | Emerson Collective | Data Intern | Chicago, IL | Summer 2027 |  | \$25/hr | 2026-12-09 | [Apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
 | Westinghouse Electric Company | Summer Intern - Reporting & Analytics | Cranberry Township, PA | Summer |  | \$25.40–\$29/hr | 2026-12-09 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) |
@@ -401,12 +398,10 @@ Software, data, and AI co-ops and internships in the United States.
 | The American Housing Corporation | Software Engineering Intern | Austin, TX | Summer 2027 | US work auth |  | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true) |
 | Uhaul | Software Development Intern | Phoenix, AZ | Winter/Spring 2027 | No sponsorship, US work auth | \$17/hr | 2026-12-07 | [Apply](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023) |
 | University of Nevada, Reno | Junior Web Developer Intern - Student Worker | Reno, NV |  |  | \$18/hr | 2026-12-07 | [Apply](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) |
-| RAVE Aerospace | Software Engineering Intern | Brea, CA |  |  | \$30–\$31/hr | 2026-12-07 | [Apply](https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply) |
 | Trace3 | Software Engineer Intern | Colorado Springs, CO |  | US clearance, US citizenship, No sponsorship | \$17–\$21/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) |
 | Nebo | Full Stack Engineer Intern | Atlanta, GA |  |  |  | 2026-12-07 | [Apply](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) |
 | GM Financial | Robotic Process Automation Intern | Irving, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
 | AbbVie | RDQA External Partner Oversight Intern | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
-| RAVE Aerospace | Engineering Analytics Intern | Brea, CA |  |  | \$28–\$29/hr | 2026-12-07 | [Apply](https://apply.workable.com/raveaerospace/j/181611F66A/apply) |
 | 🔥 Pinterest | Software Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$48–\$63/hr | 2026-12-07 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | Textron | Software Engineer 1 Intern | Hunt Valley, Cockeysville, MD |  | US clearance, US citizenship, No sponsorship |  | 2026-12-07 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600) |
 | 🔥 Microsoft | Software Engineer Intern - CoreAI | Redmond, WA | Summer 2027 |  | \$32.83–\$70.67/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
