@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**228 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 14:11 ET
+**230 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| General Motors | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI | Summer | US citizenship, US person, No sponsorship |  | 2026-12-21 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
 | Westinghouse Electric Company | Summer Intern - Advanced Sensors | Churchill, PA | Summer |  | \$25.40–\$29/hr | 2026-12-21 | [Apply](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
 | Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | Summer 2027 |  | \$25–\$30/hr | 2026-12-21 | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 | SharkNinja | Product Development Intern | Needham, MA | Summer 2027 |  | \$27–\$33/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
@@ -190,6 +191,7 @@ Other co-ops and internships in the United States (not software).
 | Shamrock Foods Company | Sales Analytics Intern | Phoenix, AZ | Summer 2027 |  |  | 2026-12-01 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) |
 | Rivian | FPGA Design Engineering Intern - FPGA Design | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-01 | [Apply](https://careers.rivian.com/jobs/38593?icims=1&lang=en-us) |
 | Podium | Product Intern | Lehi, UT | Winter/Spring 2027, Summer 2027 |  |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930) |
+| United Educators | Product Management Intern | Bethesda, MD |  |  | \$24/hr | 2026-12-01 | [Apply](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007) |
 | 🔥 Anduril | Optical Engineer Intern | Waltham, MA, Boulder, CO | Summer 2027 | US person, No sponsorship, US work auth | \$28–\$45/hr | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
 | Lennox International | Product Management Intern | Richardson, TX |  |  | \$22.50–\$25/hr | 2026-11-30 | [Apply](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) |
 | Micron Technology | Mask Technology Intern | Boise, ID |  | US work auth |  | 2026-11-30 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347) |

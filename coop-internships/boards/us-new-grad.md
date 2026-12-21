@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 14:11 ET
+**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| PURIS | Business Intelligence Developer | Minneapolis, MN |  |  | \$33–\$41/hr | 2026-12-21 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) |
 | ION Group | Software Developer - 2027 Leadership Development Program | Uniondale, NY |  | No sponsorship, US work auth | \$38–\$43/hr | 2026-12-21 | [Apply](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply) |
 | 🔥 Weekday AI | Associate Forward Deployed Engineer | Remote in USA |  |  | \$40–\$60/hr | 2026-12-21 | [Apply](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
 | Elliott Davis | Associate Data Engineer | Nashville, TN, Remote in USA (+6) |  |  |  | 2026-12-20 | [Apply](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) |

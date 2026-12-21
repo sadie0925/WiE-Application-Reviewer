@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**661 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 14:11 ET
+**662 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| PURIS | Software Engineer Intern | Minneapolis, MN |  |  | \$20/hr | 2026-12-21 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) |
+| New Western Acquisitions | Software Development Intern | Irving, TX |  |  | \$25/hr | 2026-12-21 | [Apply](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply) |
 | Applied Research Associates | Computational Science Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$26–\$30/hr | 2026-12-21 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
 | Applied Research Associates | Data Science Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$26–\$30/hr | 2026-12-21 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) |
 | Applied Research Associates | Data Science Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$26–\$30/hr | 2026-12-21 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=6c00780a-8285-4087-b87d-e1dc233f1643) |
@@ -17,6 +19,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
 | Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-12-20 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) |
 | General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | Summer 2027 | US citizenship | \$22.70–\$27/hr | 2026-12-20 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) |
+| State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA, Quincy, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-12-20 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-20 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 | Exowatt | Physical Systems & AI Intern - Austin | Austin, TX, Miami, FL | Winter/Spring 2027 |  |  | 2026-12-19 | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
 | 🔥 Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | Summer 2027 |  |  | 2026-12-19 | [Apply](https://www.tesla.com/careers/search/job/293527) |
@@ -370,7 +373,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Virginia Green | Applications & Analytics Intern | Richmond, VA | Summer 2027 |  | \$18–\$19/hr | 2026-12-08 | [Apply](https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply) |
 | Geoprobe Systems | Software Development Intern | Salina, KS |  |  |  | 2026-12-08 | [Apply](https://apply.workable.com/geoprobe/j/C17B5D6E69/apply) |
 | 🔥 Waymo | Intern | Mountain View, CA | Summer 2027 |  | \$60/hr | 2026-12-08 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
-| Smartsheet | Software Engineering Intern - Knowledge Graph Team | Bellevue, WA | Summer 2027 | US work auth | \$40/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) |
 | 🔥 Lucid Motors | IT AI Engineering Intern | Newark, CA | Summer 2027 | No sponsorship | \$41–\$57/hr | 2026-12-08 | [Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
 | Johns Hopkins Applied Physics Laboratory | Neural Engineering Intern - Neural Engineering | Laurel, MD |  | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-12-08 | [Apply](https://careers.jhuapl.edu/jobs/61116?icims=1&lang=en-us) |
 | National Life | Data Science Intern - Summer 2027 | Montpelier, VT, Addison, TX | Summer 2027 | No sponsorship | \$19–\$28/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) |
@@ -395,7 +397,6 @@ Software, data, and AI co-ops and internships in the United States.
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-07 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994) |
 | 🔥 Scout AI | Embedded Software Engineer Intern | Sunnyvale, CA | Summer 2027 | US clearance, No sponsorship, US work auth | \$40–\$60/hr | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true) |
 | The Aerospace Corporation | Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division | El Segundo, CA |  | US clearance, US citizenship, No sponsorship | \$32–\$38/hr | 2026-12-07 | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436) |
-| The American Housing Corporation | Software Engineering Intern | Austin, TX | Summer 2027 | US work auth |  | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true) |
 | Uhaul | Software Development Intern | Phoenix, AZ | Winter/Spring 2027 | No sponsorship, US work auth | \$17/hr | 2026-12-07 | [Apply](https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R261023) |
 | University of Nevada, Reno | Junior Web Developer Intern - Student Worker | Reno, NV |  |  | \$18/hr | 2026-12-07 | [Apply](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) |
 | Trace3 | Software Engineer Intern | Colorado Springs, CO |  | US clearance, US citizenship, No sponsorship | \$17–\$21/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) |
