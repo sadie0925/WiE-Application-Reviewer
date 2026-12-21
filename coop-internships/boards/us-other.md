@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**230 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 02:31 ET
+**229 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 02:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -28,7 +28,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Marvell | Digital IC Design Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$30–\$59/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) |
 | 🔥 Marvell | Digital IC Design Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$30–\$59/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853) |
 | Moog | Design Engineer Intern - Embedded Systems | Blacksburg, VA | Summer 2027 |  | \$23.42–\$28.92/hr | 2026-12-17 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) |
-| Northrop Grumman | Hardware Electronics Engineer Intern | Buffalo, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$19.50–\$43.50/hr | 2026-12-17 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833) |
 | OpusClip | Product Manager Intern | Mountain View, CA |  |  | \$25–\$28/hr | 2026-12-17 | [Apply](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939/application?embed=true) |
 | Santander | Digital Product Management & Transformation Intern | Miami, FL | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
 | 🔥 Toshiba America Electronic Components | Servo Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) |

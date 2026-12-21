@@ -8516,7 +8516,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797838252,
+"page_checked": 1797838828,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -15773,7 +15773,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797838252,
+"page_checked": 1797838828,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -18365,7 +18365,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797838252,
+"page_checked": 1797838828,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20287,7 +20287,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797838252,
+"page_checked": 1797838828,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -32616,7 +32616,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797838252,
+"page_checked": 1797838828,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -34844,30 +34844,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"f3605420-1abe-4a36-9a71-adf4c1d8f364": {
-"auth": [
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1796873667,
-"functions": [
-"Robotics & Autonomous Systems",
-"AI & Machine Learning"
-],
-"page_checked": 1796873681,
-"page_pay": "$25–$43/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$25–$43/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": false,
-"v": 4
-},
 "f3c4d84c-6ead-4417-86b1-e5953aa9f0c5": {
 "auth": [
 "US work auth",
@@ -35103,31 +35079,6 @@
 "pay_src": "fields",
 "seasons": [],
 "sponsors_h1b": null,
-"v": 4
-},
-"f561e207-adf4-4bdd-9e17-d79ae42e8b7d": {
-"auth": [
-"Canada work auth",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1797235822,
-"functions": [
-"Robotics & Autonomous Systems",
-"AI & Machine Learning"
-],
-"page_checked": 1797236422,
-"page_pay": "$20–$32/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 2,
-"page_v": 3,
-"pay": "$20–$32/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": false,
 "v": 4
 },
 "f581cd60-2d68-40a0-b174-c6090e5ea7cb": {
@@ -36125,31 +36076,6 @@
 "page_v": 3,
 "pay": "",
 "pay_src": "",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": false,
-"v": 4
-},
-"fceead39-b0e5-4b02-8d4e-6728dbd1e602": {
-"auth": [
-"US citizenship",
-"US clearance"
-],
-"desc_terms": "",
-"fetched": 1797599425,
-"functions": [
-"Hardware Engineering",
-"Board & Electronics Design"
-],
-"page_checked": 1797753476,
-"page_pay": "$19.50–$43.50/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 10,
-"page_v": 3,
-"pay": "$19.50–$43.50/hr",
-"pay_src": "fields",
 "seasons": [
 "Summer 2027"
 ],
