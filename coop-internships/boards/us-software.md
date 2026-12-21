@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**665 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 10:41 ET
+**669 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,7 +10,11 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Applied Research Associates | Computational Science Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$26–\$30/hr | 2026-12-21 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
+| Applied Research Associates | Data Science Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$26–\$30/hr | 2026-12-21 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) |
+| Applied Research Associates | Data Science Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$26–\$30/hr | 2026-12-21 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=6c00780a-8285-4087-b87d-e1dc233f1643) |
 | Marsh | Government Health Consulting Financial Intern | Seattle, WA, Phoenix, AZ (+1) | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-12-21 | [Apply](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
+| Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
 | Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-12-20 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) |
 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-20 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 | Exowatt | Physical Systems & AI Intern - Austin | Austin, TX, Miami, FL | Winter/Spring 2027 |  |  | 2026-12-19 | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |

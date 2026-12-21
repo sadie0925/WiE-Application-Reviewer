@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**135 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 10:41 ET
+**136 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Royal Bank of Canada | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-20 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) |
 | iA Financial Group | Investment Data Management and Governance Analyst Student Intern | Montreal, QC, Canada, Québec City, QC, Canada |  |  |  | 2026-12-19 | [Apply](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) |
 | Mirego | Software Developer Intern | Montreal, QC, Canada, Québec City, QC, Canada | Summer 2027 |  |  | 2026-12-18 | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) |
 | Eaton | Software Engineering Intern - Research & Development Engineering | Burlington, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$25–CA\$30/hr | 2026-12-18 | [Apply](https://eaton.eightfold.ai/careers/job/687240420337) |
