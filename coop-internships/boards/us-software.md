@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**664 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 10:01 ET
+**663 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 10:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -115,7 +115,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Oregon State University | Student Linux Foundation Vendor Firmware Service Web Developer Intern - CASS Software Development Group | Corvallis, OR | Winter/Spring 2026 | US citizenship |  | 2026-12-16 | [Apply](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266) |
 | Regal Rexnord | Information Technology Co-op | Lincoln, MO |  | No sponsorship, US work auth | \$18–\$20/hr | 2026-12-16 | [Apply](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650) |
 | RTX | Networking and Machine Learning Research Intern | Cambridge, MA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20–\$42/hr | 2026-12-16 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) |
-| SPS Commerce | Software Engineer Intern | Minneapolis, MN | Summer 2027 |  | \$27/hr | 2026-12-16 | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) |
 | Vanderlande Industries | Controls Support Engineer Intern | Remote in USA |  |  |  | 2026-12-16 | [Apply](https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1) |
 | VELCO | GIS Intern | Rutland, VT | Summer 2027 | US work auth | \$15–\$22/hr | 2026-12-16 | [Apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
 | Figure | Embedded Software Engineer Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
