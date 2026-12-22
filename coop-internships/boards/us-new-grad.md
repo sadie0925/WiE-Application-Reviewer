@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 22:33 ET
+**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 23:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -72,7 +72,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Cummins | Electronic Systems Engineer - Software | Columbus, IN |  | US work auth | \$37–\$49/hr | 2026-12-16 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441628) |
 | 🔥 Red Arch Solutions | Junior Cloud Software Engineer | Laurel, MD |  | US clearance, No sponsorship | \$58–\$62/hr | 2026-12-16 | [Apply](https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer) |
 | SAIC | Software Engineer | Chantilly, VA |  | US clearance, No sponsorship |  | 2026-12-15 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073) |
-| CoorsTek | Data Engineer 1 | Golden, CO |  |  |  | 2026-12-15 | [Apply](https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845) |
+| CoorsTek | Data Engineer 1 | Golden, CO |  |  | \$40–\$50/hr | 2026-12-15 | [Apply](https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845) |
 | 🔥 Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI (+1) |  |  | \$36–\$82/hr | 2026-12-15 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1) |
 | Horizon Intelligence Labs | AI Software Engineer | Cambridge, MA |  |  |  | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7/application?embed=true) |
 | 🔥 Leidos | Software Engineer | Bethesda, MD |  | US clearance, No sponsorship | \$29–\$52/hr | 2026-12-15 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Software-Engineer_R-00199385) |
