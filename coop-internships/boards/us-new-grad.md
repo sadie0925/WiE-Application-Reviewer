@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**442 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 13:41 ET
+**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,8 +10,11 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Honeywell Aerospace | Software Engineer 1 | Clearwater, FL |  | US clearance, US citizenship, No sponsorship |  | 2026-12-22 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131707) |
 | 🔥 Seagate Technology | Test Infrastructure Software Engineer | Shakopee, MN, Longmont, CO |  |  | \$35–\$64/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors) |
 | Seagate Technology | Embedded Software Engineer – Early Career | Shakopee, MN, Longmont, CO |  |  | \$35–\$50/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors) |
+| Amentum | Junior C or C++ Developer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$38–\$48/hr | 2026-12-21 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112) |
+| 🔥 CDPHP | Software Engineer | Rochester, NY, De Witt, NY (+4) |  |  | \$29–\$76/hr | 2026-12-21 | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2) |
 | Alloy Partners | Software Engineer - Digital Health & AI | Atlanta, GA |  |  | \$36–\$43/hr | 2026-12-21 | [Apply](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) |
 | UMRF Ventures Website | Associate AI Solutions Developer | Memphis, TN |  |  |  | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) |
 | 🔥 tastytrade | Junior Software Engineer | Chicago, IL |  |  | \$43–\$55/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) |
@@ -52,6 +55,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 SpaceX | Software Engineer | Washington, DC |  | US clearance, US citizenship, No sponsorship | \$60–\$94/hr | 2026-12-17 | [Apply](https://boards.greenhouse.io/spacex/jobs/8980338002) |
 | Evio | Associate AI Software Engineer | Remote in USA |  |  | \$41–\$48/hr | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/evio/jobs/4765515005) |
 | EXL | Junior Software Developer | Remote in USA |  |  | \$24–\$29/hr | 2026-12-17 | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855) |
+| Sherwin-Williams | Associate Full Stack Application Developer - Industrial Automation | Cleveland, OH |  | No sponsorship, US work auth | \$40–\$50/hr | 2026-12-17 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631559) |
 | Micron Technology | AI Engineer New Grad | Boise, ID |  |  |  | 2026-12-17 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949) |
 | 🔥 Gauntlet Networks | Software Engineer – Early Career | Remote in USA, Remote in Canada |  |  | \$58–\$72/hr | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
 | 🔥 Boston Engineering | Embedded Software Engineer | Waltham, MA |  | US clearance, US citizenship | \$41–\$62/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629) |

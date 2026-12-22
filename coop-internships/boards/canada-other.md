@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**22 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 13:41 ET
+**23 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in Canada (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Techo-Bloc | Data Management Intern - Operations | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027, Summer 2027 |  |  | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168564360) |
 | Marvell | Analog Layout Intern Co-op | Vancouver, BC, Canada | Summer 2027 | US citizenship | CA\$34–CA\$45/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773) |
 | Marvell | Design Verification Intern | Ottawa, ON, Canada |  | US citizenship | CA\$32–CA\$43/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Design-Verification-Intern---BS-MS---2027_2604108) |
 | 🔥 Marvell | Silicon Photonics & Validation Intern | Ottawa, ON, Canada |  | US citizenship | CA\$40–CA\$54/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Silicon-Photonics---Validation-Intern_2604620) |

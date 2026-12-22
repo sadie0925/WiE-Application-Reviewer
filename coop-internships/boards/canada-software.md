@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**138 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 13:41 ET
+**140 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168556881) |
+| Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168557576) |
 | Jonas Software | AI Software Engineer Intern | Markham, ON, Canada | Winter/Spring 2027 |  |  | 2026-12-20 | [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1) |
 | Keyera | Leak Detection Co-op | Calgary, AB, Canada |  |  |  | 2026-12-20 | [Apply](https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018) |
 | Royal Bank of Canada | Credit Modeling & Methodology Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-20 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582) |

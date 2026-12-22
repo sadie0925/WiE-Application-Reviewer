@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 13:41 ET
+**236 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,6 +11,7 @@ Other co-ops and internships in the United States (not software).
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | Rolls-Royce Motorcars | E/E Analysis Co-op | Spartanburg, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors) |
+| Seagate Technology | Hardware Engineering Design Intern | Shakopee, MN | Summer 2027 |  | \$25–\$31/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors) |
 | Seagate Technology | Engineering Intern - Technical Storage Product Analysis | Shakopee, MN, Longmont, CO | Summer 2027 |  | \$20–\$35/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors) |
 | Acuity | Data & Business Analyst Intern | Atlanta, GA |  |  |  | 2026-12-21 | [Apply](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) |
 | Western Midstream | Operations Intern | Longmont, CO |  |  |  | 2026-12-21 | [Apply](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
