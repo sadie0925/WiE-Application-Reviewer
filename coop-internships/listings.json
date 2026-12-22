@@ -1,5 +1,34 @@
 [
   {
+    "id": "fa0a6b67-fd67-48d1-8296-f24597116d30",
+    "company_name": "Connor, Clark & Lunn Financial Group",
+    "company_url": "https://simplify.jobs/c/Connor-Clark-Lunn-Financial-Group",
+    "title": "Data Engineer - Private Markets",
+    "url": "https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797952490,
+    "date_updated": 1797953426,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$58–$67/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "f6f90c25-af0d-4612-bf8c-1dcfcfc782e5",
     "company_name": "Affirm",
     "company_url": "https://simplify.jobs/c/Affirm",
@@ -311,42 +340,6 @@
     "detail_desc_terms": "Summer 2027",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "bf82462d-93d3-4773-a8e1-16b976d11f21",
-    "company_name": "Seagate Technology",
-    "company_url": "https://simplify.jobs/c/Seagate-Technology",
-    "title": "Hardware Engineering Design Intern",
-    "url": "https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors",
-    "locations": [
-      "Shakopee, MN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797905653,
-    "date_updated": 1797905750,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$25–$31/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
     ]
   },
   {
