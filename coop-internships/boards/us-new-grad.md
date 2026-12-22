@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 07:41 ET
+**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 08:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -23,6 +23,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Weekday AI | Associate Forward Deployed Engineer | Remote in USA |  |  | \$40–\$60/hr | 2026-12-21 | [Apply](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
 | Elliott Davis | Associate Data Engineer | Nashville, TN, Remote in USA (+6) |  |  |  | 2026-12-20 | [Apply](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) |
 | 🔥 Leidos | Junior Growth Production Engineer | Reston, VA |  | US clearance, US citizenship, No sponsorship | \$29–\$52/hr | 2026-12-20 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Junior-Growth-Production-Engineer_R-00199675) |
+| 🔥 NVIDIA | System Software Engineer New Grad | United States |  |  | \$52–\$119/hr | 2026-12-20 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
 | 🔥 RTX | Software Engineer New Grad | Annapolis, MD |  | US clearance, US citizenship, No sponsorship | \$30–\$58/hr | 2026-12-20 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
 | State of Georgia | Data Engineer 1 | Atlanta, GA |  |  | \$28–\$35/hr | 2026-12-20 | [Apply](https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528) |
 | Texas A&M University - College Station | Software Applications Developer 1 | College Station, TX |  |  | \$28/hr | 2026-12-20 | [Apply](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2) |

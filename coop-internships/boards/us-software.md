@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**689 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 07:41 ET
+**687 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 08:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -270,7 +270,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Medpace | Data Engineer Intern | Cincinnati, OH | Summer 2027 |  |  | 2026-12-14 | [Apply](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us) |
 | Johns Hopkins Applied Physics Laboratory | Quantum Computing Research Intern | Laurel, MD | Summer 2027 | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us) |
 | Airbus | Engineering Applications Developer Intern | Wichita, KS |  | No sponsorship, US work auth |  | 2026-12-13 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) |
-| Baxter International | Commercial Analytics Intern | Deerfield, IL |  | No sponsorship, US work auth | \$26/hr | 2026-12-13 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) |
 | Bloom Energy | Procurement Data Analyst Intern | San Jose, CA | Fall 2027, Winter/Spring 2027, Summer 2027, Winter/Spring 2028, Summer 2028 | No sponsorship | \$36–\$39/hr | 2026-12-13 | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) |
 | Constellation Brands | Engineering Intern | San Antonio, TX |  |  | \$22–\$28/hr | 2026-12-13 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686) |
 | Costco | Costco Digital Services Intern - Payment Services | Issaquah, WA | Summer 2027 | No sponsorship, US work auth | \$21–\$32.90/hr | 2026-12-13 | [Apply](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053) |
@@ -287,7 +286,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Skydio | Wireless Software Engineer Intern | San Mateo, CA | Summer 2027 | US work auth | \$47–\$70/hr | 2026-12-13 | [Apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true) |
 | 🔥 Snap | Machine Learning Engineer Intern | Bellevue, WA, Sunnyvale, CA | Summer 2027 |  | \$51.92–\$57.69/hr | 2026-12-13 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) |
 | 🔥 Snap | Software Engineer Intern - Summer 2027 | Bellevue, WA, Sunnyvale, CA | Summer 2027 | No sponsorship | \$51.92–\$57.69/hr | 2026-12-13 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) |
-| T-Mobile | AI Engineering Intern - IntentCX AI Agents Team | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$26–\$47/hr | 2026-12-13 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |
 | Toll Brothers | Applied AI Engineer Intern | Fort Washington, PA |  |  |  | 2026-12-13 | [Apply](https://jobs-tollbrothers.icims.com/jobs/26869/job?mobile=true&needsRedirect=false) |
 | Toll Brothers | Software Engineer Intern | Fort Washington, PA | Summer 2027 |  |  | 2026-12-13 | [Apply](https://jobs-tollbrothers.icims.com/jobs/26870/job?mobile=true&needsRedirect=false) |
 | Connelly Partners | Data & Analytics Intern | Boston, MA |  |  |  | 2026-12-13 | [Apply](https://connellypartners.bamboohr.com/careers/223/) |
