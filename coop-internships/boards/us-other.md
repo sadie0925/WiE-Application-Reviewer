@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**233 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 19:01 ET
+**237 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,12 +10,16 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Western Midstream | Operations Intern | Longmont, CO |  |  |  | 2026-12-21 | [Apply](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
+| AMETEK | Electrical Engineer Intern - Power Electronics | San Diego, CA |  |  | \$26–\$30/hr | 2026-12-21 | [Apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
+| AMETEK | Integrated Production Services Design Intern | Pasadena, CA |  |  |  | 2026-12-21 | [Apply](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/?ats=successfactors) |
 | General Motors | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI | Summer | US citizenship, US person, No sponsorship |  | 2026-12-21 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
 | Henry Ford Health | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
 | Westinghouse Electric Company | Summer Intern - Advanced Sensors | Churchill, PA | Summer |  | \$25.40–\$29/hr | 2026-12-21 | [Apply](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
 | Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | Summer 2027 |  | \$25–\$30/hr | 2026-12-21 | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 | SharkNinja | Product Development Intern | Needham, MA | Summer 2027 |  | \$27–\$33/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
 | Baxter International | R&D Intern - Electrical Engineering | Round Lake, IL | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-20 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
+| Microchip Technology | Engineering Intern - Product Validation | Chandler, AZ |  |  |  | 2026-12-20 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) |
 | Santander | Digital Product Management Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-20 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
 | 🔥 Astera Labs | Signal Integrity Engineer Intern | San Jose, CA | Fall 2027 |  | \$35–\$55/hr | 2026-12-19 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) |
 | Revolution Medicines | R&D Information Operations Intern - Research Informatics | Redwood City, CA | Summer 2027 |  | \$32–\$39/hr | 2026-12-18 | [Apply](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
