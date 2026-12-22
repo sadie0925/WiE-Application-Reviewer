@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 09:11 ET
+**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 09:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -76,7 +76,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | CoorsTek | Data Engineer 1 | Golden, CO |  |  | \$40–\$50/hr | 2026-12-15 | [Apply](https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845) |
 | 🔥 Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI (+1) |  |  | \$36–\$82/hr | 2026-12-15 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1) |
 | Horizon Intelligence Labs | AI Software Engineer | Cambridge, MA |  |  |  | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7/application?embed=true) |
-| 🔥 Leidos | Software Engineer | Bethesda, MD |  | US clearance, No sponsorship | \$29–\$52/hr | 2026-12-15 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Bethesda-MD/Software-Engineer_R-00199385) |
 | 🔥 Northrop Grumman | Associate Software Engineer/Software Engineer | Manhattan Beach, CA |  | US clearance, US citizenship, No sponsorship | \$38–\$68/hr | 2026-12-15 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670) |
 | 🔥 Northrop Grumman | Associate Software Engineer/Software Engineer | Manhattan Beach, CA |  | US clearance, US citizenship, No sponsorship | \$38–\$68/hr | 2026-12-15 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666) |
 | 🔥 RTX | Embedded Software Engineer | Cedar Rapids, IA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-12-15 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095) |

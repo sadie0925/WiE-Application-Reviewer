@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**239 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 09:11 ET
+**238 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 09:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -109,7 +109,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Meta | Research Scientist Intern - Display Optics & Photonics | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-09 | [Apply](https://www.metacareers.com/jobs/1816476056131136) |
 | 🔥 Meta | Research Scientist Intern - Image Sensor Design and Characterization | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-09 | [Apply](https://www.metacareers.com/jobs/2317716962106354) |
 | 🔥 Meta | Research Scientist Intern - Optical System Researcher | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-09 | [Apply](https://www.metacareers.com/jobs/1837238490757659) |
-| Renesas Electronics | Reliability Stress Lab Engineering Intern | Palm Bay, FL | Summer 2027 |  |  | 2026-12-09 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190) |
 | Businessolver | Product Manager Intern - Accounting Majors | Remote in USA |  |  | \$23.40/hr | 2026-12-09 | [Apply](https://www.businessolver.com/careers/openings/?gh_jid=8360510) |
 | Rivian | ADAS HW Systems Validation Intern | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-09 | [Apply](https://careers.rivian.com/jobs/39947?icims=1&lang=en-us) |
 | Schneider Electric | Electrical Engineer Intern | Cedar Rapids, IA | Summer 2027 | No sponsorship, US work auth | \$23–\$47.50/hr | 2026-12-09 | [Apply](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us) |
