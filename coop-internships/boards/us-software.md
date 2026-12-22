@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**685 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 10:11 ET
+**686 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -25,6 +25,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Seagate Technology | Semiconductor Equipment Engineering Intern | United States | Summer 2027 |  | \$24–\$36/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors) |
 | Bosch Home Comfort | AI/ML: Foundation Models Intern | Sunnyvale, CA |  |  | \$27–\$43/hr | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
 | Riddell | AI and Automation Intern | Irving, TX | Summer 2027 |  |  | 2026-12-21 | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
+| PNC Financial Services | Technology Undergraduate Intern | Cleveland, OH, Birmingham, AL (+4) | Summer 2027 | No sponsorship | \$18–\$35/hr | 2026-12-21 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) |
 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Summer 2027 |  | \$40–\$45/hr | 2026-12-21 | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
 | AMETEK | Artificial Intelligence Co-op | Rochester, NY |  |  |  | 2026-12-21 | [Apply](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
 | Entergy | Student Intern - Data Scientist/Engineering | New Orleans, LA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-21 | [Apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |

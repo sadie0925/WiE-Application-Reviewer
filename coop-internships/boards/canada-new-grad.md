@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**40 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 10:11 ET
+**40 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,6 +11,7 @@ Software engineering new-grad and entry-level roles in Canada.
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | 🔥 Affirm | Software Engineer 1 | Remote in Canada |  |  | CA\$49–CA\$84/hr | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8234910003) |
+| 🔥 TD Bank | Engineer 2 - Enterprise Metadata Platforms & Integration | Toronto, ON, Canada |  |  | CA\$39–CA\$55/hr | 2026-12-21 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668) |
 | Royal Bank of Canada | Data Engineer New Grad | Toronto, ON, Canada |  |  |  | 2026-12-20 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) |
 | 🔥 Amazon | Software Development Engineer – Early Career - Robotics | Toronto, ON, Canada |  |  | CA\$57/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) |
 | InstaLILY | Software Engineer 1 | Toronto, ON, Canada |  |  | CA\$34–CA\$43/hr | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/instalilyai/jobs/4421635009) |
@@ -49,4 +50,3 @@ Software engineering new-grad and entry-level roles in Canada.
 | 🔥 Qualcomm | AI and DSP Applications Software Engineer - Machine Learning Engineering | Markham, ON, Canada |  |  | CA\$50–CA\$74/hr | 2026-11-06 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722003218) |
 | Lumentum | Process Automation Software Engineer - MEMS | Ottawa, ON, Canada |  |  | CA\$34–CA\$49/hr | 2026-11-05 | [Apply](https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Process-Automation-Software-Engineer---MEMS_20261527) |
 | DraftKings | Software Engineer | Remote in Canada |  |  |  | 2026-10-29 | [Apply](https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Remote---Canada/Software-Engineer--December-2026-Grads-_JR15324-1) |
-| 🔥 Ciena | Routing/IP Software Engineer New Grad | Ottawa, ON, Canada |  |  | CA\$35–CA\$55/hr | 2026-10-27 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006) |
