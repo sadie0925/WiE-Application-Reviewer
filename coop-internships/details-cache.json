@@ -1829,11 +1829,11 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797916228,
+"page_checked": 1797937829,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 28,
+"page_tries": 29,
 "page_v": 3,
 "pay": "$19.66–$70.72/hr",
 "pay_src": "fields",
@@ -6100,11 +6100,11 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797916227,
+"page_checked": 1797937828,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -8640,7 +8640,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797937256,
+"page_checked": 1797937829,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -11147,11 +11147,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1797916227,
+"page_checked": 1797937829,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 24,
+"page_tries": 25,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -15354,6 +15354,28 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"709efec6-ce79-4ae2-92bf-2c32b329f6a4": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1797937828,
+"functions": [
+"Quantitative Finance",
+"Quantitative Risk"
+],
+"page_checked": 1797937828,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
 "70cb6079-a9e1-4a12-8d5a-600e91995397": {
 "auth": [
 "No sponsorship"
@@ -15959,7 +15981,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797937256,
+"page_checked": 1797937829,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -17660,11 +17682,11 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797916227,
+"page_checked": 1797937828,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "$28/hr",
 "pay_src": "fields",
@@ -18641,7 +18663,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797937256,
+"page_checked": 1797937829,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20589,7 +20611,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797937256,
+"page_checked": 1797937829,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -27564,11 +27586,11 @@
 "Quantitative Finance",
 "Quantitative Risk"
 ],
-"page_checked": 1797916227,
+"page_checked": 1797937828,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -31482,11 +31504,11 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1797916228,
+"page_checked": 1797937830,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 28,
+"page_tries": 29,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -31930,31 +31952,6 @@
 "page_tries": 4,
 "page_v": 3,
 "pay": "$29.57–$43.99/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
-"dde986b3-1ce2-47ed-99db-4aaa53aeddcc": {
-"auth": [
-"US work auth",
-"US citizenship",
-"US person",
-"No sponsorship"
-],
-"desc_terms": "",
-"fetched": 1797561621,
-"functions": [
-"AI & Machine Learning",
-"Natural Language Processing & LLMs"
-],
-"page_checked": 1797561621,
-"page_pay": "$35–$45/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$35–$45/hr",
 "pay_src": "fields",
 "seasons": [],
 "sponsors_h1b": false,
@@ -32942,7 +32939,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797937256,
+"page_checked": 1797937829,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -33433,11 +33430,11 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1797916227,
+"page_checked": 1797937828,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "$22.70–$27/hr",
 "pay_src": "fields",
@@ -35798,11 +35795,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797916227,
+"page_checked": 1797937828,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 5,
+"page_tries": 6,
 "page_v": 3,
 "pay": "$30–$58/hr",
 "pay_src": "fields",
@@ -36101,11 +36098,11 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1797916227,
+"page_checked": 1797937829,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 24,
+"page_tries": 25,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
