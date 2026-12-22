@@ -2408,7 +2408,7 @@
       "Summer 2027"
     ],
     "program": "cs",
-    "detail_pay": "$20–$31.25/hr",
+    "detail_pay": "$20–$31/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [
@@ -54934,38 +54934,6 @@
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "312b7b27-dc1b-4ccc-a582-f20be014c2e9",
-    "company_name": "Amazon",
-    "company_url": "https://simplify.jobs/c/Amazon",
-    "title": "Software Development Engineer - Prime Video Personalization & Discovery",
-    "url": "https://amazon.jobs/en/jobs/10412948/software-dev-engineer-prime-video-personalization-discovery",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1792720347,
-    "date_updated": 1792720485,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$69–$93/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
       "Software Engineering"
     ]
   }
