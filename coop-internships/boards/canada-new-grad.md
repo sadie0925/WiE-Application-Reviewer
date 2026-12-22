@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**40 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 13:11 ET
+**39 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 13:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -13,7 +13,6 @@ Software engineering new-grad and entry-level roles in Canada.
 | 🔥 Connor, Clark & Lunn Financial Group | Data Engineer - Private Markets | Toronto, ON, Canada |  |  | CA\$58–CA\$67/hr | 2026-12-22 | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009) |
 | 🔥 Affirm | Software Engineer 1 | Remote in Canada |  |  | CA\$49–CA\$84/hr | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8234910003) |
 | 🔥 TD Bank | Engineer 2 - Enterprise Metadata Platforms & Integration | Toronto, ON, Canada |  |  | CA\$39–CA\$55/hr | 2026-12-21 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668) |
-| Royal Bank of Canada | Data Engineer New Grad | Toronto, ON, Canada |  |  |  | 2026-12-20 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391) |
 | 🔥 Amazon | Software Development Engineer – Early Career - Robotics | Toronto, ON, Canada |  |  | CA\$57/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) |
 | InstaLILY | Software Engineer 1 | Toronto, ON, Canada |  |  | CA\$34–CA\$43/hr | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/instalilyai/jobs/4421635009) |
 | Rocscience | Software Developer | Toronto, ON, Canada |  |  | CA\$41–CA\$46/hr | 2026-12-17 | [Apply](https://rocscience.bamboohr.com/careers/146/) |
