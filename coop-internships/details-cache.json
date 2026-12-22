@@ -6255,11 +6255,11 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1797927025,
+"page_checked": 1797948627,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 16,
+"page_tries": 17,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -6398,30 +6398,6 @@
 "pay": "",
 "pay_src": "",
 "seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
-"2d6f7f8c-b1c6-4413-a298-81aaa7f4a14b": {
-"auth": [
-"US citizenship",
-"US clearance"
-],
-"desc_terms": "Summer 2027",
-"fetched": 1797898228,
-"functions": [
-"Software Engineering"
-],
-"page_checked": 1797898228,
-"page_pay": "",
-"page_src": "",
-"page_status": -1,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$30–$50/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
 "sponsors_h1b": false,
 "v": 4
 },
@@ -8616,7 +8592,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797948043,
+"page_checked": 1797948628,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -11950,11 +11926,11 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1797927025,
+"page_checked": 1797948627,
 "page_pay": "",
 "page_src": "",
-"page_status": 429,
-"page_tries": 20,
+"page_status": 200,
+"page_tries": 21,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -15935,7 +15911,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797948043,
+"page_checked": 1797948628,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -18617,7 +18593,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797948043,
+"page_checked": 1797948628,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -19235,28 +19211,6 @@
 "pay_src": "fields",
 "seasons": [
 "Spring 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
-"889c7ca1-a7ab-42f9-a788-4731571ff285": {
-"auth": [],
-"desc_terms": "Summer 2027",
-"fetched": 1796873667,
-"functions": [
-"Hardware Validation & Testing",
-"Hardware Engineering"
-],
-"page_checked": 1796873678,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [
-"Summer 2027"
 ],
 "sponsors_h1b": null,
 "v": 4
@@ -20565,7 +20519,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797948043,
+"page_checked": 1797948627,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -27268,11 +27222,11 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797927025,
+"page_checked": 1797948627,
 "page_pay": "",
 "page_src": "",
-"page_status": 429,
-"page_tries": 16,
+"page_status": 200,
+"page_tries": 17,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -29314,11 +29268,11 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797927025,
+"page_checked": 1797948627,
 "page_pay": "",
 "page_src": "",
-"page_status": 429,
-"page_tries": 16,
+"page_status": 200,
+"page_tries": 17,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -31323,11 +31277,11 @@
 "Data Management",
 "Data & Analytics"
 ],
-"page_checked": 1797927027,
+"page_checked": 1797948629,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 51,
+"page_tries": 52,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -31481,11 +31435,11 @@
 "functions": [
 "Hardware Engineering"
 ],
-"page_checked": 1797927025,
+"page_checked": 1797948627,
 "page_pay": "",
 "page_src": "",
-"page_status": 429,
-"page_tries": 5,
+"page_status": 200,
+"page_tries": 6,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -32885,7 +32839,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797948043,
+"page_checked": 1797948628,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -34496,11 +34450,11 @@
 "Computer Vision",
 "AI & Machine Learning"
 ],
-"page_checked": 1797927026,
+"page_checked": 1797948628,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 24,
+"page_tries": 25,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -36298,26 +36252,6 @@
 "page_v": 3,
 "pay": "",
 "pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
-"fa966e79-e537-49b5-b3a2-7f3ad2552f3b": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1797898228,
-"functions": [
-"AI & Machine Learning",
-"Natural Language Processing & LLMs"
-],
-"page_checked": 1797943237,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 5,
-"page_v": 3,
-"pay": "$40/hr",
-"pay_src": "fields",
 "seasons": [],
 "sponsors_h1b": null,
 "v": 4
