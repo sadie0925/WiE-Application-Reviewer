@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**697 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 15:11 ET
+**702 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -29,10 +29,14 @@ Software, data, and AI co-ops and internships in the United States.
 | Seagate Technology | Semiconductor Equipment Engineering Intern | United States | Summer 2027 |  | \$24–\$36/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors) |
 | Bosch Home Comfort | AI/ML: Foundation Models Intern | Sunnyvale, CA |  |  | \$27–\$43/hr | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
 | Riddell | AI and Automation Intern | Irving, TX | Summer 2027 |  |  | 2026-12-21 | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
+| AeroVironment | Software Engineer Intern | Simi Valley, CA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$46/hr | 2026-12-21 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) |
+| AeroVironment | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Summer 2027 | US citizenship, US person, No sponsorship | \$18–\$46/hr | 2026-12-21 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) |
 | Copart | Strategic Analyst Intern | Dallas, TX |  | US citizenship |  | 2026-12-21 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) |
 | Illinois Tool Works | Software Development Intern | Washington, DC | Summer 2027 |  | \$24–\$28/hr | 2026-12-21 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) |
 | Leidos | AI/Automation Development Intern - Assessment & Authorization | Remote in USA |  | US clearance, US citizenship, No sponsorship | \$24–\$43/hr | 2026-12-21 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) |
+| Micron Technology | System Engineer Intern - HBM | Boise, ID |  | US work auth |  | 2026-12-21 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704) |
 | National Laboratory of the Rockies | Graduate Intern: Quantum Computing Emulation for Optimization | Golden, CO | Winter/Spring 2027 |  | \$21.39–\$34.23/hr | 2026-12-21 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727) |
+| 🔥 NVIDIA | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA | Summer 2027 |  | \$20–\$71/hr | 2026-12-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
 | PNC Financial Services | Technology Undergraduate Intern | Cleveland, OH, Birmingham, AL (+4) | Summer 2027 | No sponsorship | \$18–\$35/hr | 2026-12-21 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) |
 | Rio Tinto | Data Engineer Intern | Superior, AZ |  | US work auth |  | 2026-12-21 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) |
 | Roche | North America Data Support Intern | Branchburg, NJ | Summer 2027 |  | \$28–\$45/hr | 2026-12-21 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) |
@@ -131,6 +135,7 @@ Software, data, and AI co-ops and internships in the United States.
 | EPRI | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC |  |  | \$16–\$36/hr | 2026-12-17 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) |
 | Galderma | Sales Capabilities Data Analyst Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$35/hr | 2026-12-17 | [Apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
 | Great American Insurance Company | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | Summer 2027 |  |  | 2026-12-17 | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) |
+| Group 1001 | Quantitative Analysis Intern | Stamford, CT | Winter/Spring 2027 |  |  | 2026-12-17 | [Apply](https://group1001wd.wd5.myworkdayjobs.com/careers/job/Stamford-Connecticut/Quantitative-Analysis-Intern_R26_0627-1) |
 | Kontoor Brands | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) |
 | Learfield | Partner Intelligence Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1) |
 | Micron Technology | SSD Firmware Intern | San Jose, CA |  |  | \$43.15/hr | 2026-12-17 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703) |

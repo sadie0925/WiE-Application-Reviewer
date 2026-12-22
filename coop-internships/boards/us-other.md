@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**237 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 15:11 ET
+**239 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -14,6 +14,8 @@ Other co-ops and internships in the United States (not software).
 | Rolls-Royce Motorcars | E/E Analysis Co-op | Spartanburg, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors) |
 | Seagate Technology | Hardware Engineering Design Intern | Shakopee, MN | Summer 2027 |  | \$25–\$31/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors) |
 | Seagate Technology | Engineering Intern - Technical Storage Product Analysis | Shakopee, MN, Longmont, CO | Summer 2027 |  | \$20–\$35/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors) |
+| Analog Devices | Design Verification Engineer Intern | Chandler, AZ |  | US citizenship |  | 2026-12-21 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1) |
+| Collaborative Robotics | Robotics Engineer Intern | Santa Clara, CA | Summer 2027 | US work auth | \$35–\$40/hr | 2026-12-21 | [Apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true) |
 | Acuity | Data & Business Analyst Intern | Atlanta, GA |  |  |  | 2026-12-21 | [Apply](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) |
 | Western Midstream | Operations Intern | Longmont, CO |  |  |  | 2026-12-21 | [Apply](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
 | AMETEK | Electrical Engineer Intern - Power Electronics | San Diego, CA |  |  | \$26–\$30/hr | 2026-12-21 | [Apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
