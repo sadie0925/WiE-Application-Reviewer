@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**451 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 21:41 ET
+**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 22:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -27,6 +27,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | State of Georgia | Data Engineer 1 | Atlanta, GA |  |  | \$28–\$35/hr | 2026-12-20 | [Apply](https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528) |
 | Texas A&M University - College Station | Software Applications Developer 1 | College Station, TX |  |  | \$28/hr | 2026-12-20 | [Apply](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2) |
 | Texas A&M University System | Software Applications Developer 1 | College Station, TX |  |  | \$28/hr | 2026-12-20 | [Apply](https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1) |
+| 🔥 Trimble | Software Engineer | Westminster, CO |  |  | \$38–\$52/hr | 2026-12-20 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531) |
 | 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950) |
 | 🔥 Oracle | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN |  | No sponsorship | \$36–\$71/hr | 2026-12-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594) |
 | 🔥 Apple | Systems Software Engineer | San Diego, CA |  |  | \$53–\$89/hr | 2026-12-18 | [Apply](https://jobs.apple.com/en-us/details/200700499) |

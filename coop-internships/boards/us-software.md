@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**693 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 21:41 ET
+**692 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 22:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://www.tesla.com/careers/search/job/293543) |
 | Rolls-Royce Motorcars | IT Innovation & Research Intern - Summer 2027 | Greenville, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors) |
 | Rolls-Royce Motorcars | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors) |
 | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) |
@@ -328,8 +329,6 @@ Software, data, and AI co-ops and internships in the United States.
 | CarMax | Software Engineer Intern - Pay Platform | Richmond, VA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446) |
 | CarMax | Software Engineering & AI Intern | Richmond, VA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447) |
 | CarMax | Technology Intern | Atlanta, GA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466) |
-| General Dynamics Information Technology | Artificial Intelligence/Machine Learning Associate Intern | Falls Church, VA | Summer 2026 | US citizenship, No sponsorship | \$25.50–\$34.50/hr | 2026-12-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2) |
-| General Dynamics Information Technology | Artificial Intelligence/Machine Learning Associate Intern | Falls Church, VA | Summer 2026 | US citizenship, No sponsorship | \$25.50–\$34.50/hr | 2026-12-10 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-1) |
 | Philadelphia Gas Works | Data Science Intern - Engineering Services | Philadelphia, PA | Summer 2027 |  | \$16–\$21/hr | 2026-12-10 | [Apply](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) |
 | Rescale | Software Engineer Intern - Agent Platform | Remote in USA |  |  | \$48.35/hr | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true) |
 | The Clearing House | Chips Tech Intern | Winston-Salem, NC | Summer 2027 |  | \$23–\$25/hr | 2026-12-10 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) |

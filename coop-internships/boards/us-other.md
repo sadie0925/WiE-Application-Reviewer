@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**240 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 21:41 ET
+**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 22:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -17,6 +17,7 @@ Other co-ops and internships in the United States (not software).
 | Western Midstream | Operations Intern | Longmont, CO |  |  |  | 2026-12-21 | [Apply](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
 | AMETEK | Electrical Engineer Intern - Power Electronics | San Diego, CA |  |  | \$26–\$30/hr | 2026-12-21 | [Apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
 | AMETEK | Integrated Production Services Design Intern | Pasadena, CA |  |  |  | 2026-12-21 | [Apply](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/?ats=successfactors) |
+| 🔥 Verkada | Hardware Engineer Co-op | San Mateo, CA | Summer 2027 | Sponsors | \$45/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) |
 | General Motors | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI | Summer | US citizenship, US person, No sponsorship |  | 2026-12-21 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
 | Henry Ford Health | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
 | Westinghouse Electric Company | Summer Intern - Advanced Sensors | Churchill, PA | Summer |  | \$25.40–\$29/hr | 2026-12-21 | [Apply](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
