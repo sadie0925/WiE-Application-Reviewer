@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 15:41 ET
+**444 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 17:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -18,7 +18,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | PNC Financial Services | Software Engineer Associate - Multiple Teams | Pittsburgh, PA |  | No sponsorship |  | 2026-12-21 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868) |
 | Alloy Partners | Software Engineer - Digital Health & AI | Atlanta, GA |  |  | \$36–\$43/hr | 2026-12-21 | [Apply](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) |
 | UMRF Ventures Website | Associate AI Solutions Developer | Memphis, TN |  |  |  | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) |
-| 🔥 tastytrade | Junior Software Engineer | Chicago, IL |  |  | \$43–\$55/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) |
 | CenturyLink | Software Engineer 2 | San Jose, CA |  |  | \$32–\$43/hr | 2026-12-21 | [Apply](https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors) |
 | CenturyLink | Software Engineer 2 - AI-Native Development & Rapid Prototyping | Remote in USA |  |  | \$32–\$43/hr | 2026-12-21 | [Apply](https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors) |
 | PURIS | Business Intelligence Developer | Minneapolis, MN |  |  | \$33–\$41/hr | 2026-12-21 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) |
@@ -170,7 +169,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 ByteDance | Software Engineer Graduate - GPU Resource Efficiency | San Jose, CA |  |  | \$62–\$152/hr | 2026-12-09 | [Apply](https://jobs.bytedance.com/en/position/7717152533458979125/detail) |
 | 🔥 Salesforce | AI Builder New Grad - Emerging Talent | Chicago, IL | Summer 2027 |  | \$49/hr | 2026-12-08 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
 | 🔥 Salesforce | AI Builder New Grad - Emerging Talent | Chicago, IL | Summer 2027 |  | \$49/hr | 2026-12-08 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
-| Western Alliance | Software Engineer 1 | Columbus, OH |  |  |  | 2026-12-08 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252) |
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD, Redmond, WA (+1) |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-08 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | Quantum Space | Flight Software Engineer 1 | Rockville, MD, Hawthorne, CA (+1) |  | US citizenship, US person |  | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009) |
 | 🔥 Rocket Lab Corporation | Flight Software Engineer 1 | Littleton, CO |  | US clearance, US citizenship, No sponsorship | \$39–\$54/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
@@ -272,7 +270,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 CACI | AI/ML Engineer | Aurora, CO, King of Prussia, PA |  | US clearance, No sponsorship | \$28–\$56/hr | 2026-11-22 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/AI-ML-Engineer_335293) |
 | WebAI | Junior Software Developer | Austin, TX |  |  |  | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true) |
 | Calyx Containers | Junior Software Developer - Print & Packaging | West Valley City, UT |  |  |  | 2026-11-22 | [Apply](https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging) |
-| 🔥 Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI (+1) |  |  | \$36–\$82/hr | 2026-11-21 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2) |
 | Merchants Insurance Group | Junior SQL Developer | Buffalo, NY |  |  | \$26–\$39/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mer1018mmic/JobBoard/1b36f9bd-51dd-d343-e324-b2b56c792814/OpportunityDetail?opportunityId=47ed54ca-64f0-4dd1-8ffd-c275f0cf58db) |
 | Miami HEAT | Front-End Web Developer | Miami, FL |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mia1004mhlp/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=8e02edd4-aa49-4769-87af-48efdcbc9984) |
 | 🔥 Milliman | AI Product Engineer | Brookfield, WI, Remote in USA |  | No sponsorship, US work auth | \$41–\$85/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=caa572e4-f514-48c0-80c6-620b7465a91e) |

@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**702 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 15:41 ET
+**700 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 17:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -135,7 +135,6 @@ Software, data, and AI co-ops and internships in the United States.
 | EPRI | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC |  |  | \$16–\$36/hr | 2026-12-17 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) |
 | Galderma | Sales Capabilities Data Analyst Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$35/hr | 2026-12-17 | [Apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
 | Great American Insurance Company | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | Summer 2027 |  |  | 2026-12-17 | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) |
-| Group 1001 | Quantitative Analysis Intern | Stamford, CT | Winter/Spring 2027 |  |  | 2026-12-17 | [Apply](https://group1001wd.wd5.myworkdayjobs.com/careers/job/Stamford-Connecticut/Quantitative-Analysis-Intern_R26_0627-1) |
 | Kontoor Brands | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) |
 | Learfield | Partner Intelligence Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1) |
 | Micron Technology | SSD Firmware Intern | San Jose, CA |  |  | \$43.15/hr | 2026-12-17 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703) |
@@ -475,7 +474,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) |
 | Tactile Medical | Digital Firmware Engineer Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) |
 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | Summer 2027 | US citizenship | \$23.15–\$40.22/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
-| TerraPower | AI Developer Intern - Finance | Bellevue, WA | Summer 2027 | US citizenship | \$23.15–\$40.22/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
 | Tactile Medical | Data Analytics Intern - Enablement | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
 | Auburn University | Student Web Assistant Intern | Auburn, AL |  |  | \$12/hr | 2026-12-04 | [Apply](https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us) |
 | Ralliant | Software Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-04 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383) |

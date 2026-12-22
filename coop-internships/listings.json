@@ -2448,37 +2448,6 @@
     ]
   },
   {
-    "id": "a53a0a6c-340c-4412-b269-dfcc7d3edae2",
-    "company_name": "tastytrade",
-    "company_url": "https://simplify.jobs/c/Tastytrade",
-    "title": "Junior Software Engineer",
-    "url": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797881674,
-    "date_updated": 1797883088,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$43–$55/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "b4f52e3b-9a54-4ce0-bbb1-d59d075d0962",
     "company_name": "The Wonderful Company",
     "company_url": "https://simplify.jobs/c/The-Wonderful-Company",
@@ -7638,40 +7607,6 @@
     "functions": [
       "Data Engineering",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "9e6fa736-fe5b-4174-816a-284789434b62",
-    "company_name": "Group 1001",
-    "company_url": "https://simplify.jobs/c/Group-1001",
-    "title": "Quantitative Analysis Intern",
-    "url": "https://group1001wd.wd5.myworkdayjobs.com/careers/job/Stamford-Connecticut/Quantitative-Analysis-Intern_R26_0627-1",
-    "locations": [
-      "Stamford, CT"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797552000,
-    "date_updated": 1797622561,
-    "category": "Quant",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Quantitative Research",
-      "Quantitative Finance"
     ]
   },
   {
@@ -28345,37 +28280,6 @@
     ]
   },
   {
-    "id": "a79f182b-2a97-4e9f-a7fc-22c3f46efa10",
-    "company_name": "Western Alliance",
-    "company_url": "https://simplify.jobs/c/Western-Alliance",
-    "title": "Software Engineer 1",
-    "url": "https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252",
-    "locations": [
-      "Columbus, OH"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796774400,
-    "date_updated": 1796861194,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "2a42badc-de5c-481a-993f-c607f45945db",
     "company_name": "FieldPulse",
     "company_url": "https://simplify.jobs/c/FieldPulse",
@@ -33602,43 +33506,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "b3ddfe2a-6c3c-4af3-a41f-84b7188f6f29",
-    "company_name": "TerraPower",
-    "company_url": "https://simplify.jobs/c/TerraPower",
-    "title": "AI Developer Intern - Finance",
-    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796420948,
-    "date_updated": 1796428814,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$23.15–$40.22/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
     ]
   },
   {
@@ -49467,40 +49334,6 @@
     "functions": [
       "Full-Stack Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "acc4ff9a-885b-4a5a-b793-68fd6cd9898c",
-    "company_name": "Hewlett Packard Enterprise",
-    "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
-    "title": "Embedded Software Developer",
-    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2",
-    "locations": [
-      "Spring, TX",
-      "Chippewa Falls, WI",
-      "Fort Collins, CO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795305600,
-    "date_updated": 1795829764,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$36–$82/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering",
-      "Systems Software Engineering"
     ]
   },
   {
