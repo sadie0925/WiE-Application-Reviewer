@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**689 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 14:41 ET
+**697 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Savannah River National Laboratory | Global Security Software Engineer ASPIRE Undergraduate Intern | Aiken, SC |  | US work auth |  | 2026-12-22 | [Apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
+| AccuWeather | Forecasting Intern | Wichita, KS | Summer 2027 |  |  | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509792) |
 | Phoenix Contact | Business Intelligence Intern | Harrisburg, PA | Summer 2027 |  |  | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) |
 | 🔥 Bosch Home Comfort | Software Engineer Intern - Agentic AI Platform | Sunnyvale, CA |  |  | \$36–\$70/hr | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
 | 🔥 Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://www.tesla.com/careers/search/job/293543) |
@@ -27,9 +29,14 @@ Software, data, and AI co-ops and internships in the United States.
 | Seagate Technology | Semiconductor Equipment Engineering Intern | United States | Summer 2027 |  | \$24–\$36/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors) |
 | Bosch Home Comfort | AI/ML: Foundation Models Intern | Sunnyvale, CA |  |  | \$27–\$43/hr | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
 | Riddell | AI and Automation Intern | Irving, TX | Summer 2027 |  |  | 2026-12-21 | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
+| Copart | Strategic Analyst Intern | Dallas, TX |  | US citizenship |  | 2026-12-21 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) |
+| Illinois Tool Works | Software Development Intern | Washington, DC | Summer 2027 |  | \$24–\$28/hr | 2026-12-21 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) |
 | Leidos | AI/Automation Development Intern - Assessment & Authorization | Remote in USA |  | US clearance, US citizenship, No sponsorship | \$24–\$43/hr | 2026-12-21 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) |
 | National Laboratory of the Rockies | Graduate Intern: Quantum Computing Emulation for Optimization | Golden, CO | Winter/Spring 2027 |  | \$21.39–\$34.23/hr | 2026-12-21 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727) |
 | PNC Financial Services | Technology Undergraduate Intern | Cleveland, OH, Birmingham, AL (+4) | Summer 2027 | No sponsorship | \$18–\$35/hr | 2026-12-21 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) |
+| Rio Tinto | Data Engineer Intern | Superior, AZ |  | US work auth |  | 2026-12-21 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) |
+| Roche | North America Data Support Intern | Branchburg, NJ | Summer 2027 |  | \$28–\$45/hr | 2026-12-21 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) |
+| TD Synnex | AI Pioneer Internship | Greenville, SC, Gilbert, AZ (+1) | Summer 2027 | US citizenship, No sponsorship | \$32/hr | 2026-12-21 | [Apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) |
 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Summer 2027 |  | \$40–\$45/hr | 2026-12-21 | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
 | AMETEK | Artificial Intelligence Co-op | Rochester, NY |  |  |  | 2026-12-21 | [Apply](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
 | Entergy | Student Intern - Data Scientist/Engineering | New Orleans, LA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-21 | [Apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |
@@ -113,6 +120,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Prosper Global | Geospatial Analytics & Mapping Intern | Remote in USA | Winter/Spring 2027 |  | \$9/hr | 2026-12-17 | [Apply](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) |
 | American Family Insurance Group | Enterprise Data Intern - Enablement, Service & Support | Madison, WI | Summer 2027 | No sponsorship | \$25–\$39/hr | 2026-12-17 | [Apply](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39527-1) |
 | American Family Insurance Group | Enterprise Data Intern - Enablement, Service & Support | Madison, WI | Summer 2027 | No sponsorship, US work auth | \$25–\$39/hr | 2026-12-17 | [Apply](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39510-1) |
+| Biogen | Real World Data Analytics Intern | Remote in USA | Summer 2027 | US work auth | \$23–\$33/hr | 2026-12-17 | [Apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) |
 | 🔥 Booz Allen | Technologist Intern | Honolulu, HI | Winter/Spring 2027 | US clearance | \$27–\$61/hr | 2026-12-17 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University--2027-Spring-Technologist-Intern_R0255374) |
 | Boston Dynamics | Software Engineer Intern - Multiple Teams | Waltham, MA | Summer 2027 |  | \$32–\$37/hr | 2026-12-17 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
 | Boston Dynamics | Software Engineer Intern - Multiple Teams | Waltham, MA | Summer 2027 |  | \$32–\$37/hr | 2026-12-17 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547) |

@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**140 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 14:41 ET
+**145 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,8 +10,13 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| GVF Group | Junior AgInt Specialist Intern | Cambridge, ON, Canada |  |  |  | 2026-12-22 | [Apply](https://gvf.bamboohr.com/careers/251/) |
+| Rally Assets | Impact Analyst Intern - Two positions available | Toronto, ON, Canada | Summer 2027 | US work auth | CA\$25/hr | 2026-12-22 | [Apply](https://rallyassets.bamboohr.com/careers/77/) |
 | Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168556881) |
 | Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168557576) |
+| Royal Bank of Canada | Data Analyst Co-op - AI Analytics, Automation | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-21 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) |
+| Royal Bank of Canada | Financial Crimes Reporting Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-21 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) |
+| Sun Life | Data Analyst Intern | Montreal, QC, Canada, Toronto, ON, Canada (+1) | Summer 2027 |  |  | 2026-12-21 | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313) |
 | Jonas Software | AI Software Engineer Intern | Markham, ON, Canada | Winter/Spring 2027 |  |  | 2026-12-20 | [Apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1) |
 | Keyera | Leak Detection Co-op | Calgary, AB, Canada |  |  |  | 2026-12-20 | [Apply](https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018) |
 | Royal Bank of Canada | Credit Modeling & Methodology Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-20 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582) |

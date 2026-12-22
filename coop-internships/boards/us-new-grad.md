@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 14:41 ET
+**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -15,6 +15,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Seagate Technology | Embedded Software Engineer – Early Career | Shakopee, MN, Longmont, CO |  |  | \$35–\$50/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors) |
 | Amentum | Junior C or C++ Developer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$38–\$48/hr | 2026-12-21 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112) |
 | 🔥 CDPHP | Software Engineer | Rochester, NY, De Witt, NY (+4) |  |  | \$29–\$76/hr | 2026-12-21 | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2) |
+| PNC Financial Services | Software Engineer Associate - Multiple Teams | Pittsburgh, PA |  | No sponsorship |  | 2026-12-21 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868) |
 | Alloy Partners | Software Engineer - Digital Health & AI | Atlanta, GA |  |  | \$36–\$43/hr | 2026-12-21 | [Apply](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) |
 | UMRF Ventures Website | Associate AI Solutions Developer | Memphis, TN |  |  |  | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) |
 | 🔥 tastytrade | Junior Software Engineer | Chicago, IL |  |  | \$43–\$55/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) |
