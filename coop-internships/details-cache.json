@@ -1895,9 +1895,12 @@
 "Data & Analytics",
 "Business Intelligence"
 ],
-"page_checked": 1797907241,
-"page_status": "error: HTTPSConnectionPool(host='jobs.bmwgroup.com', port=443): Max retries exceeded wi",
+"page_checked": 1797907832,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
 "page_tries": 1,
+"page_v": 3,
 "pay": "",
 "pay_src": "",
 "seasons": [
@@ -2084,9 +2087,12 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797907241,
-"page_status": "error: HTTPSConnectionPool(host='jobs.bmwgroup.com', port=443): Max retries exceeded wi",
+"page_checked": 1797907832,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
 "page_tries": 1,
+"page_v": 3,
 "pay": "",
 "pay_src": "",
 "seasons": [
@@ -3309,9 +3315,12 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797907241,
-"page_status": "error: HTTPSConnectionPool(host='jobs.bmwgroup.com', port=443): Max retries exceeded wi",
+"page_checked": 1797907832,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
 "page_tries": 1,
+"page_v": 3,
 "pay": "",
 "pay_src": "",
 "seasons": [
@@ -8612,7 +8621,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797907270,
+"page_checked": 1797907834,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -9258,9 +9267,12 @@
 "AI Research",
 "AI & Machine Learning"
 ],
-"page_checked": 1797907241,
-"page_status": "error: HTTPSConnectionPool(host='jobs.bmwgroup.com', port=443): Max retries exceeded wi",
+"page_checked": 1797907832,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
 "page_tries": 1,
+"page_v": 3,
 "pay": "",
 "pay_src": "",
 "seasons": [
@@ -15969,7 +15981,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797907270,
+"page_checked": 1797907834,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -18670,7 +18682,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1797907270,
+"page_checked": 1797907834,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20640,7 +20652,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797907269,
+"page_checked": 1797907834,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -28168,9 +28180,12 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1797907266,
-"page_status": "error: HTTPSConnectionPool(host='jobs.bmwgroup.com', port=443): Max retries exceeded wi",
+"page_checked": 1797907834,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
 "page_tries": 1,
+"page_v": 3,
 "pay": "",
 "pay_src": "",
 "seasons": [
@@ -33065,7 +33080,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1797907270,
+"page_checked": 1797907834,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -36111,9 +36126,12 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1797907241,
-"page_status": "error: HTTPSConnectionPool(host='jobs.bmwgroup.com', port=443): Max retries exceeded wi",
+"page_checked": 1797907832,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
 "page_tries": 1,
+"page_v": 3,
 "pay": "",
 "pay_src": "",
 "seasons": [
@@ -36450,9 +36468,12 @@
 "Hardware Validation & Testing",
 "Hardware Engineering"
 ],
-"page_checked": 1797907241,
-"page_status": "error: HTTPSConnectionPool(host='jobs.bmwgroup.com', port=443): Max retries exceeded wi",
+"page_checked": 1797907832,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
 "page_tries": 1,
+"page_v": 3,
 "pay": "",
 "pay_src": "",
 "seasons": [
