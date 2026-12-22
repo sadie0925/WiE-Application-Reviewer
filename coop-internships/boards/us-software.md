@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**676 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 19:11 ET
+**681 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Riddell | AI and Automation Intern | Irving, TX | Summer 2027 |  |  | 2026-12-21 | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
 | ManTech | C/C++ Developer Intern | Lexington Park, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$30–\$50/hr | 2026-12-21 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67703) |
 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Summer 2027 |  | \$40–\$45/hr | 2026-12-21 | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
 | AMETEK | Artificial Intelligence Co-op | Rochester, NY |  |  |  | 2026-12-21 | [Apply](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
@@ -29,6 +30,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Applied Research Associates | Data Science Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$26–\$30/hr | 2026-12-21 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=6c00780a-8285-4087-b87d-e1dc233f1643) |
 | Marsh | Government Health Consulting Financial Intern | Seattle, WA, Phoenix, AZ (+1) | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-12-21 | [Apply](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
 | Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
+| Twenty-Six Defense | Embedded Software Engineer Intern | Roanoke, VA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) |
 | ASML | Algorithm Apps Engineer Intern | San Jose, CA |  |  |  | 2026-12-20 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586) |
 | ASML | Software Engineer Intern | Wilton, CT | Summer 2027 | US work auth | \$18–\$48/hr | 2026-12-20 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) |
 | Baxter International | Embedded Software Intern - R&D | Raleigh, NC | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-20 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) |
@@ -38,7 +40,10 @@ Software, data, and AI co-ops and internships in the United States.
 | Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-12-20 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) |
 | General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | Summer 2027 | US citizenship | \$22.70–\$27/hr | 2026-12-20 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) |
 | Nissan | Customer Loyalty Data Analytics Intern | Franklin, TN | Summer 2027 | US work auth |  | 2026-12-20 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) |
+| 🔥 NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA, United States | Summer 2027 |  | \$20–\$71/hr | 2026-12-20 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
+| Samsung | Sales Data Analyst Intern | Plano, TX |  | No sponsorship |  | 2026-12-20 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) |
 | Santander | Risk Model Development Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-20 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055) |
+| Self-Help Credit Union | Clean Energy Impact Intern | Durham, NC | Summer 2027 |  | \$24/hr | 2026-12-20 | [Apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595) |
 | State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA, Quincy, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31.25/hr | 2026-12-20 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
 | T-Mobile | Product Manager Intern - AI Consumer Services | Bellevue, WA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-20 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-20 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
