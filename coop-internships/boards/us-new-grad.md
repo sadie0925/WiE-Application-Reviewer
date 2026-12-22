@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**448 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 12:41 ET
+**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -73,7 +73,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Red Arch Solutions | Junior Cloud Software Engineer | Laurel, MD |  | US clearance, No sponsorship | \$58–\$62/hr | 2026-12-16 | [Apply](https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer) |
 | SAIC | Software Engineer | Chantilly, VA |  | US clearance, No sponsorship |  | 2026-12-15 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073) |
 | CoorsTek | Data Engineer 1 | Golden, CO |  |  | \$40–\$50/hr | 2026-12-15 | [Apply](https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845) |
-| 🔥 Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI (+1) |  |  | \$36–\$82/hr | 2026-12-15 | [Apply](https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-1) |
 | Horizon Intelligence Labs | AI Software Engineer | Cambridge, MA |  |  |  | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7/application?embed=true) |
 | 🔥 Northrop Grumman | Associate Software Engineer/Software Engineer | Manhattan Beach, CA |  | US clearance, US citizenship, No sponsorship | \$38–\$68/hr | 2026-12-15 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670) |
 | 🔥 Northrop Grumman | Associate Software Engineer/Software Engineer | Manhattan Beach, CA |  | US clearance, US citizenship, No sponsorship | \$38–\$68/hr | 2026-12-15 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666) |
@@ -270,7 +269,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 CACI | AI/ML Engineer | Aurora, CO, King of Prussia, PA |  | US clearance, No sponsorship | \$28–\$56/hr | 2026-11-22 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/AI-ML-Engineer_335293) |
 | WebAI | Junior Software Developer | Austin, TX |  |  |  | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true) |
 | Calyx Containers | Junior Software Developer - Print & Packaging | West Valley City, UT |  |  |  | 2026-11-22 | [Apply](https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging) |
-| 🔥 Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI (+1) |  |  | \$36–\$82/hr | 2026-11-21 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679) |
 | 🔥 Hewlett Packard Enterprise | Embedded Software Developer | Spring, TX, Chippewa Falls, WI (+1) |  |  | \$36–\$82/hr | 2026-11-21 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Embedded-Software-Developer---Entry_1218679-2) |
 | Merchants Insurance Group | Junior SQL Developer | Buffalo, NY |  |  | \$26–\$39/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mer1018mmic/JobBoard/1b36f9bd-51dd-d343-e324-b2b56c792814/OpportunityDetail?opportunityId=47ed54ca-64f0-4dd1-8ffd-c275f0cf58db) |
 | Miami HEAT | Front-End Web Developer | Miami, FL |  |  |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/mia1004mhlp/JobBoard/b34868a3-6ce1-4a28-b8fb-afb1cd5be9d3/OpportunityDetail?opportunityId=8e02edd4-aa49-4769-87af-48efdcbc9984) |
@@ -438,7 +436,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 TSC | Software Engineer 1 | Silver Spring, MD |  | US clearance, US citizenship, No sponsorship | \$40–\$52/hr | 2026-10-29 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Silver-Spring-MD/Software-Engineer-I_JR2898) |
 | 🔥 Amazon | Software Privacy Engineer - Multiple Teams | Bellevue, WA |  |  | \$65–\$88/hr | 2026-10-29 | [Apply](https://amazon.jobs/en/jobs/10592045/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) |
 | 🔥 Waggoner Financial | Software Engineer | Lansing, MI |  |  | \$38–\$58/hr | 2026-10-29 | [Apply](https://apply.workable.com/waggoner-financial/j/ECBC946186/apply) |
-| Allegion | Software Systems Engineer | Indianapolis, IN |  | No sponsorship, US work auth |  | 2026-10-28 | [Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Software-Systems-Engineer---Indianapolis--IN_JR38122) |
 | 🔥 Booz Allen | Software Developer | Honolulu, HI, Annapolis Junction, MD (+9) |  | US clearance, No sponsorship | \$25–\$52/hr | 2026-10-28 | [Apply](https://bah.wd1.myworkdayjobs.com/Confidential/job/McLean-VA/University--Software-Developer_R0252601) |
 | 🔥 CACI | Front End Software Developer | Aurora, CO, Sterling, VA |  | US clearance, No sponsorship | \$28–\$56/hr | 2026-10-28 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sterling-VA-US/Front-End-Software-Developer_334352) |
 | 🔥 Exelixis | Associate Engineer - AI and Agentics | Alameda, CA |  | US work auth | \$55–\$70/hr | 2026-10-28 | [Apply](https://exelixis.wd1.myworkdayjobs.com/exel/job/Alameda-CA/Associate-Engineer--AI-and-Agentics_JR7183) |
