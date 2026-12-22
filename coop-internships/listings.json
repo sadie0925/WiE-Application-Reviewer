@@ -1328,37 +1328,6 @@
     ]
   },
   {
-    "id": "00f745db-8d23-438c-9a96-300500538297",
-    "company_name": "Tastylive",
-    "company_url": "https://simplify.jobs/c/Tastylive",
-    "title": "Junior Software Engineer",
-    "url": "https://job-boards.greenhouse.io/tastylive/jobs/6303684004",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797881676,
-    "date_updated": 1797882689,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$43–$55/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "a53a0a6c-340c-4412-b269-dfcc7d3edae2",
     "company_name": "tastytrade",
     "company_url": "https://simplify.jobs/c/Tastytrade",
@@ -46387,38 +46356,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "256b1ade-b5cb-4c2e-a3e7-3212d1b09239",
-    "company_name": "First PREMIER Bank",
-    "company_url": "https://simplify.jobs/c/First-PREMIER-Bank",
-    "title": "Marketing Analytics Intern",
-    "url": "https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Marketing-Analytics-Internship_R-568-1",
-    "locations": [
-      "Sioux Falls, SD"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795478400,
-    "date_updated": 1795827237,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
     ]
   },
   {

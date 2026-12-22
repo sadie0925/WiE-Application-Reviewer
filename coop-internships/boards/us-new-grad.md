@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 11:41 ET
+**448 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 12:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -14,7 +14,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Seagate Technology | Embedded Software Engineer – Early Career | Shakopee, MN, Longmont, CO |  |  | \$35–\$50/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors) |
 | Alloy Partners | Software Engineer - Digital Health & AI | Atlanta, GA |  |  | \$36–\$43/hr | 2026-12-21 | [Apply](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) |
 | UMRF Ventures Website | Associate AI Solutions Developer | Memphis, TN |  |  |  | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) |
-| 🔥 Tastylive | Junior Software Engineer | Chicago, IL |  |  | \$43–\$55/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/tastylive/jobs/6303684004) |
 | 🔥 tastytrade | Junior Software Engineer | Chicago, IL |  |  | \$43–\$55/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/tastytrade/jobs/6303681004) |
 | CenturyLink | Software Engineer 2 | San Jose, CA |  |  | \$32–\$43/hr | 2026-12-21 | [Apply](https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors) |
 | CenturyLink | Software Engineer 2 - AI-Native Development & Rapid Prototyping | Remote in USA |  |  | \$32–\$43/hr | 2026-12-21 | [Apply](https://internaljobs.centurylink.com/job/Remote-SOFTWARE-ENGINEER-II-AI-Native-Development-&-Rapid-Prototyping/1460335000/?ats=successfactors) |
