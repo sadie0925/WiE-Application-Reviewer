@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 22:11 ET
+**240 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 22:33 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -30,7 +30,6 @@ Other co-ops and internships in the United States (not software).
 | Revolution Medicines | R&D Information Operations Intern - Research Informatics | Redwood City, CA | Summer 2027 |  | \$32–\$39/hr | 2026-12-18 | [Apply](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
 | 🔥 DensityAI | Technical Intern | Mountain View, CA | Fall 2027, Summer 2027 | US person, US work auth | \$59–\$60/hr | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/densityai/jobs/4435621009) |
 | 🔥 Rubrik | Product Management Intern - Identity Resilience | Palo Alto, CA | Summer 2027 |  | \$60–\$67/hr | 2026-12-18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
-| Monarch Quantum | Technology Track Intern | Boston, MA, San Diego, CA | Summer 2027 | US person, No sponsorship, US work auth | \$23–\$45/hr | 2026-12-18 | [Apply](https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply) |
 | Synopsys | S&A Mechanical Intern | Canonsburg, PA | Summer 2027 |  | \$27–\$33/hr | 2026-12-18 | [Apply](https://synopsys.avature.net/careers/JobDetail/20122) |
 | PODS | Marketing Analytics/Business Intelligence Intern | Clearwater, FL | Summer 2027 |  |  | 2026-12-18 | [Apply](https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a) |
 | Infleqtion | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL (+1) | Summer 2027 |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/08C5925B21/apply) |
