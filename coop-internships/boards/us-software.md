@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**681 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 21:11 ET
+**693 open** · newest first · removed when closed or after 30 days · Updated 2026-12-21 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,19 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Rolls-Royce Motorcars | IT Innovation & Research Intern - Summer 2027 | Greenville, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors) |
+| Rolls-Royce Motorcars | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors) |
+| Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) |
+| Rolls-Royce Motorcars | Software Engineer Co-op - Data/AI | Greenville, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors) |
+| Rolls-Royce Motorcars | Quality & Data Analytics Co-op | Spartanburg, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors) |
+| Rolls-Royce Motorcars | Quality Systems Apex Co-op | Spartanburg, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors) |
+| Seagate Technology | AFM Software and Data Analytics Development Intern | United States | Summer 2027 |  | \$27–\$37/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) |
+| Seagate Technology | Embedded Software Engineer Intern | Shakopee, MN, Longmont, CO | Summer 2027 |  | \$22–\$29/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors) |
+| Seagate Technology | Software Engineer Intern - Edge Engineering, Client Software | Bloomington, MN, Fremont, CA (+4) | Summer 2027 |  | \$27–\$32/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) |
+| Seagate Technology | Physical Intelligence Engineer Intern | Shakopee, MN | Summer 2027 |  | \$27–\$45/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453520200/?ats=successfactors) |
+| Seagate Technology | Physical Intelligence Engineering Intern | Shakopee, MN | Summer 2027 |  | \$27–\$45/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors) |
+| Seagate Technology | Semiconductor Equipment Engineering Intern | United States | Summer 2027 |  | \$24–\$36/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors) |
+| Bosch Home Comfort | AI/ML: Foundation Models Intern | Sunnyvale, CA |  |  | \$27–\$43/hr | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
 | Riddell | AI and Automation Intern | Irving, TX | Summer 2027 |  |  | 2026-12-21 | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
 | ManTech | C/C++ Developer Intern | Lexington Park, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$30–\$50/hr | 2026-12-21 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67703) |
 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Summer 2027 |  | \$40–\$45/hr | 2026-12-21 | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
@@ -326,7 +339,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Western Governors University | Software Product Intern | Salt Lake City, UT |  | No sponsorship, US work auth | \$29.32–\$43.99/hr | 2026-12-10 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) |
 | Hyundai Motor Company | ADAS Perception & Machine Learning Engineering Intern | Superior Township, MI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) |
 | Pacific Northwest National Laboratory | Post Bachelors Research Associate Intern - Embedded Systems Engineer | Richland, WA |  | US clearance, US citizenship, No sponsorship | \$27.50–\$35.77/hr | 2026-12-10 | [Apply](https://careers.pnnl.gov/jobs/12133?icims=1&lang=en-us) |
-| Synopsys | Hardware-Assisted Verification & Agentic AI Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://synopsys.avature.net/careers/JobDetail/20029) |
 | IDEMIA | Full Stack Software Engineer Intern | Eden Prairie, MN | Summer 2027 |  | \$25/hr | 2026-12-10 | [Apply](https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false) |
 | John Deere | Student Data Science and Engineering Intern - Data Science and Engineering | Urbandale, IA, Ames, IA |  | No sponsorship | \$15–\$40/hr | 2026-12-10 | [Apply](https://johndeere.eightfold.ai/careers/job/137484901046) |
 | Southwest Power Pool | IT Corporate Applications Internship - Programmer/Developer | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) |
