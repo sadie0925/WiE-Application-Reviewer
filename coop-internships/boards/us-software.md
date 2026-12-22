@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**689 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 06:11 ET
+**688 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -287,7 +287,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Skydio | Wireless Software Engineer Intern | San Mateo, CA | Summer 2027 | US work auth | \$47–\$70/hr | 2026-12-13 | [Apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true) |
 | 🔥 Snap | Machine Learning Engineer Intern | Bellevue, WA, Sunnyvale, CA | Summer 2027 |  | \$51.92–\$57.69/hr | 2026-12-13 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) |
 | 🔥 Snap | Software Engineer Intern - Summer 2027 | Bellevue, WA, Sunnyvale, CA | Summer 2027 | No sponsorship | \$51.92–\$57.69/hr | 2026-12-13 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) |
-| T-Mobile | AI Engineer Intern | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$26–\$47/hr | 2026-12-13 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) |
 | T-Mobile | AI Engineering Intern - IntentCX AI Agents Team | Bellevue, WA | Summer 2027 | No sponsorship, US work auth | \$26–\$47/hr | 2026-12-13 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |
 | Toll Brothers | Applied AI Engineer Intern | Fort Washington, PA |  |  |  | 2026-12-13 | [Apply](https://jobs-tollbrothers.icims.com/jobs/26869/job?mobile=true&needsRedirect=false) |
 | Toll Brothers | Software Engineer Intern | Fort Washington, PA | Summer 2027 |  |  | 2026-12-13 | [Apply](https://jobs-tollbrothers.icims.com/jobs/26870/job?mobile=true&needsRedirect=false) |

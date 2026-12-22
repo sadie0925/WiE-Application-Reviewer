@@ -1,5 +1,34 @@
 [
   {
+    "id": "f6f90c25-af0d-4612-bf8c-1dcfcfc782e5",
+    "company_name": "Affirm",
+    "company_url": "https://simplify.jobs/c/Affirm",
+    "title": "Software Engineer 1",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
+    "locations": [
+      "Remote in Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797936775,
+    "date_updated": 1797937953,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$49–$84/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "43c4cc87-35f9-450e-8475-809343c44a05",
     "company_name": "Tesla",
     "company_url": "https://simplify.jobs/c/Tesla",
@@ -20112,43 +20141,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Mobile Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "d5c81d8b-c787-44ed-a284-c277e61a29ab",
-    "company_name": "T-Mobile",
-    "company_url": "https://simplify.jobs/c/T-Mobile",
-    "title": "AI Engineer Intern",
-    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797206400,
-    "date_updated": 1797264560,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$26–$47/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "AI Application Engineering",
       "Software Engineering"
     ]
   },
