@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 21:01 ET
+**448 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 21:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -35,7 +35,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Amazon | Software Development Engineer New Grad - Product Knowledge Store | Seattle, WA |  |  | \$69–\$93/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) |
 | Jack Henry | Software Engineer Early Career | Monett, MO, Springfield, MO |  | No sponsorship |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17462) |
 | 🔥 Nintendo | Associate Engineer | Redmond, WA |  | No sponsorship, US work auth | \$52–\$83/hr | 2026-12-18 | [Apply](https://careers.nintendo.com/?gh_jid=4557423009) |
-| Scotiabank | Associate AI Engineer | Dallas, TX |  |  |  | 2026-12-18 | [Apply](https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/?ats=successfactors) |
 | Jack Henry | Software Engineer | Allen, TX, Louisville, KY (+6) |  | No sponsorship, US work auth |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17794) |
 | 🔥 BNY | Associate Full-Stack Engineer | Jersey City, NJ |  |  | \$35–\$60/hr | 2026-12-18 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367) |
 | 🔥 Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL |  | No sponsorship | \$70–\$82/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
