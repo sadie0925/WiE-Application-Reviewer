@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 18:41 ET
+**451 open** · newest first · removed when closed or after 60 days · Updated 2026-12-21 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -461,4 +461,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Amazon | Software Development Engineer - Prime Video Personalization & Discovery | Seattle, WA |  |  | \$69–\$93/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10412948/software-dev-engineer-prime-video-personalization-discovery) |
 | 🔥 Amazon | Software Development Engineer 1 Early Career - Annapurna Labs | Seattle, WA, Austin, TX (+1) |  |  | \$62–\$71/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027) |
 | 🔥 Amazon | System Development Engineer - Region Reliability Engineering | Denver, CO |  | US clearance, No sponsorship | \$48–\$77/hr | 2026-10-22 | [Apply](https://amazon.jobs/en/jobs/10550753/system-development-engineer-region-reliability-engineering) |
-| 🔥 Citi | Technology Analyst - Application Development | Irving, TX |  | No sponsorship, US work auth | \$38–\$55/hr | 2026-10-22 | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Technology--Application-Development--Full-Time-Analyst--Irving---USA--2027_261004387) |
