@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 01:11 ET
+**451 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -168,7 +168,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Intelliguard | Front-End Developer | Columbus, OH |  |  |  | 2026-12-09 | [Apply](https://ats.rippling.com/intelliguard/jobs/b79c546a-bd49-4a90-b666-7ca4948272cb) |
 | Intelliguard | Full-Stack Software Engineer | Columbus, OH |  |  |  | 2026-12-09 | [Apply](https://ats.rippling.com/intelliguard/jobs/0ab880d4-8285-4c96-aaaf-ac3190746c6c) |
 | 🔥 ByteDance | Software Engineer Graduate - GPU Resource Efficiency | San Jose, CA |  |  | \$62–\$152/hr | 2026-12-09 | [Apply](https://jobs.bytedance.com/en/position/7717152533458979125/detail) |
-| 🔥 Caterpillar | Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering | Peoria, IL, Dallas, TX |  | No sponsorship | \$43–\$70/hr | 2026-12-08 | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026) |
 | 🔥 Salesforce | AI Builder New Grad - Emerging Talent | Chicago, IL | Summer 2027 |  | \$49/hr | 2026-12-08 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
 | 🔥 Salesforce | AI Builder New Grad - Emerging Talent | Chicago, IL | Summer 2027 |  | \$49/hr | 2026-12-08 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
 | Western Alliance | Software Engineer 1 | Columbus, OH |  |  |  | 2026-12-08 | [Apply](https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Engineer-I_R14252) |
