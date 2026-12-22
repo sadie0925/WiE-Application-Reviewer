@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**444 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 18:11 ET
+**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,11 +10,13 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Amazon | Software Engineer Early Career - AWS Data Services | Boston, MA, Seattle, WA (+2) |  |  | \$62–\$68/hr | 2026-12-22 | [Apply](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
 | Honeywell Aerospace | Software Engineer 1 | Clearwater, FL |  | US clearance, US citizenship, No sponsorship |  | 2026-12-22 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131707) |
 | 🔥 Seagate Technology | Test Infrastructure Software Engineer | Shakopee, MN, Longmont, CO |  |  | \$35–\$64/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors) |
 | Seagate Technology | Embedded Software Engineer – Early Career | Shakopee, MN, Longmont, CO |  |  | \$35–\$50/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors) |
 | Amentum | Junior C or C++ Developer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$38–\$48/hr | 2026-12-21 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112) |
 | 🔥 CDPHP | Software Engineer | Rochester, NY, De Witt, NY (+4) |  |  | \$29–\$76/hr | 2026-12-21 | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2) |
+| 🔥 NVIDIA | Software Engineer New Grad - Full Stack | United States |  |  | \$52–\$119/hr | 2026-12-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) |
 | PNC Financial Services | Software Engineer Associate - Multiple Teams | Pittsburgh, PA |  | No sponsorship |  | 2026-12-21 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868) |
 | Alloy Partners | Software Engineer - Digital Health & AI | Atlanta, GA |  |  | \$36–\$43/hr | 2026-12-21 | [Apply](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) |
 | UMRF Ventures Website | Associate AI Solutions Developer | Memphis, TN |  |  |  | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) |

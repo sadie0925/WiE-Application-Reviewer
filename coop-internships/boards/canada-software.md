@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**146 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 18:11 ET
+**148 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Encepta | Data Architecture Co-op | Burnaby, BC, Canada | Winter/Spring 2027, Summer 2027 |  | CA\$22–CA\$28/hr | 2026-12-22 | [Apply](https://encepta.bamboohr.com/careers/190/) |
+| Encepta | Software Developer Co-op | Burnaby, BC, Canada | Winter/Spring 2027 |  | CA\$22–CA\$28/hr | 2026-12-22 | [Apply](https://encepta.bamboohr.com/careers/189/) |
 | GVF Group | Junior AgInt Specialist Intern | Cambridge, ON, Canada |  |  |  | 2026-12-22 | [Apply](https://gvf.bamboohr.com/careers/251/) |
 | Huawei | Researcher, Digital Agents Intern | Montreal, QC, Canada, Markham, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-22 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1) |
 | Rally Assets | Impact Analyst Intern - Two positions available | Toronto, ON, Canada | Summer 2027 | US work auth | CA\$25/hr | 2026-12-22 | [Apply](https://rallyassets.bamboohr.com/careers/77/) |

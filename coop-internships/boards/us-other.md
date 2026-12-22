@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**239 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 18:11 ET
+**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -16,6 +16,7 @@ Other co-ops and internships in the United States (not software).
 | Seagate Technology | Engineering Intern - Technical Storage Product Analysis | Shakopee, MN, Longmont, CO | Summer 2027 |  | \$20–\$35/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors) |
 | Analog Devices | Design Verification Engineer Intern | Chandler, AZ |  | US citizenship |  | 2026-12-21 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1) |
 | Collaborative Robotics | Robotics Engineer Intern | Santa Clara, CA | Summer 2027 | US work auth | \$35–\$40/hr | 2026-12-21 | [Apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true) |
+| Crane Co. | Operations Analyst Intern | Lynnwood, WA | Summer 2027 | US person, US work auth | \$26–\$31/hr | 2026-12-21 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) |
 | Acuity | Data & Business Analyst Intern | Atlanta, GA |  |  |  | 2026-12-21 | [Apply](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) |
 | Western Midstream | Operations Intern | Longmont, CO |  |  |  | 2026-12-21 | [Apply](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
 | AMETEK | Electrical Engineer Intern - Power Electronics | San Diego, CA |  |  | \$26–\$30/hr | 2026-12-21 | [Apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
@@ -54,6 +55,7 @@ Other co-ops and internships in the United States (not software).
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1) |
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-intern_2643797) |
 | State Street | Product Intern - Data Intelligence | Boston, MA | Summer 2027 |  | \$20–\$31.25/hr | 2026-12-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
+| SAAZ Micro | Engineer Intern | Camarillo, CA |  |  |  | 2026-12-16 | [Apply](https://saaz.bamboohr.com/careers/56/) |
 | 🔥 Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | No sponsorship |  | 2026-12-16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) |
 | 🔥 Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | No sponsorship |  | 2026-12-16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
 | Ambiq | Validation Intern | Austin, TX |  | US work auth |  | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |

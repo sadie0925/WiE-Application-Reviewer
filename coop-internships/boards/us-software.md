@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**699 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 18:11 ET
+**705 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Tesla | Cell Engineer Intern - Cell Qualification, Fleet Analysis | Palo Alto, CA | Summer 2027 |  |  | 2026-12-22 | [Apply](https://www.tesla.com/careers/search/job/293429) |
 | Savannah River National Laboratory | Global Security Software Engineer ASPIRE Undergraduate Intern | Aiken, SC |  | US work auth |  | 2026-12-22 | [Apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
 | AccuWeather | Forecasting Intern | Wichita, KS | Summer 2027 |  |  | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509792) |
 | Phoenix Contact | Business Intelligence Intern | Harrisburg, PA | Summer 2027 |  |  | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) |
@@ -31,7 +32,11 @@ Software, data, and AI co-ops and internships in the United States.
 | Riddell | AI and Automation Intern | Irving, TX | Summer 2027 |  |  | 2026-12-21 | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
 | AeroVironment | Software Engineer Intern | Simi Valley, CA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$46/hr | 2026-12-21 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) |
 | AeroVironment | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Summer 2027 | US citizenship, US person, No sponsorship | \$18–\$46/hr | 2026-12-21 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) |
+| Amentum | Software Engineer Intern | Huntsville, AL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-21 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) |
 | Copart | Strategic Analyst Intern | Dallas, TX |  | US citizenship |  | 2026-12-21 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) |
+| Faith Technologies | AI Engineer Intern | Menasha, WI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) |
+| Faith Technologies | Data Engineering Intern | Menasha, WI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513) |
+| Faith Technologies | Digital Analyst Intern | Menasha, WI |  |  |  | 2026-12-21 | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1) |
 | Illinois Tool Works | Software Development Intern | Washington, DC | Summer 2027 |  | \$24–\$28/hr | 2026-12-21 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) |
 | Leidos | AI/Automation Development Intern - Assessment & Authorization | Remote in USA |  | US clearance, US citizenship, No sponsorship | \$24–\$43/hr | 2026-12-21 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) |
 | Micron Technology | System Engineer Intern - HBM | Boise, ID |  | US work auth |  | 2026-12-21 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704) |
@@ -616,6 +621,7 @@ Software, data, and AI co-ops and internships in the United States.
 | RaceTrac | Software Developer Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-29 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
 | S&T Bank | Analytics Intern - Commercial Banking | United States | Summer 2027 |  | \$15–\$22.21/hr | 2026-11-29 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
 | S&T Bank | Analytics Intern - Consumer Banking | United States | Summer 2027 |  | \$15–\$22.21/hr | 2026-11-29 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
+| Signet Jewelers | Developer Intern | Dallas, TX | Summer 2027 |  | \$18–\$19.50/hr | 2026-11-29 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731) |
 | Trimble | Firmware Engineer Intern | Dayton, OH |  |  | \$21.39–\$26.73/hr | 2026-11-29 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) |
 | University Corporation for Atmospheric Research | EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams | Boulder, CO | Summer 2027 | No sponsorship, US work auth | \$23.41/hr | 2026-11-29 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) |
 | Micron Technology | Product Development AI Intern | Boise, ID |  | US work auth |  | 2026-11-28 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) |
