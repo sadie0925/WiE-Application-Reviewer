@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**700 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 17:41 ET
+**699 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -463,7 +463,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Proofpoint | Software Engineer Intern | Toronto, ON, Canada, Pittsburgh, PA (+1) | Summer 2027 |  |  | 2026-12-06 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) |
 | Underwriters Laboratories | Data Science Intern | Remote in USA | Summer 2027 |  |  | 2026-12-06 | [Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) |
 | RTX | Statistics & Data Analytics Intern | East Hartford, CT | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-05 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) |
-| Solventum | Data Science Intern | Eagan, MN | Summer 2027 | No sponsorship, US work auth |  | 2026-12-05 | [Apply](https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929) |
 | KLA | Materials Science & Data Analytics R&D Intern | Milpitas, CA | Winter/Spring 2027, Winter/Spring 2028, Summer 2028 |  |  | 2026-12-04 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463) |
 | 🔥 KLA | Software Engineer Intern | Milpitas, CA | Winter/Spring 2027, Winter/Spring 2028, Summer 2028 |  | \$37–\$58/hr | 2026-12-04 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462) |
 | Starfish Space | Software Engineer Intern | Tukwila, WA | Summer 2027 | US citizenship, US person, No sponsorship | \$30–\$35/hr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true) |
