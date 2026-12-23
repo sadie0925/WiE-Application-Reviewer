@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**453 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 11:41 ET
+**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 12:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -266,7 +266,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Amazon | Front-End Engineer | Seattle, WA |  |  | \$59/hr | 2026-11-24 | [Apply](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) |
 | 🔥 Rubrik | Software Engineer - Data Protection | Palo Alto, CA |  |  | \$63–\$95/hr | 2026-11-24 | [Apply](https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058) |
 | Peraton | Software Engineer - Ignite Innovator Pgm | Blacksburg, VA |  | US clearance, US citizenship, No sponsorship | \$25–\$39/hr | 2026-11-24 | [Apply](https://peraton.jibeapply.com/jobs/177377?icims=1&lang=en-us) |
-| Datalab USA | Production Programmer – Entry Level SQL Developer | Germantown, MD |  | No sponsorship | \$31–\$36/hr | 2026-11-24 | [Apply](https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply) |
 | 🔥 Serko | Software Engineer 1 | Seattle, WA |  |  | \$43–\$53/hr | 2026-11-24 | [Apply](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) |
 | 🔥 X Development | AI/ML Engineer & Applied Researcher - Early Stage Projects | Mountain View, CA |  |  | \$71–\$106/hr | 2026-11-23 | [Apply](https://x.company/careers/8959513002?gh_jid=8959513002) |
 | Allegion | Software Systems Engineer | Indianapolis, IN, Denver, CO |  | No sponsorship, US work auth | \$38–\$43/hr | 2026-11-23 | [Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Software-Systems-Engineer---Indianapolis--IN-or-Denver--CO_JR38315) |

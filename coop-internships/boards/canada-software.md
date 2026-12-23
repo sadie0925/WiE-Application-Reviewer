@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**153 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 11:41 ET
+**152 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 12:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -21,7 +21,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Huawei | Researcher, Digital Agents Intern | Montreal, QC, Canada, Markham, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-22 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1) |
 | Rally Assets | Impact Analyst Intern - Two positions available | Toronto, ON, Canada | Summer 2027 | US work auth | CA\$25/hr | 2026-12-22 | [Apply](https://rallyassets.bamboohr.com/careers/77/) |
 | Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168556881) |
-| Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168557576) |
 | Rio Tinto | Data Engineer Intern | Montreal, QC, Canada, Labrador City, NL, Canada (+1) | Summer 2027 | Canada work auth |  | 2026-12-21 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056) |
 | Royal Bank of Canada | Data Analyst Co-op - AI Analytics, Automation | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-21 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) |
 | Royal Bank of Canada | Financial Crimes Reporting Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-21 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) |
