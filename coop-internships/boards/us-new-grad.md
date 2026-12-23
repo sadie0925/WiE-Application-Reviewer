@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 05:41 ET
+**448 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Aflac | IT Data Engineer 1 - AI/LLM | Remote in USA, United States |  |  | \$34–\$43/hr | 2026-12-23 | [Apply](https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors) |
 | Zendrop | AI-First Fullstack Developer – Early Career | West Palm Beach, FL |  | No sponsorship, US work auth |  | 2026-12-22 | [Apply](https://zendrop.bamboohr.com/careers/53/) |
 | Tangram Flex | Software Engineer 1 | Dayton, OH |  | US clearance, US citizenship, No sponsorship |  | 2026-12-22 | [Apply](https://tangramflex.bamboohr.com/careers/157/) |
 | 🔥 Amazon | Software Engineer Early Career - AWS Data Services | Boston, MA, Seattle, WA (+2) |  |  | \$62–\$68/hr | 2026-12-22 | [Apply](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
@@ -76,6 +77,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Wawa | Associate Data Engineer | United States |  |  |  | 2026-12-16 | [Apply](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072) |
 | Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
 | Red Hawk Technologies | AI Engineer Entry Level | Remote in USA |  | No sponsorship, US work auth | \$40/hr | 2026-12-16 | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
+| Immersion Consulting | Analyst – Junior Software Engineer | Annapolis, MD |  |  |  | 2026-12-16 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154) |
 | Cummins | Electronic Systems Engineer - Software | Columbus, IN |  | US work auth | \$37–\$49/hr | 2026-12-16 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441628) |
 | 🔥 Red Arch Solutions | Junior Cloud Software Engineer | Laurel, MD |  | US clearance, No sponsorship | \$58–\$62/hr | 2026-12-16 | [Apply](https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer) |
 | SAIC | Software Engineer | Chantilly, VA |  | US clearance, No sponsorship |  | 2026-12-15 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073) |
@@ -436,6 +438,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 TSC | Software Engineer 1 | Silver Spring, MD |  | US clearance, US citizenship, No sponsorship | \$40–\$52/hr | 2026-10-29 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Silver-Spring-MD/Software-Engineer-I_JR2898) |
 | 🔥 Amazon | Software Privacy Engineer - Multiple Teams | Bellevue, WA |  |  | \$65–\$88/hr | 2026-10-29 | [Apply](https://amazon.jobs/en/jobs/10592045/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) |
 | 🔥 Waggoner Financial | Software Engineer | Lansing, MI |  |  | \$38–\$58/hr | 2026-10-29 | [Apply](https://apply.workable.com/waggoner-financial/j/ECBC946186/apply) |
+| 🔥 Fortinet | Software Engineer | Sunnyvale, CA |  | No sponsorship, US work auth | \$46–\$72/hr | 2026-10-29 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24582) |
 | 🔥 Booz Allen | Software Developer | Honolulu, HI, Annapolis Junction, MD (+9) |  | US clearance, No sponsorship | \$25–\$52/hr | 2026-10-28 | [Apply](https://bah.wd1.myworkdayjobs.com/Confidential/job/McLean-VA/University--Software-Developer_R0252601) |
 | 🔥 CACI | Front End Software Developer | Aurora, CO, Sterling, VA |  | US clearance, No sponsorship | \$28–\$56/hr | 2026-10-28 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Sterling-VA-US/Front-End-Software-Developer_334352) |
 | 🔥 Exelixis | Associate Engineer - AI and Agentics | Alameda, CA |  | US work auth | \$55–\$70/hr | 2026-10-28 | [Apply](https://exelixis.wd1.myworkdayjobs.com/exel/job/Alameda-CA/Associate-Engineer--AI-and-Agentics_JR7183) |

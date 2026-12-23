@@ -1,5 +1,75 @@
 [
   {
+    "id": "d33b301b-2b58-406b-91df-e83c25f6ec22",
+    "company_name": "Government of Nova Scotia",
+    "company_url": "https://simplify.jobs/c/GovernmentOfNovaScotia",
+    "title": "Agricultural Data Solutions Intern",
+    "url": "https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors",
+    "locations": [
+      "Bible Hill, NS, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798022411,
+    "date_updated": 1798022593,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$27.51–CA$28.61/hr",
+    "detail_auth": [
+      "Canada work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "3bb9d1f0-efc9-44ab-8adb-f47d192cad84",
+    "company_name": "Aflac",
+    "company_url": "https://simplify.jobs/c/Aflac",
+    "title": "IT Data Engineer 1 - AI/LLM",
+    "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors",
+    "locations": [
+      "Remote in USA",
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798022144,
+    "date_updated": 1798022227,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$34–$43/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "2f69dbba-b8cc-452e-aff5-5b9d0857d3cc",
     "company_name": "Chubb",
     "company_url": "https://simplify.jobs/c/Chubb",
@@ -11979,6 +12049,36 @@
     "detail_desc_terms": "",
     "functions": [
       "Desktop Application Development",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "82de73f2-2156-4192-b53f-44970cc9da4c",
+    "company_name": "Immersion Consulting",
+    "company_url": "https://simplify.jobs/c/Immersion-Consulting",
+    "title": "Analyst – Junior Software Engineer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154",
+    "locations": [
+      "Annapolis, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797460061,
+    "date_updated": 1798021863,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
       "Software Engineering"
     ]
   },
@@ -43664,43 +43764,6 @@
     ]
   },
   {
-    "id": "8d74a4e0-6d9b-40bf-b64e-16d6d5ecc516",
-    "company_name": "Micron Technology",
-    "company_url": "https://simplify.jobs/c/Micron-Technology",
-    "title": "Product Development AI Intern",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871",
-    "locations": [
-      "Boise, ID"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795910400,
-    "date_updated": 1796005109,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "a7b05a2a-e297-4f96-b0b4-86bf9b864570",
     "company_name": "Rivet Industries",
     "company_url": "https://simplify.jobs/c/Rivet-Industries",
@@ -54062,6 +54125,39 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "b8aedef3-6ea7-4b2b-a4d3-44a04d7b2974",
+    "company_name": "Fortinet",
+    "company_url": "https://simplify.jobs/c/Fortinet",
+    "title": "Software Engineer",
+    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24582",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793312961,
+    "date_updated": 1798021859,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$46–$72/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
       "Software Engineering"
     ]
   },

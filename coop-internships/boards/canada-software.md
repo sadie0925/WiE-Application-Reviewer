@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**151 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 05:41 ET
+**152 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | Winter/Spring 2027 | Canada work auth | CA\$27.51–CA\$28.61/hr | 2026-12-23 | [Apply](https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors) |
 | Chubb | Summer Intern - Analytics | Markham, ON, Canada | Summer |  | CA\$26–CA\$27/hr | 2026-12-22 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) |
 | Kepler Communications | Embedded Software Engineer Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$29.75–CA\$39/hr | 2026-12-22 | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) |
 | Encepta | Data Architecture Co-op | Burnaby, BC, Canada | Winter/Spring 2027, Summer 2027 |  | CA\$22–CA\$28/hr | 2026-12-22 | [Apply](https://encepta.bamboohr.com/careers/190/) |
