@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**679 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 18:41 ET
+**678 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 18:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -688,4 +688,3 @@ Software, data, and AI co-ops and internships in the United States.
 | QinetiQ | Software Engineer Intern | Fort Belvoir, VA |  | US clearance | \$25/hr | 2026-11-23 | [Apply](https://careers-qinetiqus.icims.com/jobs/12880/job?mobile=true&needsRedirect=false) |
 | RTX | Systems Engineer Co-op - Summer/Fall 2027 | Cedar Rapids, IA | Summer, Fall 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-11-23 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127) |
 | Culver's | Business Analytics Intern | Prairie du Sac, WI | Summer 2027 |  | \$17/hr | 2026-11-23 | [Apply](https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79) |
-| Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | Summer 2027 |  | \$17.80–\$25.65/hr | 2026-11-23 | [Apply](https://careers.itw.com/global/en/job/JR11356) |
