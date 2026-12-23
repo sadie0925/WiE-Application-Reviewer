@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**684 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 00:01 ET
+**681 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 00:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -396,7 +396,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Schneider Electric | Firmware/Software Engineer Intern | Cedar Rapids, IA | Summer 2027 | No sponsorship, US work auth | \$23–\$47.50/hr | 2026-12-09 | [Apply](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us) |
 | Emerson Electric | Cloud Software Engineer Intern | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-09 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) |
 | American University | OMA Program Assistant Intern - Data - Student | Washington, DC | Winter/Spring 2027 |  | \$20/hr | 2026-12-08 | [Apply](https://american.wd1.myworkdayjobs.com/au/job/Main-Campus-Washington-DC/OMA-Program-Assistant--Data--Student-_R5273) |
-| AstraZeneca | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA | Summer 2027 | No sponsorship, US work auth | \$37–\$39/hr | 2026-12-08 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) |
 | Baxter International | Digital Applications SW-Systems Intern | Raleigh, NC | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-08 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) |
 | 🔥 Bose | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 |  | \$40–\$51.25/hr | 2026-12-08 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) |
 | EPRI | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | Summer 2027 | US work auth | \$16–\$36/hr | 2026-12-08 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
@@ -457,7 +456,6 @@ Software, data, and AI co-ops and internships in the United States.
 | GM Financial | Robotic Process Automation Intern | Irving, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
 | AbbVie | RDQA External Partner Oversight Intern | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
 | 🔥 Pinterest | Software Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$48–\$63/hr | 2026-12-07 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
-| Textron | Software Engineer 1 Intern | Hunt Valley, Cockeysville, MD |  | US clearance, US citizenship, No sponsorship |  | 2026-12-07 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600) |
 | 🔥 Microsoft | Software Engineer Intern - CoreAI | Redmond, WA | Summer 2027 |  | \$32.83–\$70.67/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
 | ArchWell Health | Medical Economics Intern | Nashville, TN |  |  |  | 2026-12-07 | [Apply](https://jobs.dayforcehcm.com/en-US/archwellhealth/CANDIDATEPORTAL/jobs/30583) |
 | CNX Resources | AI Intern | Canonsburg, PA |  |  |  | 2026-12-07 | [Apply](https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630) |
@@ -484,7 +482,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-04 | [Apply](https://www.tesla.com/careers/search/job/292179) |
 | Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) |
 | Tactile Medical | Digital Firmware Engineer Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) |
-| TerraPower | Digital Twin Developer Intern | Bellevue, WA | Summer 2027 | US citizenship | \$23.15–\$40.22/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
 | Tactile Medical | Data Analytics Intern - Enablement | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
 | Auburn University | Student Web Assistant Intern | Auburn, AL |  |  | \$12/hr | 2026-12-04 | [Apply](https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us) |
 | Ralliant | Software Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-04 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383) |

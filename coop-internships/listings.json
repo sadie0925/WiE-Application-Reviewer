@@ -28161,45 +28161,6 @@
     ]
   },
   {
-    "id": "15bb018d-b34c-43c5-aedd-34e5959886e6",
-    "company_name": "AstraZeneca",
-    "company_url": "https://simplify.jobs/c/AstraZeneca",
-    "title": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
-    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796774400,
-    "date_updated": 1796868735,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$37–$39/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "0018e54e-8fea-413e-b0c7-f710e971ebff",
     "company_name": "Baird",
     "company_url": "https://simplify.jobs/c/Baird",
@@ -32108,42 +32069,6 @@
     ]
   },
   {
-    "id": "0b9bc238-c2f8-4a21-bab3-763ddfe3d051",
-    "company_name": "Textron",
-    "company_url": "https://simplify.jobs/c/Textron",
-    "title": "Software Engineer 1 Intern",
-    "url": "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600",
-    "locations": [
-      "Hunt Valley, Cockeysville, MD"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796659206,
-    "date_updated": 1796659300,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "64faa377-3c54-4b1f-98a4-fab552172394",
     "company_name": "Huawei",
     "company_url": "https://simplify.jobs/c/Huawei-Tech",
@@ -34393,42 +34318,6 @@
     "detail_desc_terms": "Summer 2027",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "06de1bf6-78c0-46b5-9402-d1729c994fa2",
-    "company_name": "TerraPower",
-    "company_url": "https://simplify.jobs/c/TerraPower",
-    "title": "Digital Twin Developer Intern",
-    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796421579,
-    "date_updated": 1796428814,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$23.15–$40.22/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   },
@@ -46264,37 +46153,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "2565567e-75a7-4ed1-9ff8-0a0d63006997",
-    "company_name": "Dell Technologies",
-    "company_url": "https://simplify.jobs/c/Dell-Technologies",
-    "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-    "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999",
-    "locations": [
-      "Hopkinton, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795567731,
-    "date_updated": 1795567880,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$44–$57/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
       "Software Engineering"
     ]
   },
