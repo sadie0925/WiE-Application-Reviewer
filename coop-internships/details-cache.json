@@ -324,6 +324,30 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"02199b52-2244-4984-99a7-6c52a7bae5c3": {
+"auth": [
+"US work auth"
+],
+"desc_terms": "",
+"fetched": 1798056628,
+"functions": [
+"Quantitative Research",
+"Quantitative Finance"
+],
+"page_checked": 1798056628,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Winter 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
 "021f015b-b917-463c-b8e2-3be7537190e8": {
 "auth": [],
 "desc_terms": "",
@@ -2413,6 +2437,30 @@
 "Summer 2027"
 ],
 "sponsors_h1b": false,
+"v": 4
+},
+"0f5e376c-ff1e-4488-b82a-9b1f4bcf8727": {
+"auth": [
+"US work auth"
+],
+"desc_terms": "",
+"fetched": 1798056628,
+"functions": [
+"Quantitative Research",
+"Quantitative Finance"
+],
+"page_checked": 1798056628,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
 "v": 4
 },
 "0f71552f-e4ed-419c-b53b-7f05cfde40df": {
@@ -4731,6 +4779,28 @@
 "Summer 2027"
 ],
 "sponsors_h1b": null,
+"v": 4
+},
+"21513e3f-678b-43e5-bd4e-39383e77b871": {
+"auth": [
+"No sponsorship"
+],
+"desc_terms": "",
+"fetched": 1798056628,
+"functions": [
+"Data Engineering",
+"Data & Analytics"
+],
+"page_checked": 1798056628,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$31–$36/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": false,
 "v": 4
 },
 "2188ec4a-987f-4736-b3c9-2173a826ad74": {
@@ -8665,7 +8735,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798056061,
+"page_checked": 1798056629,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -11339,6 +11409,29 @@
 "page_pay": "",
 "page_src": "",
 "page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [],
+"sponsors_h1b": null,
+"v": 4
+},
+"52e50909-9634-45f1-8f4e-a04058fd78ec": {
+"auth": [
+"US work auth",
+"US citizenship"
+],
+"desc_terms": "",
+"fetched": 1798056628,
+"functions": [
+"Hardware Engineering",
+"Silicon & ASIC Design"
+],
+"page_checked": 1798056628,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
 "page_tries": 1,
 "page_v": 3,
 "pay": "",
@@ -15782,7 +15875,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798056060,
+"page_checked": 1798056628,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -15807,6 +15900,26 @@
 "page_v": 3,
 "pay": "$27.88–$50/hr",
 "pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": null,
+"v": 4
+},
+"742cb2a2-cfbc-486f-910b-74be16dc86bc": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1798056628,
+"functions": [
+"Applied Machine Learning",
+"AI & Machine Learning"
+],
+"page_checked": 1798056628,
+"page_pay": "",
+"page_src": "",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
 "seasons": [],
 "sponsors_h1b": null,
 "v": 4
@@ -17892,6 +18005,28 @@
 "sponsors_h1b": null,
 "v": 4
 },
+"8257cf1b-2473-42ee-aa5b-dfa758cf818d": {
+"auth": [],
+"desc_terms": "Summer 2027",
+"fetched": 1798056628,
+"functions": [
+"Data Management",
+"Data & Analytics"
+],
+"page_checked": 1798056628,
+"page_pay": "$20/hr",
+"page_src": "structured",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$20/hr",
+"pay_src": "fields",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
 "82875514-d862-4925-bc6c-5dfbaf007231": {
 "auth": [],
 "desc_terms": "",
@@ -18434,7 +18569,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798056060,
+"page_checked": 1798056628,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20231,7 +20366,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1798056060,
+"page_checked": 1798056628,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -25483,6 +25618,26 @@
 "sponsors_h1b": false,
 "v": 4
 },
+"b5ee9f15-8ce7-4778-87fd-0e91c41303a1": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1798056628,
+"functions": [
+"Applied Machine Learning",
+"AI & Machine Learning"
+],
+"page_checked": 1798056628,
+"page_pay": "$70–$84/hr",
+"page_src": "visible",
+"page_status": 200,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$70–$84/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": null,
+"v": 4
+},
 "b62054bb-d54a-4c86-aa85-7ba825641c48": {
 "auth": [],
 "desc_terms": "",
@@ -28407,6 +28562,26 @@
 "seasons": [
 "Summer 2027"
 ],
+"sponsors_h1b": false,
+"v": 4
+},
+"c92b03ed-74a4-4dfa-8a11-a94115e1a90a": {
+"auth": [],
+"desc_terms": "",
+"fetched": 1798056628,
+"functions": [
+"Software Engineering",
+"Systems Software Engineering"
+],
+"page_checked": 1798056628,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$46–$65/hr",
+"pay_src": "fields",
+"seasons": [],
 "sponsors_h1b": false,
 "v": 4
 },
@@ -32426,7 +32601,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1798056061,
+"page_checked": 1798056629,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -34874,6 +35049,28 @@
 "page_tries": 1,
 "page_v": 3,
 "pay": "$71/hr",
+"pay_src": "fields",
+"seasons": [],
+"sponsors_h1b": null,
+"v": 4
+},
+"f38f8dc7-ad1c-4351-a368-0aa6cb58b03e": {
+"auth": [
+"US clearance"
+],
+"desc_terms": "",
+"fetched": 1798056628,
+"functions": [
+"Hardware Validation & Testing",
+"Hardware Engineering"
+],
+"page_checked": 1798056628,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "$26.54–$60.58/hr",
 "pay_src": "fields",
 "seasons": [],
 "sponsors_h1b": null,
