@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 19:41 ET
+**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -56,7 +56,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1) |
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-intern_2643797) |
 | State Street | Product Intern - Data Intelligence | Boston, MA | Summer 2027 |  | \$20–\$31.25/hr | 2026-12-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
-| SAAZ Micro | Engineer Intern | Camarillo, CA |  |  |  | 2026-12-16 | [Apply](https://saaz.bamboohr.com/careers/56/) |
 | 🔥 Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | No sponsorship |  | 2026-12-16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) |
 | 🔥 Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | No sponsorship |  | 2026-12-16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
 | Ambiq | Validation Intern | Austin, TX |  | US work auth |  | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |
