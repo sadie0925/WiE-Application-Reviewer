@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**677 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 01:11 ET
+**675 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -60,7 +60,6 @@ Software, data, and AI co-ops and internships in the United States.
 | The Wonderful Company | CSR Intern - Health and Wellness Data and Analytics | Shafter, CA | Summer 2027 |  | \$19/hr | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968) |
 | PURIS | Software Engineer Intern | Minneapolis, MN |  |  | \$20/hr | 2026-12-21 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) |
 | New Western Acquisitions | Software Development Intern | Irving, TX |  |  | \$25/hr | 2026-12-21 | [Apply](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply) |
-| Henry Ford Health | College Intern Data Analytics | Troy, MI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686) |
 | Motional | 2027 Engineer Intern - Infrastructure, Onboard Operating System | Boston, MA, Pittsburgh, PA |  |  |  | 2026-12-21 | [Apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) |
 | Kelvion | People Analytics Intern | Catoosa, OK |  |  |  | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949) |
 | Applied Research Associates | Computational Science Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$26–\$30/hr | 2026-12-21 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
@@ -511,7 +510,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Environmental Defense Fund | Flood Resilience Intern | New Orleans, LA, Remote in USA | Summer 2027 |  | \$18/hr | 2026-12-02 | [Apply](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801) |
 | General Dynamics Mission Systems | Data Engineering and Analytics Intern | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$29.25/hr | 2026-12-02 | [Apply](https://careers-gdms.icims.com/jobs/78113/job?mobile=true&needsRedirect=false) |
 | Jabil | Software Engineer Intern - Power Electronics | St. Petersburg, FL | Summer 2027 |  |  | 2026-12-02 | [Apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637) |
-| Johnson Controls | Digital Engineering Intern | New Freedom, PA | Summer 2027 | US citizenship | \$22–\$25.50/hr | 2026-12-02 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512) |
 | KLA | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1) |
 | KLA | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804) |
 | KLA | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-02 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2) |

@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 01:11 ET
+**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -195,7 +195,6 @@ Other co-ops and internships in the United States (not software).
 | Arch Capital Group | Digital Product Management Intern | Greensboro, NC | Summer 2027 |  | \$26–\$28/hr | 2026-12-01 | [Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) |
 | Boston Dynamics | Electrical Engineer Co-op | Waltham, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$37/hr | 2026-12-01 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432) |
 | Philips | MBA Marketing Intern | San Diego, CA | Summer 2027 | No sponsorship, US work auth | \$33–\$46/hr | 2026-12-01 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) |
-| Revelyst | Marketing Analyst Intern | Irvine, CA | Summer 2027 |  | \$25/hr | 2026-12-01 | [Apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1) |
 | Rivet Industries | Hardware Engineer Intern | San Jose, CA, Bellevue, WA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$21/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true) |
 | 🔥 Shield AI | Electrical Engineering Co-op - Electrical Engineering - Hardware Test | Seattle, WA | Summer 2027 |  | \$35–\$65/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true) |
 | Sygaldry Technologies | Quantum Hardware Intern | Ann Arbor, MI | Summer 2027 | Sponsors |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true) |

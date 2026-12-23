@@ -3502,42 +3502,6 @@
     ]
   },
   {
-    "id": "a166b813-81bc-4e1d-ac14-cb827b65978b",
-    "company_name": "Henry Ford Health",
-    "company_url": "https://simplify.jobs/c/Henry-Ford-Health",
-    "title": "College Intern Data Analytics",
-    "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686",
-    "locations": [
-      "Troy, MI"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797876726,
-    "date_updated": 1797882150,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "faf608e8-3f9e-446c-94c5-aeb8a6db9995",
     "company_name": "Henry Ford Health",
     "company_url": "https://simplify.jobs/c/Henry-Ford-Health",
@@ -5075,37 +5039,6 @@
     "source": "simplify",
     "date_posted": 1797811200,
     "date_updated": 1797866852,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$28/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "80442171-1715-4bbd-bacd-1a4a0d6ccb04",
-    "company_name": "Texas A&M University System",
-    "company_url": "https://simplify.jobs/c/Texas-AM-University-System",
-    "title": "Software Applications Developer 1",
-    "url": "https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1",
-    "locations": [
-      "College Station, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797811200,
-    "date_updated": 1797869820,
     "category": "Software",
     "sponsorship": "Other",
     "degrees": [
@@ -36568,43 +36501,6 @@
     ]
   },
   {
-    "id": "7bba44fc-29f8-4cbe-8b36-2735184c82cf",
-    "company_name": "Johnson Controls",
-    "company_url": "https://simplify.jobs/c/Johnson-Controls",
-    "title": "Digital Engineering Intern",
-    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512",
-    "locations": [
-      "New Freedom, PA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796256000,
-    "date_updated": 1796311808,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$22–$25.50/hr",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "e7f13c8a-30d0-4e52-be93-affb13d42604",
     "company_name": "KLA",
     "company_url": "https://simplify.jobs/c/KLA",
@@ -38859,40 +38755,6 @@
     "functions": [
       "Data & Analytics",
       "Business Intelligence"
-    ]
-  },
-  {
-    "id": "82acafcd-20ce-4601-8a04-ab8517a52d71",
-    "company_name": "Revelyst",
-    "company_url": "https://simplify.jobs/c/Revelyst",
-    "title": "Marketing Analyst Intern",
-    "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1",
-    "locations": [
-      "Irvine, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796169600,
-    "date_updated": 1796265542,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$25/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
     ]
   },
   {
