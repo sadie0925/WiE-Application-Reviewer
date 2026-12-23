@@ -8603,7 +8603,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798032634,
+"page_checked": 1798033231,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -15695,7 +15695,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798032633,
+"page_checked": 1798033231,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -18346,7 +18346,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798032633,
+"page_checked": 1798033231,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20183,7 +20183,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1798032633,
+"page_checked": 1798033231,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -25778,30 +25778,6 @@
 "page_tries": 1,
 "page_v": 3,
 "pay": "$33.33–$48.72/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
-"b7b883ca-ced4-4511-b84b-fcafbe262aab": {
-"auth": [
-"US person"
-],
-"desc_terms": "",
-"fetched": 1797426626,
-"functions": [
-"Hardware Validation & Testing",
-"Hardware Engineering"
-],
-"page_checked": 1797427223,
-"page_pay": "$26–$31/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 2,
-"page_v": 3,
-"pay": "$26–$31/hr",
 "pay_src": "fields",
 "seasons": [
 "Summer 2027"
@@ -32366,7 +32342,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1798032634,
+"page_checked": 1798033231,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -35571,6 +35547,30 @@
 "seasons": [
 "Summer 2027"
 ],
+"sponsors_h1b": false,
+"v": 4
+},
+"f857f94a-8bfe-408c-9cf1-f827965c587d": {
+"auth": [
+"US work auth",
+"Citizen/PR only",
+"No sponsorship"
+],
+"desc_terms": "",
+"fetched": 1798033231,
+"functions": [
+"Full-Stack Engineering",
+"Software Engineering"
+],
+"page_checked": 1798033231,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [],
 "sponsors_h1b": false,
 "v": 4
 },

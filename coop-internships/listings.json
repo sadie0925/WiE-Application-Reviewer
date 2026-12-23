@@ -2075,6 +2075,42 @@
     ]
   },
   {
+    "id": "f857f94a-8bfe-408c-9cf1-f827965c587d",
+    "company_name": "Dow Chemical Company",
+    "company_url": "https://simplify.jobs/c/Dow-Chemical-Company",
+    "title": "Associate Software Engineer",
+    "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479",
+    "locations": [
+      "Houston, TX",
+      "Midland, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797897600,
+    "date_updated": 1798031701,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "Citizen/PR only",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "d436c6e6-d816-44ff-bbdc-3ac270816638",
     "company_name": "Faith Technologies",
     "company_url": "https://simplify.jobs/c/Faith-Technologies",
@@ -13222,45 +13258,6 @@
       "AI Application Engineering",
       "Backend Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "b7b883ca-ced4-4511-b84b-fcafbe262aab",
-    "company_name": "Crane Co.",
-    "company_url": "https://simplify.jobs/c/Crane-Co",
-    "title": "Test Engineer Intern - Electrical Test",
-    "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012",
-    "locations": [
-      "Burbank, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797379200,
-    "date_updated": 1797425303,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$26–$31/hr",
-    "detail_auth": [
-      "US person"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
     ]
   },
   {
