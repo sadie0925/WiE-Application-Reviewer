@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**236 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 00:41 ET
+**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 01:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -245,4 +245,3 @@ Other co-ops and internships in the United States (not software).
 | Pennsylvania State University | Electrical Engineer Intern | State College, PA |  | US clearance, US citizenship, No sponsorship |  | 2026-11-23 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Designer-Intern_REQ_0000084512) |
 | Legrand | Electrical Engineer Intern | Canonsburg, PA | Summer 2027 |  |  | 2026-11-23 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) |
 | L3Harris Technologies | Specialist, Integration/Test Engineering Intern | Greenville, TX |  | US clearance, No sponsorship |  | 2026-11-23 | [Apply](https://jobs.l3harris.com/job/Greenville-(DoD-SkillBridge),-Specialist,-IntegrationTest-Engineering-TX-75402/1452921700/?ats=successfactors) |
-| HighTower Advisors | Advisor Products and Enablement Intern | Chicago, IL | Summer 2027 | US citizenship, No sponsorship | \$24/hr | 2026-11-23 | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294) |
