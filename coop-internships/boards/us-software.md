@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**687 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 22:11 ET
+**684 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 00:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -694,6 +694,3 @@ Software, data, and AI co-ops and internships in the United States.
 | CornerStone Partners | AI and Automation Intern | Charlottesville, VA | Summer 2027 |  | \$23.63/hr | 2026-11-23 | [Apply](https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027) |
 | Capital Technology Group | Data Engineering and Data Science Intern | Silver Spring, MD | Summer 2026 | US citizenship, No sponsorship | \$20–\$22/hr | 2026-11-23 | [Apply](https://boards.greenhouse.io/capitaltg/jobs/5307074007) |
 | Capital Technology Group | Software Developer Intern | Silver Spring, MD | Summer 2026 | US citizenship, No sponsorship | \$20–\$22/hr | 2026-11-23 | [Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007) |
-| ASRC Federal | Knowledge Management Intern | Aberdeen Proving Ground, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23/hr | 2026-11-23 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31982) |
-| ASRC Federal | Software Development Intern - Data Applications | Aberdeen Proving Ground, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23/hr | 2026-11-23 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986) |
-| ASRC Federal | Super Intelligence Engineering Intern | Aberdeen Proving Ground, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23/hr | 2026-11-23 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988) |
