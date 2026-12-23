@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 05:11 ET
+**445 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -246,7 +246,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Rivet Industries | Software Engineer New Grad - XR Team | Bellevue, WA |  | US clearance, US citizenship, No sponsorship |  | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true) |
 | Synectic Solutions | Software Engineer 1 | Norco, CA |  | US clearance, US citizenship, No sponsorship | \$38.29–\$46.97/hr | 2026-11-26 | [Apply](https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I) |
 | CHEP | Software Developer - Applications | Santa Clara, CA |  |  |  | 2026-11-26 | [Apply](https://brambles.wd5.myworkdayjobs.com/en-US/Brambles_Careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540) |
-| 🔥 Dell Technologies | Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement | Hopkinton, MA |  |  | \$44–\$57/hr | 2026-11-25 | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003) |
 | 🔥 Scout AI | AI Engineer New Grad - AI/ML and Agent Harnessing | Sunnyvale, CA |  | US clearance, No sponsorship, US work auth | \$65–\$91/hr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true) |
 | 🔥 Scout AI | Software Engineer New Grad - Core Systems | Sunnyvale, CA |  | US clearance, No sponsorship, US work auth | \$65–\$91/hr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897/application?embed=true) |
 | 🔥 Bluesight | Data Engineer | Remote in USA |  |  | \$53–\$62/hr | 2026-11-25 | [Apply](https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9/apply) |

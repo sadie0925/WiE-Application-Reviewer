@@ -17755,42 +17755,6 @@
     ]
   },
   {
-    "id": "5a3dea70-9ab1-4ecc-b166-9d9f8319ba5d",
-    "company_name": "University of Arkansas",
-    "company_url": "https://simplify.jobs/c/University-Of-Arkansas",
-    "title": "Student Cloud Data Integration and Infrastructure Analytics Intern",
-    "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1",
-    "locations": [
-      "Fayetteville, AR"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797292800,
-    "date_updated": 1797349001,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$15/hr",
-    "detail_auth": [
-      "US work auth",
-      "Sponsors"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
     "id": "0fc8f5f3-65a5-4714-a171-a04daa447771",
     "company_name": "Vermeer",
     "company_url": "https://simplify.jobs/c/Vermeer",
@@ -44223,37 +44187,6 @@
     ]
   },
   {
-    "id": "aa031ee1-e663-49f6-9e69-d617595a1032",
-    "company_name": "Dell Technologies",
-    "company_url": "https://simplify.jobs/c/Dell-Technologies",
-    "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-    "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003",
-    "locations": [
-      "Hopkinton, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795651363,
-    "date_updated": 1795651388,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$44–$57/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "ce4b0306-3a42-44c1-8789-44f4d7ba9f45",
     "company_name": "Scout AI",
     "company_url": "https://simplify.jobs/c/Scout-AI",
@@ -45413,6 +45346,42 @@
     "functions": [
       "Product Management",
       "Product"
+    ]
+  },
+  {
+    "id": "88826c3c-80b7-4861-9c92-4e14376065c6",
+    "company_name": "Tesla",
+    "company_url": "https://simplify.jobs/c/Tesla",
+    "title": "Robotics Electronic Design Engineer Intern",
+    "url": "https://www.tesla.com/careers/search/job/291226",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795592156,
+    "date_updated": 1798020595,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Board & Electronics Design"
     ]
   },
   {

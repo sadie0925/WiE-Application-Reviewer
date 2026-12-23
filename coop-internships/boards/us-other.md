@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 05:11 ET
+**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -231,6 +231,7 @@ Other co-ops and internships in the United States (not software).
 | SambaNova Systems | Design Verification Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271308004) |
 | SambaNova Systems | Post-Silicon Validation Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004) |
 | 🔥 Docusign | Product Manager Intern - Abuse Protection | Seattle, WA |  | No sponsorship, US work auth | \$38–\$64/hr | 2026-11-25 | [Apply](https://careers.docusign.com/jobs/32212?icims=1&lang=en-us) |
+| 🔥 Tesla | Robotics Electronic Design Engineer Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://www.tesla.com/careers/search/job/291226) |
 | Ancestry | Product Manager Co-op - DNA to Family History - Bridges | Remote in USA |  |  |  | 2026-11-24 | [Apply](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) |
 | 🔥 Lumentum | Sales Support and Market Analyst Intern | San Jose, CA | Summer 2026 | US work auth | \$23.75–\$54.30/hr | 2026-11-24 | [Apply](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Sales-Support-and-Market-Analyst_20261647) |
 | Nikkiso | Product Management Intern | Huntington Beach, CA |  |  | \$22/hr | 2026-11-24 | [Apply](https://careers-nikkiso.icims.com/jobs/4528/job?mobile=true&needsRedirect=false) |
