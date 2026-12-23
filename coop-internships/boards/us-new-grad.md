@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 06:41 ET
+**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 07:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -33,7 +33,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Leidos | Junior Growth Production Engineer | Reston, VA |  | US clearance, US citizenship, No sponsorship | \$29–\$52/hr | 2026-12-20 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Junior-Growth-Production-Engineer_R-00199675) |
 | 🔥 NVIDIA | System Software Engineer New Grad | United States |  |  | \$52–\$119/hr | 2026-12-20 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
 | 🔥 RTX | Software Engineer New Grad | Annapolis, MD |  | US clearance, US citizenship, No sponsorship | \$30–\$58/hr | 2026-12-20 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
-| Texas A&M University - College Station | Software Applications Developer 1 | College Station, TX |  |  | \$28/hr | 2026-12-20 | [Apply](https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2) |
 | 🔥 Trimble | Software Engineer | Westminster, CO |  |  | \$38–\$52/hr | 2026-12-20 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531) |
 | 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950) |
 | 🔥 Oracle | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN |  | No sponsorship | \$36–\$71/hr | 2026-12-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594) |
