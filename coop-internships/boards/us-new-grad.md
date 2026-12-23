@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**452 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 18:11 ET
+**453 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -16,6 +16,8 @@ Software engineering new-grad and entry-level roles in the United States.
 | Starbucks | Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering | Seattle, WA |  |  |  | 2026-12-23 | [Apply](https://starbucks.eightfold.ai/careers/job/481082499488) |
 | Aflac | IT Data Engineer 1 - AI/LLM | Remote in USA, United States |  |  | \$34–\$43/hr | 2026-12-23 | [Apply](https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors) |
 | Argonne National Laboratory | Assistant Software Engineer - Data Systems | Lemont, IL |  | US citizenship, No sponsorship | \$30–\$46/hr | 2026-12-22 | [Apply](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1) |
+| Frost | Software Engineer 1 - Financial Crimes | Houston, TX, Austin, TX (+3) |  |  |  | 2026-12-22 | [Apply](https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568) |
+| Genuine Parts Company | Software Engineer 1 | Birmingham, AL |  |  |  | 2026-12-22 | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860) |
 | GreatAmerica Financial Services | Software Engineer 1 | Cedar Rapids, IA |  | No sponsorship, US work auth |  | 2026-12-22 | [Apply](https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1) |
 | 🔥 Intel | GPU Software Development Engineer | Folsom, CA |  | No sponsorship | \$46–\$65/hr | 2026-12-22 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324) |
 | 🔥 Walmart | Software Engineer 2 | Bentonville, AR |  |  | \$43–\$87/hr | 2026-12-22 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2) |
@@ -80,7 +82,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Oddball | Front End Accessibility Engineer | Remote in USA |  | US clearance, US citizenship | \$48–\$60/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/oddball/jobs/8237487003) |
 | 🔥 Amentum | Software Engineer 1 | Hanover, MD |  | US clearance, No sponsorship | \$70–\$75/hr | 2026-12-16 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1) |
 | Auto-Owners Insurance | Business Intelligence Developer | Lansing, MI |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099) |
-| 🔥 Booz Allen | AI/ML Engineer | Arlington County, Arlington, VA |  | US clearance | \$37–\$85/hr | 2026-12-16 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1) |
 | Nike | Software Engineer 1 | Beaverton, OR |  |  |  | 2026-12-16 | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041) |
 | Wawa | Associate Data Engineer | United States |  |  |  | 2026-12-16 | [Apply](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072) |
 | Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |

@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**24 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 18:11 ET
+**25 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in Canada (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Intel | High Speed Serdes Analog Physical Design Layout PEY Intern | Toronto, ON, Canada |  |  | CA\$37.40/hr | 2026-12-22 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101) |
 | Intel | High Speed Serdes Design Validation PEY Intern | Toronto, ON, Canada |  | No sponsorship, Canada work auth | CA\$37.40/hr | 2026-12-22 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102) |
 | Techo-Bloc | Data Management Intern - Operations | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027, Summer 2027 |  |  | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168564360) |
 | Marvell | Analog Layout Intern Co-op | Vancouver, BC, Canada | Summer 2027 | US citizenship | CA\$34–CA\$45/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Vancouver-Canada/Analog-Layout-Intern---BS---Co-Op-2027_2605773) |
