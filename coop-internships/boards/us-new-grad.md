@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**446 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 19:01 ET
+**447 open** · newest first · removed when closed or after 60 days · Updated 2026-12-22 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Tangram Flex | Software Engineer 1 | Dayton, OH |  | US clearance, US citizenship, No sponsorship |  | 2026-12-22 | [Apply](https://tangramflex.bamboohr.com/careers/157/) |
 | 🔥 Amazon | Software Engineer Early Career - AWS Data Services | Boston, MA, Seattle, WA (+2) |  |  | \$62–\$68/hr | 2026-12-22 | [Apply](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
 | Honeywell Aerospace | Software Engineer 1 | Clearwater, FL |  | US clearance, US citizenship, No sponsorship |  | 2026-12-22 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131707) |
 | 🔥 Seagate Technology | Test Infrastructure Software Engineer | Shakopee, MN, Longmont, CO |  |  | \$35–\$64/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors) |

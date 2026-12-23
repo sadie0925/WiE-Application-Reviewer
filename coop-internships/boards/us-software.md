@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**680 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 19:01 ET
+**684 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Synopsys | AI Intern | Sunnyvale, CA | Summer 2027 |  | \$34–\$41/hr | 2026-12-22 | [Apply](https://synopsys.avature.net/careers/JobDetail/20168) |
+| Infleqtion | Quantum Software Intern | Chicago, IL | Summer 2027 |  |  | 2026-12-22 | [Apply](https://apply.workable.com/infleqtion/j/EB77DE8198/apply) |
 | 🔥 Tesla | Cell Engineer Intern - Cell Qualification, Fleet Analysis | Palo Alto, CA | Summer 2027 |  |  | 2026-12-22 | [Apply](https://www.tesla.com/careers/search/job/293429) |
 | Savannah River National Laboratory | Global Security Software Engineer ASPIRE Undergraduate Intern | Aiken, SC |  | US work auth |  | 2026-12-22 | [Apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
 | AccuWeather | Forecasting Intern | Wichita, KS | Summer 2027 |  |  | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509792) |
@@ -33,6 +35,7 @@ Software, data, and AI co-ops and internships in the United States.
 | AeroVironment | Software Engineer Intern | Simi Valley, CA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$46/hr | 2026-12-21 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) |
 | AeroVironment | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Summer 2027 | US citizenship, US person, No sponsorship | \$18–\$46/hr | 2026-12-21 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) |
 | Amentum | Software Engineer Intern | Huntsville, AL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-21 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) |
+| Bloom Energy | System Test Engineering Software Intern | Fremont, CA | Summer 2027 | No sponsorship | \$36–\$50/hr | 2026-12-21 | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) |
 | Copart | Strategic Analyst Intern | Dallas, TX |  | US citizenship |  | 2026-12-21 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) |
 | Faith Technologies | AI Engineer Intern | Menasha, WI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) |
 | Faith Technologies | Data Engineering Intern | Menasha, WI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513) |
@@ -411,6 +414,7 @@ Software, data, and AI co-ops and internships in the United States.
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-08 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) |
 | FieldPulse | AI Product Manager Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-08 | [Apply](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
 | 🔥 Tesla | Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291577) |
+| Synopsys | DME Intern | Exton, PA | Summer 2027 | US citizenship, No sponsorship | \$27–\$33/hr | 2026-12-08 | [Apply](https://synopsys.avature.net/careers/JobDetail/19985) |
 | 🔥 Tesla | Product Support Engineer Intern - Service Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/292388) |
 | 🔥 Tesla | Firmware Engineer Intern - New Programs Engineering | Fremont, CA | Summer 2027 |  |  | 2026-12-08 | [Apply](https://www.tesla.com/careers/search/job/291785) |
 | HRL Laboratories | GNC Embedded Software Engineer Intern Co-op | Malibu, CA |  | US clearance, US citizenship, No sponsorship | \$43–\$48/hr | 2026-12-08 | [Apply](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4/apply) |

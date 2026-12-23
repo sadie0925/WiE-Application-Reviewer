@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**148 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 19:01 ET
+**149 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Kepler Communications | Embedded Software Engineer Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$29.75–CA\$39/hr | 2026-12-22 | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) |
 | Encepta | Data Architecture Co-op | Burnaby, BC, Canada | Winter/Spring 2027, Summer 2027 |  | CA\$22–CA\$28/hr | 2026-12-22 | [Apply](https://encepta.bamboohr.com/careers/190/) |
 | Encepta | Software Developer Co-op | Burnaby, BC, Canada | Winter/Spring 2027 |  | CA\$22–CA\$28/hr | 2026-12-22 | [Apply](https://encepta.bamboohr.com/careers/189/) |
 | GVF Group | Junior AgInt Specialist Intern | Cambridge, ON, Canada |  |  |  | 2026-12-22 | [Apply](https://gvf.bamboohr.com/careers/251/) |
