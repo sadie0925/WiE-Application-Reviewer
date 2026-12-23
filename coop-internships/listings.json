@@ -1,5 +1,70 @@
 [
   {
+    "id": "2f69dbba-b8cc-452e-aff5-5b9d0857d3cc",
+    "company_name": "Chubb",
+    "company_url": "https://simplify.jobs/c/Chubb",
+    "title": "Summer Intern - Analytics",
+    "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
+    "locations": [
+      "Markham, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797984090,
+    "date_updated": 1797984182,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$26–$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "d66cd60d-b39a-4db1-a633-63220427b693",
+    "company_name": "Zendrop",
+    "company_url": "https://simplify.jobs/c/Zendrop",
+    "title": "AI-First Fullstack Developer – Early Career",
+    "url": "https://zendrop.bamboohr.com/careers/53/",
+    "locations": [
+      "West Palm Beach, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797983988,
+    "date_updated": 1797984002,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "6c4b22ee-51ba-421a-9de9-085ca84deb26",
     "company_name": "Tangram Flex",
     "company_url": "https://simplify.jobs/c/Tangram-Flex",
@@ -2040,6 +2105,38 @@
     ]
   },
   {
+    "id": "18acb3ba-d391-4e79-9cb3-69d162301d5a",
+    "company_name": "Iowa State University",
+    "company_url": "https://simplify.jobs/c/Iowa-State-University",
+    "title": "Software Developer 1",
+    "url": "https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451",
+    "locations": [
+      "Ames, IA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797897600,
+    "date_updated": 1797984040,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "24fb4ac0-dc76-485b-8995-3655af4dd6e2",
     "company_name": "Leidos",
     "company_url": "https://simplify.jobs/c/Leidos",
@@ -2321,6 +2418,47 @@
     ],
     "detail_h1b": null,
     "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "7befe349-be7c-4b78-b42d-f6d92a0f8b03",
+    "company_name": "Rio Tinto",
+    "company_url": "https://simplify.jobs/c/Rio-Tinto",
+    "title": "Data Engineer Intern",
+    "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
+    "locations": [
+      "Montreal, QC, Canada",
+      "Labrador City, NL, Canada",
+      "Sept-Iles, QC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797897600,
+    "date_updated": 1797984207,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "Canada work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
     "detail_desc_terms": "",
     "functions": [
       "Data Engineering",

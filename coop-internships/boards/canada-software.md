@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**149 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 19:11 ET
+**151 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Chubb | Summer Intern - Analytics | Markham, ON, Canada | Summer |  | CA\$26–CA\$27/hr | 2026-12-22 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) |
 | Kepler Communications | Embedded Software Engineer Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$29.75–CA\$39/hr | 2026-12-22 | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) |
 | Encepta | Data Architecture Co-op | Burnaby, BC, Canada | Winter/Spring 2027, Summer 2027 |  | CA\$22–CA\$28/hr | 2026-12-22 | [Apply](https://encepta.bamboohr.com/careers/190/) |
 | Encepta | Software Developer Co-op | Burnaby, BC, Canada | Winter/Spring 2027 |  | CA\$22–CA\$28/hr | 2026-12-22 | [Apply](https://encepta.bamboohr.com/careers/189/) |
@@ -18,6 +19,7 @@ Software, data, and AI co-ops and internships in Canada.
 | Rally Assets | Impact Analyst Intern - Two positions available | Toronto, ON, Canada | Summer 2027 | US work auth | CA\$25/hr | 2026-12-22 | [Apply](https://rallyassets.bamboohr.com/careers/77/) |
 | Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168556881) |
 | Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168557576) |
+| Rio Tinto | Data Engineer Intern | Montreal, QC, Canada, Labrador City, NL, Canada (+1) | Summer 2027 | Canada work auth |  | 2026-12-21 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056) |
 | Royal Bank of Canada | Data Analyst Co-op - AI Analytics, Automation | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-21 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) |
 | Royal Bank of Canada | Financial Crimes Reporting Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-21 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) |
 | Sun Life | Data Analyst Intern | Montreal, QC, Canada, Toronto, ON, Canada (+1) | Summer 2027 |  |  | 2026-12-21 | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313) |
