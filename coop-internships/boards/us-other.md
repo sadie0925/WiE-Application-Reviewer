@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 15:41 ET
+**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 16:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Evolve Technology | Electrical Engineer Intern | Waltham, MA | Summer 2027 |  | \$20–\$27/hr | 2026-12-23 | [Apply](https://apply.workable.com/evolv-technology/j/0419C27B80/apply) |
 | TE Connectivity | Product Management Intern | Middletown, PA | Summer 2027 | US work auth | \$20.31–\$27.33/hr | 2026-12-23 | [Apply](https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors) |
 | INNIO | Product Management Intern | Waukesha, WI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-23 | [Apply](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
 | Analog Devices | Analog Design Engineer Intern | Chandler, AZ |  | US citizenship |  | 2026-12-22 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180) |

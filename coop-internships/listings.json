@@ -1,5 +1,40 @@
 [
   {
+    "id": "9a564d45-4eea-446b-9617-97c5d9f2be15",
+    "company_name": "Evolve Technology",
+    "company_url": "https://simplify.jobs/c/Evolve-Technology",
+    "title": "Electrical Engineer Intern",
+    "url": "https://apply.workable.com/evolv-technology/j/0419C27B80/apply",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798058278,
+    "date_updated": 1798058396,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$20–$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering",
+      "Board & Electronics Design"
+    ]
+  },
+  {
     "id": "aaae21a0-d7f7-4f4c-b4c2-33f80550c935",
     "company_name": "Penta Group",
     "company_url": "https://simplify.jobs/c/Penta-Group",
