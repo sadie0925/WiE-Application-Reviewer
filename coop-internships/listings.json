@@ -912,35 +912,6 @@
     ]
   },
   {
-    "id": "fa0a6b67-fd67-48d1-8296-f24597116d30",
-    "company_name": "Connor, Clark & Lunn Financial Group",
-    "company_url": "https://simplify.jobs/c/Connor-Clark-Lunn-Financial-Group",
-    "title": "Data Engineer - Private Markets",
-    "url": "https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4562156009",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797952490,
-    "date_updated": 1797953426,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$58–$67/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "6394e734-b8c7-4b0c-a130-8ae9f99b46b1",
     "company_name": "Bosch Home Comfort",
     "company_url": "https://simplify.jobs/c/Bosch-Home-Comfort",
@@ -5399,6 +5370,40 @@
     "functions": [
       "Data Engineering",
       "Data & Analytics"
+    ]
+  },
+  {
+    "id": "b323e142-911a-4435-9704-b35786e2438d",
+    "company_name": "Optical Engines",
+    "company_url": "https://simplify.jobs/c/Optical-Engines",
+    "title": "Software/Firmware Engineer 1",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713867",
+    "locations": [
+      "Colorado Springs, CO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797659298,
+    "date_updated": 1798023820,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$51/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
     ]
   },
   {
@@ -13287,43 +13292,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "4f01b4cb-bec6-4a9c-a5d4-b1585f100e04",
-    "company_name": "CrowdStrike",
-    "company_url": "https://simplify.jobs/c/Crowdstrike",
-    "title": "Marketing and Analytics Launch Intern",
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600",
-    "locations": [
-      "Redmond, WA",
-      "Sunnyvale, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797379200,
-    "date_updated": 1797450132,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$22–$30/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
     ]
   },
   {
@@ -50350,6 +50318,41 @@
     "functions": [
       "Hardware Engineering",
       "Hardware Systems Integration"
+    ]
+  },
+  {
+    "id": "1aed3017-5705-4524-a1c8-62c4ef3f9685",
+    "company_name": "Nokia Federal Solutions",
+    "company_url": "https://simplify.jobs/c/Nokia-Federal-Solutions",
+    "title": "Software Engineer 1 - AI/ML",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4429904",
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794953681,
+    "date_updated": 1798023662,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$58/hr",
+    "detail_auth": [
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Backend Engineering",
+      "Software Engineering"
     ]
   },
   {

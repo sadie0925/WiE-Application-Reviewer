@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**448 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 06:11 ET
+**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -37,6 +37,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Trimble | Software Engineer | Westminster, CO |  |  | \$38–\$52/hr | 2026-12-20 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531) |
 | 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950) |
 | 🔥 Oracle | Oracle NetSuite Cash & Treasury - Application Software Engineer 2 | Nashville, TN |  | No sponsorship | \$36–\$71/hr | 2026-12-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354594) |
+| 🔥 Optical Engines | Software/Firmware Engineer 1 | Colorado Springs, CO |  | No sponsorship, US work auth | \$38–\$51/hr | 2026-12-19 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713867) |
 | 🔥 Apple | Systems Software Engineer | San Diego, CA |  |  | \$53–\$89/hr | 2026-12-18 | [Apply](https://jobs.apple.com/en-us/details/200700499) |
 | General Dynamics Information Technology | AI Engineer Associate | Falls Church, VA |  | US clearance, US citizenship, No sponsorship | \$46/hr | 2026-12-18 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) |
 | GM Financial | Software Development Engineer 1 - Multiple Teams | Irving, TX |  | No sponsorship |  | 2026-12-18 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498) |
@@ -329,6 +330,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Red Alpha | Data Engineer | Columbia, MD |  | US clearance, No sponsorship | \$46–\$113/hr | 2026-11-17 | [Apply](https://jobs.jobvite.com/redalpha/job/ocbSofwn?nl=1&nl=1&fr=false) |
 | TMS International | Manufacturing Systems Software Engineer | Hammond, IN |  |  |  | 2026-11-17 | [Apply](https://tmsinternationalrawmaterialsandoptmization.applytojob.com/apply/a0i667jprM/Software-Engineer) |
 | 🔥 Virtu Financial | Hardware Platform Engineer | Austin, TX |  |  |  | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/8469926002) |
+| 🔥 Nokia Federal Solutions | Software Engineer 1 - AI/ML | Chantilly, VA |  | US citizenship, No sponsorship | \$38–\$58/hr | 2026-11-17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4429904) |
 | InterImage | Software Engineer Level 0 | Fort Meade, MD |  | US clearance |  | 2026-11-17 | [Apply](https://apply.workable.com/interimage/j/89601AD3BE/apply) |
 | Fantom | Software Engineer Level 0 | Hanover, MD |  | US clearance, No sponsorship |  | 2026-11-17 | [Apply](https://jobs.lever.co/fantom-corporation/814d8302-21a4-420c-90d2-925644524af7/apply) |
 | 🔥 Wyetech | Software Engineer 0 or 1 | United States |  | US clearance, US citizenship, No sponsorship | \$49.26–\$66.71/hr | 2026-11-16 | [Apply](https://wyetech.applytojob.com/apply/7d200RlbqP/Software-Engineer-Skill-Level-0-Or-1) |
