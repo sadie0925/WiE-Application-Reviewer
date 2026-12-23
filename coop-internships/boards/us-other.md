@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**231 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 13:11 ET
+**230 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 13:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -148,7 +148,6 @@ Other co-ops and internships in the United States (not software).
 | Ralliant | Hardware Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-07 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206) |
 | Analog Devices | PCB Design Co-op | Chelmsford, MA, Elizabeth, NJ | Winter/Spring 2027 | US citizenship, No sponsorship | \$22–\$41/hr | 2026-12-06 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870) |
 | Analog Devices | Test Engineering Intern | San Jose, CA, United States |  | US citizenship | \$22–\$41/hr | 2026-12-06 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868) |
-| Austin Sensing Company | Printed Circuit Board Engineering Intern | Austin, TX |  |  |  | 2026-12-06 | [Apply](https://jobs.ashbyhq.com/austinsensing/67d7327b-8808-4030-bfeb-e7760e397c1e/application?embed=true) |
 | Boston Dynamics | Platform Electrical Engineer Co-op | Waltham, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$37/hr | 2026-12-06 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) |
 | CoStar Group | Product Intern | Richmond, VA | Summer 2027 | No sponsorship, US work auth | \$26–\$30/hr | 2026-12-06 | [Apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1) |
 | Draper | Systems Integration & Test Intern | Cambridge, MA | Summer 2027 |  | \$20–\$45/hr | 2026-12-06 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |

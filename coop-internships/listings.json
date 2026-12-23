@@ -2317,43 +2317,6 @@
     ]
   },
   {
-    "id": "60bc5727-fff7-47f4-b274-560b8f01ca50",
-    "company_name": "CDPHP",
-    "company_url": "https://simplify.jobs/c/CDPHP",
-    "title": "Software Engineer",
-    "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Dewitt/Software-Engineer_JR104456-2",
-    "locations": [
-      "Rochester, NY",
-      "De Witt, NY",
-      "Utica, NY",
-      "Albany, NY",
-      "Binghamton, NY",
-      "Buffalo, NY"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797897600,
-    "date_updated": 1797966915,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Associate's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$29–$76/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "55155309-f889-4650-a51e-6e4951d361f9",
     "company_name": "Collaborative Robotics",
     "company_url": "https://simplify.jobs/c/Collaborative-Robotics",
@@ -9669,40 +9632,6 @@
     ]
   },
   {
-    "id": "74dc72ec-d561-472a-ad5c-0ad17f7fe527",
-    "company_name": "Tokio Marine North America Services",
-    "company_url": "https://simplify.jobs/c/Tokio-Marine-North-America-Services",
-    "title": "Software Engineer Intern - Application Development",
-    "url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236",
-    "locations": [
-      "Bala Cynwyd, PA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797552000,
-    "date_updated": 1797624049,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "7fb641c7-7c13-4db8-87e8-0fce73ae9aea",
     "company_name": "Trafigura",
     "company_url": "https://simplify.jobs/c/Trafigura",
@@ -12319,40 +12248,6 @@
     ]
   },
   {
-    "id": "8792f8fc-c03b-4d00-b3d0-5f0d77ea839c",
-    "company_name": "Panasonic Holdings",
-    "company_url": "https://simplify.jobs/c/Panasonic",
-    "title": "Data Analytics and AI Intern - Cloud Applications",
-    "url": "https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us",
-    "locations": [
-      "Newark, NJ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797463380,
-    "date_updated": 1797464006,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "39667119-9873-4056-9ab6-55558bf51c54",
     "company_name": "Red Hawk Technologies",
     "company_url": "https://simplify.jobs/c/Red-Hawk-Technologies",
@@ -14381,41 +14276,6 @@
       "Data Engineering",
       "Data & Analytics",
       "Business Intelligence"
-    ]
-  },
-  {
-    "id": "8863af05-0bea-4830-bf97-9dfede34987a",
-    "company_name": "Bright Machines",
-    "company_url": "https://simplify.jobs/c/Bright-Machines",
-    "title": "Robotics Engineer Intern",
-    "url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply",
-    "locations": [
-      "Burlingame, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797378913,
-    "date_updated": 1797379064,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$40–$45/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Robotics & Autonomous Systems",
-      "AI & Machine Learning"
     ]
   },
   {
@@ -32321,38 +32181,6 @@
     ]
   },
   {
-    "id": "8aefa329-a2bd-48b8-9abc-ea06326a913f",
-    "company_name": "Austin Sensing Company",
-    "company_url": "https://simplify.jobs/c/Austin-Sensing-Company",
-    "title": "Printed Circuit Board Engineering Intern",
-    "url": "https://jobs.ashbyhq.com/austinsensing/67d7327b-8808-4030-bfeb-e7760e397c1e/application?embed=true",
-    "locations": [
-      "Austin, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796601600,
-    "date_updated": 1796687664,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering",
-      "Board & Electronics Design"
-    ]
-  },
-  {
     "id": "842f27c6-f5ed-4dc4-8776-42ff6e1f090c",
     "company_name": "Boston Dynamics",
     "company_url": "https://simplify.jobs/c/Boston-Dynamics",
@@ -40207,45 +40035,6 @@
     "functions": [
       "Backend Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "6b7ad86b-5554-44a0-afb4-1c5530f648b3",
-    "company_name": "SharkNinja",
-    "company_url": "https://simplify.jobs/c/SharkNinja",
-    "title": "HR Operations & AI Intern",
-    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006",
-    "locations": [
-      "Needham, MA",
-      "Bay Harbor Islands, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796151627,
-    "date_updated": 1796168012,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$26–$35/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics",
-      "Business Intelligence"
     ]
   },
   {
@@ -49993,40 +49782,6 @@
     "functions": [
       "Software Engineering",
       "Systems Software Engineering"
-    ]
-  },
-  {
-    "id": "69645016-7c7d-4959-9550-8554616c7692",
-    "company_name": "Redwire",
-    "company_url": "https://simplify.jobs/c/Redwire",
-    "title": "Associate Avionics/Embedded Engineer",
-    "url": "https://jobs.jobvite.com/edgeautonomy-careers/job/oeX0Afwv?nl=1&nl=1&fr=false",
-    "locations": [
-      "San Luis Obispo, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1794958626,
-    "date_updated": 1794958741,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$47–$55/hr",
-    "detail_auth": [
-      "US work auth",
-      "US person"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
     ]
   },
   {
