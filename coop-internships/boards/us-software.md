@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**672 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 11:30 ET
+**673 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 11:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Qube Research & Technologies | Quantitative Research Intern | Houston, TX |  |  |  | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) |
 | CACI | Configuration Control/Data Management Co-op - Spring & Summer 2027 | Danbury, CT | Winter/Spring, Summer 2027 | No sponsorship, US work auth | \$22–\$44/hr | 2026-12-23 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005) |
 | Honda | Information Technology/Data Analytics Co-op Intern | Alpharetta, GA, Marysville, OH | Fall 2027 | No sponsorship, US work auth | \$23.35–\$34.38/hr | 2026-12-23 | [Apply](https://careers.honda.com/us/en/job/13758) |
 | United Educators | Data Engineer Intern | Bethesda, MD | Summer 2027 |  | \$25/hr | 2026-12-23 | [Apply](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007) |
