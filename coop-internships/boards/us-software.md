@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**675 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 01:41 ET
+**674 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 04:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -598,7 +598,6 @@ Software, data, and AI co-ops and internships in the United States.
 | BCM One | AI Automation Intern | Grand Rapids, MI, Alpharetta, GA (+2) |  | No sponsorship, US work auth |  | 2026-11-30 | [Apply](https://bcmone.bamboohr.com/careers/628/) |
 | 🔥 Toyota Research Institute | Robotics Intern - Mobile Manipulation | Los Altos, CA | Summer 2027 |  | \$45–\$70/hr | 2026-11-30 | [Apply](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply) |
 | Emergent Holdings | Patient Experience Intern | Detroit, MI | Summer 2027 |  | \$18–\$33/hr | 2026-11-30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
-| Paccar | Summer Internship - Advanced Controls - Automated Vehicle Diagnostics | Mount Vernon, WA | Summer |  | \$25–\$30/hr | 2026-11-30 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors) |
 | Ralliant | Software Engineer Intern | Beaverton, OR | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320) |
 | Ralliant | Software Platform Engineer Intern | Beaverton, OR | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) |
 | 🔥 Amazon | Software Developer Engineer Intern | San Jose, CA |  |  |  | 2026-11-30 | [Apply](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) |
