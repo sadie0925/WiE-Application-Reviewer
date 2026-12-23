@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**150 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 13:41 ET
+**149 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 14:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -107,7 +107,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Huawei | Engineer Intern - Inference Runtime | Waterloo, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-11 | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) |
 | Huawei | Engineer Intern - AI Evaluation | Waterloo, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-11 | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) |
 | Huawei | Engineer Intern - GPU Performance | Waterloo, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-11 | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) |
-| Mastercard | Software Engineer Intern | Toronto, ON, Canada | Summer 2027 | Canada work auth |  | 2026-12-10 | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) |
 | Elk Valley Resources | Business Administration Co-op - Maintenance Excellence | Sparwood, BC, Canada | Summer 2027 |  | CA\$23.75–CA\$29.95/hr | 2026-12-10 | [Apply](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) |
 | 🔥 Asana | Software Engineer Intern | Vancouver, BC, Canada | Summer 2027 |  | CA\$53/hr | 2026-12-10 | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 | Standard Aero | Data Analyst Intern | Winnipeg, MB, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) |

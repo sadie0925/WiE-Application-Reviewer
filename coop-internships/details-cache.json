@@ -8541,7 +8541,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798052441,
+"page_checked": 1798053028,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -15591,7 +15591,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798052441,
+"page_checked": 1798053028,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -18243,7 +18243,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798052441,
+"page_checked": 1798053028,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20040,7 +20040,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1798052441,
+"page_checked": 1798053028,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -23362,29 +23362,6 @@
 "Summer 2027"
 ],
 "sponsors_h1b": null,
-"v": 4
-},
-"a8d2e913-938f-4b09-baae-92c8faa89a91": {
-"auth": [
-"Canada work auth"
-],
-"desc_terms": "Summer 2027",
-"fetched": 1797032427,
-"functions": [
-"Software Engineering"
-],
-"page_checked": 1797033021,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 2,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": false,
 "v": 4
 },
 "a97d54fb-5c16-4cfb-bbf7-c62a389a5581": {
@@ -32125,7 +32102,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1798052441,
+"page_checked": 1798053028,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -34537,28 +34514,6 @@
 "pay_src": "",
 "seasons": [],
 "sponsors_h1b": null,
-"v": 4
-},
-"f318c7ae-005b-4286-a465-f34c659dde23": {
-"auth": [
-"US work auth"
-],
-"desc_terms": "",
-"fetched": 1797295222,
-"functions": [
-"Data & Analytics",
-"Business Intelligence"
-],
-"page_checked": 1797295222,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": false,
 "v": 4
 },
 "f3244459-a1e9-48c2-9e91-6edc5aa79210": {
