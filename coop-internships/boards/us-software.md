@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**671 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 07:41 ET
+**670 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 08:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -217,7 +217,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Equinix | Forward Deployment Engineering Intern | Redwood City, CA, Chicago, IL |  |  | \$25–\$40/hr | 2026-12-15 | [Apply](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1) |
 | Nightwing Intelligence Solutions | Software Developer Intern/Co-op | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-15 | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) |
 | RLI | Data Scientist Intern | Peoria, IL | Summer 2027 |  | \$22–\$28/hr | 2026-12-15 | [Apply](https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935) |
-| T-Mobile | AI Engineering Intern | Overland Park, KS | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-15 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419) |
 | Trimble | Software Product Manager Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$28.32/hr | 2026-12-15 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) |
 | UTA | Data Reporting and Analytics Intern | Salt Lake City, UT |  |  | \$22.86/hr | 2026-12-15 | [Apply](https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820) |
 | Bright Machines | Robotics Engineer Intern | Burlingame, CA |  |  | \$40–\$45/hr | 2026-12-15 | [Apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) |
