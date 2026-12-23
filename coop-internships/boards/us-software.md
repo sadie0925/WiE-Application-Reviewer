@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**677 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 17:41 ET
+**675 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -685,5 +685,3 @@ Software, data, and AI co-ops and internships in the United States.
 | RTX | Systems Engineer Co-op - Summer/Fall 2027 | Cedar Rapids, IA | Summer, Fall 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-11-23 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127) |
 | Culver's | Business Analytics Intern | Prairie du Sac, WI | Summer 2027 |  | \$17/hr | 2026-11-23 | [Apply](https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79) |
 | Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | Summer 2027 |  | \$17.80–\$25.65/hr | 2026-11-23 | [Apply](https://careers.itw.com/global/en/job/JR11356) |
-| Blueprint AI (Mental Health) | Product Engineering Intern | Remote in USA |  |  | \$25/hr | 2026-11-23 | [Apply](https://apply.workable.com/blueprint-health/j/6C902886A5/apply) |
-| CornerStone Partners | AI and Automation Intern | Charlottesville, VA | Summer 2027 |  | \$23.63/hr | 2026-11-23 | [Apply](https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027) |
