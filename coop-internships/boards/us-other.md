@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 21:41 ET
+**236 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 22:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Heron Power | Electronics Design Engineer Intern | Scotts Valley, CA |  |  |  | 2026-12-22 | [Apply](http://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48/application?embed=true) |
+| Heron Power | Electronics Design Engineer Intern | Scotts Valley, CA | Winter/Spring 2028 |  |  | 2026-12-22 | [Apply](http://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1/application?embed=true) |
 | Element Biosciences | Embedded Systems Intern | San Diego, CA | Summer 2027 |  | \$25–\$40/hr | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) |
 | Vallourec | Supply Chain Planning & Business Intelligence Intern | Houston, TX |  |  |  | 2026-12-22 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) |
 | Rolls-Royce Motorcars | E/E Analysis Co-op | Spartanburg, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors) |

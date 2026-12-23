@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**684 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 21:41 ET
+**687 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 22:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -48,6 +48,7 @@ Software, data, and AI co-ops and internships in the United States.
 | PNC Financial Services | Technology Undergraduate Intern | Cleveland, OH, Birmingham, AL (+4) | Summer 2027 | No sponsorship | \$18–\$35/hr | 2026-12-21 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) |
 | Rio Tinto | Data Engineer Intern | Superior, AZ |  | US work auth |  | 2026-12-21 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) |
 | Roche | North America Data Support Intern | Branchburg, NJ | Summer 2027 |  | \$28–\$45/hr | 2026-12-21 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) |
+| Sierra Nevada Corporation | AI Intern | Lone Tree, CO | Summer 2027 | US citizenship | \$23.54–\$32.37/hr | 2026-12-21 | [Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) |
 | TD Synnex | AI Pioneer Internship | Greenville, SC, Gilbert, AZ (+1) | Summer 2027 | US citizenship, No sponsorship | \$32/hr | 2026-12-21 | [Apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) |
 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Summer 2027 |  | \$40–\$45/hr | 2026-12-21 | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
 | AMETEK | Artificial Intelligence Co-op | Rochester, NY |  |  |  | 2026-12-21 | [Apply](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
@@ -253,6 +254,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ | Summer 2027 |  | \$30/hr | 2026-12-14 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
 | CACI | Application Developer Intern | King George, VA | Summer 2027 | US clearance | \$21–\$42/hr | 2026-12-14 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) |
 | CrowdStrike | Rev Ops Launch Intern - Summer 2027 | Sunnyvale, CA | Summer 2027 | US work auth | \$22–\$30/hr | 2026-12-14 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) |
+| General Dynamics Information Technology | Technical Intern | Falls Church, VA | Summer 2027 | US citizenship | \$25.50–\$34.50/hr | 2026-12-14 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3) |
 | General Dynamics Mission Systems | Software Engineer Intern | Dedham, MA |  | US clearance, US citizenship, No sponsorship | \$22–\$29/hr | 2026-12-14 | [Apply](https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false) |
 | Gordon Food Service | Category Support Intern | Wyoming, MI |  | US work auth |  | 2026-12-14 | [Apply](https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/NA-Category-Support-Intern_R-58892) |
 | M&T Bank | Corporate Summer Internship Program - Mortgage Servicing Analytics Intern | Amherst, NY | Summer | No sponsorship | \$18–\$28/hr | 2026-12-14 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326) |
@@ -345,6 +347,7 @@ Software, data, and AI co-ops and internships in the United States.
 | CarMax | Software Engineer Intern - Pay Platform | Richmond, VA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446) |
 | CarMax | Software Engineering & AI Intern | Richmond, VA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447) |
 | CarMax | Technology Intern | Atlanta, GA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466) |
+| KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) |
 | Philadelphia Gas Works | Data Science Intern - Engineering Services | Philadelphia, PA | Summer 2027 |  | \$16–\$21/hr | 2026-12-10 | [Apply](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) |
 | Rescale | Software Engineer Intern - Agent Platform | Remote in USA |  |  | \$48.35/hr | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true) |
 | The Clearing House | Chips Tech Intern | Winston-Salem, NC | Summer 2027 |  | \$23–\$25/hr | 2026-12-10 | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) |
