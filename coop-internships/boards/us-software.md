@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**680 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 16:41 ET
+**679 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 17:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -59,7 +59,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Faith Technologies | Data Engineering Intern | Menasha, WI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513) |
 | Faith Technologies | Digital Analyst Intern | Menasha, WI |  |  |  | 2026-12-21 | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1) |
 | Illinois Tool Works | Software Development Intern | Washington, DC | Summer 2027 |  | \$24–\$28/hr | 2026-12-21 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) |
-| Leidos | AI/Automation Development Intern - Assessment & Authorization | Remote in USA |  | US clearance, US citizenship, No sponsorship | \$24–\$43/hr | 2026-12-21 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781) |
 | Micron Technology | System Engineer Intern - HBM | Boise, ID |  | US work auth |  | 2026-12-21 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704) |
 | National Laboratory of the Rockies | Graduate Intern: Quantum Computing Emulation for Optimization | Golden, CO | Winter/Spring 2027 |  | \$21.39–\$34.23/hr | 2026-12-21 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727) |
 | 🔥 NVIDIA | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA | Summer 2027 |  | \$20–\$71/hr | 2026-12-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
