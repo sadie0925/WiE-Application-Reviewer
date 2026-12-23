@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**230 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 14:11 ET
+**232 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,9 +10,12 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| TE Connectivity | Product Management Intern | Middletown, PA | Summer 2027 | US work auth | \$20.31–\$27.33/hr | 2026-12-23 | [Apply](https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors) |
 | INNIO | Product Management Intern | Waukesha, WI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-23 | [Apply](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
 | Heron Power | Electronics Design Engineer Intern | Scotts Valley, CA |  |  |  | 2026-12-22 | [Apply](http://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48/application?embed=true) |
 | Heron Power | Electronics Design Engineer Intern | Scotts Valley, CA | Winter/Spring 2028 |  |  | 2026-12-22 | [Apply](http://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1/application?embed=true) |
+| Overview Energy | Electrical Engineering Intern | Ashburn, VA | Summer 2027 | US citizenship, US person, No sponsorship | \$30–\$40/hr | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true) |
+| Overview Energy | Embedded Systems Intern | Ashburn, VA | Summer 2027 | US citizenship, US person | \$30–\$40/hr | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true) |
 | Element Biosciences | Embedded Systems Intern | San Diego, CA | Summer 2027 |  | \$25–\$40/hr | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) |
 | Vallourec | Supply Chain Planning & Business Intelligence Intern | Houston, TX |  |  |  | 2026-12-22 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) |
 | Rolls-Royce Motorcars | E/E Analysis Co-op | Spartanburg, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors) |
@@ -200,7 +203,6 @@ Other co-ops and internships in the United States (not software).
 | Shamrock Foods Company | Sales Analytics Intern | Phoenix, AZ | Summer 2027 |  |  | 2026-12-01 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) |
 | Rivian | FPGA Design Engineering Intern - FPGA Design | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-01 | [Apply](https://careers.rivian.com/jobs/38593?icims=1&lang=en-us) |
 | Podium | Product Intern | Lehi, UT | Winter/Spring 2027, Summer 2027 |  |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930) |
-| United Educators | Product Management Intern | Bethesda, MD |  |  | \$24/hr | 2026-12-01 | [Apply](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007) |
 | 🔥 Anduril | Optical Engineer Intern | Waltham, MA, Boulder, CO | Summer 2027 | US person, No sponsorship, US work auth | \$28–\$45/hr | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
 | Lennox International | Product Management Intern | Richardson, TX |  |  | \$22.50–\$25/hr | 2026-11-30 | [Apply](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) |
 | Micron Technology | Mask Technology Intern | Boise, ID |  | US work auth |  | 2026-11-30 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347) |

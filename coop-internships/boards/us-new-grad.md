@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 14:11 ET
+**449 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,8 +10,8 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Siemens | Software Engineer - C++ / Digital Logic Design | Burlington, MA |  | US person, No sponsorship, US work auth | \$43–\$78/hr | 2026-12-23 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/534061) |
 | Starbucks | Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering | Seattle, WA |  |  |  | 2026-12-23 | [Apply](https://starbucks.eightfold.ai/careers/job/481082499488) |
-| Consumer Direct Care Network | IT Data Engineer 1 | Remote in USA |  |  | \$31/hr | 2026-12-23 | [Apply](https://cdcn.avature.net/careers/JobDetail/10148) |
 | Aflac | IT Data Engineer 1 - AI/LLM | Remote in USA, United States |  |  | \$34–\$43/hr | 2026-12-23 | [Apply](https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors) |
 | Argonne National Laboratory | Assistant Software Engineer - Data Systems | Lemont, IL |  | US citizenship, No sponsorship | \$30–\$46/hr | 2026-12-22 | [Apply](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1) |
 | 🔥 Walmart | Software Engineer 2 | Bentonville, AR |  |  | \$43–\$87/hr | 2026-12-22 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2) |
@@ -389,7 +389,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | M&T Bank | Technology Development Program - Software Engineering - Data & API Engineering | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-07 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Data---API-Engineering-_R92036) |
 | M&T Bank | Technology Development Program - Software Engineering - Enterprise & Wealth Application Development | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-07 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Enterprise---Wealth-Application-Development-_R92035) |
 | 🔥 Shield AI | Engineer 1 New Grad - Software - Autonomous Pilot Integration | Washington, DC |  | US clearance |  | 2026-11-07 | [Apply](https://jobs.ashbyhq.com/shield/29917792-e504-4cb5-9e70-9d74212d3b1f/application?embed=true) |
-| 🔥 Shield AI | Engineer 1 New Grad - Software - Perception | Washington, DC |  | US clearance |  | 2026-11-07 | [Apply](https://jobs.ashbyhq.com/shield/e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7/application?embed=true) |
 | 🔥 Shield AI | Engineer 2 New Grad - Multiple Teams | Washington, DC |  | US clearance |  | 2026-11-07 | [Apply](https://jobs.ashbyhq.com/shield/e7cb113f-9656-452c-a214-40241dfc04b0/application?embed=true) |
 | 🔥 Shield AI | Software Engineer 1 New Grad - Software - Autonomy Capabilities | United States |  | US clearance |  | 2026-11-07 | [Apply](https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10/application?embed=true) |
 | Prosync | Software Engineer 0/1 | Annapolis Junction, MD |  | US clearance, No sponsorship |  | 2026-11-06 | [Apply](https://apply.workable.com/prosync/j/6ECFBED6E7/apply) |
