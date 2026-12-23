@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 18:41 ET
+**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-22 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -244,10 +244,3 @@ Other co-ops and internships in the United States (not software).
 | Legrand | Electrical Engineer Intern | Canonsburg, PA | Summer 2027 |  |  | 2026-11-23 | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) |
 | L3Harris Technologies | Specialist, Integration/Test Engineering Intern | Greenville, TX |  | US clearance, No sponsorship |  | 2026-11-23 | [Apply](https://jobs.l3harris.com/job/Greenville-(DoD-SkillBridge),-Specialist,-IntegrationTest-Engineering-TX-75402/1452921700/?ats=successfactors) |
 | HighTower Advisors | Advisor Products and Enablement Intern | Chicago, IL | Summer 2027 | US citizenship, No sponsorship | \$24/hr | 2026-11-23 | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294) |
-| ASML | Electrical Engineer Intern | Wilton, CT | Summer 2027 | No sponsorship, US work auth | \$18–\$48/hr | 2026-11-22 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00358102) |
-| Electric Power Engineers | Product Management Intern | Austin, TX | Summer 2026 |  | \$20–\$40/hr | 2026-11-22 | [Apply](https://careers-epeconsulting.icims.com/jobs/2449/job?mobile=true&needsRedirect=false) |
-| First Resonance | Product Management Intern | El Segundo, CA | Summer 2027 | US citizenship, US person | \$30–\$35/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741/application?embed=true) |
-| Illumio | Product Management Intern - Solution Economics | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$37/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101/application?embed=true) |
-| Illumio | Product Manager Intern | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$47/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3/application?embed=true) |
-| Illumio | Technical Product Management Intern | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$37/hr | 2026-11-22 | [Apply](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af/application?embed=true) |
-| Micron Technology | DRAM Product Engineering Intern | Manassas, VA |  |  | \$34.89–\$46.52/hr | 2026-11-22 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/DRAM-PE-Intern_JR117440) |
