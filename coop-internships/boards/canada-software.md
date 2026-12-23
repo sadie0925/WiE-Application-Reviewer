@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**152 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 10:31 ET
+**151 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -73,7 +73,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Capital One | Full Stack Software Engineer Intern - Team Integrated Storefront | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) |
 | Capital One | Full Stack Software Engineer Intern - Team Pickle | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269) |
 | Capital One | Full Stack Software Engineer Intern - Team Sprout | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268) |
-| Mastercard | Software Engineer Intern | Vancouver, BC, Canada | Summer 2027 | Canada work auth |  | 2026-12-13 | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620) |
 | Royal Bank of Canada | AI Engineer Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) |
 | Royal Bank of Canada | AI Engineer Intern - HR | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1) |
 | Royal Bank of Canada | Business Intelligence Developer/Engineer Intern - Cdo | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-13 | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1) |

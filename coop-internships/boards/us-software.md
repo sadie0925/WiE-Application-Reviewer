@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**668 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 10:31 ET
+**669 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Honda | Information Technology/Data Analytics Co-op Intern | Alpharetta, GA, Marysville, OH | Fall 2027 | No sponsorship, US work auth | \$23.35–\$34.38/hr | 2026-12-23 | [Apply](https://careers.honda.com/us/en/job/13758) |
+| United Educators | Data Engineer Intern | Bethesda, MD | Summer 2027 |  | \$25/hr | 2026-12-23 | [Apply](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007) |
 | Synopsys | AI Intern | Sunnyvale, CA | Summer 2027 |  | \$34–\$41/hr | 2026-12-22 | [Apply](https://synopsys.avature.net/careers/JobDetail/20168) |
 | Infleqtion | Quantum Software Intern | Chicago, IL | Summer 2027 |  |  | 2026-12-22 | [Apply](https://apply.workable.com/infleqtion/j/EB77DE8198/apply) |
 | 🔥 Tesla | Cell Engineer Intern - Cell Qualification, Fleet Analysis | Palo Alto, CA | Summer 2027 |  |  | 2026-12-22 | [Apply](https://www.tesla.com/careers/search/job/293429) |
@@ -59,7 +61,6 @@ Software, data, and AI co-ops and internships in the United States.
 | SportsMed Physical Therapy | Data & Reporting Analyst Intern | Glen Rock, NJ |  |  | \$27–\$30/hr | 2026-12-21 | [Apply](https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply) |
 | The Wonderful Company | CSR Intern - Health and Wellness Data and Analytics | Shafter, CA | Summer 2027 |  | \$19/hr | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968) |
 | PURIS | Software Engineer Intern | Minneapolis, MN |  |  | \$20/hr | 2026-12-21 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) |
-| New Western Acquisitions | Software Development Intern | Irving, TX |  |  | \$25/hr | 2026-12-21 | [Apply](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply) |
 | Motional | 2027 Engineer Intern - Infrastructure, Onboard Operating System | Boston, MA, Pittsburgh, PA |  |  |  | 2026-12-21 | [Apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) |
 | Kelvion | People Analytics Intern | Catoosa, OK |  |  |  | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949) |
 | Applied Research Associates | Computational Science Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$26–\$30/hr | 2026-12-21 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
