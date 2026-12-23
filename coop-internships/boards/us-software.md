@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**680 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 15:11 ET
+**682 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Penta Group | Media Intelligence Intern | Remote in USA |  |  | \$20/hr | 2026-12-23 | [Apply](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) |
 | INTERA | Environmental Science Intern - Data Management & Technology | Richland, WA | Summer 2027 |  | \$20/hr | 2026-12-23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) |
 | NetApp | AI Intern | San Jose, CA |  |  |  | 2026-12-23 | [Apply](https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors) |
 | CTP | Analytics Intern | United States | Winter/Spring 2027 | No sponsorship, US work auth | \$15/hr | 2026-12-23 | [Apply](https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern) |
@@ -20,6 +21,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Engelhart | Power & Gas Research Intern | Houston, TX | Winter/Spring 2027 | US work auth |  | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545) |
 | Honda | Information Technology/Data Analytics Co-op Intern | Alpharetta, GA, Marysville, OH | Fall 2027 | No sponsorship, US work auth | \$23.35–\$34.38/hr | 2026-12-23 | [Apply](https://careers.honda.com/us/en/job/13758) |
 | QuEra Computing | Applied AI Engineer Intern | Boston, MA |  |  | \$40–\$45/hr | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) |
+| Moss & Associates | Data Analytics Intern | Fort Lauderdale, FL | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/FORT-LAUDERDALE-FL/Data-Analytics-Spring-Internship_R-3305) |
 | Motorola Solutions | Data Scientist Intern | Schaumburg, IL | Summer 2027 | No sponsorship, US work auth | \$24–\$26/hr | 2026-12-22 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914) |
 | Neurocrine Biosciences | Clinical Solutions Data Engineering Intern | San Diego, CA | Summer 2027 |  | \$21–\$28.12/hr | 2026-12-22 | [Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
 | Neurocrine Biosciences | Omnichannel Analytics Intern | San Diego, CA | Summer 2027 |  | \$21–\$28.12/hr | 2026-12-22 | [Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582) |
