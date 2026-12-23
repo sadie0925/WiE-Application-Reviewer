@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**150 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 16:11 ET
+**149 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -159,4 +159,3 @@ Software, data, and AI co-ops and internships in Canada.
 | 🔥 NVIDIA | Accounting AI Solution Engineer Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$71/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
 | KPMG | Junior Risk Analyst Intern | Toronto, ON, Canada, Victoria, BC, Canada (+12) |  |  | CA\$22.60–CA\$28.85/hr | 2026-11-24 | [Apply](https://careers.kpmg.ca/jobs/38148?icims=1&lang=en-us) |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | Summer 2027 |  | CA\$26.44/hr | 2026-11-23 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10735) |
-| Brave | Software Development Intern - Web3 Core | Remote in Canada | Winter/Spring 2026 |  | CA\$34.62/hr | 2026-11-23 | [Apply](https://job-boards.greenhouse.io/brave/jobs/8412532) |

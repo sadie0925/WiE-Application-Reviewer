@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**682 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 16:11 ET
+**680 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -690,5 +690,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Illinois Tool Works | Software or Computer Engineer Intern | Fairmont, MN | Summer 2027 |  | \$17.80–\$25.65/hr | 2026-11-23 | [Apply](https://careers.itw.com/global/en/job/JR11356) |
 | Blueprint AI (Mental Health) | Product Engineering Intern | Remote in USA |  |  | \$25/hr | 2026-11-23 | [Apply](https://apply.workable.com/blueprint-health/j/6C902886A5/apply) |
 | CornerStone Partners | AI and Automation Intern | Charlottesville, VA | Summer 2027 |  | \$23.63/hr | 2026-11-23 | [Apply](https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027) |
-| Capital Technology Group | Data Engineering and Data Science Intern | Silver Spring, MD | Summer 2026 | US citizenship, No sponsorship | \$20–\$22/hr | 2026-11-23 | [Apply](https://boards.greenhouse.io/capitaltg/jobs/5307074007) |
-| Capital Technology Group | Software Developer Intern | Silver Spring, MD | Summer 2026 | US citizenship, No sponsorship | \$20–\$22/hr | 2026-11-23 | [Apply](https://boards.greenhouse.io/capitaltg/jobs/5281563007) |
