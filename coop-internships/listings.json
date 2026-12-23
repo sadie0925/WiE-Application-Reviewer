@@ -1,5 +1,182 @@
 [
   {
+    "id": "efb06d2b-54cb-46c5-a299-4988c52d1eed",
+    "company_name": "Kepler Communications",
+    "company_url": "https://simplify.jobs/c/Kepler-Communications",
+    "title": "Flight Software Engineer Intern",
+    "url": "https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798041376,
+    "date_updated": 1798041455,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$29.75–CA$39/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "e58f8fc8-e366-46be-974e-5ba7ca773af2",
+    "company_name": "INNIO",
+    "company_url": "https://simplify.jobs/c/INNIO",
+    "title": "Product Management Intern",
+    "url": "https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false",
+    "locations": [
+      "Waukesha, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798040671,
+    "date_updated": 1798040718,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "8e0dafd5-3711-43fa-bbe8-8856ce9d0c60",
+    "company_name": "Starbucks",
+    "company_url": "https://simplify.jobs/c/Starbucks",
+    "title": "Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering",
+    "url": "https://starbucks.eightfold.ai/careers/job/481082499488",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798040597,
+    "date_updated": 1798040745,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "fea0962a-f41a-4ce0-96bb-cba68396ff4b",
+    "company_name": "Consumer Direct Care Network",
+    "company_url": "https://simplify.jobs/c/Consumer-Direct-Care-Network",
+    "title": "IT Data Engineer 1",
+    "url": "https://cdcn.avature.net/careers/JobDetail/10148",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798040435,
+    "date_updated": 1798040569,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$31/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "7000d1c2-04f0-43d2-937f-4bc88f9e958d",
+    "company_name": "CACI",
+    "company_url": "https://simplify.jobs/c/CACI",
+    "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
+    "url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005",
+    "locations": [
+      "Danbury, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798040172,
+    "date_updated": 1798040344,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Spring 2027",
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$22–$44/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Spring 2027",
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "31e30d79-8c4b-404d-8446-479d9c7ef258",
     "company_name": "Honda",
     "company_url": "https://simplify.jobs/c/Honda",
@@ -69,6 +246,74 @@
     "detail_h1b": null,
     "detail_seasons": [
       "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "a0a02532-ec0f-424b-9525-a75261511079",
+    "company_name": "QuEra Computing",
+    "company_url": "https://simplify.jobs/c/QuEra-Computing",
+    "title": "Applied AI Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798031824,
+    "date_updated": 1798040577,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$40–$45/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "f017f66e-37f0-4ffe-a44b-456a267f1c37",
+    "company_name": "Techo-Bloc",
+    "company_url": "https://simplify.jobs/c/Techo-Bloc",
+    "title": "Data Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168741929",
+    "locations": [
+      "Saint-Hubert, Longueuil, QC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798031518,
+    "date_updated": 1798040161,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
     ],
     "detail_desc_terms": "",
     "functions": [
@@ -180,6 +425,40 @@
     ]
   },
   {
+    "id": "44b4c193-6f2d-46bf-bc00-a6f5740683fc",
+    "company_name": "Argonne National Laboratory",
+    "company_url": "https://simplify.jobs/c/Argonne-National-Laboratory",
+    "title": "Assistant Software Engineer - Data Systems",
+    "url": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1",
+    "locations": [
+      "Lemont, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797984000,
+    "date_updated": 1798039816,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$30–$54/hr",
+    "detail_auth": [
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "4394f2b2-b072-4aad-bea7-fef2e91ed40b",
     "company_name": "Heron Power",
     "company_url": "https://simplify.jobs/c/Heron-Power",
@@ -286,6 +565,41 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "858cc8e0-9d59-420c-83fa-7b2401761216",
+    "company_name": "SPS Commerce",
+    "company_url": "https://simplify.jobs/c/SPS-Commerce",
+    "title": "Software Engineer Intern",
+    "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797984000,
+    "date_updated": 1798041252,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$26/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
     ]
   },
   {

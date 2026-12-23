@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**232 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 10:41 ET
+**233 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| INNIO | Product Management Intern | Waukesha, WI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-23 | [Apply](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
 | Heron Power | Electronics Design Engineer Intern | Scotts Valley, CA |  |  |  | 2026-12-22 | [Apply](http://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48/application?embed=true) |
 | Heron Power | Electronics Design Engineer Intern | Scotts Valley, CA | Winter/Spring 2028 |  |  | 2026-12-22 | [Apply](http://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1/application?embed=true) |
 | Element Biosciences | Embedded Systems Intern | San Diego, CA | Summer 2027 |  | \$25–\$40/hr | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) |

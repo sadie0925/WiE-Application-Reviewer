@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**450 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 10:41 ET
+**453 open** · newest first · removed when closed or after 60 days · Updated 2026-12-23 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,7 +10,10 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Starbucks | Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering | Seattle, WA |  |  |  | 2026-12-23 | [Apply](https://starbucks.eightfold.ai/careers/job/481082499488) |
+| Consumer Direct Care Network | IT Data Engineer 1 | Remote in USA |  |  | \$31/hr | 2026-12-23 | [Apply](https://cdcn.avature.net/careers/JobDetail/10148) |
 | Aflac | IT Data Engineer 1 - AI/LLM | Remote in USA, United States |  |  | \$34–\$43/hr | 2026-12-23 | [Apply](https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors) |
+| 🔥 Argonne National Laboratory | Assistant Software Engineer - Data Systems | Lemont, IL |  | US citizenship, No sponsorship | \$30–\$54/hr | 2026-12-22 | [Apply](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1) |
 | 🔥 Walmart | Software Engineer 2 | Bentonville, AR |  |  | \$43–\$87/hr | 2026-12-22 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2) |
 | Zendrop | AI-First Fullstack Developer – Early Career | West Palm Beach, FL |  | No sponsorship, US work auth |  | 2026-12-22 | [Apply](https://zendrop.bamboohr.com/careers/53/) |
 | Tangram Flex | Software Engineer 1 | Dayton, OH |  | US clearance, US citizenship, No sponsorship |  | 2026-12-22 | [Apply](https://tangramflex.bamboohr.com/careers/157/) |
