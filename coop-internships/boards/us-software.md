@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**679 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 17:11 ET
+**677 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 17:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -67,7 +67,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Roche | North America Data Support Intern | Branchburg, NJ | Summer 2027 |  | \$28–\$45/hr | 2026-12-21 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) |
 | Sierra Nevada Corporation | AI Intern | Lone Tree, CO | Summer 2027 | US citizenship | \$23.54–\$32.37/hr | 2026-12-21 | [Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) |
 | TD Synnex | AI Pioneer Internship | Greenville, SC, Gilbert, AZ (+1) | Summer 2027 | US citizenship, No sponsorship | \$32/hr | 2026-12-21 | [Apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) |
-| Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Summer 2027 |  | \$40–\$45/hr | 2026-12-21 | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
 | AMETEK | Artificial Intelligence Co-op | Rochester, NY |  |  |  | 2026-12-21 | [Apply](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
 | Entergy | Student Intern - Data Scientist/Engineering | New Orleans, LA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-21 | [Apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |
 | Corbion | Data Lab Intern | Lenexa, KS | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors) |
@@ -333,7 +332,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Mott MacDonald | GIS Intern | Charleston, WV | Summer 2027 | No sponsorship, US work auth |  | 2026-12-11 | [Apply](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors) |
 | Komatsu | Robotics Intern | Warrendale, PA |  |  |  | 2026-12-11 | [Apply](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) |
 | Allianz | Performance Analyst Intern | Richmond, VA | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors) |
-| Allianz | AIM Investment Systems Analyst Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$25–\$29/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors) |
 | Atlas Copco Group | Applications Engineer Intern - AI | Houston, TX |  |  | \$22–\$26/hr | 2026-12-11 | [Apply](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors) |
 | Passive Logic | Embedded Systems Engineer Intern - Wireless Product | Holladay, UT |  |  |  | 2026-12-11 | [Apply](https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor) |
 | 🔥 TikTok | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | Summer 2027 |  | \$45–\$60/hr | 2026-12-11 | [Apply](https://lifeattiktok.com/search/7716921021072296245) |
