@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**681 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 01:01 ET
+**677 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 01:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -201,7 +201,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 TikTok | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-12-16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
 | Amtrak | System Engineer Intern | Wilmington, DE | Summer 2027 |  | \$18–\$35/hr | 2026-12-16 | [Apply](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) |
 | 🔥 Meta | Robotics Intern | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-12-16 | [Apply](https://www.metacareers.com/jobs/1019098644606906) |
-| Arthrex | 3D Application Developer Intern | Naples, FL | Summer 2027 |  |  | 2026-12-16 | [Apply](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) |
 | CareSource | AI Healthcare Operations Intern | Remote in USA | Summer 2027 |  | \$20–\$32/hr | 2026-12-16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | Keysight Technologies | Application Engineer Intern | Santa Rosa, CA |  | No sponsorship | \$32.03–\$34.49/hr | 2026-12-16 | [Apply](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) |
 | Cencora | IT Software Development Intern | Conshohocken, PA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) |
@@ -224,7 +223,6 @@ Software, data, and AI co-ops and internships in the United States.
 | UTA | Data Reporting and Analytics Intern | Salt Lake City, UT |  |  | \$22.86/hr | 2026-12-15 | [Apply](https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820) |
 | Bright Machines | Robotics Engineer Intern | Burlingame, CA |  |  | \$40–\$45/hr | 2026-12-15 | [Apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) |
 | Allen Lund Company | Data Integrity Intern | Orlando, FL |  |  |  | 2026-12-15 | [Apply](https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern) |
-| 🔥 Meta | Research Intern - Machine Perception for Input and Interaction | Sunnyvale, CA |  |  | \$44–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/2621256928341063) |
 | Ralliant | AI Product Quality & Innovation Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-15 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) |
 | APEX Analytix | AI Engineer Intern | Greensboro, NC |  |  |  | 2026-12-15 | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7) |
 | 🔥 Microsoft | Research Intern - AI GPU Optimization for Inference | Redmond, WA |  |  | \$39.29–\$84.29/hr | 2026-12-15 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138831) |
@@ -330,7 +328,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Allianz | Performance Analyst Intern | Richmond, VA | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors) |
 | Allianz | AIM Investment Systems Analyst Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$25–\$29/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors) |
 | Atlas Copco Group | Applications Engineer Intern - AI | Houston, TX |  |  | \$22–\$26/hr | 2026-12-11 | [Apply](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors) |
-| Atlas Copco Group | Business Intelligence Intern | Rock Hill, SC |  |  | \$20–\$22/hr | 2026-12-11 | [Apply](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors) |
 | Passive Logic | Embedded Systems Engineer Intern - Wireless Product | Holladay, UT |  |  |  | 2026-12-11 | [Apply](https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor) |
 | 🔥 TikTok | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | Summer 2027 |  | \$45–\$60/hr | 2026-12-11 | [Apply](https://lifeattiktok.com/search/7716921021072296245) |
 | BNSF Railway | Tech Intern | Remote in USA, Fort Worth, TX | Summer 2027 | No sponsorship, US work auth | \$38/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) |
@@ -427,7 +424,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Waymo | Intern | Mountain View, CA | Summer 2027 |  | \$60/hr | 2026-12-08 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 | 🔥 Lucid Motors | IT AI Engineering Intern | Newark, CA | Summer 2027 | No sponsorship | \$41–\$57/hr | 2026-12-08 | [Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
 | Johns Hopkins Applied Physics Laboratory | Neural Engineering Intern - Neural Engineering | Laurel, MD |  | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-12-08 | [Apply](https://careers.jhuapl.edu/jobs/61116?icims=1&lang=en-us) |
-| National Life | Data Science Intern - Summer 2027 | Montpelier, VT, Addison, TX | Summer 2027 | No sponsorship | \$19–\$28/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) |
 | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel Township, NJ, Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$28–\$34/hr | 2026-12-08 | [Apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) |
 | Medpace | Software Development Co-op | Cincinnati, OH | Summer 2027 |  |  | 2026-12-08 | [Apply](https://careers.medpace.com/jobs/14082?icims=1&lang=en-us) |
 | Interactive Brokers | Marketing Data Analytics and Automation Intern | Greenwich, CT |  |  |  | 2026-12-08 | [Apply](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025) |

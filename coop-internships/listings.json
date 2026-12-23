@@ -12553,42 +12553,6 @@
     ]
   },
   {
-    "id": "452ac267-74ff-4744-b436-9697adac9e2b",
-    "company_name": "Arthrex",
-    "company_url": "https://simplify.jobs/c/Arthrex",
-    "title": "3D Application Developer Intern",
-    "url": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors",
-    "locations": [
-      "Naples, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797437253,
-    "date_updated": 1797437351,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Game Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "77e6d126-6390-4314-bfaf-1b5bbba76a0e",
     "company_name": "CareSource",
     "company_url": "https://simplify.jobs/c/Care-Source",
@@ -14272,38 +14236,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "2c5628e3-a42b-432b-9324-fa1d9e2db827",
-    "company_name": "Meta",
-    "company_url": "https://simplify.jobs/c/Meta",
-    "title": "Research Intern - Machine Perception for Input and Interaction",
-    "url": "https://www.metacareers.com/jobs/2621256928341063",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797378090,
-    "date_updated": 1797378126,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$44–$73/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Computer Vision",
-      "AI & Machine Learning"
     ]
   },
   {
@@ -23473,41 +23405,6 @@
     ]
   },
   {
-    "id": "521dca87-5b35-4077-9bcb-82ffe7104757",
-    "company_name": "Atlas Copco Group",
-    "company_url": "https://simplify.jobs/c/Atlas-Copco-Group",
-    "title": "Business Intelligence Intern",
-    "url": "https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors",
-    "locations": [
-      "Rock Hill, SC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796984283,
-    "date_updated": 1796984284,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$20–$22/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
     "id": "984eb8f6-f7e8-45b5-a7cc-40cf8f0d68cc",
     "company_name": "Passive Logic",
     "company_url": "https://simplify.jobs/c/Passive-Logic",
@@ -30345,46 +30242,6 @@
     "functions": [
       "Product Management",
       "Product"
-    ]
-  },
-  {
-    "id": "4682a951-aa3a-4995-b3ec-2054fa633b00",
-    "company_name": "National Life",
-    "company_url": "https://simplify.jobs/c/National-Life",
-    "title": "Data Science Intern - Summer 2027",
-    "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
-    "locations": [
-      "Montpelier, VT",
-      "Addison, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796741818,
-    "date_updated": 1796742729,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$19–$28/hr",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
     ]
   },
   {
@@ -46221,40 +46078,6 @@
     ]
   },
   {
-    "id": "43df0106-07f1-4fd6-91d2-4ef65de3c5f6",
-    "company_name": "Humana",
-    "company_url": "https://simplify.jobs/c/Humana",
-    "title": "Big Data Software Engineer",
-    "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Big-Data-Software-Engineer_R-436474",
-    "locations": [
-      "Louisville, KY",
-      "Nashville, TN",
-      "Tampa, FL",
-      "Dallas, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795564800,
-    "date_updated": 1795830491,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$39–$53/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "08f26071-b47d-4089-95dc-c6a08d42499a",
     "company_name": "KLA",
     "company_url": "https://simplify.jobs/c/KLA",
@@ -47381,34 +47204,6 @@
     "functions": [
       "Applied Machine Learning",
       "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "5c11634c-c341-460d-aba4-a17d702ed50a",
-    "company_name": "Dakota Kitchen & Bath",
-    "company_url": "https://simplify.jobs/c/Dakota-Kitchen-And-Bath",
-    "title": "Visual Basic Developer & Systems Support Specialist",
-    "url": "https://dakotakitchen.bamboohr.com/careers/215/",
-    "locations": [
-      "Sioux Falls, SD"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795533636,
-    "date_updated": 1795533715,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
     ]
   },
   {
@@ -52996,36 +52791,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "4c35ea86-4881-4a1a-8263-44df9a6b8c5b",
-    "company_name": "Lumentum",
-    "company_url": "https://simplify.jobs/c/Lumentum",
-    "title": "Process Automation Software Engineer - MEMS",
-    "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Process-Automation-Software-Engineer---MEMS_20261527",
-    "locations": [
-      "Ottawa, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793923200,
-    "date_updated": 1794018786,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "CA$34–CA$49/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   },
