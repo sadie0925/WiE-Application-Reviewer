@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**152 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 12:41 ET
+**150 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 13:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -14,7 +14,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-23 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168741929) |
 | Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | Winter/Spring 2027 | Canada work auth | CA\$27.51–CA\$28.61/hr | 2026-12-23 | [Apply](https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors) |
 | Chubb | Summer Intern - Analytics | Markham, ON, Canada | Summer |  | CA\$26–CA\$27/hr | 2026-12-22 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) |
-| Kepler Communications | Embedded Software Engineer Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$29.75–CA\$39/hr | 2026-12-22 | [Apply](https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply) |
 | Encepta | Data Architecture Co-op | Burnaby, BC, Canada | Winter/Spring 2027, Summer 2027 |  | CA\$22–CA\$28/hr | 2026-12-22 | [Apply](https://encepta.bamboohr.com/careers/190/) |
 | Encepta | Software Developer Co-op | Burnaby, BC, Canada | Winter/Spring 2027 |  | CA\$22–CA\$28/hr | 2026-12-22 | [Apply](https://encepta.bamboohr.com/careers/189/) |
 | GVF Group | Junior AgInt Specialist Intern | Cambridge, ON, Canada |  |  |  | 2026-12-22 | [Apply](https://gvf.bamboohr.com/careers/251/) |
@@ -115,7 +114,6 @@ Software, data, and AI co-ops and internships in Canada.
 | DFX5 | AI Engineer Intern | Toronto, ON, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/67/) |
 | DFX5 | AWS Developer Intern | Toronto, ON, Canada |  |  |  | 2026-12-09 | [Apply](https://dfx5hq.bamboohr.com/careers/69/) |
 | Capital One | Data Analytics Engineering Intern - Summer 2027 | Toronto, ON, Canada | Summer 2027 |  | CA\$28.21–CA\$43.59/hr | 2026-12-09 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1) |
-| Hitachi | Software Analyst Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$23–CA\$30/hr | 2026-12-09 | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861) |
 | Mackenzie Investments | Data Engineer Intern - Pod Data Enablement | Toronto, ON, Canada | Summer 2027 |  | CA\$24–CA\$25/hr | 2026-12-09 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false) |
 | Mackenzie Investments | Data Science Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$24–CA\$25/hr | 2026-12-09 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false) |
 | Mackenzie Investments | Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering | Ontario, Canada | Summer 2027 |  | CA\$33–CA\$38/hr | 2026-12-09 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false) |
