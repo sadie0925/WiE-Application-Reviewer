@@ -1,5 +1,43 @@
 [
   {
+    "id": "8a941886-758f-4606-838c-624e65db1f94",
+    "company_name": "Evolve Technology",
+    "company_url": "https://simplify.jobs/c/Evolve-Technology",
+    "title": "Applied Scientist Intern - CV & Sensor Fusion",
+    "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798126276,
+    "date_updated": 1798126384,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20–$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Computer Vision",
+      "AI & Machine Learning"
+    ]
+  },
+  {
     "id": "161a9267-b2da-49e0-b4f3-672b138d8505",
     "company_name": "Summit Credit Union",
     "company_url": "https://simplify.jobs/c/Summit-Credit-Union",
