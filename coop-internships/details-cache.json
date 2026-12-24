@@ -3516,11 +3516,11 @@
 "Hardware Engineering",
 "Silicon & ASIC Design"
 ],
-"page_checked": 1798108236,
+"page_checked": 1798130431,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 12,
+"page_tries": 13,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -8693,7 +8693,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798129835,
+"page_checked": 1798130431,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -15682,7 +15682,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798129835,
+"page_checked": 1798130431,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -15872,11 +15872,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1798108238,
+"page_checked": 1798130431,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 59,
+"page_tries": 60,
 "page_v": 3,
 "pay": "$28–$47/hr",
 "pay_src": "fields",
@@ -18351,7 +18351,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798129835,
+"page_checked": 1798130431,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20162,7 +20162,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1798129835,
+"page_checked": 1798130431,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -25522,11 +25522,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1798108236,
+"page_checked": 1798130431,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 10,
+"page_tries": 11,
 "page_v": 3,
 "pay": "$18–$35/hr",
 "pay_src": "fields",
@@ -32499,7 +32499,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1798129835,
+"page_checked": 1798130431,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
