@@ -5798,6 +5798,28 @@
 "sponsors_h1b": false,
 "v": 4
 },
+"29e18478-ec42-4070-b1fd-954f81cf4bd5": {
+"auth": [],
+"desc_terms": "Summer 2027",
+"fetched": 1798121429,
+"functions": [
+"AI Application Engineering",
+"Software Engineering"
+],
+"page_checked": 1798121429,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
+"v": 4
+},
 "29eeb682-75d2-4db7-8df1-54954a032993": {
 "auth": [],
 "desc_terms": "",
@@ -8649,7 +8671,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798120839,
+"page_checked": 1798121429,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -15658,7 +15680,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798120839,
+"page_checked": 1798121429,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -18327,7 +18349,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798120839,
+"page_checked": 1798121429,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20138,7 +20160,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1798120839,
+"page_checked": 1798121429,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -32470,7 +32492,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1798120839,
+"page_checked": 1798121429,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -32641,6 +32663,28 @@
 "Summer 2027"
 ],
 "sponsors_h1b": false,
+"v": 4
+},
+"e5a34506-8a5f-4e2d-b5e2-8d5e8b4d9350": {
+"auth": [],
+"desc_terms": "Summer 2027",
+"fetched": 1798121429,
+"functions": [
+"AI Application Engineering",
+"Software Engineering"
+],
+"page_checked": 1798121429,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Summer 2027"
+],
+"sponsors_h1b": null,
 "v": 4
 },
 "e5f93e58-6f5e-4a13-9988-4e25d4e45599": {

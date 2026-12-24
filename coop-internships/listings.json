@@ -243,6 +243,44 @@
     ]
   },
   {
+    "id": "29e18478-ec42-4070-b1fd-954f81cf4bd5",
+    "company_name": "Guardant Health",
+    "company_url": "https://simplify.jobs/c/Guardant-Health",
+    "title": "AI/Data Science Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798070400,
+    "date_updated": 1798119181,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "e760204c-700f-47b2-8867-0c37fd5b547a",
     "company_name": "Guardant Health",
     "company_url": "https://simplify.jobs/c/Guardant-Health",
@@ -294,6 +332,43 @@
     "source": "simplify",
     "date_posted": 1798070400,
     "date_updated": 1798111982,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "e5a34506-8a5f-4e2d-b5e2-8d5e8b4d9350",
+    "company_name": "Guardant Health",
+    "company_url": "https://simplify.jobs/c/Guardant-Health",
+    "title": "Software AI Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798070400,
+    "date_updated": 1798119181,
     "category": "Software",
     "sponsorship": "Other",
     "degrees": [
