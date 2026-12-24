@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**667 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 10:10 ET
+**666 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 10:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -676,4 +676,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Johns Hopkins Applied Physics Laboratory | Robotics Intern | Laurel, MD | Summer 2027 | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-11-24 | [Apply](https://careers.jhuapl.edu/jobs/61013?icims=1&lang=en-us) |
 | PatientPoint | Data Engineer Intern | Cincinnati, OH | Summer 2026 |  |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005) |
 | Medpace | Clinical Intelligence Intern | Cincinnati, OH | Summer 2027 |  |  | 2026-11-24 | [Apply](https://careers.medpace.com/jobs/13558?icims=1&lang=en-us) |
-| BEUMER Group | AI Development Intern | Somerset County, NJ |  |  | \$25/hr | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739) |
