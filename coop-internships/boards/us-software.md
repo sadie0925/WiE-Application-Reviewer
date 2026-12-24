@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**670 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 18:11 ET
+**669 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 18:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -679,4 +679,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Waters | IT Digital Intern | Milford, MA | Summer 2027 |  |  | 2026-11-24 | [Apply](https://uscareers-waters.icims.com/jobs/30387/job?mobile=true&needsRedirect=false) |
 | 🔥 Meta | Research Scientist Intern - Machine Learning for Robust 3D Perception | Redmond, WA |  |  | \$44–\$73/hr | 2026-11-24 | [Apply](https://www.metacareers.com/jobs/1482835147112669) |
 | SambaNova Systems | Runtime Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-24 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004) |
-| WSP | Geographic Information Systems Science Intern | Denver, CO | Summer 2027 | US work auth | \$22.60–\$29.38/hr | 2026-11-24 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829) |
