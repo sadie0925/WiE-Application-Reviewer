@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**678 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 18:51 ET
+**668 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -678,13 +678,3 @@ Software, data, and AI co-ops and internships in the United States.
 | York Space Systems | Ground Software Engineer Intern | Greenwood Village, CO |  |  |  | 2026-11-24 | [Apply](https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4902) |
 | ASRC Federal | Business Systems Development & Data Integration Intern | Aberdeen Proving Ground, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23/hr | 2026-11-24 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059) |
 | SharkNinja | Firmware Engineer Intern - Advanced Development | Needham, MA | Summer 2027 |  | \$27–\$34/hr | 2026-11-23 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006) |
-| ASML | Data Analyst Intern | San Jose, CA | Summer 2027 | US work auth | \$18–\$48/hr | 2026-11-23 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833) |
-| Blizzard Entertainment | Tech Art Intern | Irvine, CA | Summer 2027 |  | \$20–\$50/hr | 2026-11-23 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Tech-Art_R028383) |
-| Camping World | AI Intern | Chicago, IL, Lincolnshire, IL | Summer 2027 |  |  | 2026-11-23 | [Apply](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088) |
-| Charles Schwab | Treasury Modeling Intern | Lone Tree, CO | Summer 2027 |  |  | 2026-11-23 | [Apply](https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false) |
-| Draper | Simulation Engineer Intern | Cambridge, MA | Summer 2027 | US clearance | \$20–\$45/hr | 2026-11-23 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) |
-| General Dynamics Information Technology | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | Summer 2027 | US citizenship, No sponsorship | \$22.97–\$31.07/hr | 2026-11-23 | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) |
-| Illumio | Engineering Intern - Architecture Platform | Sunnyvale, CA | Summer 2027 | No sponsorship, US work auth | \$37/hr | 2026-11-23 | [Apply](https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application?embed=true) |
-| QinetiQ | Software Engineer Intern | Fort Belvoir, VA |  | US clearance | \$25/hr | 2026-11-23 | [Apply](https://careers-qinetiqus.icims.com/jobs/12880/job?mobile=true&needsRedirect=false) |
-| RTX | Systems Engineer Co-op - Summer/Fall 2027 | Cedar Rapids, IA | Summer, Fall 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-11-23 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127) |
-| Culver's | Business Analytics Intern | Prairie du Sac, WI | Summer 2027 |  | \$17/hr | 2026-11-23 | [Apply](https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79) |

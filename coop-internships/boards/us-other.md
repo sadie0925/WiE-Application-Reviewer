@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**233 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 18:51 ET
+**232 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -242,4 +242,3 @@ Other co-ops and internships in the United States (not software).
 | Indie | Camera Host Tools Intern | San Jose, CA |  |  |  | 2026-11-24 | [Apply](https://www.indie.inc/careers/job-opportunities/?gh_jid=5291418007) |
 | 🔥 Intuitive Surgical | Product Management MBA Intern | Sunnyvale, CA | Summer 2027 |  | \$69/hr | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000163546809) |
 | HighTower Advisors | Enterprise Data Governance and Operations Intern | Chicago, IL | Summer 2027 | US citizenship, No sponsorship | \$24/hr | 2026-11-24 | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329) |
-| Pennsylvania State University | Electrical Engineer Intern | State College, PA |  | US clearance, US citizenship, No sponsorship |  | 2026-11-23 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Designer-Intern_REQ_0000084512) |
