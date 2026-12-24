@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**671 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 19:41 ET
+**670 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 21:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -595,7 +595,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Constellation Brands | Data Governance Intern | Rochester, NY, Chicago, IL |  |  | \$19–\$32/hr | 2026-11-30 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Governance_R-41818) |
 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA |  | US person, US work auth | \$25–\$30/hr | 2026-11-30 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
 | Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern | Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) |
-| Grand Canyon Education | K12 Educational Development Intern - Data Analytics Student Worker | Phoenix, AZ |  |  |  | 2026-11-30 | [Apply](https://gcu.wd1.myworkdayjobs.com/GCEC/job/AZ-Phoenix/K12-Educational-Development---Data-Analytics-Student-Worker--NFWS-_R000069921-1) |
 | RaceTrac | Compliance Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169) |
 | RaceTrac | Data Science Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1) |
 | RaceTrac | Enterprise Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040) |
