@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**668 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 13:41 ET
+**667 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 14:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -79,7 +79,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Micron Technology | System Engineer Intern - HBM | Boise, ID |  | US work auth |  | 2026-12-21 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704) |
 | National Laboratory of the Rockies | Graduate Intern: Quantum Computing Emulation for Optimization | Golden, CO | Winter/Spring 2027 |  | \$21.39–\$34.23/hr | 2026-12-21 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727) |
 | 🔥 NVIDIA | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA | Summer 2027 |  | \$20–\$71/hr | 2026-12-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
-| PNC Financial Services | Technology Undergraduate Intern | Cleveland, OH, Birmingham, AL (+4) | Summer 2027 | No sponsorship | \$18–\$35/hr | 2026-12-21 | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) |
 | Rio Tinto | Data Engineer Intern | Superior, AZ |  | US work auth |  | 2026-12-21 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) |
 | Roche | North America Data Support Intern | Branchburg, NJ | Summer 2027 |  | \$28–\$45/hr | 2026-12-21 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) |
 | Sierra Nevada Corporation | AI Intern | Lone Tree, CO | Summer 2027 | US citizenship | \$23.54–\$32.37/hr | 2026-12-21 | [Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) |
