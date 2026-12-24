@@ -318,6 +318,77 @@
     ]
   },
   {
+    "id": "8c47fcde-3861-41b1-bad1-d8c3e1331631",
+    "company_name": "Guardant Health",
+    "company_url": "https://simplify.jobs/c/Guardant-Health",
+    "title": "Software Engineer Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798070400,
+    "date_updated": 1798115762,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "cc611625-786c-44f1-968d-f9c2dcc1bb4a",
+    "company_name": "Guardant Health",
+    "company_url": "https://simplify.jobs/c/Guardant-Health",
+    "title": "Web Applications Intern",
+    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798070400,
+    "date_updated": 1798116661,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "86494a15-0a2a-4edd-91d3-e46f7f493ca4",
     "company_name": "AFL",
     "company_url": "https://simplify.jobs/c/AFL",
