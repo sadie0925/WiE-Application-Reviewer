@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**233 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 17:31 ET
+**231 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 18:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -241,5 +241,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 NVIDIA | Product Management MBA Intern - GenAI Data Strategy | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) |
 | 🔥 Shield AI | X-BAT Engineering Avionics Intern | Dallas, TX | Summer 2027 | US clearance | \$35–\$75/hr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application?embed=true) |
 | 🔥 Meta | Battery Engineer Intern - Battery Systems Engineering | Sunnyvale, CA |  |  | \$39–\$69/hr | 2026-11-24 | [Apply](https://www.metacareers.com/jobs/1165674205921515) |
-| 🔥 Lightmatter | Design Verification Intern | Boston, MA | Summer 2027 | US work auth | \$50–\$55/hr | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008) |
-| 🔥 Lightmatter | Design Verification Intern | Mountain View, CA | Summer 2027 | US work auth | \$53–\$57/hr | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008) |
