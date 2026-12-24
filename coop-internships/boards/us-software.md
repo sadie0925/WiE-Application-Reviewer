@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**672 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 15:11 ET
+**670 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 15:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -680,5 +680,3 @@ Software, data, and AI co-ops and internships in the United States.
 | SambaNova Systems | Runtime Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-24 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004) |
 | WSP | Geographic Information Systems Science Intern | Denver, CO | Summer 2027 | US work auth | \$22.60–\$29.38/hr | 2026-11-24 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829) |
 | 🔥 Amazon | Front-End Engineer Intern | Seattle, WA, Chicago, IL (+1) | Fall 2027, Winter/Spring 2027, Summer 2027 | US work auth | \$50/hr | 2026-11-24 | [Apply](https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us) |
-| Johns Hopkins Applied Physics Laboratory | Artificial Intelligence and Complex Systems Intern | Laurel, MD | Summer 2027 | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-11-24 | [Apply](https://careers.jhuapl.edu/jobs/60935?icims=1&lang=en-us) |
-| Johns Hopkins Applied Physics Laboratory | Robotics Intern | Laurel, MD | Summer 2027 | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-11-24 | [Apply](https://careers.jhuapl.edu/jobs/61013?icims=1&lang=en-us) |
