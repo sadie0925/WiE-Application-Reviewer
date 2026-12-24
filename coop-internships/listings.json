@@ -23822,6 +23822,38 @@
     ]
   },
   {
+    "id": "b0151780-3626-4e59-8346-81bd39748cda",
+    "company_name": "Amazon",
+    "company_url": "https://simplify.jobs/c/Amazon",
+    "title": "Systems Development Engineer",
+    "url": "https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
+    "locations": [
+      "Seattle, WA",
+      "Arlington County, Arlington, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797030792,
+    "date_updated": 1798108410,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$59/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "fd9e1693-e838-40ed-8911-18dcdc7fff91",
     "company_name": "Nokia",
     "company_url": "https://simplify.jobs/c/Nokia",
@@ -36777,6 +36809,41 @@
     "functions": [
       "Applied Machine Learning",
       "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "a1cce1e8-815e-4d33-b41d-d412ffd281b3",
+    "company_name": "4AG Robotics",
+    "company_url": "https://simplify.jobs/c/4AG-Robotics",
+    "title": "Robotics Software Co-op",
+    "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
+    "locations": [
+      "Salmon Arm, BC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796340396,
+    "date_updated": 1796340464,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25–$31/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
     ]
   },
   {

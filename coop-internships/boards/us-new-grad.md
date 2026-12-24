@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**457 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 05:41 ET
+**458 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -152,6 +152,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Oracle | Software Engineer - Core Infrastructure Engineer | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352971) |
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD, Redmond, WA (+1) |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-11 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557098591) |
 | 🔥 SpaceX | Software Engineer New Grad - Software | Hawthorne, CA |  | US clearance, US citizenship, No sponsorship | \$60–\$94/hr | 2026-12-11 | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002) |
+| 🔥 Amazon | Systems Development Engineer | Seattle, WA, Arlington County, Arlington, VA |  |  | \$59/hr | 2026-12-11 | [Apply](https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) |
 | DMC Engineering | Entry Level Software Engineer - University of Dayton | Seattle, WA, Chicago, IL |  | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008) |
 | DMC Engineering | Entry Level Software Engineer | Seattle, WA, Chicago, IL |  | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008) |
 | DMC Engineering | Entry Level Software Engineer | Seattle, WA, Chicago, IL |  | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008) |
