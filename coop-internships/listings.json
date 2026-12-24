@@ -31336,43 +31336,6 @@
     ]
   },
   {
-    "id": "59ab30d4-aa03-4792-91e7-fae29394a4ed",
-    "company_name": "Quantum Space",
-    "company_url": "https://simplify.jobs/c/Quantum-Space",
-    "title": "Flight Software Engineer 1",
-    "url": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009",
-    "locations": [
-      "Rockville, MD",
-      "Hawthorne, CA",
-      "Tulsa, OK"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796762922,
-    "date_updated": 1796772268,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "US citizenship",
-      "US person"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "9c49ae01-fe12-4e12-9ae0-16207c1aacae",
     "company_name": "Waymo",
     "company_url": "https://simplify.jobs/c/Waymo",
