@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 00:41 ET
+**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 01:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -244,4 +244,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Lightmatter | Design Verification Intern | Mountain View, CA | Summer 2027 | US work auth | \$53–\$57/hr | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008) |
 | Indie | Camera Host Tools Intern | San Jose, CA |  |  |  | 2026-11-24 | [Apply](https://www.indie.inc/careers/job-opportunities/?gh_jid=5291418007) |
 | 🔥 Intuitive Surgical | Product Management MBA Intern | Sunnyvale, CA | Summer 2027 |  | \$69/hr | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000163546809) |
-| HighTower Advisors | Enterprise Data Governance and Operations Intern | Chicago, IL | Summer 2027 | US citizenship, No sponsorship | \$24/hr | 2026-11-24 | [Apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329) |
