@@ -1,5 +1,37 @@
 [
   {
+    "id": "b4d9854f-0c40-4282-b0fd-61e56e85b0bc",
+    "company_name": "Kaiser Permanente",
+    "company_url": "https://simplify.jobs/c/Kaiser-Permanente",
+    "title": "Data Analytics Intern",
+    "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
+    "locations": [
+      "Tustin, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798142242,
+    "date_updated": 1798142422,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "af909ffe-a2dc-4cbd-af5d-f0bcd785d494",
     "company_name": "Public Service Enterprise Group",
     "company_url": "https://simplify.jobs/c/Public-Service-Enterprise-Group",
@@ -128,6 +160,34 @@
     "track": "new_grad",
     "program": "cs",
     "detail_pay": "$22–$32/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "9bb6de6a-b21e-4db2-bf00-bf515d122b99",
+    "company_name": "Derex Technologies",
+    "company_url": "https://simplify.jobs/c/Derex-Technologies",
+    "title": "Hyland OnBase Developer",
+    "url": "https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502",
+    "locations": [
+      "Erie, PA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798135886,
+    "date_updated": 1798143153,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -867,6 +927,40 @@
     "functions": [
       "Data Analysis",
       "Data & Analytics"
+    ]
+  },
+  {
+    "id": "b17f92a4-c691-445c-a192-006917440423",
+    "company_name": "SOTI",
+    "company_url": "https://simplify.jobs/c/SOTI",
+    "title": "Software Developer Intern - Devops",
+    "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
+    "locations": [
+      "Mississauga, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798070400,
+    "date_updated": 1798143046,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$26.44/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
     ]
   },
   {

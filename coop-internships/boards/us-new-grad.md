@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**464 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 15:31 ET
+**465 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 15:37 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -12,6 +12,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | 🔥 Amazon | Software Development Engineer - Machine Learning/Automated Reasoning | Seattle, WA, Arlington County, Arlington, VA (+2) |  | US work auth | \$62–\$71/hr | 2026-12-24 | [Apply](https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) |
 | Gainwell Technologies | Associate Software Developer | Remote in USA |  |  | \$22–\$32/hr | 2026-12-24 | [Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors) |
+| Derex Technologies | Hyland OnBase Developer | Erie, PA |  |  |  | 2026-12-24 | [Apply](https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502) |
 | 🔥 Lilac Solutions | Applied AI Engineer | Berkeley, CA |  |  | \$58–\$84/hr | 2026-12-24 | [Apply](https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56) |
 | CHS | Data Engineer - Associate | Inver Grove Heights, MN |  | No sponsorship, US work auth | \$30–\$47/hr | 2026-12-23 | [Apply](https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors) |
 | Emerson Electric | Software Developer - C#/.NET | Round Rock, TX |  | No sponsorship, US work auth |  | 2026-12-23 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844) |

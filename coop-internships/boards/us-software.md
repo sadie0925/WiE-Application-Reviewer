@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**670 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 15:31 ET
+**671 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 15:37 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Kaiser Permanente | Data Analytics Intern | Tustin, CA |  |  |  | 2026-12-24 | [Apply](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655) |
 | Public Service Enterprise Group | IT Intern - EAPS Integration | Newark, NJ | Summer 2027 | US citizenship, No sponsorship | \$18–\$28/hr | 2026-12-24 | [Apply](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors) |
 | Evolve Technology | Applied Scientist Intern - CV & Sensor Fusion | Waltham, MA | Summer 2027 |  | \$20–\$27/hr | 2026-12-24 | [Apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
 | Summit Credit Union | Data Analyst Intern | Cottage Grove, WI | Summer 2027 |  |  | 2026-12-24 | [Apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) |
