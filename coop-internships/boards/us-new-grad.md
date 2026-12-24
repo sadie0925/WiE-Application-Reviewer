@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**465 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 18:01 ET
+**464 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 18:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -71,7 +71,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Jack Henry | Software Engineer Early Career | Monett, MO, Springfield, MO |  | No sponsorship |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17462) |
 | 🔥 Nintendo | Associate Engineer | Redmond, WA |  | No sponsorship, US work auth | \$52–\$83/hr | 2026-12-18 | [Apply](https://careers.nintendo.com/?gh_jid=4557423009) |
 | Jack Henry | Software Engineer | Allen, TX, Louisville, KY (+6) |  | No sponsorship, US work auth |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17794) |
-| 🔥 BNY | Associate Full-Stack Engineer | Jersey City, NJ |  |  | \$35–\$60/hr | 2026-12-18 | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367) |
 | 🔥 Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL |  | No sponsorship | \$70–\$82/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
 | 🔥 AssetMark | Junior Calculations Software Engineer | Austin, TX |  | No sponsorship, US work auth | \$48–\$53/hr | 2026-12-17 | [Apply](https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115) |
 | Johnson Controls | Nextgen Software Engineer | Milwaukee, WI, Westford, MA |  | No sponsorship, US work auth | \$38/hr | 2026-12-17 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273) |
