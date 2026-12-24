@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 16:01 ET
+**233 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 17:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -243,4 +243,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Meta | Battery Engineer Intern - Battery Systems Engineering | Sunnyvale, CA |  |  | \$39–\$69/hr | 2026-11-24 | [Apply](https://www.metacareers.com/jobs/1165674205921515) |
 | 🔥 Lightmatter | Design Verification Intern | Boston, MA | Summer 2027 | US work auth | \$50–\$55/hr | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008) |
 | 🔥 Lightmatter | Design Verification Intern | Mountain View, CA | Summer 2027 | US work auth | \$53–\$57/hr | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008) |
-| Indie | Camera Host Tools Intern | San Jose, CA |  |  |  | 2026-11-24 | [Apply](https://www.indie.inc/careers/job-opportunities/?gh_jid=5291418007) |

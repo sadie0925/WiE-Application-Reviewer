@@ -23,24 +23,8 @@
   ]
  },
  "uwdsc": {
-  "checked": 1798129265,
-  "events": [
-   {
-    "deadline_at": "",
-    "deadline_kind": "",
-    "ends_at": "",
-    "location": "University of Waterloo",
-    "month_only": true,
-    "name": "CXC - Waterloo's Largest AI Hackathon",
-    "organizer": "UW Data Science Club",
-    "source": "club-linktree",
-    "starts_at": "2027-02-01T00:00:00-05:00",
-    "status": "Upcoming",
-    "tier": "uw",
-    "url": "https://cxc.uwdatascience.ca",
-    "when": "February 2027"
-   }
-  ]
+  "checked": 1798151462,
+  "events": []
  },
  "uwengsoc": {
   "checked": 1798130468,
