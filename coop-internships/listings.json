@@ -1,5 +1,36 @@
 [
   {
+    "id": "17ab38bf-40f6-40f0-be3f-313e9c8c4654",
+    "company_name": "Lilac Solutions",
+    "company_url": "https://simplify.jobs/c/Lilac-Solutions",
+    "title": "Applied AI Engineer",
+    "url": "https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
+    "locations": [
+      "Berkeley, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798106801,
+    "date_updated": 1798106993,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$58–$84/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "d3316079-b533-4939-9fde-e6eeb4302d9a",
     "company_name": "CHS",
     "company_url": "https://simplify.jobs/c/CHS",
@@ -36749,41 +36780,6 @@
     ]
   },
   {
-    "id": "a1cce1e8-815e-4d33-b41d-d412ffd281b3",
-    "company_name": "4AG Robotics",
-    "company_url": "https://simplify.jobs/c/4AG-Robotics",
-    "title": "Robotics Software Co-op",
-    "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
-    "locations": [
-      "Salmon Arm, BC, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796340396,
-    "date_updated": 1796340464,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25–$31/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "96c8ebfe-2ab8-4562-80b6-d917b8e900af",
     "company_name": "Honeywell",
     "company_url": "https://simplify.jobs/c/Honeywell",
@@ -51524,6 +51520,36 @@
     "functions": [
       "Software Engineering",
       "Systems Software Engineering"
+    ]
+  },
+  {
+    "id": "9b2f86a1-f316-46c9-a13f-5878390ee0e0",
+    "company_name": "Amazon",
+    "company_url": "https://simplify.jobs/c/Amazon",
+    "title": "Software Engineer 1 - Commerce",
+    "url": "https://amazon.jobs/en/jobs/10599912/software-engineer-i-commerce",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794365327,
+    "date_updated": 1798107870,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$53–$89/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
     ]
   },
   {
