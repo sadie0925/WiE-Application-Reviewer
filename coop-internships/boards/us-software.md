@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**666 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 10:21 ET
+**668 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Summit Credit Union | Data Analyst Intern | Cottage Grove, WI | Summer 2027 |  |  | 2026-12-24 | [Apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) |
+| Summit Credit Union | Software/Application Engineer Intern | Cottage Grove, WI | Summer 2027 |  |  | 2026-12-24 | [Apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) |
 | Consumers Credit Union | Enterprise Data Solutions Intern | Lake Forest, IL | Summer 2027 |  | \$21.50–\$23.50/hr | 2026-12-23 | [Apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec) |
 | Guardant Health | AI/Data Science Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-12-23 | [Apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) |
 | Guardant Health | Performance Analytics Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-12-23 | [Apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2) |

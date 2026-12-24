@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**459 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 10:21 ET
+**460 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -14,6 +14,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | CHS | Data Engineer - Associate | Inver Grove Heights, MN |  | No sponsorship, US work auth | \$30–\$47/hr | 2026-12-23 | [Apply](https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors) |
 | Emerson Electric | Software Developer - C#/.NET | Round Rock, TX |  | No sponsorship, US work auth |  | 2026-12-23 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844) |
 | General Dynamics Information Technology | Software Engineer Junior | Tampa, FL |  | US clearance, US citizenship, No sponsorship | \$35–\$47/hr | 2026-12-23 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1) |
+| Q2 | Software Engineer - Fraud Detection | Cary, NC |  | No sponsorship, US work auth |  | 2026-12-23 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161) |
 | AFL | Business Intelligence Developer | Duncan, SC |  |  |  | 2026-12-23 | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=3563f809-988a-4d83-9539-470631b8500c) |
 | Soleo Health | Junior Software Engineer | Chesterfield, MO |  |  |  | 2026-12-23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796) |
 | Datalab USA | Production Programmer – Entry Level SQL Developer | Germantown, MD |  | No sponsorship | \$31–\$36/hr | 2026-12-23 | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
