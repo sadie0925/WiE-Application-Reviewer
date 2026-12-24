@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**668 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 09:41 ET
+**667 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 10:10 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -31,7 +31,6 @@ Software, data, and AI co-ops and internships in the United States.
 | CACI | Configuration Control/Data Management Co-op - Spring & Summer 2027 | Danbury, CT | Winter/Spring, Summer 2027 | No sponsorship, US work auth | \$22–\$44/hr | 2026-12-23 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005) |
 | Engelhart | Power & Gas Research Intern | Houston, TX | Winter/Spring 2027 | US work auth |  | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545) |
 | Honda | Information Technology/Data Analytics Co-op Intern | Alpharetta, GA, Marysville, OH | Fall 2027 | No sponsorship, US work auth | \$23.35–\$34.38/hr | 2026-12-23 | [Apply](https://careers.honda.com/us/en/job/13758) |
-| QuEra Computing | Applied AI Engineer Intern | Boston, MA |  |  | \$40–\$45/hr | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) |
 | 🔥 Adobe | GTM AI Engineer Intern | San Jose, CA | Summer 2027 |  | \$38–\$51/hr | 2026-12-22 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
 | 🔥 Adobe | GTM AI Product Management Intern | San Jose, CA | Summer 2027 |  | \$38–\$51/hr | 2026-12-22 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) |
 | Delta Dental | Application Development Intern - Application Development | Okemos, MI | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586) |
