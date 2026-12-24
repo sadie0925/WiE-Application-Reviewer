@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 21:11 ET
+**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Consumers Credit Union | Product Management Intern | Lake Forest, IL | Summer 2027 |  | \$19.50–\$21.50/hr | 2026-12-23 | [Apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) |
 | Vallourec | Business Development Data & Analytics Intern | Houston, TX |  |  |  | 2026-12-23 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=5cea6a83-65fd-415d-b9da-adfb5867aaca) |
 | Evolve Technology | Electrical Engineer Intern | Waltham, MA | Summer 2027 |  | \$20–\$27/hr | 2026-12-23 | [Apply](https://apply.workable.com/evolv-technology/j/0419C27B80/apply) |
 | TE Connectivity | Product Management Intern | Middletown, PA | Summer 2027 | US work auth | \$20.31–\$27.33/hr | 2026-12-23 | [Apply](https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors) |

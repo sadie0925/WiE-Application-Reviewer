@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**670 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 21:11 ET
+**671 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 21:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Consumers Credit Union | Enterprise Data Solutions Intern | Lake Forest, IL | Summer 2027 |  | \$21.50–\$23.50/hr | 2026-12-23 | [Apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec) |
 | Vallourec | Data Analyst Intern | Houston, TX |  |  |  | 2026-12-23 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) |
 | Cincinnati Financial | Data Science Intern | Fairfield, OH | Summer 2027 | No sponsorship, US work auth | \$18/hr | 2026-12-23 | [Apply](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) |
 | Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization | Waltham, MA | Summer 2027 |  | \$20–\$27/hr | 2026-12-23 | [Apply](https://apply.workable.com/evolv-technology/j/46D1F60503/apply) |
