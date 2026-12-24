@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**36 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 15:01 ET
+**37 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Electronic Arts | Software Engineer Academy | Vancouver, BC, Canada |  | Canada work auth | CA\$42–CA\$57/hr | 2026-12-24 | [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-EA-SPORTS-Academy/216981) |
 | 🔥 TD Bank | Engineer 2 - Enterprise Metadata Platforms & Integration | Toronto, ON, Canada |  |  | CA\$39–CA\$55/hr | 2026-12-21 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668) |
 | 🔥 Amazon | Software Development Engineer – Early Career - Robotics | Toronto, ON, Canada |  |  | CA\$57/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) |
 | InstaLILY | Software Engineer 1 | Toronto, ON, Canada |  |  | CA\$34–CA\$43/hr | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/instalilyai/jobs/4421635009) |

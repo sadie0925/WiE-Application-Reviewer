@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**666 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 15:01 ET
+**672 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Public Service Enterprise Group | IT Intern - EAPS Integration | Newark, NJ | Summer 2027 | US citizenship, No sponsorship | \$18–\$28/hr | 2026-12-24 | [Apply](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors) |
 | Evolve Technology | Applied Scientist Intern - CV & Sensor Fusion | Waltham, MA | Summer 2027 |  | \$20–\$27/hr | 2026-12-24 | [Apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
 | Summit Credit Union | Data Analyst Intern | Cottage Grove, WI | Summer 2027 |  |  | 2026-12-24 | [Apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) |
 | Summit Credit Union | Software/Application Engineer Intern | Cottage Grove, WI | Summer 2027 |  |  | 2026-12-24 | [Apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) |
@@ -20,6 +21,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Guardant Health | Software AI Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-12-23 | [Apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1) |
 | Guardant Health | Software Engineer Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-12-23 | [Apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) |
 | Guardant Health | Web Applications Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-12-23 | [Apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1) |
+| Hewlett Packard Enterprise | Technology Solutions Intern | Sunnyvale, CA |  |  | \$35–\$41/hr | 2026-12-23 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137) |
 | Vallourec | Data Analyst Intern | Houston, TX |  |  |  | 2026-12-23 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) |
 | Cincinnati Financial | Data Science Intern | Fairfield, OH | Summer 2027 | No sponsorship, US work auth | \$18/hr | 2026-12-23 | [Apply](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) |
 | Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization | Waltham, MA | Summer 2027 |  | \$20–\$27/hr | 2026-12-23 | [Apply](https://apply.workable.com/evolv-technology/j/46D1F60503/apply) |
@@ -181,6 +183,9 @@ Software, data, and AI co-ops and internships in the United States.
 | Proofpoint | Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) |
 | Santander | Data & Analytics Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) |
 | SIDEARM Sports | Partner Intelligence Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680) |
+| Sunoco | Data Analytics Intern | Dallas, TX |  | US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1) |
+| Sunoco | Data Analytics Intern | Dallas, TX |  | US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics---UNB_JR_2610003377-1) |
+| Sunoco | Scheduling Intern | Newtown Square, PA |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1) |
 | 🔥 Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern) |
 | Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/EDCu7Y3KW7/5064-Firmware-Engineer-Intern) |
 | Whisker | Consumer Insights Intern | Auburn Hills, MI | Summer 2027 |  |  | 2026-12-17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
@@ -273,6 +278,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Angi | AI Data Engineering Intern | Remote in USA | Winter/Spring 2027 |  | \$25–\$30/hr | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true) |
 | ASML | Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence | Austin, TX | Summer 2027 |  |  | 2026-12-14 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195) |
 | Avis Budget Group | Ecommerce Intern | Parsippany-Troy Hills, NJ | Summer 2027 |  | \$30/hr | 2026-12-14 | [Apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
+| Brooklyn Public Library | Web Applications Intern - Web Applications | Brooklyn, NY | Summer 2027 |  | \$21/hr | 2026-12-14 | [Apply](https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438) |
 | CACI | Application Developer Intern | King George, VA | Summer 2027 | US clearance | \$21–\$42/hr | 2026-12-14 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149) |
 | General Dynamics Information Technology | Technical Intern | Falls Church, VA | Summer 2027 | US citizenship | \$25.50–\$34.50/hr | 2026-12-14 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3) |
 | General Dynamics Mission Systems | Software Engineer Intern | Dedham, MA |  | US clearance, US citizenship, No sponsorship | \$22–\$29/hr | 2026-12-14 | [Apply](https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false) |
