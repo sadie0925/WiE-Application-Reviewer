@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**670 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 00:01 ET
+**669 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 00:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -186,7 +186,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Schonfeld | Quantitative Research Intern | Greenwich, CT | Summer 2027 |  | \$43–\$58/hr | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) |
 | Paccar | Software Development Intern | McKinney, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors) |
 | Resources for the Future | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC | Summer |  | \$20–\$26/hr | 2026-12-17 | [Apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
-| Synopsys | Simulation and Analysis Design Intern | Canonsburg, PA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://synopsys.avature.net/careers/JobDetail/20126) |
 | Paccar | Data Analyst Intern | McKinney, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors) |
 | Honeywell | Full Stack Software Engineer Co-op | Atlanta, GA |  |  | \$20–\$45/hr | 2026-12-17 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306) |
 | NinjaHoldings | Software Engineer Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://ninjaholdings.breezy.hr/p/23a015fea536/apply) |
