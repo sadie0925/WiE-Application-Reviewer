@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**669 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 01:01 ET
+**667 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -377,7 +377,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Legend Biotech | Master Data Management & Governance Intern | Raritan, NJ |  | US work auth |  | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762592005) |
 | Legend Biotech | Data Science, Omics Intern | Somerset County, NJ |  | US work auth |  | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) |
 | Rivian | Data Analytics Intern | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-10 | [Apply](https://careers.rivian.com/jobs/41266?icims=1&lang=en-us) |
-| City of Philadelphia | Mixed Income Housing Intern | Philadelphia, PA | Winter/Spring 2027 |  | \$17.63/hr | 2026-12-10 | [Apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167730049) |
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us) |
 | 🔥 Nokia | Quantum Information Research Intern | New Providence, NJ | Summer 2027 |  | \$20.10–\$70.40/hr | 2026-12-10 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
@@ -554,7 +553,6 @@ Software, data, and AI co-ops and internships in the United States.
 | General Dynamics Mission Systems | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC, Chantilly, VA (+2) |  | US clearance, US citizenship, No sponsorship | \$26.25–\$29.25/hr | 2026-12-01 | [Apply](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) |
 | Granite Construction | People Analytics Intern - Data Engineering | Watsonville, CA |  |  | \$25–\$30/hr | 2026-12-01 | [Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545) |
 | M&T Bank | Technology Intern | Buffalo, NY | Summer 2027 | No sponsorship | \$18–\$28/hr | 2026-12-01 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) |
-| Moog | Computer Science Intern - Data Analytics | Buffalo, NY | Winter/Spring 2027 | US work auth | \$23.50–\$31/hr | 2026-12-01 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766) |
 | RaceTrac | Operation Data and Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) |
 | 🔥 Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI & Analytics | Palo Alto, CA, Irvine, CA | Fall 2027, Summer 2027 |  | \$40–\$51/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c/application?embed=true) |
 | 🔥 Rivian and Volkswagen Group Technologies | Software Engineer Intern - Applications - Infotainment & Mobile | Palo Alto, CA, Irvine, CA | Summer 2027 |  | \$40–\$51/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true) |
