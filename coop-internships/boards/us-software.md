@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**664 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 04:41 ET
+**663 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 05:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -609,7 +609,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Emergent Holdings | Patient Experience Intern | Detroit, MI | Summer 2027 |  | \$18–\$33/hr | 2026-11-30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
 | Ralliant | Software Engineer Intern | Beaverton, OR | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320) |
 | Ralliant | Software Platform Engineer Intern | Beaverton, OR | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) |
-| 🔥 Amazon | Software Developer Engineer Intern | San Jose, CA |  |  |  | 2026-11-30 | [Apply](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) |
 | Keysight Technologies | Applied AI Intern - RAG & Agents | Santa Rosa, CA |  | US citizenship, US person, No sponsorship | \$27.93–\$37.86/hr | 2026-11-30 | [Apply](https://jobs.keysight.com/jobs/58554?icims=1&lang=en-us) |
 | Keysight Technologies | Signal Monitoring & Signal Intelligence Intern | Santa Rosa, CA |  | US citizenship, US person, No sponsorship | \$38.31–\$41.25/hr | 2026-11-30 | [Apply](https://jobs.keysight.com/jobs/59379?icims=1&lang=en-us) |
 | PatientPoint | Data Governance Engineer Intern | Cincinnati, OH |  |  |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) |
