@@ -1164,11 +1164,11 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798051231,
+"page_checked": 1798072838,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 40,
+"page_tries": 41,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -3114,11 +3114,11 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798051230,
+"page_checked": 1798072837,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 40,
+"page_tries": 41,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -5502,11 +5502,11 @@
 "Data Analysis",
 "Data & Analytics"
 ],
-"page_checked": 1798051232,
+"page_checked": 1798072840,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 20,
+"page_tries": 21,
 "page_v": 3,
 "pay": "$25–$50/hr",
 "pay_src": "fields",
@@ -8667,7 +8667,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798072243,
+"page_checked": 1798072837,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -9963,11 +9963,11 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1798051231,
+"page_checked": 1798072839,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 40,
+"page_tries": 41,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -11721,11 +11721,11 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1798051232,
+"page_checked": 1798072839,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 40,
+"page_tries": 41,
 "page_v": 3,
 "pay": "",
 "pay_src": "",
@@ -15693,7 +15693,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798072243,
+"page_checked": 1798072837,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -18388,7 +18388,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798072243,
+"page_checked": 1798072837,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -20201,7 +20201,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1798072243,
+"page_checked": 1798072837,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -22342,6 +22342,28 @@
 "Summer 2027"
 ],
 "sponsors_h1b": false,
+"v": 4
+},
+"9ffa8d96-982b-4836-86ee-f075c2a45a5f": {
+"auth": [],
+"desc_terms": "Winter/Spring 2027",
+"fetched": 1798072837,
+"functions": [
+"Full-Stack Engineering",
+"Software Engineering"
+],
+"page_checked": 1798072837,
+"page_pay": "",
+"page_src": "",
+"page_status": 429,
+"page_tries": 1,
+"page_v": 3,
+"pay": "",
+"pay_src": "",
+"seasons": [
+"Spring 2027"
+],
+"sponsors_h1b": null,
 "v": 4
 },
 "a0181b29-1ec1-416b-a351-9ba1dc4fe0f7": {
@@ -32405,7 +32427,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1798072243,
+"page_checked": 1798072837,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
