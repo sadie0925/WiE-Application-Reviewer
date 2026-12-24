@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**668 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 19:01 ET
+**670 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Vallourec | Data Analyst Intern | Houston, TX |  |  |  | 2026-12-23 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) |
+| Cincinnati Financial | Data Science Intern | Fairfield, OH | Summer 2027 | No sponsorship, US work auth | \$18/hr | 2026-12-23 | [Apply](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) |
 | Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization | Waltham, MA | Summer 2027 |  | \$20–\$27/hr | 2026-12-23 | [Apply](https://apply.workable.com/evolv-technology/j/46D1F60503/apply) |
 | KIPP DC | Data Analyst Intern | Washington, DC | Summer 2027 |  | \$18/hr | 2026-12-23 | [Apply](https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027) |
 | Penta Group | Media Intelligence Intern | Remote in USA |  |  | \$20/hr | 2026-12-23 | [Apply](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) |
@@ -233,6 +235,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Copart | AI Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-12-15 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247) |
 | Equinix | Forward Deployment Engineering Intern | Redwood City, CA, Chicago, IL |  |  | \$25–\$40/hr | 2026-12-15 | [Apply](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1) |
 | Nightwing Intelligence Solutions | Software Developer Intern/Co-op | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-15 | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) |
+| PHI Air Medical | Safety (HSEQ) Intern | Phoenix, AZ |  |  |  | 2026-12-15 | [Apply](https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Safety-Intern_REQ002619) |
 | RLI | Data Scientist Intern | Peoria, IL | Summer 2027 |  | \$22–\$28/hr | 2026-12-15 | [Apply](https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935) |
 | Trimble | Software Product Manager Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$28.32/hr | 2026-12-15 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) |
 | UTA | Data Reporting and Analytics Intern | Salt Lake City, UT |  |  | \$22.86/hr | 2026-12-15 | [Apply](https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820) |
@@ -677,4 +680,3 @@ Software, data, and AI co-ops and internships in the United States.
 | BEUMER Group | AI Development Intern | Somerset County, NJ |  |  | \$25/hr | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739) |
 | York Space Systems | Ground Software Engineer Intern | Greenwood Village, CO |  |  |  | 2026-11-24 | [Apply](https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4902) |
 | ASRC Federal | Business Systems Development & Data Integration Intern | Aberdeen Proving Ground, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23/hr | 2026-11-24 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059) |
-| SharkNinja | Firmware Engineer Intern - Advanced Development | Needham, MA | Summer 2027 |  | \$27–\$34/hr | 2026-11-23 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006) |
