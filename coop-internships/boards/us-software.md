@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**671 open** · newest first · removed when closed or after 30 days · Updated 2026-12-23 22:41 ET
+**670 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 00:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -680,4 +680,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Medpace | Clinical Intelligence Intern | Cincinnati, OH | Summer 2027 |  |  | 2026-11-24 | [Apply](https://careers.medpace.com/jobs/13558?icims=1&lang=en-us) |
 | BEUMER Group | AI Development Intern | Somerset County, NJ |  |  | \$25/hr | 2026-11-24 | [Apply](https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739) |
 | York Space Systems | Ground Software Engineer Intern | Greenwood Village, CO |  |  |  | 2026-11-24 | [Apply](https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4902) |
-| ASRC Federal | Business Systems Development & Data Integration Intern | Aberdeen Proving Ground, MD | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23/hr | 2026-11-24 | [Apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059) |
