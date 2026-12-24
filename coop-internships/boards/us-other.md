@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 02:11 ET
+**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 03:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 

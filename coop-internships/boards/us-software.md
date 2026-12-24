@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**665 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 02:11 ET
+**664 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 03:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -395,7 +395,6 @@ Software, data, and AI co-ops and internships in the United States.
 | KLA | Edge AI / Smart Sensors Intern | Ann Arbor, MI | Summer 2027 |  | \$21–\$29/hr | 2026-12-09 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) |
 | Motorola Solutions | Embedded Software Intern | Schaumburg, IL | Summer 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) |
 | Emerson Collective | Data Intern | Chicago, IL | Summer 2027 |  | \$25/hr | 2026-12-09 | [Apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
-| Westinghouse Electric Company | Summer Intern - Reporting & Analytics | Cranberry Township, PA | Summer |  | \$25.40–\$29/hr | 2026-12-09 | [Apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) |
 | Aptima | Software Engineer Intern | Fairborn, OH | Summer 2027 | US clearance | \$23–\$25/hr | 2026-12-09 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662) |
 | International | Engineer Intern | Lisle, IL |  | US citizenship, No sponsorship | \$27–\$32/hr | 2026-12-09 | [Apply](https://careers.international.com/jobs/62132?icims=1&lang=en-us) |
 | Post Holdings | Applied Analytics Intern | St. Louis, MO | Summer 2027 |  |  | 2026-12-09 | [Apply](https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us) |
