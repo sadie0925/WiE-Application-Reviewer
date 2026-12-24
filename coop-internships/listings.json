@@ -573,41 +573,6 @@
     ]
   },
   {
-    "id": "cf7f0af9-72b1-4a8f-92de-4ae2cf082a07",
-    "company_name": "Q2",
-    "company_url": "https://simplify.jobs/c/Q2Software",
-    "title": "Software Engineer - Fraud Detection",
-    "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161",
-    "locations": [
-      "Cary, NC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798070400,
-    "date_updated": 1798126022,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship",
-      "Work auth required"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "86494a15-0a2a-4edd-91d3-e46f7f493ca4",
     "company_name": "AFL",
     "company_url": "https://simplify.jobs/c/AFL",
@@ -47423,6 +47388,37 @@
     "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "303c1941-f966-4e5d-9703-a4b909e05680",
+    "company_name": "PL Marketing",
+    "company_url": "https://simplify.jobs/c/PL-Marketing",
+    "title": "Software Engineer",
+    "url": "https://plmarketing.wd12.myworkdayjobs.com/plm/job/Corporate-Office-Newport/Software-Engineer_JR104830",
+    "locations": [
+      "Newport, RI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1795564800,
+    "date_updated": 1798139341,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },

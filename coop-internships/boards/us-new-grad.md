@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**458 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 14:11 ET
+**458 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -14,7 +14,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | CHS | Data Engineer - Associate | Inver Grove Heights, MN |  | No sponsorship, US work auth | \$30–\$47/hr | 2026-12-23 | [Apply](https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors) |
 | Emerson Electric | Software Developer - C#/.NET | Round Rock, TX |  | No sponsorship, US work auth |  | 2026-12-23 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844) |
 | General Dynamics Information Technology | Software Engineer Junior | Tampa, FL |  | US clearance, US citizenship, No sponsorship | \$35–\$47/hr | 2026-12-23 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1) |
-| Q2 | Software Engineer - Fraud Detection | Cary, NC |  | No sponsorship, US work auth |  | 2026-12-23 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Software-Engineer---Fraud-Detection_REQ-13161) |
 | AFL | Business Intelligence Developer | Duncan, SC |  |  |  | 2026-12-23 | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=3563f809-988a-4d83-9539-470631b8500c) |
 | Soleo Health | Junior Software Engineer | Chesterfield, MO |  |  |  | 2026-12-23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796) |
 | Datalab USA | Production Programmer – Entry Level SQL Developer | Germantown, MD |  | No sponsorship | \$31–\$36/hr | 2026-12-23 | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
@@ -271,6 +270,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | M&T Bank | Technology Development Program - Software Engineering - Commercial Application Development | Buffalo, NY |  | No sponsorship, US work auth | \$29.57–\$43.99/hr | 2026-11-24 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Commercial-Application-Development-_R92468) |
 | M&T Bank | Technology Development Program - Software Engineering - Identity & Risk Technology | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-24 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Identity---Risk-Technology-_R92451) |
 | 🔥 Parallel Web Systems | Early Career Software Engineer - Developer Experience | Palo Alto, CA |  | Sponsors | \$72–\$144/hr | 2026-11-24 | [Apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c/application?embed=true) |
+| PL Marketing | Software Engineer | Newport, RI |  |  |  | 2026-11-24 | [Apply](https://plmarketing.wd12.myworkdayjobs.com/plm/job/Corporate-Office-Newport/Software-Engineer_JR104830) |
 | SAIC | Computer Programmer Level 1 | Oklahoma City, OK |  |  |  | 2026-11-24 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619464) |
 | 🔥 Amazon | Front-End Engineer | Seattle, WA |  |  | \$59/hr | 2026-11-24 | [Apply](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) |
 | 🔥 Rubrik | Software Engineer - Data Protection | Palo Alto, CA |  |  | \$63–\$95/hr | 2026-11-24 | [Apply](https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058) |
