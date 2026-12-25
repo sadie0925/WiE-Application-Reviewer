@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**244 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 18:41 ET
+**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 18:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -251,6 +251,3 @@ Other co-ops and internships in the United States (not software).
 | Rambus | System Validation Engineering Intern | San Jose, CA |  |  |  | 2026-11-29 | [Apply](https://careers-rambus.icims.com/jobs/23431/job?mobile=true&needsRedirect=false) |
 | Trimble | Electrical Engineer Intern | Dayton, OH |  |  | \$21.39–\$26.73/hr | 2026-11-29 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162) |
 | General Dynamics Mission Systems | Electrical Design Engineer-Hardware Intern | Pittsfield, MA |  | US clearance, US citizenship, No sponsorship | \$26–\$29.25/hr | 2026-11-27 | [Apply](https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false) |
-| Total Quality Logistics | Product Management Intern | Cincinnati, OH | Summer 2027 | No sponsorship | \$17/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) |
-| OpenSesame | Product Intern | Remote in USA | Summer 2027 |  | \$20/hr | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418204) |
-| QuEra Computing | Technical Product Management Intern | Boston, MA |  |  |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |

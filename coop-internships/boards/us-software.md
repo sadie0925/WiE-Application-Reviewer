@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**762 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 18:41 ET
+**758 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 18:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -768,7 +768,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Applied Materials | Data Analyst Intern | Santa Clara, CA | Summer 2027 |  |  | 2026-11-27 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652) |
 | Wawa | Business Insights and Analytics Intern | Media, PA | Summer 2027 |  | \$18/hr | 2026-11-27 | [Apply](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357) |
 | 🔥 Atoms | Software Engineer Intern | Seattle, WA, Mountain View, CA | Summer 2027 |  | \$70/hr | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
-| Total Quality Logistics | Software Development Intern | Cincinnati, OH | Summer 2027 | No sponsorship, US work auth | \$22/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19763) |
-| Total Quality Logistics | AI Product Intern | Cincinnati, OH | Summer 2027 | No sponsorship, US work auth | \$17/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) |
-| Total Quality Logistics | Data Science & Analytics Intern | Cincinnati, OH | Summer 2027 | No sponsorship | \$22/hr | 2026-11-25 | [Apply](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19764) |
-| OpenSesame | Software Engineer Intern | Remote in USA | Summer 2027 |  | \$25/hr | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272) |
