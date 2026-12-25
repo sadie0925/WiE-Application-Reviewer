@@ -61532,34 +61532,5 @@
       "Computer Vision",
       "AI & Machine Learning"
     ]
-  },
-  {
-    "id": "2d60140d-7e78-4561-acef-c841b716e3e0",
-    "company_name": "CleanSlate Technology Group",
-    "company_url": "https://simplify.jobs/c/CleanSlate-Technology-Group",
-    "title": "Associate AI/Machine Learning Engineer",
-    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4615513",
-    "locations": [
-      "Austin, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793055766,
-    "date_updated": 1798225818,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
-    ]
   }
 ]
