@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**659 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 19:11 ET
+**660 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -45,6 +45,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Neurocrine Biosciences | Clinical Solutions Data Engineering Intern | San Diego, CA | Summer 2027 |  | \$21–\$28.12/hr | 2026-12-22 | [Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
 | Neurocrine Biosciences | Omnichannel Analytics Intern | San Diego, CA | Summer 2027 |  | \$21–\$28.12/hr | 2026-12-22 | [Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582) |
 | Neurocrine Biosciences | R&D IT Analyst & Applied AI Intern | San Diego, CA | Summer 2027 |  | \$21–\$28.12/hr | 2026-12-22 | [Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) |
+| Primordiant | Robot Software Intern | Menlo Park, CA |  |  |  | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true) |
 | SPS Commerce | Software Engineer Intern | Minneapolis, MN | Summer 2027 |  | \$26/hr | 2026-12-22 | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
 | Viavi Solutions | Software Engineering Co-op | Bothell, WA |  |  | \$19–\$35/hr | 2026-12-22 | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) |
 | Weave | Data Engineer Intern | Lehi, UT |  |  |  | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true) |

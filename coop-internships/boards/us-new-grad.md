@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**464 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 19:11 ET
+**465 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Skyeton | Software Engineer | Fayetteville, NC |  | US clearance, US work auth |  | 2026-12-24 | [Apply](https://ats.rippling.com/skyeton-inc/jobs/e15ed58f-43d0-4db7-93ee-fbcddb80af6c) |
 | 🔥 Decision Technologies | Junior Software Engineer | Washington, DC |  | US clearance, No sponsorship | \$38–\$62/hr | 2026-12-24 | [Apply](https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca) |
 | 🔥 Amazon | Software Development Engineer - Machine Learning/Automated Reasoning | Seattle, WA, Arlington County, Arlington, VA (+2) |  | US work auth | \$62–\$71/hr | 2026-12-24 | [Apply](https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) |
 | Gainwell Technologies | Associate Software Developer | Remote in USA |  |  | \$22–\$32/hr | 2026-12-24 | [Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors) |

@@ -1,5 +1,39 @@
 [
   {
+    "id": "7de77e2e-f66a-4c7d-b1b9-55f9dd376d67",
+    "company_name": "Skyeton",
+    "company_url": "https://simplify.jobs/c/Skyeton",
+    "title": "Software Engineer",
+    "url": "https://ats.rippling.com/skyeton-inc/jobs/e15ed58f-43d0-4db7-93ee-fbcddb80af6c",
+    "locations": [
+      "Fayetteville, NC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798157080,
+    "date_updated": 1798157193,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "9783a586-4c07-4968-855a-e85f8446064c",
     "company_name": "Type One Energy",
     "company_url": "https://simplify.jobs/c/Type-One-Energy",
@@ -3038,6 +3072,38 @@
     "functions": [
       "Embedded Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "7a4de131-6ae0-49e4-bb16-cf31cbe7f652",
+    "company_name": "Primordiant",
+    "company_url": "https://simplify.jobs/c/Primordiant-Robotics",
+    "title": "Robot Software Intern",
+    "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797984000,
+    "date_updated": 1798157558,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Robotics & Autonomous Systems",
+      "AI & Machine Learning"
     ]
   },
   {
