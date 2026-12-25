@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**767 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 18:11 ET
+**765 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 18:31 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -775,5 +775,3 @@ Software, data, and AI co-ops and internships in the United States.
 | QuEra Computing | Photonics Data Engineer Intern - Data Management | Boston, MA | Winter/Spring 2027 |  |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
 | Veeva Systems | Software Engineer Intern | Pleasanton, CA | Summer 2027 | No sponsorship, US work auth | \$40/hr | 2026-11-25 | [Apply](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply) |
 | Veeva Systems | Software Engineer Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$35/hr | 2026-11-25 | [Apply](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply) |
-| Tombras | Data Science Intern | Knoxville, TN | Winter/Spring 2027 |  | \$18/hr | 2026-11-25 | [Apply](https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9) |
-| 🔥 Tesla | Robotics Audio DSP Engineer Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://www.tesla.com/careers/search/job/291227) |
