@@ -31626,44 +31626,6 @@
     ]
   },
   {
-    "id": "0858e5e0-a1c9-426b-b27f-8cbcd6a9e53d",
-    "company_name": "Synopsys",
-    "company_url": "https://simplify.jobs/c/Synopsys",
-    "title": "DME Intern",
-    "url": "https://synopsys.avature.net/careers/JobDetail/19985",
-    "locations": [
-      "Exton, PA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796773324,
-    "date_updated": 1796773530,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$27–$33/hr",
-    "detail_auth": [
-      "US citizenship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Desktop Application Development",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "6fa6e980-b34d-494b-8bcb-f5e1a79e30ea",
     "company_name": "Tesla",
     "company_url": "https://simplify.jobs/c/Tesla",
@@ -43704,41 +43666,6 @@
     "functions": [
       "Game Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "13c471f4-24cc-4666-8451-9e52a30263c1",
-    "company_name": "Vanguard",
-    "company_url": "https://simplify.jobs/c/Vanguard",
-    "title": "Investment Management Fintech Strategies Intern",
-    "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Investment-Management-Fintech-Strategies--IMFS--Internship_183331",
-    "locations": [
-      "Malvern, PA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796083200,
-    "date_updated": 1796169878,
-    "category": "Quant",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": true,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Quantitative Research",
-      "Quantitative Finance"
     ]
   },
   {
