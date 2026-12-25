@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**721 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 13:31 ET
+**720 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 14:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -730,4 +730,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Tombras | Data Science Intern | Knoxville, TN | Winter/Spring 2027 |  | \$18/hr | 2026-11-25 | [Apply](https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9) |
 | 🔥 Tesla | Robotics Audio DSP Engineer Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://www.tesla.com/careers/search/job/291227) |
 | IXL Learning | Software Engineer Intern | San Mateo, CA | Summer 2026 |  | \$29–\$46/hr | 2026-11-25 | [Apply](https://www.ixl.com/company/jobs?gh_jid=8963039002) |
-| Veolia | Energy Management Co-op | Boston, MA |  |  | \$24/hr | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163751559) |
