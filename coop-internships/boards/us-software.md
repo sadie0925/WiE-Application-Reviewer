@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**667 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 18:41 ET
+**659 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -669,11 +669,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Bandwidth | Software Engineer Intern | Raleigh, NC | Summer 2027 |  |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414452) |
 | Bandwidth | Software Engineer Intern | Raleigh, NC | Summer 2027 |  |  | 2026-11-24 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414448) |
 | Advanced Energy | Firmware Engineer Intern | Fort Collins, CO | Winter/Spring 2027 |  | \$26–\$36/hr | 2026-11-24 | [Apply](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1453648400/?ats=successfactors) |
-| First PREMIER Bank | IT Architecture Intern | Sioux Falls, SD |  |  |  | 2026-11-24 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-IT-Architecture-Internship_R-547) |
-| KLA | Computational & Electromagnetics Intern | Ann Arbor, MI |  |  |  | 2026-11-24 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-3) |
-| KLA | Computational & Electromagnetics Intern | Ann Arbor, MI |  |  |  | 2026-11-24 | [Apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-2) |
-| KLA | Computational & Electromagnetics Intern | Ann Arbor, MI |  |  |  | 2026-11-24 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325) |
-| 🔥 NVIDIA | Accounting AI Solution Engineer Intern | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$71/hr | 2026-11-24 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
-| State Street | Software Engineer Intern | Boston, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-11-24 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) |
-| University of St. Thomas | Graduate Assistant for Data Analytics Intern - Center for Well-Being | St Paul, MN |  |  | \$19/hr | 2026-11-24 | [Apply](https://studentemployment-stthomas.icims.com/jobs/10464/job?mobile=true&needsRedirect=false) |
-| Waters | IT Digital Intern | Milford, MA | Summer 2027 |  |  | 2026-11-24 | [Apply](https://uscareers-waters.icims.com/jobs/30387/job?mobile=true&needsRedirect=false) |
