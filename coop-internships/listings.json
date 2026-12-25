@@ -1,5 +1,36 @@
 [
   {
+    "id": "fccdc489-237c-452f-8e3a-9a578237801b",
+    "company_name": "American Trim",
+    "company_url": "https://simplify.jobs/c/American-Trim",
+    "title": "Artificial Intelligence Co-op",
+    "url": "https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d",
+    "locations": [
+      "Sidney, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798164248,
+    "date_updated": 1798164468,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning"
+    ]
+  },
+  {
     "id": "7de77e2e-f66a-4c7d-b1b9-55f9dd376d67",
     "company_name": "Skyeton",
     "company_url": "https://simplify.jobs/c/Skyeton",
