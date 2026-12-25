@@ -1,5 +1,41 @@
 [
   {
+    "id": "2689fe95-8e9e-418d-924f-c8a0bad5889b",
+    "company_name": "Plexus",
+    "company_url": "https://simplify.jobs/c/Plexus",
+    "title": "Software Engineer Intern - Summer 2027",
+    "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
+    "locations": [
+      "Neenah, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798209953,
+    "date_updated": 1798210093,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23–$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "06ab921c-1662-4672-aa47-bf1adc41bbeb",
     "company_name": "Kent Worldwide",
     "company_url": "https://simplify.jobs/c/Kent-Worldwide",
@@ -3454,6 +3490,46 @@
     ]
   },
   {
+    "id": "41fb6e07-a2c6-4362-aa3a-ebd585b667c9",
+    "company_name": "Takeda",
+    "company_url": "https://simplify.jobs/c/Takeda",
+    "title": "Manufacturing Science AI/ML Intern",
+    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
+    "locations": [
+      "Round Lake, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797984000,
+    "date_updated": 1798209993,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$21–$46/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
     "id": "5016b58f-e28c-4dd6-8cdb-aad8b7a6778b",
     "company_name": "Thomson Reuters",
     "company_url": "https://simplify.jobs/c/Thomson-Reuters",
@@ -5991,6 +6067,45 @@
     ]
   },
   {
+    "id": "417b777f-b3c1-493e-ad1c-f062177322c8",
+    "company_name": "Takeda",
+    "company_url": "https://simplify.jobs/c/Takeda",
+    "title": "Deviation Data Analysis and Continuous Improvement Intern",
+    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743",
+    "locations": [
+      "Brooklyn Park, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797897600,
+    "date_updated": 1798209995,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$21–$46/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "d9687896-3d79-4a3b-9b42-cda78dabbef6",
     "company_name": "TD Bank",
     "company_url": "https://simplify.jobs/c/TD-Bank",
@@ -7796,6 +7911,42 @@
     ]
   },
   {
+    "id": "ecda48ab-59aa-49e2-9754-7d3f24269a65",
+    "company_name": "Plexus",
+    "company_url": "https://simplify.jobs/c/Plexus",
+    "title": "Digital Engineer Intern",
+    "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Engineer--Fall-2027-_R041064",
+    "locations": [
+      "Neenah, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797811200,
+    "date_updated": 1798210154,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Fall 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$23–$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Board & Electronics Design"
+    ]
+  },
+  {
     "id": "546bb0ca-7c22-41ac-b999-03922ecf807f",
     "company_name": "Royal Bank of Canada",
     "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
@@ -8232,6 +8383,46 @@
     "functions": [
       "Product Management",
       "Product"
+    ]
+  },
+  {
+    "id": "9fe8ed29-4887-4730-8298-a41591617bed",
+    "company_name": "Takeda",
+    "company_url": "https://simplify.jobs/c/Takeda",
+    "title": "Business Excellence Intern",
+    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739",
+    "locations": [
+      "Round Lake, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797811200,
+    "date_updated": 1798209998,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$21–$46/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
     ]
   },
   {
@@ -16788,6 +16979,126 @@
     "functions": [
       "AI Research",
       "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "aca06bb4-a1c1-4bf1-8bb9-51d7cf8787b3",
+    "company_name": "Takeda",
+    "company_url": "https://simplify.jobs/c/Takeda",
+    "title": "Process Data Engineer Intern",
+    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797379200,
+    "date_updated": 1798210017,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$21–$46/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "eb118b28-47ed-4870-b5fd-3afa67f858bf",
+    "company_name": "Takeda",
+    "company_url": "https://simplify.jobs/c/Takeda",
+    "title": "Quality Systems Improvement Intern",
+    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797379200,
+    "date_updated": 1798210010,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$21–$46/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "31930c75-21c4-460c-a8cf-a5f8336774d0",
+    "company_name": "Takeda",
+    "company_url": "https://simplify.jobs/c/Takeda",
+    "title": "Quality Systems Intern",
+    "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797379200,
+    "date_updated": 1798210012,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$21–$46/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
     ]
   },
   {
