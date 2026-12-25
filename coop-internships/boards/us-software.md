@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**724 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 11:51 ET
+**723 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 12:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -733,4 +733,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Veolia | Energy Management Co-op | Boston, MA |  |  | \$24/hr | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163751559) |
 | SambaNova Systems | Machine Learning Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) |
 | Wabash Valley Power Alliance | Energy Efficiency & Demand Response Intern - Summer 2027 | Indianapolis, IN | Summer 2027 |  |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000163744159) |
-| SambaNova Systems | ML Infrastructure Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004) |
