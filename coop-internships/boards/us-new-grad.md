@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**501 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 18:31 ET
+**502 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Britebound | Junior Software Engineer | Boston, MA |  |  | \$37–\$45/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627) |
 | Sterling Computers | Backend ML Engineer | North Sioux City, SD |  | US clearance |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da76a366-c959-4b2c-a12e-7c294e0c1658&jobId=9201451717624_1&requisitionId=9201451717624_1) |
 | 🔥 Lockheed Martin | Sustainment Engineer | Owego, NY |  | US citizenship, No sponsorship | \$34–\$63/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996476188280) |
 | 🔥 Lockheed Martin | DevSecOps Software Engineer - RMS Core | Mt Laurel Township, NJ |  | US clearance, US citizenship, No sponsorship | \$36–\$69/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996476521323) |

@@ -1,5 +1,68 @@
 [
   {
+    "id": "9210cf1f-6213-4b01-abb0-cb8369ea8af3",
+    "company_name": "Britebound",
+    "company_url": "https://simplify.jobs/c/Britebound",
+    "title": "Junior Software Engineer",
+    "url": "https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798240948,
+    "date_updated": 1798241042,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$37–$45/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "58599130-ff62-4450-89ae-8c90f26136ac",
+    "company_name": "District Municipality of Muskoka",
+    "company_url": "https://simplify.jobs/c/District-Municipality-Of-Muskoka",
+    "title": "Summer Student - 911 Verification Intern - Verification",
+    "url": "https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62",
+    "locations": [
+      "Bracebridge, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798240075,
+    "date_updated": 1798240149,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$19.95/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "5aa0be16-96fd-4d07-908e-b305e5477693",
     "company_name": "Deloitte",
     "company_url": "https://simplify.jobs/c/Deloitte",
@@ -23002,6 +23065,38 @@
     ]
   },
   {
+    "id": "bb3e311b-dcae-4eeb-b622-647a89359ada",
+    "company_name": "Klein Tools",
+    "company_url": "https://simplify.jobs/c/Klein-Tools",
+    "title": "Product Management Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13506",
+    "locations": [
+      "Lincolnshire, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797404400,
+    "date_updated": 1798240681,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$26/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
     "id": "f8dc5a19-9c32-4768-9a86-d7cea315203c",
     "company_name": "Intuitive Surgical",
     "company_url": "https://simplify.jobs/c/Intuitive-Surgical",
@@ -29831,6 +29926,38 @@
       "Summer 2027"
     ],
     "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "75effa2f-3268-4071-8003-355fd9f91489",
+    "company_name": "Klein Tools",
+    "company_url": "https://simplify.jobs/c/Klein-Tools",
+    "title": "Product Management Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13466",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797231600,
+    "date_updated": 1798240681,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
     "functions": [
       "Product Management",
       "Product"
@@ -40428,6 +40555,70 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "cd797ced-deca-40cd-9c0e-49e02e9722c6",
+    "company_name": "Klein Tools",
+    "company_url": "https://simplify.jobs/c/Klein-Tools",
+    "title": "Product Management Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13549",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796713200,
+    "date_updated": 1798240681,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "6872df1b-006d-4397-86f0-6907080a1ec1",
+    "company_name": "Klein Tools",
+    "company_url": "https://simplify.jobs/c/Klein-Tools",
+    "title": "Product Management Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13503",
+    "locations": [
+      "Lincolnshire, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796713200,
+    "date_updated": 1798240681,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$26/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
     ]
   },
   {
@@ -54260,43 +54451,6 @@
     ]
   },
   {
-    "id": "434aa7d8-8775-43bf-be81-a590f69d4ea5",
-    "company_name": "QuEra Computing",
-    "company_url": "https://simplify.jobs/c/QuEra-Computing",
-    "title": "Photonics Data Engineer Intern - Data Management",
-    "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008",
-    "locations": [
-      "Boston, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795649935,
-    "date_updated": 1795660058,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "779b777d-ce53-4d90-b231-5b6e23a2a5f7",
     "company_name": "WELLSTAR Technologies",
     "company_url": "https://simplify.jobs/c/WELLSTAR-Technologies",
@@ -54351,82 +54505,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "9fed7089-fee2-42d5-9fda-8831aeb4c8ec",
-    "company_name": "Veeva Systems",
-    "company_url": "https://simplify.jobs/c/Veeva-Systems",
-    "title": "Software Engineer Intern",
-    "url": "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply",
-    "locations": [
-      "Pleasanton, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795649752,
-    "date_updated": 1795649797,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$40/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "6311d082-0432-408e-9686-a1c52be3cc65",
-    "company_name": "Veeva Systems",
-    "company_url": "https://simplify.jobs/c/Veeva-Systems",
-    "title": "Software Engineer Intern",
-    "url": "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply",
-    "locations": [
-      "Boston, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795649750,
-    "date_updated": 1795649796,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$35/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   },

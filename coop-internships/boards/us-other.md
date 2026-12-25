@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**240 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 18:31 ET
+**244 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 18:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -93,6 +93,7 @@ Other co-ops and internships in the United States (not software).
 | State Street | Product Intern - Data Intelligence | Boston, MA | Summer 2027 |  | \$20–\$31.25/hr | 2026-12-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
 | 🔥 Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | No sponsorship |  | 2026-12-16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) |
 | 🔥 Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | No sponsorship |  | 2026-12-16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
+| Klein Tools | Product Management Intern | Lincolnshire, IL |  |  | \$26/hr | 2026-12-16 | [Apply](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13506) |
 | Ambiq | Validation Intern | Austin, TX |  | US work auth |  | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |
 | General Dynamics Mission Systems | Electrical Engineer Intern | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$37–\$42/hr | 2026-12-15 | [Apply](https://careers-gdms.icims.com/jobs/75676/job?mobile=true&needsRedirect=false) |
 | 🔥 NVIDIA | Technical Marketing Engineer Intern | United States | Summer 2027 |  | \$20–\$71/hr | 2026-12-15 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938) |
@@ -120,6 +121,7 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Keysight Technologies | R&D Hardware Engineering Intern | Santa Clara, CA |  | US citizenship, US person, No sponsorship | \$35.96–\$58.88/hr | 2026-12-14 | [Apply](https://jobs.keysight.com/jobs/61623?icims=1&lang=en-us) |
 | Figure | Systems Integration Engineer Intern | San Jose, CA | Winter/Spring 2027 |  | \$40–\$45/hr | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006) |
 | Boardwalk Pipelines | Innovation & Product Management Intern | Houston, TX | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585) |
+| Klein Tools | Product Management Intern | Mansfield, TX |  |  |  | 2026-12-14 | [Apply](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13466) |
 | General Dynamics Mission Systems | Digital Engineering Intern | Canonsburg, PA | Summer 2027 | US citizenship, No sponsorship | \$26.25–\$29.25/hr | 2026-12-13 | [Apply](https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false) |
 | Parsons | Computer Engineer Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.93–\$40.14/hr | 2026-12-13 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637) |
 | 🔥 Tesla | Product Engineer Intern - Applications Engineering | Fremont, CA | Summer 2027 |  |  | 2026-12-11 | [Apply](https://www.tesla.com/careers/search/job/292724) |
@@ -171,6 +173,8 @@ Other co-ops and internships in the United States (not software).
 | SharkNinja | Product Development Co-op | Needham, MA | Winter/Spring 2027 |  | \$27–\$33/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006) |
 | Noblis | Computer Hardware Integration Intern | Virginia Beach, VA, San Diego, CA | Winter/Spring 2027, Summer 2027 | US citizenship, No sponsorship | \$23–\$38/hr | 2026-12-08 | [Apply](https://careers.noblis.org/jobs/29435?icims=1&lang=en-us) |
 | SharkNinja | Product Development Co-op | Needham, MA | Winter/Spring 2027 |  | \$27–\$33/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006) |
+| Klein Tools | Product Management Intern | Mansfield, TX |  |  |  | 2026-12-08 | [Apply](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13549) |
+| Klein Tools | Product Management Intern | Lincolnshire, IL |  |  | \$26/hr | 2026-12-08 | [Apply](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13503) |
 | Echodyne | Radar Verification & Flight Test Intern | Kirkland, WA | Summer 2027 | US citizenship | \$38–\$44/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) |
 | Boston Dynamics | Compute Electrical Engineer Co-op | Waltham, MA | Fall 2027, Summer 2027 | No sponsorship, US work auth | \$32–\$37/hr | 2026-12-07 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488) |
 | ZOLL Medical | Test Development Engineering Co-op | Chelmsford, MA | Winter/Spring 2027 | No sponsorship | \$25–\$28/hr | 2026-12-07 | [Apply](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Test-Development-Engineering-Co-Op_R20956) |
