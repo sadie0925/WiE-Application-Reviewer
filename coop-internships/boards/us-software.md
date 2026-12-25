@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**654 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 05:41 ET
+**653 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -513,7 +513,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-04 | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) |
 | 🔥 Tesla | Software Engineer Intern - Robotaxi | Austin, TX | Summer 2027 |  |  | 2026-12-03 | [Apply](https://www.tesla.com/careers/search/job/291830) |
 | Applied Materials | Product Line Management Intern | Santa Clara, CA | Summer 2027 |  |  | 2026-12-03 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872) |
-| ASML | Repair and Reuse Database Intern | San Diego, CA |  |  |  | 2026-12-03 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614) |
 | Bloom Nutrition | Influencer Marketing Data Analyst Intern | Austin, TX | Winter/Spring 2027 |  |  | 2026-12-03 | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429) |
 | Bloomberg Industry Group | Engineering Intern - News Automation | Arlington County, Arlington, VA |  |  |  | 2026-12-03 | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017) |
 | Crane Co. | Software Engineer Intern | Lynnwood, WA | Summer 2027 | US person, US work auth | \$26–\$31/hr | 2026-12-03 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) |
