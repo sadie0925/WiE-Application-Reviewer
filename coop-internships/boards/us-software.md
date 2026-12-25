@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**726 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 14:41 ET
+**759 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,39 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Lockheed Martin | Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services | Fort Worth, TX |  |  | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477363194) |
+| Lockheed Martin | Software Engineer Intern | Archbald, PA |  | US citizenship, No sponsorship | \$24.37–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478257928) |
+| Lockheed Martin | Software Engineer Intern - Simulation, RMS Core | Orlando, FL | Summer 2027 | US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478289395) |
+| Lockheed Martin | Data Engineer Intern - Enterprise Business Services | Colorado Springs, CO |  |  | \$25.18–\$35.19/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478360115) |
+| Lockheed Martin | Software Engineer Intern - Space | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783263) |
+| Lockheed Martin | Software Engineer Intern - Space | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783255) |
+| Drive Medical | Firmware Intern 1 | Somerset, PA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201600327972_17&requisitionId=9201600327972_17) |
+| Drive Medical | Software Engineer 1 Intern | Somerset, PA |  | No sponsorship | \$17/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101) |
+| Lockheed Martin | Systems Engineer Intern - Integration & Test, RMS Core | Moorestown, NJ |  | US clearance, US citizenship, No sponsorship | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478257452) |
+| Lockheed Martin | Software Intern - Technical, RMS Sikorsky Core | Jupiter, FL |  |  | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478410895) |
+| Lockheed Martin | Engineering Intern - RMS Core | Mt Laurel Township, NJ | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478131488) |
+| Lockheed Martin | AI Software Engineer Intern - Enterprise Business Services | Atlanta, GA |  |  | \$18.31–\$35.19/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478497993) |
+| Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477642584) |
+| Lockheed Martin | Software Engineer Intern - Technical, Space | Herndon, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477645556) |
+| Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477645419) |
+| Lockheed Martin | Software Engineer Intern - Space | Littleton, CO | Summer 2027 |  | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477854794) |
+| Lockheed Martin | Software Engineer Intern - RMS Core | Orlando, FL | Summer 2027 | US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478761923) |
+| Lockheed Martin | Software Engineer Intern - RMS Core | Orlando, FL | Summer 2027 | US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478758564) |
+| Oceaneering | C++ Software Intern | Austin, TX, Lafayette, LA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514) |
+| Oceaneering | Software Engineer Intern | Hanover, MD | Summer 2027 | US citizenship, No sponsorship | \$30/hr | 2026-12-25 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988) |
+| Northrop Grumman Federal Credit Union | Data Analyst Intern | Gardena, CA | Summer 2027 |  | \$27–\$32/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23) |
+| Tenet Healthcare | Data Engineer Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-25 | [Apply](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291) |
+| Glenmede | Automation and AI Co-op | Philadelphia, PA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403) |
+| Mapei | Analytics Specialist Intern | Deerfield Beach, FL | Summer 2027 |  | \$23/hr | 2026-12-25 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868) |
+| First Solar | Product Strategy & AI Intern | Perrysburg, OH | Winter/Spring 2027 | US work auth | \$22–\$25/hr | 2026-12-25 | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166) |
+| First Solar | Software Engineer Intern | Perrysburg, OH | Winter/Spring 2027 |  | \$22–\$25/hr | 2026-12-25 | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352) |
+| First Solar | Data Science Intern - Device Characterization | Perrysburg, OH | Winter/Spring 2027 |  | \$22–\$25/hr | 2026-12-25 | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161) |
+| Hidden Level | Full Stack Software Engineer Intern - Summer 2027 | Syracuse, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1) |
+| Hidden Level | Embedded Software Engineer Intern | Syracuse, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1) |
+| Harmonic | Software Engineer Intern | San Jose, CA |  |  | \$30–\$35/hr | 2026-12-25 | [Apply](https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Harmonic/job/260188) |
+| New York Life Insurance Company | IBM i Developer Intern | Tampa, FL | Summer 2027 | No sponsorship, US work auth | \$25/hr | 2026-12-25 | [Apply](https://newyorklife.eightfold.ai/careers/job/45406361) |
+| ITC Holdings | GIS Intern | Novi, MI |  | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223) |
+| BetaNXT | Product Engineering Intern | Cary, NC | Summer 2027 | US work auth | \$25/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99) |
 | Stellantis | Product Design Office – AI Design Intern - PDO | Auburn Hills, MI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206) |
 | Stellantis | Planning Student Program Intern - Data Analytics | Auburn Hills, MI, Remote in USA | Fall 2027, Winter/Spring 2027, Summer 2027 | No sponsorship |  | 2026-12-25 | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300) |
 | Investment Company Institute | Software Development & CRM Engineer Intern | Washington, DC | Summer 2027 |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2) |

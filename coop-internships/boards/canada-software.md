@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**162 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 14:41 ET
+**165 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Autodesk | Software Developer Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-25 | [Apply](https://autodesk.eightfold.ai/careers/job/1443153772173) |
+| Autodesk | Software Developer Intern - Time Tracking | Montreal, QC, Canada | Summer 2027 |  |  | 2026-12-25 | [Apply](https://autodesk.eightfold.ai/careers/job/1443154567435) |
+| Autodesk | Cloud Developer Intern - Time Tracking | Montreal, QC, Canada | Summer 2027 |  |  | 2026-12-25 | [Apply](https://autodesk.eightfold.ai/careers/job/1443154510155) |
 | Ipsos | Research Analyst Co-op - Channel Performance | Toronto, ON, Canada |  |  | CA\$25/hr | 2026-12-25 | [Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) |
 | IBM | Applied AI Specialist Intern - Front-End Development | Bedford, NS, Canada | Winter/Spring 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056) |
 | IBM | Application Developer Intern - Contact Centre Solutions | Bedford, NS, Canada | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354) |

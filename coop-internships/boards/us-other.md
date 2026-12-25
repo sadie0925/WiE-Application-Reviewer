@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 14:41 ET
+**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,11 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Federal Signal | Integration Technician Intern | University Park, IL |  |  | \$22/hr | 2026-12-25 | [Apply](https://recruiting2.ultipro.com/FED1002FSC/JobBoard/d5675b81-d6f5-4226-9f8c-be296cda2308/OpportunityDetail?opportunityId=42216ce0-492f-404e-b4c8-f544ab838862) |
+| Lockheed Martin | Research Engineer Intern - Technical, Advanced Technology Labs | Eagan, MN |  | US clearance | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477473620) |
+| Lockheed Martin | Electrical Engineer Intern - Electronics, RMS Manufacturing | Orlando, FL | Summer 2027 | US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478561980) |
+| First Solar | Development Engineer Intern | Perrysburg, OH | Winter/Spring 2027 |  | \$22–\$25/hr | 2026-12-25 | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026072) |
+| First Solar | Development Engineer Intern | Perrysburg, OH | Winter/Spring 2027 |  | \$22–\$25/hr | 2026-12-25 | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026088) |
 | Stellantis | Brands Student Program Intern - Jeep | Auburn Hills, MI, Remote in USA | Fall 2027, Winter/Spring 2027, Summer 2027 | No sponsorship |  | 2026-12-25 | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500) |
 | Stellantis | North America Planning Student Program Intern - Feature Planning | Auburn Hills, MI, Remote in USA | Fall 2027, Winter/Spring 2027, Summer 2027 | No sponsorship |  | 2026-12-25 | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200) |
 | Siemens | Physical Design & Product Engineering Intern - EDA | Santa Clara, CA | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531573) |
@@ -114,6 +119,7 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Skydio | Camera Systems Engineering Intern | San Mateo, CA | Summer 2027 | US work auth | \$47–\$70/hr | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true) |
 | 🔥 Keysight Technologies | R&D Hardware Engineering Intern | Santa Clara, CA |  | US citizenship, US person, No sponsorship | \$35.96–\$58.88/hr | 2026-12-14 | [Apply](https://jobs.keysight.com/jobs/61623?icims=1&lang=en-us) |
 | Figure | Systems Integration Engineer Intern | San Jose, CA | Winter/Spring 2027 |  | \$40–\$45/hr | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006) |
+| Boardwalk Pipelines | Innovation & Product Management Intern | Houston, TX | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585) |
 | General Dynamics Mission Systems | Digital Engineering Intern | Canonsburg, PA | Summer 2027 | US citizenship, No sponsorship | \$26.25–\$29.25/hr | 2026-12-13 | [Apply](https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false) |
 | Parsons | Computer Engineer Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.93–\$40.14/hr | 2026-12-13 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637) |
 | 🔥 Tesla | Product Engineer Intern - Applications Engineering | Fremont, CA | Summer 2027 |  |  | 2026-12-11 | [Apply](https://www.tesla.com/careers/search/job/292724) |

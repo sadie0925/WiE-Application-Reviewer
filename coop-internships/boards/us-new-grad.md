@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**477 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 14:41 ET
+**495 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 15:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,23 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Lockheed Martin | Software Engineer - RMS Core | Orlando, FL |  | US clearance, US citizenship, No sponsorship | \$39–\$72/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477956490) |
+| 🔥 Lockheed Martin | Software Engineer - Modeling & Simulation, RMS Core | Mt Laurel Township, NJ |  | US clearance, US citizenship, No sponsorship | \$36–\$69/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478247901) |
+| 🔥 Lockheed Martin | Software Engineer – Early Career - Space | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$32–\$60/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413305) |
+| 🔥 Lockheed Martin | Software Engineer – Early Career - Space | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$32–\$60/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413298) |
+| 🔥 Lockheed Martin | Software Engineer Associate - RMS Core | Owego, NY |  | US clearance, US citizenship, No sponsorship | \$32–\$60/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478597866) |
+| 🔥 Lockheed Martin | Software Engineer – Early Career - Space | Littleton, CO |  | US clearance, US citizenship, No sponsorship | \$36–\$67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477384815) |
+| 🔥 Lockheed Martin | Machine Learning Engineer Associate – Early Career - Space | Littleton, CO |  | US clearance, US citizenship, No sponsorship | \$36–\$67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477266627) |
+| 🔥 Lockheed Martin | Software Engineer Early Career | King of Prussia, PA |  | US clearance, US citizenship, No sponsorship | \$36–\$67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478132136) |
+| 🔥 Oceaneering | Software Engineer 1 | Hanover, MD |  | US clearance, US citizenship, No sponsorship | \$36–\$54/hr | 2026-12-25 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11710) |
+| Spatial Front | Associate Software Developer | Arlington County, Arlington, VA |  |  | \$24–\$38/hr | 2026-12-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717504) |
+| VSolvit | Junior Full Stack Developer | Norco, CA |  | US clearance, US citizenship, No sponsorship | \$25–\$41/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206175511905_1&requisitionId=9206175511905_1) |
+| VSolvit | Junior Software Developer - C++ | Norco, CA |  | US clearance, US citizenship, No sponsorship | \$36–\$48/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206357871975_1&requisitionId=9206357871975_1) |
+| 🔥 PlanetiQ | Entry-Level Full-Stack Software Engineer | Golden, CO |  | US citizenship, US person | \$34–\$62/hr | 2026-12-25 | [Apply](https://planetiq.breezy.hr/p/5df2cc644ea5/apply) |
+| 🔥 PlanetiQ | Entry-Level Embedded Software Engineer | Golden, CO |  | US citizenship, US person | \$38–\$67/hr | 2026-12-25 | [Apply](https://planetiq.breezy.hr/p/b6db8f4ee7dd/apply) |
+| Southern Farm Bureau Casualty Insurance Company | Software Developer Associate | Cayce, SC, Little Rock, AR (+2) |  |  |  | 2026-12-25 | [Apply](https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=4ce62745-fe0b-4bf5-a030-1d41c0240722) |
+| Southern Farm Bureau Casualty Insurance Company | Software Developer, Associate | Little Rock, AR, Baton Rouge, LA (+2) |  |  |  | 2026-12-25 | [Apply](https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=27a95c75-d839-4734-810d-dae09bbb8237) |
+| Minth Group | AI Engineer - Embedded Enablement & Agentic AI | Wixom, MI |  |  | \$31–\$38/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&jobId=9202134238106_7&requisitionId=9202134238106_7) |
 | 🔥 OPEX | Unreal Engine C++ Developer - Warehouse Automation | Moorestown, NJ |  |  | \$38–\$53/hr | 2026-12-25 | [Apply](https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2504) |
 | IBM | Associate Data Engineer - AI & Analytics | Buffalo, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129429) |
 | IBM | Entry Level Software Engineer | Austin, TX |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407) |
@@ -278,6 +295,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Booz Allen | Software Engineer | Rome, NY |  | US clearance | \$25–\$52/hr | 2026-11-29 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410) |
 | 🔥 Eide Bailly | AI Engineer | Remote in USA |  | No sponsorship, US work auth | \$43–\$60/hr | 2026-11-29 | [Apply](https://eb-eidebailly.icims.com/jobs/10092/job?mobile=true&needsRedirect=false) |
 | 🔥 Marvell | Software/Firmware Engineer – Early Career | Santa Clara, CA |  | US citizenship | \$45–\$68/hr | 2026-11-29 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2) |
+| PHI Aviation | Associate AI Engineer | Lafayette, LA |  |  |  | 2026-11-29 | [Apply](https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/Associate-AI-Engineer_REQ002559) |
 | Varsity Brands | Full Stack Developer | Farmers Branch, TX, Indianapolis, IN |  |  |  | 2026-11-29 | [Apply](https://varsitybrands.wd503.myworkdayjobs.com/externalcareersite/job/Full-Stack-Developer_JR114516) |
 | Rivet Industries | Software Engineer New Grad - XR Team | Bellevue, WA |  | US clearance, US citizenship, No sponsorship |  | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true) |
 | Synectic Solutions | Software Engineer 1 | Norco, CA |  | US clearance, US citizenship, No sponsorship | \$38.29–\$46.97/hr | 2026-11-26 | [Apply](https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I) |
