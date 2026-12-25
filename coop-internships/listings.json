@@ -1,5 +1,148 @@
 [
   {
+    "id": "9783a586-4c07-4968-855a-e85f8446064c",
+    "company_name": "Type One Energy",
+    "company_url": "https://simplify.jobs/c/Type-One-Energy",
+    "title": "Computational Physicist Intern",
+    "url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
+    "locations": [
+      "Vancouver, BC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798156258,
+    "date_updated": 1798156279,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25–$35/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "c09a7d6a-caaa-4820-98b7-82469a8a1b19",
+    "company_name": "Decision Technologies",
+    "company_url": "https://simplify.jobs/c/Decision-Technologies",
+    "title": "Junior Software Engineer",
+    "url": "https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca",
+    "locations": [
+      "Washington, DC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798155822,
+    "date_updated": 1798155925,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$62/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "39be55e0-9109-4f8d-9be6-98bf771bdd33",
+    "company_name": "Amazon",
+    "company_url": "https://simplify.jobs/c/Amazon",
+    "title": "Technical Product Manager Intern",
+    "url": "https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027",
+    "locations": [
+      "Vancouver, BC, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798155497,
+    "date_updated": 1798155552,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "CA$63/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Technical Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "ab82734f-e201-47a0-b8a1-c4e341c27456",
+    "company_name": "Dedicated Computing",
+    "company_url": "https://simplify.jobs/c/Dedicated-Computing",
+    "title": "Component Engineering Intern - BOM Change and Lifecycle",
+    "url": "https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9",
+    "locations": [
+      "Waukesha, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798155359,
+    "date_updated": 1798155396,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Spring 2027",
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US citizenship",
+      "US person"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027",
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Winter/Spring 2027, Summer 2027",
+    "functions": [
+      "Hardware Engineering",
+      "Board & Electronics Design"
+    ]
+  },
+  {
     "id": "b4d9854f-0c40-4282-b0fd-61e56e85b0bc",
     "company_name": "Kaiser Permanente",
     "company_url": "https://simplify.jobs/c/Kaiser-Permanente",
@@ -3655,6 +3798,37 @@
     "functions": [
       "Data & Analytics",
       "Business Intelligence"
+    ]
+  },
+  {
+    "id": "508b2abd-c90b-447f-8804-f3826e073ed2",
+    "company_name": "Nova Biomedical",
+    "company_url": "https://simplify.jobs/c/NovaBiomedical",
+    "title": "Software Engineer 1",
+    "url": "https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797957037,
+    "date_updated": 1798156126,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$48/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Desktop Application Development",
+      "Software Engineering"
     ]
   },
   {
@@ -16303,6 +16477,39 @@
     "functions": [
       "AI Research",
       "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "cb14e7cf-055b-4eff-9e10-ec0e6f3ef684",
+    "company_name": "Tepa",
+    "company_url": "https://simplify.jobs/c/Tepa",
+    "title": "Application Developer",
+    "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340",
+    "locations": [
+      "Alexandria, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797379200,
+    "date_updated": 1798155902,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$46–$58/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
     ]
   },
   {

@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**148 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 19:01 ET
+**149 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Type One Energy | Computational Physicist Intern | Vancouver, BC, Canada | Summer 2027 | US work auth | CA\$25–CA\$35/hr | 2026-12-24 | [Apply](https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554) |
 | SOTI | Software Developer Intern - Devops | Mississauga, ON, Canada | Winter/Spring 2027 |  | CA\$26.44/hr | 2026-12-23 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1) |
 | Kepler Communications | Guidance, Navigation and Control Software Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$29.75–CA\$39/hr | 2026-12-23 | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) |
 | Connor, Clark & Lunn Financial Group | Investment Data Architecture Intern | Vancouver, BC, Canada | Summer 2027 |  | CA\$24–CA\$29/hr | 2026-12-23 | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) |

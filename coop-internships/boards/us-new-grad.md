@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**461 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 19:01 ET
+**464 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Decision Technologies | Junior Software Engineer | Washington, DC |  | US clearance, No sponsorship | \$38–\$62/hr | 2026-12-24 | [Apply](https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca) |
 | 🔥 Amazon | Software Development Engineer - Machine Learning/Automated Reasoning | Seattle, WA, Arlington County, Arlington, VA (+2) |  | US work auth | \$62–\$71/hr | 2026-12-24 | [Apply](https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) |
 | Gainwell Technologies | Associate Software Developer | Remote in USA |  |  | \$22–\$32/hr | 2026-12-24 | [Apply](https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors) |
 | Derex Technologies | Hyland OnBase Developer | Erie, PA |  |  |  | 2026-12-24 | [Apply](https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502) |
@@ -40,6 +41,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Tangram Flex | Software Engineer 1 | Dayton, OH |  | US clearance, US citizenship, No sponsorship |  | 2026-12-22 | [Apply](https://tangramflex.bamboohr.com/careers/157/) |
 | 🔥 Amazon | Software Engineer Early Career - AWS Data Services | Boston, MA, Seattle, WA (+2) |  |  | \$62–\$68/hr | 2026-12-22 | [Apply](https://amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) |
 | Honeywell Aerospace | Software Engineer 1 | Clearwater, FL |  | US clearance, US citizenship, No sponsorship |  | 2026-12-22 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131707) |
+| Nova Biomedical | Software Engineer 1 | Waltham, MA |  |  | \$38–\$48/hr | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009) |
 | 🔥 Seagate Technology | Test Infrastructure Software Engineer | Shakopee, MN, Longmont, CO |  |  | \$35–\$64/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors) |
 | Seagate Technology | Embedded Software Engineer – Early Career | Shakopee, MN, Longmont, CO |  |  | \$35–\$50/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Early-Career)-CO-80501/1437750000/?ats=successfactors) |
 | Amentum | Junior C or C++ Developer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$38–\$48/hr | 2026-12-21 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112) |
@@ -105,6 +107,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Northrop Grumman | Associate Software Engineer/Software Engineer | Manhattan Beach, CA |  | US clearance, US citizenship, No sponsorship | \$38–\$68/hr | 2026-12-15 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670) |
 | 🔥 Northrop Grumman | Associate Software Engineer/Software Engineer | Manhattan Beach, CA |  | US clearance, US citizenship, No sponsorship | \$38–\$68/hr | 2026-12-15 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666) |
 | 🔥 RTX | Embedded Software Engineer | Cedar Rapids, IA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-12-15 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095) |
+| 🔥 Tepa | Application Developer | Alexandria, VA |  | US clearance | \$46–\$58/hr | 2026-12-15 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340) |
 | 🔥 Trimble | AI Agentic Software Engineer | Westminster, CO |  |  | \$38–\$52/hr | 2026-12-15 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806) |
 | 🔥 ManTech | Associate Software Engineer | Fort Meade, MD |  | US clearance, No sponsorship | \$37–\$62/hr | 2026-12-15 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67589) |
 | 🔥 ManTech | Associate Software Engineer | Fort Meade, MD |  | US clearance, No sponsorship | \$37–\$62/hr | 2026-12-15 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67590) |
