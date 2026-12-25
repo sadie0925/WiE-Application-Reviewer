@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**226 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 02:11 ET
+**225 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 02:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -235,4 +235,3 @@ Other co-ops and internships in the United States (not software).
 | SambaNova Systems | Design Verification Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271308004) |
 | SambaNova Systems | Post-Silicon Validation Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004) |
 | 🔥 Docusign | Product Manager Intern - Abuse Protection | Seattle, WA |  | No sponsorship, US work auth | \$38–\$64/hr | 2026-11-25 | [Apply](https://careers.docusign.com/jobs/32212?icims=1&lang=en-us) |
-| 🔥 Tesla | Robotics Electronic Design Engineer Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://www.tesla.com/careers/search/job/291226) |

@@ -8444,7 +8444,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798183832,
+"page_checked": 1798184428,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -15298,7 +15298,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798183831,
+"page_checked": 1798184428,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -17988,7 +17988,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798183831,
+"page_checked": 1798184428,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -18490,28 +18490,6 @@
 "pay_src": "",
 "seasons": [],
 "sponsors_h1b": false,
-"v": 4
-},
-"88826c3c-80b7-4861-9c92-4e14376065c6": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1798022428,
-"functions": [
-"Hardware Engineering",
-"Board & Electronics Design"
-],
-"page_checked": 1798022428,
-"page_pay": "",
-"page_src": "",
-"page_status": 403,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
 "v": 4
 },
 "88acbb15-5365-4182-88cf-3b2d8c9e4286": {
@@ -19821,7 +19799,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1798183831,
+"page_checked": 1798184428,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -32090,7 +32068,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1798183832,
+"page_checked": 1798184428,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -35042,29 +35020,6 @@
 "pay_src": "fields",
 "seasons": [],
 "sponsors_h1b": null,
-"v": 4
-},
-"f67c0acf-97b3-4183-90bb-1cae790e81e3": {
-"auth": [
-"US citizenship",
-"US clearance"
-],
-"desc_terms": "",
-"fetched": 1797871228,
-"functions": [
-"Backend Engineering",
-"Software Engineering"
-],
-"page_checked": 1798180231,
-"page_pay": "",
-"page_src": "",
-"page_status": 429,
-"page_tries": 17,
-"page_v": 3,
-"pay": "$30–$58/hr",
-"pay_src": "fields",
-"seasons": [],
-"sponsors_h1b": false,
 "v": 4
 },
 "f6922c6c-c6de-4955-8617-ed66b1eea2a6": {
