@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**234 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 12:41 ET
+**233 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 12:51 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -243,4 +243,3 @@ Other co-ops and internships in the United States (not software).
 | QuEra Computing | Technical Product Management Intern | Boston, MA |  |  |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
 | Acuity | Engineering Intern - Labs | Decatur, GA | Summer 2026 |  |  | 2026-11-25 | [Apply](https://careers.acuityinc.com/job/Decatur-Engineering-Intern-Labs-GA-30035/1453809400/?ats=successfactors) |
 | 🔥 Docusign | Product Manager Intern | Seattle, WA |  | No sponsorship, US work auth | \$38–\$64/hr | 2026-11-25 | [Apply](https://careers.docusign.com/jobs/32541?icims=1&lang=en-us) |
-| SambaNova Systems | DFT Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271345004) |
