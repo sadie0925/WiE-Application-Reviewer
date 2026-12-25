@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**237 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 12:11 ET
+**236 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 12:21 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -246,4 +246,3 @@ Other co-ops and internships in the United States (not software).
 | SambaNova Systems | DFT Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271345004) |
 | SambaNova Systems | Physical Design Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004) |
 | SambaNova Systems | RTL Design Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271328004) |
-| SambaNova Systems | Design Verification Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271308004) |
