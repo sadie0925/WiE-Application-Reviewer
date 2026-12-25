@@ -1,5 +1,211 @@
 [
   {
+    "id": "500544a0-5e40-4c78-9e28-20241ad2b556",
+    "company_name": "Stellantis",
+    "company_url": "https://simplify.jobs/c/Stellantis",
+    "title": "Product Design Office – AI Design Intern - PDO",
+    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206",
+    "locations": [
+      "Auburn Hills, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798226551,
+    "date_updated": 1798226680,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
+    "id": "433f8fc1-2cb3-4583-a09d-b7a84e5a65e5",
+    "company_name": "Stellantis",
+    "company_url": "https://simplify.jobs/c/Stellantis",
+    "title": "Planning Student Program Intern - Data Analytics",
+    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300",
+    "locations": [
+      "Auburn Hills, MI",
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798226550,
+    "date_updated": 1798226679,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027",
+      "Spring 2027",
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Winter 2027",
+      "Spring 2027",
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "70e76852-e8dc-4b5a-8600-a79974b5e303",
+    "company_name": "Stellantis",
+    "company_url": "https://simplify.jobs/c/Stellantis",
+    "title": "Brands Student Program Intern - Jeep",
+    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500",
+    "locations": [
+      "Auburn Hills, MI",
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798226549,
+    "date_updated": 1798226680,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027",
+      "Spring 2027",
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Winter 2027",
+      "Spring 2027",
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "3a7777ea-6929-45b1-99be-cdc60df5cc16",
+    "company_name": "Stellantis",
+    "company_url": "https://simplify.jobs/c/Stellantis",
+    "title": "North America Planning Student Program Intern - Feature Planning",
+    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200",
+    "locations": [
+      "Auburn Hills, MI",
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798226548,
+    "date_updated": 1798226684,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027",
+      "Spring 2027",
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Winter 2027",
+      "Spring 2027",
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "747ca4bb-c5f2-4100-a2af-79f079465b9a",
+    "company_name": "OPEX",
+    "company_url": "https://simplify.jobs/c/OPEX-Automation",
+    "title": "Unreal Engine C++ Developer - Warehouse Automation",
+    "url": "https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2504",
+    "locations": [
+      "Moorestown, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798225580,
+    "date_updated": 1798225753,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$53/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Game Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "d6cc9acf-c284-4e4b-9e02-1c45ca2c3932",
     "company_name": "Investment Company Institute",
     "company_url": "https://simplify.jobs/c/Investment-Company-Institute",
@@ -10234,6 +10440,41 @@
     ]
   },
   {
+    "id": "7892f7af-6ba3-4020-966b-f205da662447",
+    "company_name": "Bessemer Trust",
+    "company_url": "https://simplify.jobs/c/Bessemer-Trust",
+    "title": "Software Engineer Intern",
+    "url": "https://myjobs.adp.com/bessemer/job/5001244571500",
+    "locations": [
+      "Woodbridge Township, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797896139,
+    "date_updated": 1797896201,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$40–$45/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "2dcad6f3-2e23-4372-b889-614ca06346b7",
     "company_name": "AMETEK",
     "company_url": "https://simplify.jobs/c/AMETEK",
@@ -12718,6 +12959,43 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "e89c6f9b-262c-4356-aacc-a202a8505423",
+    "company_name": "SetPoint Medical",
+    "company_url": "https://simplify.jobs/c/SetPoint-Medical",
+    "title": "Software/Firmware Engineer Intern/Co-op",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
+    "locations": [
+      "Valencia, Santa Clarita, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797657348,
+    "date_updated": 1798226474,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$24–$27/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
       "Software Engineering"
     ]
   },
@@ -41977,6 +42255,43 @@
     ]
   },
   {
+    "id": "7e338437-78b5-4211-832e-6a623f57e18d",
+    "company_name": "Vanderbilt Mortgage and Finance",
+    "company_url": "https://simplify.jobs/c/Vanderbilt-Mortgage-And-Finance",
+    "title": "Business Analytics Intern",
+    "url": "https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450",
+    "locations": [
+      "Maryville, TN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796342400,
+    "date_updated": 1798225836,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "01be2107-628e-452c-8aaa-2e2adf5e2556",
     "company_name": "WOOD Consulting Services",
     "company_url": "https://simplify.jobs/c/WOOD-Consulting-Services",
@@ -42538,6 +42853,73 @@
     "functions": [
       "AI Research",
       "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "6dd0e1c7-c889-489d-9967-65a935a4148e",
+    "company_name": "WoodmenLife",
+    "company_url": "https://simplify.jobs/c/WoodmenLife",
+    "title": "Product Owner Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009",
+    "locations": [
+      "Omaha, NE"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796277600,
+    "date_updated": 1798226117,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "14940adb-94de-4cd6-a44e-3c170fdf7deb",
+    "company_name": "WoodmenLife",
+    "company_url": "https://simplify.jobs/c/WoodmenLife",
+    "title": "Software Engineer Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007",
+    "locations": [
+      "Omaha, NE"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796277600,
+    "date_updated": 1798226120,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
     ]
   },
   {
@@ -57849,6 +58231,35 @@
     ]
   },
   {
+    "id": "ed4c478b-2e20-454c-86be-b6f89d9a1731",
+    "company_name": "CleanSlate Technology Group",
+    "company_url": "https://simplify.jobs/c/CleanSlate-Technology-Group",
+    "title": "Associate Data Engineer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4618996",
+    "locations": [
+      "Austin, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793140780,
+    "date_updated": 1798225753,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "2f04cf36-aee9-49fa-845e-326106818d30",
     "company_name": "Emerson Electric",
     "company_url": "https://simplify.jobs/c/Emerson-Electric",
@@ -58043,6 +58454,35 @@
     "detail_desc_terms": "",
     "functions": [
       "Computer Vision",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "2d60140d-7e78-4561-acef-c841b716e3e0",
+    "company_name": "CleanSlate Technology Group",
+    "company_url": "https://simplify.jobs/c/CleanSlate-Technology-Group",
+    "title": "Associate AI/Machine Learning Engineer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4615513",
+    "locations": [
+      "Austin, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793055766,
+    "date_updated": 1798225818,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
       "AI & Machine Learning"
     ]
   },

@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**232 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 14:11 ET
+**235 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 14:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Stellantis | Brands Student Program Intern - Jeep | Auburn Hills, MI, Remote in USA | Fall 2027, Winter/Spring 2027, Summer 2027 | No sponsorship |  | 2026-12-25 | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500) |
+| Stellantis | North America Planning Student Program Intern - Feature Planning | Auburn Hills, MI, Remote in USA | Fall 2027, Winter/Spring 2027, Summer 2027 | No sponsorship |  | 2026-12-25 | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200) |
 | Siemens | Physical Design & Product Engineering Intern - EDA | Santa Clara, CA | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531573) |
 | IBM | Product Manager Co-op | Austin, TX, San Jose, CA (+2) | Winter/Spring 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508) |
 | Siemens | Cross-Domain Manufacturing Systems Engineering Intern - T&I | Detroit, MI, Wilsonville, OR | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/519896) |
@@ -198,6 +200,7 @@ Other co-ops and internships in the United States (not software).
 | TE Connectivity | Product Management Intern | Middletown, PA | Summer 2027 | US citizenship, US person, No sponsorship | \$20.91–\$45.04/hr | 2026-12-03 | [Apply](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) |
 | Texas Instruments | Product/Test Engineer Intern - Atd | Dallas, TX |  | No sponsorship, US work auth |  | 2026-12-03 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016) |
 | Schneider Electric | Product & Marketing Intern | Boston, MA, Nashville, TN | Summer 2027 | No sponsorship, US work auth | \$23–\$35.50/hr | 2026-12-03 | [Apply](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) |
+| WoodmenLife | Product Owner Intern | Omaha, NE | Summer 2027 |  |  | 2026-12-03 | [Apply](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) |
 | SK hynix | ECC Design Engineering Intern | San Jose, CA | Winter/Spring 2027 |  | \$35–\$45/hr | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) |
 | Analog Devices | Design Evaluation Engineer Intern - Summer 2027 | Wilmington, MA | Summer 2027 | US citizenship | \$22–\$41/hr | 2026-12-02 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555) |
 | Lennox International | Product Management Intern | Columbia, SC |  |  | \$22.50–\$25/hr | 2026-12-02 | [Apply](https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false) |
