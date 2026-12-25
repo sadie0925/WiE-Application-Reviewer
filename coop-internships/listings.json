@@ -40957,37 +40957,6 @@
     ]
   },
   {
-    "id": "06420b0e-2336-492a-9864-852b6000a9bd",
-    "company_name": "Eclipse Automation",
-    "company_url": "https://simplify.jobs/c/Eclipse-Automation",
-    "title": "Junior Omniverse Developer",
-    "url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4345",
-    "locations": [
-      "Cambridge, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796360400,
-    "date_updated": 1797272642,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$31–$38/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Desktop Application Development",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "9c29dbc8-cb0e-4206-8a66-5c62e2be5560",
     "company_name": "Toyota Research Institute",
     "company_url": "https://simplify.jobs/c/Toyota-Research-Institute",
@@ -46924,42 +46893,6 @@
     ]
   },
   {
-    "id": "1fd7f560-daa5-4469-97e9-ee0694709f1e",
-    "company_name": "ASRC Federal",
-    "company_url": "https://simplify.jobs/c/ASRC-Federal",
-    "title": "Full Stack Developer",
-    "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32234",
-    "locations": [
-      "Egg Harbor Township, NJ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796101200,
-    "date_updated": 1797272830,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "US clearance",
-      "US citizenship",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "764cf40b-f340-4e08-b750-522b43d29670",
     "company_name": "Meta",
     "company_url": "https://simplify.jobs/c/Meta",
@@ -51361,84 +51294,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "649d2c8c-a463-47e4-a52b-2245098c3b47",
-    "company_name": "SambaNova Systems",
-    "company_url": "https://simplify.jobs/c/SambaNova-Systems",
-    "title": "Physical Design Engineer Intern",
-    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004",
-    "locations": [
-      "Austin, TX",
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795628400,
-    "date_updated": 1795650122,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Hardware Engineering",
-      "Silicon & ASIC Design"
-    ]
-  },
-  {
-    "id": "497858e5-5e3c-4444-83e7-09be20bc7f06",
-    "company_name": "SambaNova Systems",
-    "company_url": "https://simplify.jobs/c/SambaNova-Systems",
-    "title": "RTL Design Engineer Intern",
-    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271328004",
-    "locations": [
-      "Austin, TX",
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795628067,
-    "date_updated": 1795650122,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2026"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering",
-      "Silicon & ASIC Design"
     ]
   },
   {
