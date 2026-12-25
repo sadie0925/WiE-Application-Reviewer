@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**660 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 10:21 ET
+**673 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 10:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,20 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| LG Energy Solution Vertech | BESS Analyst Co-op | Westborough, MA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855906070_1&requisitionId=9201855906070_1) |
+| LG Energy Solution Vertech | Fleet Performance Co-op | Westborough, MA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855928831_1&requisitionId=9201855928831_1) |
+| LG Energy Solution Vertech | Data Quality Co-op | Westborough, MA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855994081_1&requisitionId=9201855994081_1) |
+| LG Energy Solution Vertech | Product Analyst Co-op | Westborough, MA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856284397_1&requisitionId=9201856284397_1) |
+| Ruan | Application Development Intern | Des Moines, IA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306) |
+| Halff | GIS Intern - Infrastructure Management & Data Analytics | Austin, TX |  |  |  | 2026-12-25 | [Apply](https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088) |
+| Brady | Embedded Firmware Engineer Intern | Lexington, KY | Summer 2027 | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806) |
+| Brady | Software Development Intern | Milwaukee, WI |  |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506) |
+| Brady | Firmware Engineer Intern | Milwaukee, WI |  |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242070400) |
+| Brady | Software Development Intern | Milwaukee, WI | Summer 2027 |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800) |
+| Intuitive Machines | Flight Software Intern | Houston, TX | Summer 2027 | US person, No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295) |
+| TowneBank | Summer Intern - Data | Raleigh, NC, Norfolk, VA | Summer |  | \$16/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0) |
+| TowneBank | Customer Information Systems Intern - Multiple Teams | Suffolk, VA | Summer 2027 |  | \$16/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc) |
+| TowneBank | Enterprise Stress Testing Intern | Suffolk, VA | Summer 2027 |  | \$16–\$20/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b3bdcc04-6a95-471d-ad17-4075c8cbe423) |
 | Plexus | Software Engineer Intern - Summer 2027 | Neenah, WI | Summer 2027 |  | \$23–\$27/hr | 2026-12-25 | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782) |
 | Metropolitan Family Services | Business Intelligence Intern - Information Systems Department | Chicago, IL |  |  |  | 2026-12-25 | [Apply](https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981) |
 | Institute of Nuclear Power Operations | Programmer Analyst Co-op - Application Services, Fall 2026 | Atlanta, GA | Fall 2026 |  | \$20/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.com/INS1016/JobBoard/8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2/OpportunityDetail?opportunityId=be65f145-245a-4ce6-bd36-41e502fe1fa9) |
@@ -489,7 +503,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Pinterest | Software Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$48–\$63/hr | 2026-12-07 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | 🔥 Microsoft | Software Engineer Intern - CoreAI | Redmond, WA | Summer 2027 |  | \$32.83–\$70.67/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
 | ArchWell Health | Medical Economics Intern | Nashville, TN |  |  |  | 2026-12-07 | [Apply](https://jobs.dayforcehcm.com/en-US/archwellhealth/CANDIDATEPORTAL/jobs/30583) |
-| CNX Resources | AI Intern | Canonsburg, PA |  |  |  | 2026-12-07 | [Apply](https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630) |
 | AeroVironment | Data Analytics and GenAI Intern | Albuquerque, NM | Summer 2027 | US citizenship, US person | \$31/hr | 2026-12-06 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) |
 | AeroVironment | Data Analytics and Generative AI Intern | Simi Valley, CA | Summer 2027 | US citizenship, US person | \$31/hr | 2026-12-06 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) |
 | Cooper Standard | AI & Digital Tools Intern - Fluids Product Development | Northville, MI | Summer 2027 |  |  | 2026-12-06 | [Apply](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594) |
