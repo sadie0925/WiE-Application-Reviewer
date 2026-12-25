@@ -1,5 +1,41 @@
 [
   {
+    "id": "15383c96-9cce-4291-8fc0-1b8b4ff2e046",
+    "company_name": "Institute of Nuclear Power Operations",
+    "company_url": "https://simplify.jobs/c/Institute-Of-Nuclear-Power-Operations",
+    "title": "Programmer Analyst Co-op - Application Services, Fall 2026",
+    "url": "https://recruiting.ultipro.com/INS1016/JobBoard/8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2/OpportunityDetail?opportunityId=be65f145-245a-4ce6-bd36-41e502fe1fa9",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798193743,
+    "date_updated": 1798193930,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Fall 2026"
+    ],
+    "program": "cs",
+    "detail_pay": "$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Fall 2026"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "382c1d7e-9dff-42e8-ad1e-6ad82f23a391",
     "company_name": "Boise Cascade",
     "company_url": "https://simplify.jobs/c/Boise-Cascade",
@@ -268,45 +304,6 @@
     "functions": [
       "Technical Product Management",
       "Product"
-    ]
-  },
-  {
-    "id": "ab82734f-e201-47a0-b8a1-c4e341c27456",
-    "company_name": "Dedicated Computing",
-    "company_url": "https://simplify.jobs/c/Dedicated-Computing",
-    "title": "Component Engineering Intern - BOM Change and Lifecycle",
-    "url": "https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9",
-    "locations": [
-      "Waukesha, WI"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798155359,
-    "date_updated": 1798155396,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Spring 2027",
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [
-      "US citizenship",
-      "US person"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Spring 2027",
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027, Summer 2027",
-    "functions": [
-      "Hardware Engineering",
-      "Board & Electronics Design"
     ]
   },
   {
