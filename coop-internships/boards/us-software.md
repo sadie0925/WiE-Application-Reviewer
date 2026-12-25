@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**720 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 11:11 ET
+**725 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 11:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,12 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Investment Company Institute | Software Development & CRM Engineer Intern | Washington, DC | Summer 2027 |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2) |
+| 🔥 Siemens | System Simulation and AI-driven Design Engineer Intern | Remote in USA, Princeton, NJ |  | No sponsorship, US work auth | \$35–\$56/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531763) |
+| Great West Casualty Company | Systems Developer Intern - IT | South Sioux City, NE |  |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106) |
+| Siemens | Software Developer Intern | Burlington, MA | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531804) |
+| Siemens | Software Developer Intern | Burlington, MA | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531925) |
+| Siemens | Software Development Intern - Lifecycle Collaboration Software | Troy, MI, Livonia, MI | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532096) |
 | Siemens | Software Development Intern - EDA | Burlington, MA | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531926) |
 | Siemens | 3D Tech Intern | Huntsville, AL | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532094) |
 | Siemens | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871) |
@@ -729,4 +735,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Wabash Valley Power Alliance | Energy Efficiency & Demand Response Intern - Summer 2027 | Indianapolis, IN | Summer 2027 |  |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000163744159) |
 | SambaNova Systems | ML Infrastructure Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004) |
 | SambaNova Systems | Compiler Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270729004) |
-| SambaNova Systems | AI Performance Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 |  |  | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) |

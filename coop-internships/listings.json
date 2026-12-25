@@ -1,5 +1,229 @@
 [
   {
+    "id": "d6cc9acf-c284-4e4b-9e02-1c45ca2c3932",
+    "company_name": "Investment Company Institute",
+    "company_url": "https://simplify.jobs/c/Investment-Company-Institute",
+    "title": "Software Development & CRM Engineer Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
+    "locations": [
+      "Washington, DC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798215219,
+    "date_updated": 1798215324,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "1ed6161a-ae2a-4f12-91a3-9861c97e8349",
+    "company_name": "Siemens",
+    "company_url": "https://simplify.jobs/c/Siemens",
+    "title": "System Simulation and AI-driven Design Engineer Intern",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763",
+    "locations": [
+      "Remote in USA",
+      "Princeton, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798214998,
+    "date_updated": 1798215166,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$35–$56/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Research",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "f619c168-45fa-4d3a-9a8a-fe4bb7b94244",
+    "company_name": "Great West Casualty Company",
+    "company_url": "https://simplify.jobs/c/Great-West-Casualty-Company",
+    "title": "Systems Developer Intern - IT",
+    "url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106",
+    "locations": [
+      "South Sioux City, NE"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798214821,
+    "date_updated": 1798215014,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "01eff99c-f5e2-4aff-8677-102d318b3d06",
+    "company_name": "Siemens",
+    "company_url": "https://simplify.jobs/c/Siemens",
+    "title": "Software Developer Intern",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804",
+    "locations": [
+      "Burlington, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798214375,
+    "date_updated": 1798214529,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18–$50/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
+  },
+  {
+    "id": "1f6994e4-cfef-43ec-baf8-45318248d228",
+    "company_name": "Siemens",
+    "company_url": "https://simplify.jobs/c/Siemens",
+    "title": "Software Developer Intern",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
+    "locations": [
+      "Burlington, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798214374,
+    "date_updated": 1798214530,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18–$50/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
+  },
+  {
+    "id": "b65fb518-d38c-4205-8ed8-0a3098335bd5",
+    "company_name": "Siemens",
+    "company_url": "https://simplify.jobs/c/Siemens",
+    "title": "Software Development Intern - Lifecycle Collaboration Software",
+    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096",
+    "locations": [
+      "Troy, MI",
+      "Livonia, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798214374,
+    "date_updated": 1798214529,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18–$50/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "7dc87782-d2ba-4e26-87d8-d7c994c518f8",
     "company_name": "Siemens",
     "company_url": "https://simplify.jobs/c/Siemens",
@@ -51371,45 +51595,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "a0d0bb39-5469-44b9-b60c-35ff95656ea4",
-    "company_name": "SambaNova Systems",
-    "company_url": "https://simplify.jobs/c/SambaNova-Systems",
-    "title": "AI Performance Engineer Intern",
-    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004",
-    "locations": [
-      "Austin, TX",
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795624328,
-    "date_updated": 1795650122,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2026"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2026"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
     ]
   },
   {
