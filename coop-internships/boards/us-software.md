@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**767 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 16:21 ET
+**767 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 16:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -372,7 +372,7 @@ Software, data, and AI co-ops and internships in the United States.
 | RLI | Data Scientist Intern | Peoria, IL | Summer 2027 |  | \$22–\$28/hr | 2026-12-15 | [Apply](https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935) |
 | Takeda | Process Data Engineer Intern | Lexington, MA | Summer 2027 | No sponsorship, US work auth | \$46/hr | 2026-12-15 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752) |
 | Takeda | Quality Systems Improvement Intern | Lexington, MA | Summer 2027 | No sponsorship, US work auth | \$46/hr | 2026-12-15 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710) |
-| Takeda | Quality Systems Intern | Lexington, MA | Summer 2027 | No sponsorship, US work auth | \$21–\$46/hr | 2026-12-15 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999) |
+| Takeda | Quality Systems Intern | Lexington, MA | Summer 2027 | No sponsorship, US work auth | \$46/hr | 2026-12-15 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999) |
 | Trimble | Software Product Manager Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$28.32/hr | 2026-12-15 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) |
 | UTA | Data Reporting and Analytics Intern | Salt Lake City, UT |  |  | \$22.86/hr | 2026-12-15 | [Apply](https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820) |
 | Allen Lund Company | Data Integrity Intern | Orlando, FL |  |  |  | 2026-12-15 | [Apply](https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern) |
