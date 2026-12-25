@@ -2,7 +2,7 @@
 
 Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline** is when applications close (blank if the organizer hasn't posted one). Events are removed once applications close or the event starts.
 
-**20 upcoming** · 0 Waterloo · 20 other Canada/US · Updated 2026-12-24 22:11 ET
+**20 upcoming** · 0 Waterloo · 20 other Canada/US · Updated 2026-12-24 22:41 ET
 
 [All boards](../README.md)
 

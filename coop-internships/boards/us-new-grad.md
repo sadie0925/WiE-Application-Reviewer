@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**464 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 22:11 ET
+**463 open** · newest first · removed when closed or after 60 days · Updated 2026-12-24 22:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -300,7 +300,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Milliman | AI Product Engineer | Brookfield, WI, Remote in USA |  | No sponsorship, US work auth | \$41–\$85/hr | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=caa572e4-f514-48c0-80c6-620b7465a91e) |
 | USAble Life | Web Developer 1 or 2 | Remote in USA |  |  | \$30–\$46/hr | 2026-11-20 | [Apply](https://recruiting.ultipro.com/USA1002USAL/JobBoard/003df104-d0d0-4233-8068-07ba35aacc79/OpportunityDetail?opportunityId=1699a66a-9f61-40ed-9973-aa7b91dd0306) |
 | Williams International | Engineer Software/Controls - Rotation | Pontiac, MI |  | US clearance, US citizenship, No sponsorship |  | 2026-11-20 | [Apply](https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=12e9e7e7-6a68-4e25-b4ca-f8da4542e4d0) |
-| 🔥 Apple | Engineer New Grad - Evolve - An Apple Services Rotation Program | Seattle, WA, Cupertino, CA |  |  | \$62–\$108/hr | 2026-11-20 | [Apply](https://jobs.apple.com/en-us/details/200695965) |
 | 🔥 Oracle | Software Engineer New Grad - Oracle Cloud Infrastructure | Nashville, TN |  | Citizen/PR only, No sponsorship, US work auth | \$36–\$71/hr | 2026-11-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824) |
 | Encore | Associate Application Developer | Schiller Park, IL |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=bf6ce5bb-f991-46de-a0cb-50f4f9577ee9) |
 | Daikin Comfort | Data Engineer 1 | Waller, TX |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/goo1038gomn/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=0ed8d9f2-0ee7-4ce3-b41e-34a935f42532) |

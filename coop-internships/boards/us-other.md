@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**226 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 22:11 ET
+**227 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 22:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Grande Cheese Company | Sales Analytics Intern | Fond du Lac, WI |  |  |  | 2026-12-24 | [Apply](https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=a23ae787-1978-4fa4-b5f8-5f05a78fe6cf) |
 | Dedicated Computing | Component Engineering Intern - BOM Change and Lifecycle | Waukesha, WI | Winter/Spring 2027, Summer 2027 | US citizenship, US person |  | 2026-12-24 | [Apply](https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9) |
 | Cummins | Electronic Systems Co-op | Columbus, IN |  | US work auth | \$22.50–\$42.12/hr | 2026-12-24 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383) |
 | Consumers Credit Union | Product Management Intern | Lake Forest, IL | Summer 2027 |  | \$19.50–\$21.50/hr | 2026-12-23 | [Apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) |

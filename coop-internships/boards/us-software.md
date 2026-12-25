@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**654 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 22:11 ET
+**655 open** · newest first · removed when closed or after 30 days · Updated 2026-12-24 22:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Boise Cascade | Data Integration Intern | Boise, ID |  |  | \$20/hr | 2026-12-24 | [Apply](https://recruiting2.ultipro.com/BOI1001BOIS/JobBoard/d37b562e-1487-4cc9-8cc4-d95be5cacd55/OpportunityDetail?opportunityId=d89b2c0c-72f1-4514-be38-7811b328abad) |
 | Airborne Maintenance and Engineering Services | Software Engineer Intern | Wilmington, OH |  |  |  | 2026-12-24 | [Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) |
 | American Trim | Artificial Intelligence Co-op | Sidney, OH |  |  |  | 2026-12-24 | [Apply](https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d) |
 | Kaiser Permanente | Data Analytics Intern | Tustin, CA |  |  |  | 2026-12-24 | [Apply](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655) |
