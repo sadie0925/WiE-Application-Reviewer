@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**673 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 10:41 ET
+**720 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,53 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Siemens | Software Development Intern - EDA | Burlington, MA | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531926) |
+| Siemens | 3D Tech Intern | Huntsville, AL | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532094) |
+| Siemens | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871) |
+| Siemens | Software Development Intern - Simulation and Test Solutions | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531928) |
+| Siemens | AI Software Developer Intern - T&I | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531443) |
+| Siemens | Software Engineer Intern - Product Engineering Software | Costa Mesa, CA | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532917) |
+| Shape Corp | Computer Science Engineer Intern | Grand Haven, MI | Summer 2027 |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500) |
+| Shape Corp | Digital Transformation Engineer Intern | Grand Haven, MI | Summer 2027 |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900) |
+| Hendrickson | Machine Learning Co-op | Canton, OH | Summer 2027 |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106) |
+| Hendrickson | Machine Learning Co-op | Canton, OH | Fall 2027 |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001228579406) |
+| Hendrickson | Machine Learning Co-op - Spring 2027 | Canton, OH | Winter/Spring 2027 |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001226973406) |
+| Hendrickson | Artificial Intelligence Engineering Intern Co-op | Woodridge, IL |  |  | \$21–\$25/hr | 2026-12-25 | [Apply](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906) |
+| Hendrickson | Marketing Data Analytics Intern | Canton, OH | Winter/Spring 2027 |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001239970506) |
+| PennEngineering | AI & Data Intern | Danboro, PA, United States | Summer 2027 |  | \$22/hr | 2026-12-25 | [Apply](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406) |
+| IBM | Hardware and Systems Developer Intern | Austin, TX | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110) |
+| IBM | Quantum Data Scientist Intern | Yorktown Heights, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776) |
+| IBM | Power Firmware Developer Intern | Austin, TX, Rochester, MN | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788) |
+| IBM | Data Engineer Intern - Data Services | Baton Rouge, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824) |
+| IBM | AI Foundations Research Co-op | Yorktown Heights, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632) |
+| IBM | Quantum Control Distributed Runtime Intern | Cambridge, MA, Yorktown Heights, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145) |
+| IBM | Application Developer Intern | Buffalo, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797) |
+| IBM | AI Software Engineer Intern | San Jose, CA, Durham, NC (+1) | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214) |
+| IBM | AI Foundations Research Intern - Software Engineer | Cambridge, MA, San Jose, CA (+1) | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307) |
+| IBM | Quantum Algorithms and Quantum Machine Learning Intern | Chicago, IL | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433) |
+| IBM | Quantum Error Correction Theory Intern | Yorktown Heights, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910) |
+| IBM | Application Developer Intern - Oracle | Baton Rouge, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815) |
+| IBM | Hardware Developer Intern - Supply Chain | Rochester, NY, Poughkeepsie, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135) |
+| IBM | Data Engineer Intern - AI & Analytics | Baton Rouge, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818) |
+| IBM | Back End Developer Intern | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137095) |
+| IBM | AI Foundations Research Intern - Research Scientist | Cambridge, MA, San Jose, CA (+1) | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827) |
+| IBM | Back End Developer Intern | Poughkeepsie, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876) |
+| IBM | Hardware Developer Intern | Austin, TX | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094) |
+| IBM | Software Developer Intern | Austin, TX, San Jose, CA (+2) | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497) |
+| IBM | Back End Developer Intern | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137106) |
+| IBM | Back End Developer Intern | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137086) |
+| IBM | Application Developer Intern - Oracle | Baton Rouge, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790) |
+| IBM | Data Engineer Intern - AI & Analytics | Monroe, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628) |
+| IBM | Research Intern - AI and Quantum Algorithms for Optimization | Yorktown Heights, NY | Winter/Spring 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434) |
+| IBM | Microarchitecture / Software Intern - AI Accelerators Research | Yorktown Heights, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416) |
+| Siemens | Software Developer Intern - Lifecycle Collaboration Software | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531442) |
+| Siemens | Software Development Intern - LCS | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/526187) |
+| Siemens | Software Development Intern - LCS | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532095) |
+| Southern First Bank | Development/Programming Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321) |
+| Southern First Bank | Information Technology Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783) |
+| iA | Data Analyst Intern | Binghamton, NY | Summer 2027 | No sponsorship, US work auth | \$18–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1) |
+| iA | Software Data Engineer Intern | Indianapolis, IN | Summer 2027 | No sponsorship, US work auth | \$18–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1) |
+| iA | Software Development Engineer Intern | Binghamton, NY | Summer 2027 | No sponsorship, US work auth | \$18–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1) |
 | LG Energy Solution Vertech | BESS Analyst Co-op | Westborough, MA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855906070_1&requisitionId=9201855906070_1) |
 | LG Energy Solution Vertech | Fleet Performance Co-op | Westborough, MA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855928831_1&requisitionId=9201855928831_1) |
 | LG Energy Solution Vertech | Data Quality Co-op | Westborough, MA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855994081_1&requisitionId=9201855994081_1) |

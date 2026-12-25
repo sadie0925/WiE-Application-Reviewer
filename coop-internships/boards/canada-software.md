@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**151 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 10:41 ET
+**162 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,17 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Ipsos | Research Analyst Co-op - Channel Performance | Toronto, ON, Canada |  |  | CA\$25/hr | 2026-12-25 | [Apply](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) |
+| IBM | Applied AI Specialist Intern - Front-End Development | Bedford, NS, Canada | Winter/Spring 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056) |
+| IBM | Application Developer Intern - Contact Centre Solutions | Bedford, NS, Canada | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354) |
+| IBM | Data Services Developer Intern | Toronto, ON, Canada | Winter/Spring 2027 | Canada work auth |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465) |
+| IBM | Microsoft Agentic AI Engineer Intern | Toronto, ON, Canada | Summer 2027 | Canada work auth |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595) |
+| IBM | Intern Applied AI Specialist - Cloud Full Stack Development | Bedford, NS, Canada | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960) |
+| IBM | Customer Experience Developer Intern | Toronto, ON, Canada | Summer 2027 | Canada work auth |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) |
+| IBM | Data Services Consultant Intern | Toronto, ON, Canada | Summer 2027 | Canada work auth |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) |
+| IBM | Federal Software Engineer Intern - Software Engineering | Ottawa, ON, Canada | Summer 2027 | US clearance, Canada work auth |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) |
+| IBM | AI & Automation Data Scientist Intern | Toronto, ON, Canada | Summer 2027 | Canada work auth |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) |
+| IBM | Application Modernization Developer Intern | Montreal, QC, Canada, Toronto, ON, Canada | Summer 2027 | US work auth |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) |
 | Township of Springwater | Student – Information Technology/GIS Intern | Minesing, ON, Canada | Summer 2027 |  | CA\$21.33/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) |
 | Co-operators | Full-Stack Developer Co-op | Kitchener, ON, Canada |  | Canada work auth | CA\$23–CA\$27/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) |
 | Type One Energy | Computational Physicist Intern | Vancouver, BC, Canada | Summer 2027 | US work auth | CA\$25–CA\$35/hr | 2026-12-24 | [Apply](https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554) |

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**37 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 10:41 ET
+**46 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 11:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,15 @@ Software engineering new-grad and entry-level roles in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| IBM | Associate Application Developer - Application Modernization | Calgary, AB, Canada |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148090) |
+| IBM | Programmer Analyst | Bromont, QC, Canada |  | US person, Canadian citizen/PR |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=140477) |
+| IBM | Associate Application Developer - Contact Centre Solutions | Bedford, NS, Canada |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146956) |
+| IBM | Associate Application Developer - Java and Web Technologies | Bedford, NS, Canada |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148053) |
+| IBM | Associate Data Engineer - Data Integration | Calgary, AB, Canada |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148099) |
+| IBM | Associate Applied AI Specialist - Cloud Full Stack Development | Calgary, AB, Canada, Bedford, NS, Canada |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=150444) |
+| IBM | Associate Applied AI Specialist - Front-End Development | Calgary, AB, Canada, Bedford, NS, Canada |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=150442) |
+| IBM | Associate Application Developer - Hybrid Cloud | Bedford, NS, Canada |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148050) |
+| IBM | Microsoft Agentic AI Engineer Associate | Toronto, ON, Canada |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148597) |
 | 🔥 Electronic Arts | Software Engineer Academy | Vancouver, BC, Canada |  | Canada work auth | CA\$42–CA\$57/hr | 2026-12-24 | [Apply](https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-EA-SPORTS-Academy/216981) |
 | 🔥 TD Bank | Engineer 2 - Enterprise Metadata Platforms & Integration | Toronto, ON, Canada |  |  | CA\$39–CA\$55/hr | 2026-12-21 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Engineer-II---Enterprise-Metadata-Platforms---Integration_R_1528668) |
 | 🔥 Amazon | Software Development Engineer – Early Career - Robotics | Toronto, ON, Canada |  |  | CA\$57/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) |
