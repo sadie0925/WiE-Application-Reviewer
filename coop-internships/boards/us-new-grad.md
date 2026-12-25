@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**495 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 15:11 ET
+**503 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,13 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Sterling Computers | Backend ML Engineer | North Sioux City, SD |  | US clearance |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da76a366-c959-4b2c-a12e-7c294e0c1658&jobId=9201451717624_1&requisitionId=9201451717624_1) |
+| 🔥 Lockheed Martin | Sustainment Engineer | Owego, NY |  | US citizenship, No sponsorship | \$34–\$63/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996476188280) |
+| 🔥 Lockheed Martin | DevSecOps Software Engineer - RMS Core | Mt Laurel Township, NJ |  | US clearance, US citizenship, No sponsorship | \$36–\$69/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996476521323) |
+| 🔥 Areté Associates | Software Engineer - Scientific Computing | Falls Church, VA |  | US clearance, US citizenship, No sponsorship | \$43–\$79/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079639196_1&requisitionId=9201079639196_1) |
+| 🔥 Areté Associates | Software Engineer - Scientific Computing | Northridge, LA |  | US clearance, US citizenship, No sponsorship | \$43–\$79/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201078586948_1&requisitionId=9201078586948_1) |
+| 🔥 Lockheed Martin | A/AI Machine Learning Engineer - Enterprise Business Services | Fort Worth, TX |  |  | \$44–\$81/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477966218) |
+| 🔥 Lockheed Martin | Embedded Software Engineer Associate | Grand Prairie, TX |  | US clearance, US citizenship, No sponsorship | \$32–\$60/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478151819) |
 | 🔥 Lockheed Martin | Software Engineer - RMS Core | Orlando, FL |  | US clearance, US citizenship, No sponsorship | \$39–\$72/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477956490) |
 | 🔥 Lockheed Martin | Software Engineer - Modeling & Simulation, RMS Core | Mt Laurel Township, NJ |  | US clearance, US citizenship, No sponsorship | \$36–\$69/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478247901) |
 | 🔥 Lockheed Martin | Software Engineer – Early Career - Space | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$32–\$60/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413305) |
@@ -291,6 +298,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Scout AI | Software Engineer New Grad - Agent Harnessing | Sunnyvale, CA |  | US clearance, No sponsorship, US work auth | \$65–\$91/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true) |
 | Varsity Brands | Full Stack Developer | Farmers Branch, TX, Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://careers.varsitybrands.com/global/en/job/JR114516) |
 | TOGA Technology | Junior AI Engineer | Naperville, IL |  |  | \$24–\$31/hr | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697285) |
+| JANSON | Junior Data Analyst/Developer | Killeen, TX |  | US clearance, US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3920699) |
 | 🔥 Amazon | Software Developer Engineer | San Jose, CA |  |  |  | 2026-11-30 | [Apply](https://amazon.jobs/en/jobs/10616800/software-dev-engineer) |
 | 🔥 Booz Allen | Software Engineer | Rome, NY |  | US clearance | \$25–\$52/hr | 2026-11-29 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410) |
 | 🔥 Eide Bailly | AI Engineer | Remote in USA |  | No sponsorship, US work auth | \$43–\$60/hr | 2026-11-29 | [Apply](https://eb-eidebailly.icims.com/jobs/10092/job?mobile=true&needsRedirect=false) |

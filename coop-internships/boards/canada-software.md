@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**165 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 15:11 ET
+**173 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,14 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Deloitte | Praticien en ingénierie Intern - Eai&D, Ingénierie | Montreal, QC, Canada, Toronto, ON, Canada | Summer 2027 | Canada work auth | CA\$17–CA\$38/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) |
+| Deloitte | Tech & Transformation Co-op/Intern - Engineering | Montreal, QC, Canada, Toronto, ON, Canada | Winter/Spring 2027 | US work auth, Canada work auth | CA\$17–CA\$38/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors) |
+| Deloitte | Tech & Transformation Intern - AI & Data-Data Modernization & Migration | Montreal, QC, Canada | Summer 2027 | Canada work auth | CA\$17–CA\$38/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors) |
+| Deloitte | Technology and Transformation Intern - AI and Data, Data Modernization and Migration | Montreal, QC, Canada | Summer 2027 | Canada work auth | CA\$17–CA\$38/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors) |
+| Deloitte | Analyst Intern - Analytic Insights | Toronto, ON, Canada | Summer 2027 |  | CA\$23–CA\$35/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors) |
+| Deloitte | Analyst Intern - Regulatory & Compliance Data & Technology Enablement | Toronto, ON, Canada | Summer 2027 |  | CA\$23–CA\$35/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors) |
+| Deloitte | Analyst Intern - Financial Engineering & Modeling | Toronto, ON, Canada | Summer 2027 |  | CA\$23–CA\$35/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors) |
+| Deloitte | Software Engineer Intern - Innovation CoE | Toronto, ON, Canada |  |  | CA\$23–CA\$35/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Software-Engineering,-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/?ats=successfactors) |
 | Autodesk | Software Developer Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-25 | [Apply](https://autodesk.eightfold.ai/careers/job/1443153772173) |
 | Autodesk | Software Developer Intern - Time Tracking | Montreal, QC, Canada | Summer 2027 |  |  | 2026-12-25 | [Apply](https://autodesk.eightfold.ai/careers/job/1443154567435) |
 | Autodesk | Cloud Developer Intern - Time Tracking | Montreal, QC, Canada | Summer 2027 |  |  | 2026-12-25 | [Apply](https://autodesk.eightfold.ai/careers/job/1443154510155) |

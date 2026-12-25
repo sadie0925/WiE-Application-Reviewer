@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**759 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 15:11 ET
+**768 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,14 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| SMS group | Systems Engineering Co-op Intern | Pittsburgh, PA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201056207466_58&requisitionId=9201056207466_58) |
+| SMS group | Software Developer Intern | Pittsburgh, PA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201077083372_131&requisitionId=9201077083372_131) |
+| SMS group | Engineering Intern | East Pittsburgh, PA | Winter/Spring 2027 |  | \$18–\$22/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184) |
+| Areté Associates | Scientific Computing Intern | Northridge, LA |  | US clearance, US citizenship, No sponsorship | \$30–\$35/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079646533_1&requisitionId=9201079646533_1) |
+| Areté Associates | Physics and Scientific Computing Intern - Math | Northridge, LA |  | US clearance, US citizenship, No sponsorship | \$30–\$35/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201091522967_126&requisitionId=9201091522967_126) |
+| Areté Associates | Science & Software Development Intern | Falls Church, VA |  | US clearance, US citizenship, No sponsorship | \$30–\$35/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201093101124_368&requisitionId=9201093101124_368) |
+| Randa Apparel & Accessories | Data Analyst Intern | Farmers Branch, TX | Summer 2027 |  | \$20/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1) |
+| Randa Apparel & Accessories | IT Product/Project Management Intern | Rosemont, IL | Summer 2027 |  | \$20/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1) |
 | Lockheed Martin | Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services | Fort Worth, TX |  |  | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477363194) |
 | Lockheed Martin | Software Engineer Intern | Archbald, PA |  | US citizenship, No sponsorship | \$24.37–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478257928) |
 | Lockheed Martin | Software Engineer Intern - Simulation, RMS Core | Orlando, FL | Summer 2027 | US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478289395) |
@@ -621,6 +629,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Ralliant | Software Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-04 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383) |
 | Advanced Energy | Firmware Engineer Intern | Fort Collins, CO | Winter/Spring 2027 |  | \$26–\$36/hr | 2026-12-04 | [Apply](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors) |
 | Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-04 | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) |
+| IMG Academy | Research and Insights Intern - Summer 2027 | Bradenton, FL | Summer 2027 |  |  | 2026-12-04 | [Apply](https://jobs.dayforcehcm.com/en-US/imgacademy/imgacademycorporatecareers/jobs/10799) |
 | 🔥 Tesla | Software Engineer Intern - Robotaxi | Austin, TX | Summer 2027 |  |  | 2026-12-03 | [Apply](https://www.tesla.com/careers/search/job/291830) |
 | Applied Materials | Product Line Management Intern | Santa Clara, CA | Summer 2027 |  |  | 2026-12-03 | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872) |
 | Bloom Nutrition | Influencer Marketing Data Analyst Intern | Austin, TX | Winter/Spring 2027 |  |  | 2026-12-03 | [Apply](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429) |

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**45 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 15:11 ET
+**47 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 15:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software engineering new-grad and entry-level roles in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Deloitte | Engineering New Grad - EAI&D | Montreal, QC, Canada, Toronto, ON, Canada (+1) |  | Canada work auth | CA\$31–CA\$59/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-1-ON-M5H-0A9/1455672200/?ats=successfactors) |
+| 🔥 Deloitte | Tech & Transformation New Grad - Engineering | Montreal, QC, Canada, Toronto, ON, Canada (+1) |  | Canada work auth | CA\$31–CA\$59/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Tech-&-Transformation-Engineering-New-Grad-2027-Multiple-Locations-ON-M5H-0A9/1455672100/?ats=successfactors) |
 | IBM | Associate Application Developer - Application Modernization | Calgary, AB, Canada |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148090) |
 | IBM | Programmer Analyst | Bromont, QC, Canada |  | US person, Canadian citizen/PR |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=140477) |
 | IBM | Associate Application Developer - Contact Centre Solutions | Bedford, NS, Canada |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146956) |
