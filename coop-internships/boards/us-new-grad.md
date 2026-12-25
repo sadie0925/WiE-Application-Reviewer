@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**462 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 06:41 ET
+**461 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 07:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -36,7 +36,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Frost | Software Engineer 1 - Financial Crimes | Houston, TX, Austin, TX (+3) |  |  |  | 2026-12-22 | [Apply](https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568) |
 | Genuine Parts Company | Software Engineer 1 | Birmingham, AL |  |  |  | 2026-12-22 | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860) |
 | GreatAmerica Financial Services | Software Engineer 1 | Cedar Rapids, IA |  | No sponsorship, US work auth |  | 2026-12-22 | [Apply](https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1) |
-| 🔥 Intel | GPU Software Development Engineer | Folsom, CA |  | No sponsorship | \$46–\$65/hr | 2026-12-22 | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324) |
 | 🔥 Walmart | Software Engineer 2 | Bentonville, AR |  |  | \$43–\$87/hr | 2026-12-22 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2) |
 | Zendrop | AI-First Fullstack Developer – Early Career | West Palm Beach, FL |  | No sponsorship, US work auth |  | 2026-12-22 | [Apply](https://zendrop.bamboohr.com/careers/53/) |
 | Tangram Flex | Software Engineer 1 | Dayton, OH |  | US clearance, US citizenship, No sponsorship |  | 2026-12-22 | [Apply](https://tangramflex.bamboohr.com/careers/157/) |
