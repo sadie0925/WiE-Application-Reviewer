@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**149 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 06:11 ET
+**151 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Township of Springwater | Student – Information Technology/GIS Intern | Minesing, ON, Canada | Summer 2027 |  | CA\$21.33/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad) |
+| Co-operators | Full-Stack Developer Co-op | Kitchener, ON, Canada |  | Canada work auth | CA\$23–CA\$27/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) |
 | Type One Energy | Computational Physicist Intern | Vancouver, BC, Canada | Summer 2027 | US work auth | CA\$25–CA\$35/hr | 2026-12-24 | [Apply](https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554) |
 | SOTI | Software Developer Intern - Devops | Mississauga, ON, Canada | Winter/Spring 2027 |  | CA\$26.44/hr | 2026-12-23 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1) |
 | Kepler Communications | Guidance, Navigation and Control Software Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$29.75–CA\$39/hr | 2026-12-23 | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) |

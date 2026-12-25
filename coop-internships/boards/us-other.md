@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**225 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 06:11 ET
+**227 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Kent Worldwide | Marketing Analyst Intern | Muscatine, IA |  |  |  | 2026-12-25 | [Apply](https://recruiting2.ultipro.com/KEN1011KENT/JobBoard/9cc00c26-1724-449e-bdd0-990d4bc3ccb5/OpportunityDetail?opportunityId=c0f650d8-6a17-4aa5-b397-95090f5f7c71) |
+| Stanford University | Cryogenic Electronics Intern | Menlo Park, CA |  |  |  | 2026-12-25 | [Apply](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201974) |
 | Grande Cheese Company | Sales Analytics Intern | Fond du Lac, WI |  |  |  | 2026-12-24 | [Apply](https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=a23ae787-1978-4fa4-b5f8-5f05a78fe6cf) |
 | Dedicated Computing | Component Engineering Intern - BOM Change and Lifecycle | Waukesha, WI | Winter/Spring 2027, Summer 2027 | US citizenship, US person |  | 2026-12-24 | [Apply](https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9) |
 | Cummins | Electronic Systems Co-op | Columbus, IN |  | US work auth | \$22.50–\$42.12/hr | 2026-12-24 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383) |
