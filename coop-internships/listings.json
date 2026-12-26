@@ -1,5 +1,37 @@
 [
   {
+    "id": "9a10f16a-86cd-427c-8c7e-c0bdbb888024",
+    "company_name": "Atlas Oil",
+    "company_url": "https://simplify.jobs/c/Atlas-Oil",
+    "title": "AI Projects Intern",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934",
+    "locations": [
+      "Houston, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798254038,
+    "date_updated": 1798254187,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
     "id": "2fb79678-872e-4c7c-99e1-ab7d681eff2e",
     "company_name": "Municipality of Chatham-Kent",
     "company_url": "https://simplify.jobs/c/Municipality-Of-Chatham-Kent",
