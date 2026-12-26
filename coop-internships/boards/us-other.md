@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**242 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 01:41 ET
+**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 02:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -71,7 +71,6 @@ Other co-ops and internships in the United States (not software).
 | Revolution Medicines | R&D Information Operations Intern - Research Informatics | Redwood City, CA | Summer 2027 |  | \$32–\$39/hr | 2026-12-18 | [Apply](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
 | 🔥 DensityAI | Technical Intern | Mountain View, CA | Fall 2027, Summer 2027 | US person, US work auth | \$59–\$60/hr | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/densityai/jobs/4435621009) |
 | 🔥 Rubrik | Product Management Intern - Identity Resilience | Palo Alto, CA | Summer 2027 |  | \$60–\$67/hr | 2026-12-18 | [Apply](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
-| Synopsys | S&A Mechanical Intern | Canonsburg, PA | Summer 2027 |  | \$27–\$33/hr | 2026-12-18 | [Apply](https://synopsys.avature.net/careers/JobDetail/20122) |
 | Infleqtion | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL (+1) | Summer 2027 |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/08C5925B21/apply) |
 | Infleqtion | QGG Intern | Louisville, KY | Summer 2027 |  | \$25–\$35/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/7AB448C2A1/apply) |
 | Barracuda Networks | Marketing Data Intern | Campbell, CA | Summer 2027 | No sponsorship, US work auth | \$25–\$36/hr | 2026-12-17 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false) |
