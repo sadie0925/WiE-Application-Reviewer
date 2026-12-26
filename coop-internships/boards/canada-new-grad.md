@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**47 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 08:52 ET
+**47 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 09:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -55,5 +55,5 @@ Software engineering new-grad and entry-level roles in Canada.
 | Valsoft | AI Software Developer - Research & Development | Montreal, QC, Canada |  |  |  | 2026-11-11 | [Apply](https://apply.workable.com/valsoft-corp/j/EE42775BE3/apply) |
 | 🔥 Amazon | Software Developer Engineer | Toronto, ON, Canada |  |  | CA\$57/hr | 2026-11-11 | [Apply](https://amazon.jobs/en/jobs/10589122/software-dev-engineer) |
 | Valsoft | AI Engineer 1 | Montreal, QC, Canada |  |  |  | 2026-11-06 | [Apply](https://apply.workable.com/valsoft-corp/j/D0C585CAB5/apply) |
-| Qualcomm | AI and DSP Applications Software Engineer - Machine Learning Engineering | Markham, ON, Canada |  |  |  | 2026-11-06 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722003218) |
+| 🔥 Qualcomm | AI and DSP Applications Software Engineer - Machine Learning Engineering | Markham, ON, Canada |  |  | CA\$50–CA\$74/hr | 2026-11-06 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722003218) |
 | DraftKings | Software Engineer | Remote in Canada |  |  |  | 2026-10-29 | [Apply](https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Remote---Canada/Software-Engineer--December-2026-Grads-_JR15324-1) |
