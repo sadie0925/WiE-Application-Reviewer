@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**894 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 14:32 ET
+**903 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 14:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Air Transport Services Group | Talent Acquisition Systems and Analytics Intern | Wilmington, OH | Summer 2027 |  |  | 2026-12-26 | [Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4) |
+| Air Transport Services Group | ATG Intern Enterprise Data Analytics | Wilmington, OH |  |  |  | 2026-12-26 | [Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65) |
+| Air Transport Services Group | Data Analytics AI Intern | Wilmington, OH |  |  |  | 2026-12-26 | [Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685) |
 | STMicroelectronics | Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer | Santa Clara, CA |  |  | \$32–\$43/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173607734) |
 | STMicroelectronics | Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development | Carmel, IN | Summer 2027 |  | \$30–\$41/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637171891598) |
 | STMicroelectronics | Software Algorithm/Embedded Intern - Algorithm Developer Engineer | Santa Clara, CA | Winter/Spring 2027 |  | \$32–\$43/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723239) |
@@ -426,6 +429,7 @@ Software, data, and AI co-ops and internships in the United States.
 | MillerKnoll | AI Solutions Engineering Intern | Holland, MI | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2) |
 | MillerKnoll | Product Data Intern | Holland, MI | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
 | Proofpoint | Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) |
+| Publishers Circulation Fulfillment | IT Intern - Software Development | Remote in USA | Summer 2027 | No sponsorship | \$18–\$20/hr | 2026-12-17 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) |
 | Santander | Data & Analytics Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) |
 | SIDEARM Sports | Partner Intelligence Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680) |
 | Sunoco | Data Analytics Intern | Dallas, TX |  | US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1) |
@@ -480,6 +484,7 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Meta | Robotics Intern | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-12-16 | [Apply](https://www.metacareers.com/jobs/1019098644606906) |
 | CareSource | AI Healthcare Operations Intern | Remote in USA | Summer 2027 |  | \$20–\$32/hr | 2026-12-16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | Keysight Technologies | Application Engineer Intern | Santa Rosa, CA |  | No sponsorship | \$32.03–\$34.49/hr | 2026-12-16 | [Apply](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) |
+| Merced County | Geographic Information Systems (GIS) Intern | Merced, CA |  |  | \$16.90–\$23/hr | 2026-12-16 | [Apply](https://www.governmentjobs.com/careers/merced/jobs/5583123-0) |
 | 🔥 Intuitive Surgical | Manufacturing Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  | \$37–\$58/hr | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
 | WPS Health Solutions | Data Analyst Intern | Madison, WI | Summer 2027 |  | \$23/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
 | Airbus | Data Analyst Intern - Support & Services | Grand Prairie, TX | Winter/Spring 2027 | US citizenship, US person |  | 2026-12-15 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376) |
@@ -569,6 +574,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Tampa International Forest Products | AI & Business Systems Development Intern | Tampa, FL |  |  |  | 2026-12-14 | [Apply](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) |
 | Medpace | Data Engineer Intern | Cincinnati, OH | Summer 2027 |  |  | 2026-12-14 | [Apply](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us) |
 | Johns Hopkins Applied Physics Laboratory | Quantum Computing Research Intern | Laurel, MD | Summer 2027 | US citizenship, No sponsorship | \$22.60–\$47.95/hr | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us) |
+| City of Altamonte Springs | Geographical Information System Intern | Altamonte Springs, FL |  |  | \$15/hr | 2026-12-14 | [Apply](https://www.governmentjobs.com/careers/altamontespringsfl/jobs/5578691-0) |
 | Airbus | Engineering Applications Developer Intern | Wichita, KS |  | No sponsorship, US work auth |  | 2026-12-13 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) |
 | Bloom Energy | Procurement Data Analyst Intern | San Jose, CA | Fall 2027, Winter/Spring 2027, Summer 2027, Winter/Spring 2028, Summer 2028 | No sponsorship | \$36–\$39/hr | 2026-12-13 | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) |
 | Constellation Brands | Engineering Intern | San Antonio, TX |  |  | \$22–\$28/hr | 2026-12-13 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686) |
@@ -709,6 +715,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel Township, NJ, Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$28–\$34/hr | 2026-12-08 | [Apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) |
 | Medpace | Software Development Co-op | Cincinnati, OH | Summer 2027 |  |  | 2026-12-08 | [Apply](https://careers.medpace.com/jobs/14082?icims=1&lang=en-us) |
 | Interactive Brokers | Marketing Data Analytics and Automation Intern | Greenwich, CT |  |  |  | 2026-12-08 | [Apply](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025) |
+| City of Sheboygan | GIS Intern | Sheboygan, WI | Winter/Spring 2027 |  | \$16/hr | 2026-12-08 | [Apply](https://www.governmentjobs.com/careers/sheboyganwi/jobs/5573415-0) |
 | 🔥 Samsung | Generative AI Software Engineer Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
 | 🔥 ByteDance | Software Engineer Intern - Infrastructure Distributed Storage | San Jose, CA |  |  | \$45/hr | 2026-12-07 | [Apply](https://jobs.bytedance.com/en/position/7714139341548554501/detail) |
 | ASML | Proto Operations Engineer Intern | Wilton, CT | Summer 2027 | US work auth | \$18–\$48/hr | 2026-12-07 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449) |
@@ -814,6 +821,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Denver, CO | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Philadelphia, PA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Charlotte, NC | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
+| City of Saint Paul | GIS Engineering Intern | St Paul, MN | Winter/Spring 2027, Summer 2027 |  | \$20/hr | 2026-12-02 | [Apply](https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0) |
 | State of Iowa | Data Analytics and Visualization Intern | Des Moines, IA |  | US work auth | \$8–\$26/hr | 2026-12-02 | [Apply](https://www.governmentjobs.com/careers/iowa/jobs/5567242-0) |
 | Ameren | Application Development Co-op | St. Louis, MO | Fall 2027 |  | \$21–\$30/hr | 2026-12-01 | [Apply](https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Application-Development-Co-Op_034623-1) |
 | Arkansas Blue Cross | Data Integration Developer Intern | Little Rock, AR | Summer 2027 |  | \$16–\$18/hr | 2026-12-01 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897) |
@@ -864,6 +872,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Constellation Brands | Data Governance Intern | Rochester, NY, Chicago, IL |  |  | \$19–\$32/hr | 2026-11-30 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Governance_R-41818) |
 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA |  | US person, US work auth | \$25–\$30/hr | 2026-11-30 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
 | Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern | Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) |
+| Girl Scouts of Eastern Missouri | Data Quality Intern | St. Louis, MO | Summer 2027 |  | \$15/hr | 2026-11-30 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679) |
 | RaceTrac | Compliance Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169) |
 | RaceTrac | Data Science Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1) |
 | RaceTrac | Enterprise Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040) |

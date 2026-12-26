@@ -1,5 +1,108 @@
 [
   {
+    "id": "6793172d-cf1d-4d1c-85f5-70e5ead95627",
+    "company_name": "Air Transport Services Group",
+    "company_url": "https://simplify.jobs/c/Air-Transport-Services-Group",
+    "title": "Talent Acquisition Systems and Analytics Intern",
+    "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4",
+    "locations": [
+      "Wilmington, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798312891,
+    "date_updated": 1798313056,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "4628bc2c-19c2-4706-858f-41486dd766ae",
+    "company_name": "Air Transport Services Group",
+    "company_url": "https://simplify.jobs/c/Air-Transport-Services-Group",
+    "title": "ATG Intern Enterprise Data Analytics",
+    "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65",
+    "locations": [
+      "Wilmington, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798312890,
+    "date_updated": 1798313055,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "c820963b-618b-4785-8635-03cfcf183dda",
+    "company_name": "Air Transport Services Group",
+    "company_url": "https://simplify.jobs/c/Air-Transport-Services-Group",
+    "title": "Data Analytics AI Intern",
+    "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685",
+    "locations": [
+      "Wilmington, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798312889,
+    "date_updated": 1798313051,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "24628a89-896b-44a0-9b5e-9436ffe5e0b0",
     "company_name": "Simon-Kucher",
     "company_url": "https://simplify.jobs/c/Simon-Kucher",
@@ -28073,6 +28176,39 @@
     ]
   },
   {
+    "id": "6f069745-31e1-45f2-af36-bde65c0a7d96",
+    "company_name": "Publishers Circulation Fulfillment",
+    "company_url": "https://simplify.jobs/c/Publishers-Circulation-Fulfillment",
+    "title": "IT Intern - Software Development",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797552000,
+    "date_updated": 1798312896,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18–$20/hr",
+    "detail_auth": [],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "6ab9c691-df98-492d-b870-9a8fc509bcaf",
     "company_name": "Q2",
     "company_url": "https://simplify.jobs/c/Q2Software",
@@ -31679,6 +31815,40 @@
     "functions": [
       "Desktop Application Development",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "848e7c6f-70b0-4790-99d5-70a9fc9c5649",
+    "company_name": "Merced County",
+    "company_url": "https://simplify.jobs/c/Merced-County",
+    "title": "Geographic Information Systems (GIS) Intern",
+    "url": "https://www.governmentjobs.com/careers/merced/jobs/5583123-0",
+    "locations": [
+      "Merced, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797408000,
+    "date_updated": 1798312370,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$16.90–$23/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
     ]
   },
   {
@@ -38832,6 +39002,38 @@
     "functions": [
       "Product Management",
       "Product"
+    ]
+  },
+  {
+    "id": "39c4ce43-3620-40a8-bb35-37534b438e3d",
+    "company_name": "City of Altamonte Springs",
+    "company_url": "https://simplify.jobs/c/City-Of-Altamonte-Springs",
+    "title": "Geographical Information System Intern",
+    "url": "https://www.governmentjobs.com/careers/altamontespringsfl/jobs/5578691-0",
+    "locations": [
+      "Altamonte Springs, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797224400,
+    "date_updated": 1798313250,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$15/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
     ]
   },
   {
@@ -49751,6 +49953,41 @@
     ]
   },
   {
+    "id": "10063b99-41b9-490b-884e-d306b0ef0e04",
+    "company_name": "City of Sheboygan",
+    "company_url": "https://simplify.jobs/c/City-Of-Sheboygan",
+    "title": "GIS Intern",
+    "url": "https://www.governmentjobs.com/careers/sheboyganwi/jobs/5573415-0",
+    "locations": [
+      "Sheboygan, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796709600,
+    "date_updated": 1798312681,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$16/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "d2cf16d4-8893-4e05-b6d4-ae77f87d1900",
     "company_name": "Samsung",
     "company_url": "https://simplify.jobs/c/Samsung",
@@ -57190,6 +57427,42 @@
     ]
   },
   {
+    "id": "a63a3a7d-47ef-4e36-9d51-def99541d2d8",
+    "company_name": "City of Saint Paul",
+    "company_url": "https://simplify.jobs/c/City-Of-Saint-Paul",
+    "title": "GIS Engineering Intern",
+    "url": "https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0",
+    "locations": [
+      "St Paul, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796191200,
+    "date_updated": 1798312508,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Winter 2027",
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027",
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "98d22a7f-3327-448f-97eb-c8122d194e22",
     "company_name": "State of Iowa",
     "company_url": "https://simplify.jobs/c/State-Of-Iowa",
@@ -60257,6 +60530,44 @@
     "detail_desc_terms": "",
     "functions": [
       "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "27f9cafa-fd7e-4bf3-8e18-89e521afb709",
+    "company_name": "Girl Scouts of Eastern Missouri",
+    "company_url": "https://simplify.jobs/c/Girl-Scouts-Of-Eastern-Missouri",
+    "title": "Data Quality Intern",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796083200,
+    "date_updated": 1798313235,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "Associate's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$15/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
       "Data & Analytics"
     ]
   },
