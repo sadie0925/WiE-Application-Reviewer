@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**847 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 09:02 ET
+**864 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 10:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,23 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Teradyne | AI Engineer Intern | North Reading, MA | Winter/Spring 2027 | No sponsorship | \$25.50–\$47/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors) |
+| Electronic Theatre Controls (ETC) | Software Engineer Intern | Middleton, WI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply) |
+| Mitsubishi Electric Research Laboratories | Multi-Modal Sensing and Understanding Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/5b5a8899-71d5-adab-fbe4-0ef527e247f9/apply) |
+| Mitsubishi Electric Research Laboratories | Anomaly Localization for Industrial Inspection Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/8a5a17ba-e5d8-c75a-018c-127369b6a9ed/apply) |
+| Mitsubishi Electric Research Laboratories | Audio Research Intern - Multiple Teams | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/8b60e0da-438a-580f-0975-4bb5524bdbcf/apply) |
+| Mitsubishi Electric Research Laboratories | Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply) |
+| Mitsubishi Electric Research Laboratories | Embodied AI & Humanoid Robotics Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply) |
+| Mitsubishi Electric Research Laboratories | Human-Robot Interaction Based on Multimodal Scene Understanding Intern | Cambridge, MA | Fall 2027, Summer 2027, Winter/Spring 2028 | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply) |
+| Mitsubishi Electric Research Laboratories | Multimodal Algorithmic Reasoning Intern | Cambridge, MA |  | US work auth |  | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/f9569200-1b1b-fae1-dd3d-beab1b4ec3f9/apply) |
+| Mitsubishi Electric Research Laboratories | Neural Spatial Audio Processing Intern | Cambridge, MA | Winter/Spring 2027 | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/9923d124-595e-12fb-1beb-c553ed993857/apply) |
+| Mitsubishi Electric Research Laboratories | Radar/Sensor Reasoning Models Intern | Cambridge, MA | Summer 2027 | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply) |
+| Mitsubishi Electric Research Laboratories | Embodied Multi-Agent Cooperation Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/ecf84154-27c2-5e85-2619-24ac7a5093db/apply) |
+| Mitsubishi Electric Research Laboratories | Multimodal Tracking and Imaging Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/1cf7cd2d-0b32-d0a1-3965-55aeeef98905/apply) |
+| Farm Bureau Financial Services | Information Technology Intern | West Des Moines, IA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs) |
+| Farm Bureau Financial Services | Information Technology Intern - Data Management | West Des Moines, IA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://fbfs.csod.com/ux/ats/careersite/1/requisition/6827/application?c=fbfs) |
+| Edible Brands | Data Analytics Intern | Sandy Springs, GA | Summer 2027 |  |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60) |
+| Edible Brands | Software Engineer Intern | Sandy Springs, GA | Summer 2027 |  |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66) |
 | IPG Photonics | Data Quality Analyst Co-op Intern | Marlborough, MA |  |  |  | 2026-12-26 | [Apply](https://myjobs.adp.com/ipgjobs/cx/job-details?reqId=5001229433800) |
 | Southwire | Senior Analyst Intern - Quality Data & Systems | Carrollton, GA | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors) |
 | New York Power Authority | AI Engineer Intern | White Plains, NY | Summer 2027 | US work auth | \$18–\$25/hr | 2026-12-26 | [Apply](https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors) |

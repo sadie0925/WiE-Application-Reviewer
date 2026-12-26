@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**196 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 09:02 ET
+**197 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 10:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Interfor | GIS Intern | Castlegar, BC, Canada, Grand Forks, BC, Canada | Summer 2027 |  | CA\$21.35/hr | 2026-12-26 | [Apply](https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor) |
 | Alstom | Data Science & AI Intern - Quality | St-Bruno-de-Montarville, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-26 | [Apply](https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors) |
 | Alstom | Methods and Tools Intern 1 | St-Bruno-de-Montarville, QC, Canada |  |  |  | 2026-12-26 | [Apply](https://jobsearch.alstom.com/job/Saint-Bruno-Stagiaire-m%C3%A9thodes-et-outils-1-QC/1459891133/?ats=successfactors) |
 | Voith | Software Development & Digital Transformation Intern | Hawkesbury, ON, Canada | Winter/Spring 2027 |  | CA\$22–CA\$27/hr | 2026-12-26 | [Apply](https://jobs.voith.com/job/Hawkesbury,-Ontario-(CA)-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors) |

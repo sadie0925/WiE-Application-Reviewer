@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**529 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 09:02 ET
+**534 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 10:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Teradyne | Automated Test Applications Engineer - Software Development, System Design & Integration | North Reading, MA |  | US citizenship, US person, No sponsorship | \$47–\$75/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA)-MA/1437994700/?ats=successfactors) |
+| 🔥 Teradyne | Automated Test Applications Engineer - Software Development, System Design & Integration | North Reading, MA |  | US citizenship, US person | \$47–\$75/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA))-MA/1433994500/?ats=successfactors) |
+| 🔥 Identity Digital | Software Engineer 1 | Bellevue, WA |  | No sponsorship | \$43–\$56/hr | 2026-12-26 | [Apply](https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply) |
 | Constellium | Software Engineer Manufacturing Systems | Ravenswood, WV |  |  |  | 2026-12-26 | [Apply](https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors) |
 | 🔥 Auria | Junior Software Developer | Colorado Springs, CO, Reston, VA |  |  | \$43–\$53/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29e2dc0e438ef) |
 | 🔥 Auria | Software Developer | Colorado Springs, CO, Reston, VA |  |  | \$43–\$53/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839ea2397fdc01a29afa9201675d) |
@@ -116,6 +119,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | PURIS | Business Intelligence Developer | Minneapolis, MN |  |  | \$33–\$41/hr | 2026-12-21 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) |
 | ION Group | Software Developer - 2027 Leadership Development Program | Uniondale, NY |  | No sponsorship, US work auth | \$38–\$43/hr | 2026-12-21 | [Apply](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply) |
 | 🔥 Weekday AI | Associate Forward Deployed Engineer | Remote in USA |  |  | \$40–\$60/hr | 2026-12-21 | [Apply](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
+| Donald Danforth Plant Science Center | Data Scientist 1 - Research Software Developer | St. Louis, MO |  | US work auth |  | 2026-12-20 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/0386834d209cd1ea462a147f53a126ff/jobs/441996) |
 | Elliott Davis | Associate Data Engineer | Nashville, TN, Remote in USA (+6) |  |  |  | 2026-12-20 | [Apply](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) |
 | 🔥 Leidos | Junior Growth Production Engineer | Reston, VA |  | US clearance, US citizenship, No sponsorship | \$29–\$52/hr | 2026-12-20 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Junior-Growth-Production-Engineer_R-00199675) |
 | 🔥 NVIDIA | System Software Engineer New Grad | United States |  |  | \$52–\$119/hr | 2026-12-20 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
@@ -169,6 +173,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Horizon Intelligence Labs | AI Software Engineer | Cambridge, MA |  |  |  | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/horizon-intelligence-labs/234a35a4-3657-4368-bc11-9641f0aa2ae7/application?embed=true) |
 | 🔥 Northrop Grumman | Associate Software Engineer/Software Engineer | Manhattan Beach, CA |  | US clearance, US citizenship, No sponsorship | \$38–\$68/hr | 2026-12-15 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670) |
 | 🔥 Northrop Grumman | Associate Software Engineer/Software Engineer | Manhattan Beach, CA |  | US clearance, US citizenship, No sponsorship | \$38–\$68/hr | 2026-12-15 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666) |
+| Red Cat Holdings | Junior Autonomy and Applied AI Software Engineer | Fort Pierce, FL |  | US citizenship, US person, No sponsorship |  | 2026-12-15 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464) |
 | 🔥 RTX | Embedded Software Engineer | Cedar Rapids, IA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-12-15 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095) |
 | 🔥 Tepa | Application Developer | Alexandria, VA |  | US clearance | \$46–\$58/hr | 2026-12-15 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340) |
 | 🔥 Trimble | AI Agentic Software Engineer | Westminster, CO |  |  | \$38–\$52/hr | 2026-12-15 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806) |
