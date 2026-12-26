@@ -61215,39 +61215,5 @@
       "Software Engineering",
       "Systems Software Engineering"
     ]
-  },
-  {
-    "id": "e794c4ea-160b-4797-b9b5-fb899b4763bc",
-    "company_name": "Fab2",
-    "company_url": "https://simplify.jobs/c/Fab2",
-    "title": "Computer Vision Software Engineer",
-    "url": "https://jobs.ashbyhq.com/fab2/d9edb922-6cae-4e65-9b20-ba452f3e2edf/application?embed=true",
-    "locations": [
-      "Austin, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793059200,
-    "date_updated": 1793139304,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": true,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Computer Vision",
-      "AI & Machine Learning"
-    ]
   }
 ]

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**502 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 18:51 ET
+**501 open** · newest first · removed when closed or after 60 days · Updated 2026-12-25 19:01 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -511,4 +511,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 SambaNova Systems | ML Infrastructure Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$95/hr | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004) |
 | 🔥 SambaNova Systems | Runtime Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$94/hr | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004) |
 | 🔥 SambaNova Systems | Compiler Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$95/hr | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004) |
-| Fab2 | Computer Vision Software Engineer | Austin, TX |  | US work auth, Sponsors |  | 2026-10-26 | [Apply](https://jobs.ashbyhq.com/fab2/d9edb922-6cae-4e65-9b20-ba452f3e2edf/application?embed=true) |
