@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**174 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 19:01 ET
+**175 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 19:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Municipality of Chatham-Kent | Student Geographic Information Systems Intern - GIS | Chatham-Kent, ON, Canada | Summer 2027 |  | CA\$19.06–CA\$21.12/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d) |
 | District Municipality of Muskoka | Summer Student - 911 Verification Intern - Verification | Bracebridge, ON, Canada | Summer |  | CA\$19.95/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62) |
 | Deloitte | Praticien en ingénierie Intern - Eai&D, Ingénierie | Montreal, QC, Canada, Toronto, ON, Canada | Summer 2027 | Canada work auth | CA\$17–CA\$38/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) |
 | Deloitte | Tech & Transformation Co-op/Intern - Engineering | Montreal, QC, Canada, Toronto, ON, Canada | Winter/Spring 2027 | US work auth, Canada work auth | CA\$17–CA\$38/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors) |

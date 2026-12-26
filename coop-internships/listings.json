@@ -1,5 +1,43 @@
 [
   {
+    "id": "2fb79678-872e-4c7c-99e1-ab7d681eff2e",
+    "company_name": "Municipality of Chatham-Kent",
+    "company_url": "https://simplify.jobs/c/Municipality-Of-Chatham-Kent",
+    "title": "Student Geographic Information Systems Intern - GIS",
+    "url": "https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d",
+    "locations": [
+      "Chatham-Kent, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798241962,
+    "date_updated": 1798242131,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Associate's",
+      "Certificate"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$19.06–CA$21.12/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "9210cf1f-6213-4b01-abb0-cb8369ea8af3",
     "company_name": "Britebound",
     "company_url": "https://simplify.jobs/c/Britebound",
