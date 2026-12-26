@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 19:11 ET
+**242 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 19:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Astera Labs | Applications Engineer Intern - Custom Silicon | San Jose, CA |  |  |  | 2026-12-25 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) |
 | Federal Signal | Integration Technician Intern | University Park, IL |  |  | \$22/hr | 2026-12-25 | [Apply](https://recruiting2.ultipro.com/FED1002FSC/JobBoard/d5675b81-d6f5-4226-9f8c-be296cda2308/OpportunityDetail?opportunityId=42216ce0-492f-404e-b4c8-f544ab838862) |
 | Lockheed Martin | Research Engineer Intern - Technical, Advanced Technology Labs | Eagan, MN |  | US clearance | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477473620) |
 | Lockheed Martin | Electrical Engineer Intern - Electronics, RMS Manufacturing | Orlando, FL | Summer 2027 | US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478561980) |
