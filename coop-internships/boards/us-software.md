@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**905 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 15:12 ET
+**908 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -268,6 +268,7 @@ Software, data, and AI co-ops and internships in the United States.
 | CACI | Configuration Control/Data Management Co-op - Spring & Summer 2027 | Danbury, CT | Winter/Spring, Summer 2027 | No sponsorship, US work auth | \$22–\$44/hr | 2026-12-23 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005) |
 | Engelhart | Power & Gas Research Intern | Houston, TX | Winter/Spring 2027 | US work auth |  | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545) |
 | Honda | Information Technology/Data Analytics Co-op Intern | Alpharetta, GA, Marysville, OH | Fall 2027 | No sponsorship, US work auth | \$23.35–\$34.38/hr | 2026-12-23 | [Apply](https://careers.honda.com/us/en/job/13758) |
+| City of Huntsville | GIS Technical Assistant Intern | Huntsville, AL | Summer 2027 |  | \$13.28/hr | 2026-12-23 | [Apply](https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0) |
 | 🔥 Adobe | GTM AI Engineer Intern | San Jose, CA | Summer 2027 |  | \$38–\$51/hr | 2026-12-22 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
 | 🔥 Adobe | GTM AI Product Management Intern | San Jose, CA | Summer 2027 |  | \$38–\$51/hr | 2026-12-22 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) |
 | Delta Dental | Application Development Intern - Application Development | Okemos, MI | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586) |
@@ -337,6 +338,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Applied Research Associates | Data Science Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$26–\$30/hr | 2026-12-21 | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=6c00780a-8285-4087-b87d-e1dc233f1643) |
 | Marsh | Government Health Consulting Financial Intern | Seattle, WA, Phoenix, AZ (+1) | Summer 2027 | No sponsorship, US work auth | \$27/hr | 2026-12-21 | [Apply](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
 | Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://motional.com/open-positions/?gh_jid=8238599003#/8238599003) |
+| City of Mountain View | Information Technology Intern - GIS | Mountain View, CA | Summer 2027 |  | \$20.84–\$40.19/hr | 2026-12-21 | [Apply](https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0) |
 | Twenty-Six Defense | Embedded Software Engineer Intern | Roanoke, VA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) |
 | ASML | Algorithm Apps Engineer Intern | San Jose, CA |  |  |  | 2026-12-20 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586) |
 | ASML | Software Engineer Intern | Wilton, CT | Summer 2027 | US work auth | \$18–\$48/hr | 2026-12-20 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) |
@@ -717,6 +719,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel Township, NJ, Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$28–\$34/hr | 2026-12-08 | [Apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) |
 | Medpace | Software Development Co-op | Cincinnati, OH | Summer 2027 |  |  | 2026-12-08 | [Apply](https://careers.medpace.com/jobs/14082?icims=1&lang=en-us) |
 | Interactive Brokers | Marketing Data Analytics and Automation Intern | Greenwich, CT |  |  |  | 2026-12-08 | [Apply](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025) |
+| City of Eagan | Geographic Information Systems Intern - GIS, Utilities | Eagan, MN | Fall 2027, Winter/Spring 2027 |  | \$15.14–\$26.11/hr | 2026-12-08 | [Apply](https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0) |
 | City of Sheboygan | GIS Intern | Sheboygan, WI | Winter/Spring 2027 |  | \$16/hr | 2026-12-08 | [Apply](https://www.governmentjobs.com/careers/sheboyganwi/jobs/5573415-0) |
 | 🔥 Samsung | Generative AI Software Engineer Intern | San Jose, CA |  |  | \$28–\$68/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
 | 🔥 ByteDance | Software Engineer Intern - Infrastructure Distributed Storage | San Jose, CA |  |  | \$45/hr | 2026-12-07 | [Apply](https://jobs.bytedance.com/en/position/7714139341548554501/detail) |

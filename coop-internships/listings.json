@@ -1,5 +1,39 @@
 [
   {
+    "id": "613d0532-c5f6-4fa1-af77-73046057821e",
+    "company_name": "American Society of Anesthesiologists",
+    "company_url": "https://simplify.jobs/c/AmericanSocietyOfAnesthesiologists",
+    "title": "Quality Summer Intern - Product Management",
+    "url": "https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf",
+    "locations": [
+      "Schaumburg, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798315892,
+    "date_updated": 1798315946,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$18–$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
     "id": "dadcc7b3-efa4-4997-aaae-42f7520a4071",
     "company_name": "MonoSol",
     "company_url": "https://simplify.jobs/c/MonoSol",
@@ -17686,6 +17720,41 @@
     ]
   },
   {
+    "id": "08f56bc5-cce9-425d-9c29-e94b626be877",
+    "company_name": "City of Huntsville",
+    "company_url": "https://simplify.jobs/c/City-Of-Huntsville",
+    "title": "GIS Technical Assistant Intern",
+    "url": "https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798005600,
+    "date_updated": 1798316167,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$13.28/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "2f69dbba-b8cc-452e-aff5-5b9d0857d3cc",
     "company_name": "Chubb",
     "company_url": "https://simplify.jobs/c/Chubb",
@@ -22483,6 +22552,42 @@
     "functions": [
       "Backend Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "9711cf3c-136f-4cde-9a25-2d435fccecbf",
+    "company_name": "City of Mountain View",
+    "company_url": "https://simplify.jobs/c/City-Of-Mountain-View",
+    "title": "Information Technology Intern - GIS",
+    "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797840000,
+    "date_updated": 1798316281,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20.84–$40.19/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Fall 2027",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
     ]
   },
   {
@@ -50050,6 +50155,42 @@
     "functions": [
       "Product Management",
       "Product"
+    ]
+  },
+  {
+    "id": "e90c9d91-984f-4942-a5f0-442719db5c43",
+    "company_name": "City of Eagan",
+    "company_url": "https://simplify.jobs/c/City-Of-Eagan",
+    "title": "Geographic Information Systems Intern - GIS, Utilities",
+    "url": "https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0",
+    "locations": [
+      "Eagan, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796709600,
+    "date_updated": 1798315415,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Spring 2027",
+      "Fall 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$15.14–$26.11/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027",
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "Fall 2027",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
     ]
   },
   {

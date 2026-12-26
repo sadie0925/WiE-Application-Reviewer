@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**295 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 15:12 ET
+**296 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| American Society of Anesthesiologists | Quality Summer Intern - Product Management | Schaumburg, IL | Summer |  | \$18–\$20/hr | 2026-12-26 | [Apply](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) |
 | STMicroelectronics | Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering | Santa Clara, CA |  |  | \$32–\$43/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173423923) |
 | STMicroelectronics | Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering | Santa Clara, CA |  |  | \$32–\$43/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173423968) |
 | STMicroelectronics | ASIC Design Verification Intern - Mixed Verification Engineering | Coppell, TX |  |  | \$30–\$41/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173661821) |
