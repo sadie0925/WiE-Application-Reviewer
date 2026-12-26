@@ -4,7 +4,7 @@
   "events": []
  },
  "uwcsclub": {
-  "checked": 1798241468,
+  "checked": 1798263673,
   "events": [
    {
     "deadline_at": "",
@@ -27,7 +27,7 @@
   "events": []
  },
  "uwengsoc": {
-  "checked": 1798241471,
+  "checked": 1798263676,
   "events": []
  },
  "uwfintech": {
@@ -35,23 +35,23 @@
   "events": []
  },
  "uwieee": {
-  "checked": 1798241478,
+  "checked": 1798263683,
   "events": []
  },
  "uwpm": {
-  "checked": 1798241481,
+  "checked": 1798263686,
   "events": []
  },
  "uwstartups": {
-  "checked": 1798241475,
+  "checked": 1798263679,
   "events": []
  },
  "uwuxwaterloo": {
-  "checked": 1798241487,
+  "checked": 1798263692,
   "events": []
  },
  "uwwie": {
-  "checked": 1798241484,
+  "checked": 1798263689,
   "events": []
  }
 }
