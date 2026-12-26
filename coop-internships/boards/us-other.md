@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**241 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 05:11 ET
+**251 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 05:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,15 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| MIT Lincoln Laboratory | Research Program Microelectronics Intern - Advanced Imager Technology Group | Lexington, MA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$25–\$41/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Microelectronics-Intern-2027,-Advanced-Imager-Technology-(Group-08-87)-MA-02420/1434255100/?ats=successfactors) |
+| MIT Lincoln Laboratory | Printed Circuit Board Designer Co-op - Group | Lexington, MA | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship | \$25–\$32/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Printed%C2%A0Circuit%C2%A0Board-Designer-Co-Op-(6-month-term)-Group-07-76-MA-02420/1431440800/?ats=successfactors) |
+| MIT Lincoln Laboratory | Summer Research Program Intern - Quantum-Enabled Computation Group | Lexington, MA | Summer | US clearance, US citizenship, No sponsorship | \$25–\$43.50/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Quantum-Enabled-Computation-(Group-08-89)-MA-02420/1440162000/?ats=successfactors) |
+| MIT Lincoln Laboratory | Rapid Prototyping Electrical Engineer Co-op - Group | Lexington, MA | Winter/Spring 2027, Summer 2027 | US clearance, US citizenship, No sponsorship | \$25.50–\$43.50/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-(SpringSummer)-Group-07-77-MA-02420/1451381000/?ats=successfactors) |
+| MIT Lincoln Laboratory | Optical Engineer Intern | Lexington, MA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$25–\$43.50/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Optical-Engineering-Intern-Optical-Specialist-(Summer-2027)-Group-78-MA-02420/1435096800/?ats=successfactors) |
+| DZYNE Technologies | Electrical Engineering Intern | Irvine, CA |  | US person, No sponsorship, US work auth | \$30–\$35/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f5018444553020079d&id=8a7885a8a1f5f45301a20fb07e8f5272) |
+| Yazaki | Electrical Engineer Intern - Electronic Hardware | Canton, MI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors) |
+| Yazaki | Electric Engineer Intern - Electronic Hardware | Canton, MI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors) |
+| SPX Technologies | Business Development Analyst Intern | Brentwood, MO, Burr Ridge, IL |  |  |  | 2026-12-26 | [Apply](https://careers.spx.com/job/Burr-Ridge-Business-Analytics-Intern-Illi-60527/1448884300/?ats=successfactors) |
 | Astera Labs | Applications Engineer Intern - Custom Silicon | San Jose, CA |  |  |  | 2026-12-25 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) |
 | Federal Signal | Integration Technician Intern | University Park, IL |  |  | \$22/hr | 2026-12-25 | [Apply](https://recruiting2.ultipro.com/FED1002FSC/JobBoard/d5675b81-d6f5-4226-9f8c-be296cda2308/OpportunityDetail?opportunityId=42216ce0-492f-404e-b4c8-f544ab838862) |
 | Lockheed Martin | Research Engineer Intern - Technical, Advanced Technology Labs | Eagan, MN |  | US clearance | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477473620) |
@@ -182,6 +191,7 @@ Other co-ops and internships in the United States (not software).
 | Textron | Electrical Engineer 1 Intern | Hunt Valley, Cockeysville, MD |  | US clearance, US citizenship, No sponsorship |  | 2026-12-07 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346597) |
 | Bland & Associates | Accounting & MIS Intern | Omaha, NE |  |  |  | 2026-12-07 | [Apply](https://blandandassociates.bamboohr.com/careers/86/) |
 | Ralliant | Hardware Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-07 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206) |
+| Midwest BankCentre | Digital Product Management Intern | St. Louis, MO | Summer 2027 |  |  | 2026-12-07 | [Apply](https://jobs.dayforcehcm.com/en-US/midwestbankcentre/candidateportal/jobs/2465) |
 | Analog Devices | PCB Design Co-op | Chelmsford, MA, Elizabeth, NJ | Winter/Spring 2027 | US citizenship, No sponsorship | \$22–\$41/hr | 2026-12-06 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870) |
 | Analog Devices | Test Engineering Intern | San Jose, CA, United States |  | US citizenship | \$22–\$41/hr | 2026-12-06 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868) |
 | Boston Dynamics | Platform Electrical Engineer Co-op | Waltham, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$37/hr | 2026-12-06 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) |
