@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**759 open** · newest first · removed when closed or after 30 days · Updated 2026-12-25 22:41 ET
+**758 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 01:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -21,7 +21,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Randa Apparel & Accessories | IT Product/Project Management Intern | Rosemont, IL | Summer 2027 |  | \$20/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1) |
 | Lockheed Martin | Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services | Fort Worth, TX |  |  | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477363194) |
 | Lockheed Martin | Software Engineer Intern | Archbald, PA |  | US citizenship, No sponsorship | \$24.37–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478257928) |
-| Lockheed Martin | Software Engineer Intern - Simulation, RMS Core | Orlando, FL | Summer 2027 | US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478289395) |
 | Lockheed Martin | Data Engineer Intern - Enterprise Business Services | Colorado Springs, CO |  |  | \$25.18–\$35.19/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478360115) |
 | Lockheed Martin | Software Engineer Intern - Space | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783263) |
 | Lockheed Martin | Software Engineer Intern - Space | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783255) |

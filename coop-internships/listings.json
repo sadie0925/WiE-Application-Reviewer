@@ -1185,43 +1185,6 @@
     ]
   },
   {
-    "id": "dfddacca-fbd4-4b94-896d-3c6960aab96e",
-    "company_name": "Lockheed Martin",
-    "company_url": "https://simplify.jobs/c/Lockheed-Martin",
-    "title": "Software Engineer Intern - Simulation, RMS Core",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
-    "locations": [
-      "Orlando, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798228565,
-    "date_updated": 1798228682,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$20.14–$28.15/hr",
-    "detail_auth": [
-      "US citizenship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "013f2b83-b556-4308-9981-7bc92ed3c300",
     "company_name": "Lockheed Martin",
     "company_url": "https://simplify.jobs/c/Lockheed-Martin",
@@ -35025,41 +34988,6 @@
     "functions": [
       "AI Application Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "ce5da93d-45b3-4081-a148-3c6f97064d90",
-    "company_name": "University of Wisconsin-Madison",
-    "company_url": "https://simplify.jobs/c/University-Of-Wisconsin-Madison",
-    "title": "Data Engineer",
-    "url": "https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126",
-    "locations": [
-      "Madison, WI"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796947200,
-    "date_updated": 1797032197,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$26/hr",
-    "detail_auth": [
-      "US work auth",
-      "Citizen/PR only",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
     ]
   },
   {
