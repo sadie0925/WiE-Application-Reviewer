@@ -1,5 +1,38 @@
 [
   {
+    "id": "dadcc7b3-efa4-4997-aaae-42f7520a4071",
+    "company_name": "MonoSol",
+    "company_url": "https://simplify.jobs/c/MonoSol",
+    "title": "Application Development Intern",
+    "url": "https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798314322,
+    "date_updated": 1798314481,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$24/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "6793172d-cf1d-4d1c-85f5-70e5ead95627",
     "company_name": "Air Transport Services Group",
     "company_url": "https://simplify.jobs/c/Air-Transport-Services-Group",
@@ -29970,6 +30003,40 @@
     ]
   },
   {
+    "id": "1bb6e98f-b06e-44a9-9faa-c377484226e0",
+    "company_name": "Central Arizona Project",
+    "company_url": "https://simplify.jobs/c/Central-Arizona-Project",
+    "title": "Data Science Intern - Water Resources",
+    "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
+    "locations": [
+      "Phoenix, AZ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797490800,
+    "date_updated": 1798315071,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "d40a2fdf-63c8-44e0-8dc3-7a251d2b85ae",
     "company_name": "Tesla",
     "company_url": "https://simplify.jobs/c/Tesla",
@@ -30180,42 +30247,6 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "bd869e43-56d8-4d28-8d64-f036b03e469b",
-    "company_name": "University of Phoenix",
-    "company_url": "https://simplify.jobs/c/University-Of-Phoenix",
-    "title": "Data Engineer Intern",
-    "url": "https://uop.avature.net/careers/JobDetail/26122",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797465825,
-    "date_updated": 1797465987,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$21.97–$28.85/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
     ]
   },
   {
@@ -36649,6 +36680,42 @@
     "functions": [
       "Software Engineering",
       "Systems Software Engineering"
+    ]
+  },
+  {
+    "id": "7da91549-e2ab-4ead-8a23-73eefe5df88a",
+    "company_name": "InterMetro Industries",
+    "company_url": "https://simplify.jobs/c/InterMetro-Industries",
+    "title": "Product Management Intern",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173",
+    "locations": [
+      "Wilkes-Barre, PA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797292800,
+    "date_updated": 1798314317,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
     ]
   },
   {
@@ -47301,6 +47368,39 @@
     "functions": [
       "Embedded Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "3b55f1bf-21a7-4d41-95b7-3058e4116005",
+    "company_name": "City of Redlands",
+    "company_url": "https://simplify.jobs/c/City-Of-Redlands",
+    "title": "Work Experience Program Intern - Geographic Information Systems, GIS",
+    "url": "https://www.governmentjobs.com/careers/redlands/jobs/5529500-0",
+    "locations": [
+      "Redlands, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796803200,
+    "date_updated": 1798313813,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data Analysis",
+      "Data & Analytics"
     ]
   },
   {

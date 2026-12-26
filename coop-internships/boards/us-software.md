@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**903 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 14:42 ET
+**905 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| MonoSol | Application Development Intern | Chicago, IL |  |  | \$24/hr | 2026-12-26 | [Apply](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e) |
 | Air Transport Services Group | Talent Acquisition Systems and Analytics Intern | Wilmington, OH | Summer 2027 |  |  | 2026-12-26 | [Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4) |
 | Air Transport Services Group | ATG Intern Enterprise Data Analytics | Wilmington, OH |  |  |  | 2026-12-26 | [Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65) |
 | Air Transport Services Group | Data Analytics AI Intern | Wilmington, OH |  |  |  | 2026-12-26 | [Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685) |
@@ -453,10 +454,10 @@ Software, data, and AI co-ops and internships in the United States.
 | Vertiv | AI Intern | Westerville, OH, Fort Lauderdale, FL (+1) | Winter/Spring 2027 |  |  | 2026-12-17 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061) |
 | Steelhead Technologies | Software Engineer Co-op | Calumet, MI |  | US citizenship, US person |  | 2026-12-17 | [Apply](https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0) |
 | GreenLancer | Software Engineer Intern - Summer 2027 Internship | Detroit, MI | Summer 2027 | No sponsorship, US work auth | \$20/hr | 2026-12-17 | [Apply](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) |
+| Central Arizona Project | Data Science Intern - Water Resources | Phoenix, AZ | Summer 2027 |  | \$23/hr | 2026-12-17 | [Apply](https://www.governmentjobs.com/careers/capaz/jobs/5582298-0) |
 | 🔥 Tesla | Embedded Software Engineer Intern - Silicon Development | Palo Alto, CA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://www.tesla.com/careers/search/job/289496) |
 | 🔥 Tesla | Software Engineer Intern - Service Engineering Toolbox Team | Palo Alto, CA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://www.tesla.com/careers/search/job/293239) |
 | 🔥 Tesla | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://www.tesla.com/careers/search/job/293242) |
-| University of Phoenix | Data Engineer Intern | Remote in USA | Summer 2027 |  | \$21.97–\$28.85/hr | 2026-12-16 | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
 | WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI | Summer 2027 | US citizenship, No sponsorship | \$20–\$22/hr | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
 | Global Partners | Data Engineer Intern | Newton, MA |  |  | \$18/hr | 2026-12-16 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
 | Jain Global | Commodities Quantitative Research Extern Intern | Houston, TX |  |  |  | 2026-12-16 | [Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684) |
@@ -677,6 +678,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Forward Networks | AI Engineering Intern | Santa Clara, CA | Summer 2027 |  | \$40/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) |
 | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA |  | US clearance, US citizenship, No sponsorship | \$23–\$33/hr | 2026-12-09 | [Apply](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) |
 | Schneider Electric | Firmware/Software Engineer Intern | Cedar Rapids, IA | Summer 2027 | No sponsorship, US work auth | \$23–\$47.50/hr | 2026-12-09 | [Apply](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us) |
+| City of Redlands | Work Experience Program Intern - Geographic Information Systems, GIS | Redlands, CA |  |  |  | 2026-12-09 | [Apply](https://www.governmentjobs.com/careers/redlands/jobs/5529500-0) |
 | Emerson Electric | Cloud Software Engineer Intern | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-09 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) |
 | American University | OMA Program Assistant Intern - Data - Student | Washington, DC | Winter/Spring 2027 |  | \$20/hr | 2026-12-08 | [Apply](https://american.wd1.myworkdayjobs.com/au/job/Main-Campus-Washington-DC/OMA-Program-Assistant--Data--Student-_R5273) |
 | Baxter International | Digital Applications SW-Systems Intern | Raleigh, NC | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-08 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) |

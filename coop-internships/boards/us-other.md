@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**294 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 14:42 ET
+**295 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -162,6 +162,7 @@ Other co-ops and internships in the United States (not software).
 | Carnival Corporation | Ecommerce Product Intern | Fort Lauderdale, FL | Summer 2027 |  |  | 2026-12-14 | [Apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
 | GE Vernova | Product Management Leadership Program Intern | Schenectady, NY | Summer 2027 | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) |
 | GE Vernova | Product Management Leadership Program Intern | Schenectady, NY | Summer 2027 | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2) |
+| InterMetro Industries | Product Management Intern | Wilkes-Barre, PA |  | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173) |
 | Micron Technology | ATE Test Engineer Intern - DRAM | Boise, ID |  | US work auth |  | 2026-12-14 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137) |
 | Micron Technology | HBM Component Validation Intern | Boise, ID |  | US work auth |  | 2026-12-14 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814) |
 | 🔥 NVIDIA | Industrial Automation and Simulation Intern - Omniverse Product Management | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$20–\$71/hr | 2026-12-14 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) |
