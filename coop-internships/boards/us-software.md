@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**883 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 11:12 ET
+**895 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 11:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,16 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| STMicroelectronics | Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer | Santa Clara, CA |  |  | \$32–\$43/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173607734) |
+| STMicroelectronics | Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development | Carmel, IN | Summer 2027 |  | \$30–\$41/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637171891598) |
+| STMicroelectronics | Software Algorithm/Embedded Intern - Algorithm Developer Engineer | Santa Clara, CA | Winter/Spring 2027 |  | \$32–\$43/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723239) |
+| STMicroelectronics | Embedded Software Sensor Algorithm Intern - Algorithm Developer Engineer | Santa Clara, CA |  |  | \$32–\$43/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723240) |
+| STMicroelectronics | Hardware and Software Design Intern - Lab Validation & Characterization Engineering | Santa Clara, CA |  |  | \$32–\$43/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723228) |
+| STMicroelectronics | Software Algorithm Embedded Intern - Algorithm Development Engineering | Santa Clara, CA | Winter/Spring 2027 |  | \$32–\$43/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723238) |
+| Linde | Generative Artificial Intelligence & Machine Learning Intern | Tonawanda, NY |  |  | \$43/hr | 2026-12-26 | [Apply](https://linde.csod.com/ux/ats/careersite/22/requisition/35599/application?c=linde) |
+| RevSpring | Software Co-op | Boston, MA |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526) |
+| Americo Financial Life and Annuity | Software Development Intern | Kansas City, MO | Summer 2027 | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply) |
+| NorthPoint Development | Software Engineer Intern | Kansas City, MO |  |  |  | 2026-12-26 | [Apply](https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply) |
 | Henkel | Pricing and Analytics Intern | Rocky Hill, CT | Summer 2027 |  | \$22–\$27/hr | 2026-12-26 | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel) |
 | Henkel | R&D Consumer Technology & Insights Intern - Summer 2027 | Darien, CT | Summer 2027 |  | \$22–\$27/hr | 2026-12-26 | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel) |
 | Henkel | Business Analytics Intern | Culver City, CA | Summer 2027 |  | \$27/hr | 2026-12-26 | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel) |
@@ -635,6 +645,8 @@ Software, data, and AI co-ops and internships in the United States.
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us) |
 | 🔥 Nokia | Quantum Information Research Intern | New Providence, NJ | Summer 2027 |  | \$20.10–\$70.40/hr | 2026-12-10 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
+| City of Lawrence, Kansas | Homeless Solutions Data and Performance Intern | Lawrence, KS |  |  |  | 2026-12-10 | [Apply](https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865) |
+| City of College Station | GIS Intern | College Station, TX |  |  | \$15.34/hr | 2026-12-10 | [Apply](https://www.governmentjobs.com/careers/cstx/jobs/5576276-0) |
 | Landmark Credit Union | Data Analytics Intern | Brookfield, WI | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382) |
 | UntilLabs | Robotics & Software Intern | United States | Winter/Spring 2027 |  | \$40–\$50/hr | 2026-12-09 | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) |
 | 🔥 Adobe | Design Engineer Intern | San Jose, CA | Summer 2027 |  | \$25–\$30/hr | 2026-12-09 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) |

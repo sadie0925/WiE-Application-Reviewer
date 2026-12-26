@@ -1,5 +1,627 @@
 [
   {
+    "id": "24628a89-896b-44a0-9b5e-9436ffe5e0b0",
+    "company_name": "Simon-Kucher",
+    "company_url": "https://simplify.jobs/c/Simon-Kucher",
+    "title": "Data Science Intern - Elevate",
+    "url": "https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301805,
+    "date_updated": 1798301947,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$40/hr",
+    "detail_auth": [
+      "Canada work auth",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "4844bf39-2aa3-42eb-b6cd-61e73e3036d8",
+    "company_name": "STMicroelectronics",
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "title": "Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173423923",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301784,
+    "date_updated": 1798301881,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$32–$43/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "54714a1d-24e8-47d7-82a7-63b3b5e919b3",
+    "company_name": "STMicroelectronics",
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "title": "Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173423968",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301783,
+    "date_updated": 1798301881,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$32–$43/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "1dd95005-bf5a-45d4-b770-ad207b979af6",
+    "company_name": "STMicroelectronics",
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "title": "Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173607734",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301782,
+    "date_updated": 1798301881,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$32–$43/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "d2b406d7-c835-4c01-8ae9-738d6decba17",
+    "company_name": "STMicroelectronics",
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "title": "ASIC Design Verification Intern - Mixed Verification Engineering",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173661821",
+    "locations": [
+      "Coppell, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301781,
+    "date_updated": 1798301881,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$30–$41/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "e8735cd2-aa81-4479-a6f3-fdb3ad0273bf",
+    "company_name": "STMicroelectronics",
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "title": "Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598",
+    "locations": [
+      "Carmel, IN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301780,
+    "date_updated": 1798301881,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$30–$41/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "b4d79311-ed03-454f-a458-da55749ab23d",
+    "company_name": "STMicroelectronics",
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "title": "Software Algorithm/Embedded Intern - Algorithm Developer Engineer",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723239",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301780,
+    "date_updated": 1798301917,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$32–$43/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "Winter/Spring 2027",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "6ed2545f-62a5-4d65-ad02-dd9d9bb7825f",
+    "company_name": "STMicroelectronics",
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "title": "Embedded Software Sensor Algorithm Intern - Algorithm Developer Engineer",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723240",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301779,
+    "date_updated": 1798301881,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$32–$43/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "e1bd6861-bb16-4d5e-aa46-a524d5d93f67",
+    "company_name": "STMicroelectronics",
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "title": "Hardware and Software Design Intern - Lab Validation & Characterization Engineering",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723228",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301779,
+    "date_updated": 1798301881,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$32–$43/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering",
+      "Board & Electronics Design"
+    ]
+  },
+  {
+    "id": "57af5353-f662-48c4-9a5c-1e55b355d2b5",
+    "company_name": "STMicroelectronics",
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "title": "Software Algorithm Embedded Intern - Algorithm Development Engineering",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723238",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301779,
+    "date_updated": 1798301881,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$32–$43/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "Winter/Spring 2027",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "82804aca-84da-42dc-86a6-41c0d60e3344",
+    "company_name": "TetraMem",
+    "company_url": "https://simplify.jobs/c/TetraMem",
+    "title": "Digital Hardware Intern",
+    "url": "https://tetramem.clearcompany.com/careers/jobs/6e0366f9-460f-0ce8-5e12-11e93d13b466/apply",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301659,
+    "date_updated": 1798301759,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$35–$45/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Silicon & ASIC Design"
+    ]
+  },
+  {
+    "id": "87ebb9e4-267e-4b9c-a928-cfc331afa5ad",
+    "company_name": "TetraMem",
+    "company_url": "https://simplify.jobs/c/TetraMem",
+    "title": "Software Engineer 1 - Compiler & Runtime",
+    "url": "https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301659,
+    "date_updated": 1798301762,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$65–$79/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
+  },
+  {
+    "id": "2a45e24d-f12b-456a-923f-6f1df0063031",
+    "company_name": "Linde",
+    "company_url": "https://simplify.jobs/c/Linde",
+    "title": "Generative Artificial Intelligence & Machine Learning Intern",
+    "url": "https://linde.csod.com/ux/ats/careersite/22/requisition/35599/application?c=linde",
+    "locations": [
+      "Tonawanda, NY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301520,
+    "date_updated": 1798301578,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$43/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
+    "id": "f3f679da-3ab2-4632-b60f-7abe72949dff",
+    "company_name": "RevSpring",
+    "company_url": "https://simplify.jobs/c/RevSpring",
+    "title": "Software Co-op",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301012,
+    "date_updated": 1798301161,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "43e033bf-59e6-4489-bdee-b67a792d4840",
+    "company_name": "Americo Financial Life and Annuity",
+    "company_url": "https://simplify.jobs/c/Americo-Financial-Life-And-Annuity",
+    "title": "Software Development Intern",
+    "url": "https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply",
+    "locations": [
+      "Kansas City, MO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798301004,
+    "date_updated": 1798301177,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "a80253a1-b48f-444f-8738-ec15667b4902",
+    "company_name": "NorthPoint Development",
+    "company_url": "https://simplify.jobs/c/NorthPoint-Development",
+    "title": "Software Engineer Intern",
+    "url": "https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply",
+    "locations": [
+      "Kansas City, MO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300905,
+    "date_updated": 1798301004,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "f0c6d0cf-c580-4ef0-a4a4-3930cf685e1a",
+    "company_name": "Lumen Technologies",
+    "company_url": "https://simplify.jobs/c/Lumen-Technologies",
+    "title": "Software Engineer 2",
+    "url": "https://lumen.eightfold.ai/careers/job/1133917584274",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300803,
+    "date_updated": 1798300990,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$32–$47/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "239f47b2-00ac-41d1-b7a7-e7c8f9b28daf",
+    "company_name": "Lumen Technologies",
+    "company_url": "https://simplify.jobs/c/Lumen-Technologies",
+    "title": "Software Engineer 2 - AI-Native Development & Rapid Prototyping",
+    "url": "https://lumen.eightfold.ai/careers/job/1133917583857",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300803,
+    "date_updated": 1798300993,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$32–$47/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "a3dee8ab-1450-4e20-91e2-a1a252159655",
     "company_name": "Henkel",
     "company_url": "https://simplify.jobs/c/Henkel",
@@ -44133,6 +44755,71 @@
     "functions": [
       "AI Research",
       "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "13238274-b311-4d6f-a2d1-a3a3342ee7c6",
+    "company_name": "City of Lawrence, Kansas",
+    "company_url": "https://simplify.jobs/c/LawrenceKS",
+    "title": "Homeless Solutions Data and Performance Intern",
+    "url": "https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865",
+    "locations": [
+      "Lawrence, KS"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796886000,
+    "date_updated": 1798301386,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "c72e7d54-163c-428f-b09d-4d6867232ed8",
+    "company_name": "City of College Station",
+    "company_url": "https://simplify.jobs/c/City-Of-College-Station",
+    "title": "GIS Intern",
+    "url": "https://www.governmentjobs.com/careers/cstx/jobs/5576276-0",
+    "locations": [
+      "College Station, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796882400,
+    "date_updated": 1798300801,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$15.34/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
     ]
   },
   {

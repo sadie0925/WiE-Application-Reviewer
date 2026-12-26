@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**202 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 11:12 ET
+**203 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 11:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Simon-Kucher | Data Science Intern - Elevate | Toronto, ON, Canada | Summer 2027 | Canada work auth | CA\$40/hr | 2026-12-26 | [Apply](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher) |
 | Trench Group | AI & ML Developer Intern | Scarborough, ON, Canada |  |  | CA\$22–CA\$30/hr | 2026-12-26 | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) |
 | Trench Group | AI & Robotics Intern | Scarborough, ON, Canada |  |  | CA\$22–CA\$30/hr | 2026-12-26 | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) |
 | Trench Group | AI & ML Intern | Scarborough, ON, Canada | Winter/Spring 2027 |  | CA\$24–CA\$30/hr | 2026-12-26 | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) |

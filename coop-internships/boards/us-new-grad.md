@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**538 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 11:12 ET
+**541 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 11:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 TetraMem | Software Engineer 1 - Compiler & Runtime | San Jose, CA |  |  | \$65–\$79/hr | 2026-12-26 | [Apply](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) |
+| Lumen Technologies | Software Engineer 2 | San Jose, CA |  |  | \$32–\$47/hr | 2026-12-26 | [Apply](https://lumen.eightfold.ai/careers/job/1133917584274) |
+| Lumen Technologies | Software Engineer 2 - AI-Native Development & Rapid Prototyping | Remote in USA |  |  | \$32–\$47/hr | 2026-12-26 | [Apply](https://lumen.eightfold.ai/careers/job/1133917583857) |
 | United Wheels | Junior Data Engineer | Miamisburg, OH |  | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981) |
 | 🔥 Teradyne | Automated Test Applications Engineer - Software Development, System Design & Integration | North Reading, MA |  | US citizenship, US person, No sponsorship | \$47–\$75/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA)-MA/1437994700/?ats=successfactors) |
 | 🔥 Teradyne | Automated Test Applications Engineer - Software Development, System Design & Integration | North Reading, MA |  | US citizenship, US person | \$47–\$75/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA))-MA/1433994500/?ats=successfactors) |

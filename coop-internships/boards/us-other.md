@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**290 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 11:12 ET
+**294 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 11:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,10 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| STMicroelectronics | Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering | Santa Clara, CA |  |  | \$32–\$43/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173423923) |
+| STMicroelectronics | Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering | Santa Clara, CA |  |  | \$32–\$43/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173423968) |
+| STMicroelectronics | ASIC Design Verification Intern - Mixed Verification Engineering | Coppell, TX |  |  | \$30–\$41/hr | 2026-12-26 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173661821) |
+| TetraMem | Digital Hardware Intern | San Jose, CA |  |  | \$35–\$45/hr | 2026-12-26 | [Apply](https://tetramem.clearcompany.com/careers/jobs/6e0366f9-460f-0ce8-5e12-11e93d13b466/apply) |
 | Design Ready Controls | Test and Automation Intern | Brooklyn Park, MN |  |  | \$19–\$23/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b) |
 | Teradyne | Test Engineer Co-op | North Reading, MA | Winter/Spring 2027 | No sponsorship | \$25.50–\$47/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300/?ats=successfactors) |
 | SLB | Student Intern - Human Resources | Houston, TX |  | US work auth |  | 2026-12-26 | [Apply](https://slb.eightfold.ai/careers/job/563499734370972) |
