@@ -7819,6 +7819,40 @@
     ]
   },
   {
+    "id": "3ee48d85-e4c7-4a66-8d13-f70156ac7043",
+    "company_name": "Culper Technology",
+    "company_url": "https://simplify.jobs/c/Culper-Technology",
+    "title": "Software Engineer",
+    "url": "https://ats.rippling.com/culpertechnology/jobs/26553180-3df3-4311-af38-b9d5044c95b6",
+    "locations": [
+      "Annapolis Junction, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798154278,
+    "date_updated": 1798277941,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$55–$130/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "b4d9854f-0c40-4282-b0fd-61e56e85b0bc",
     "company_name": "Kaiser Permanente",
     "company_url": "https://simplify.jobs/c/Kaiser-Permanente",
@@ -39193,6 +39227,42 @@
       "Summer 2027"
     ],
     "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "2a42badc-de5c-481a-993f-c607f45945db",
+    "company_name": "FieldPulse",
+    "company_url": "https://simplify.jobs/c/FieldPulse",
+    "title": "AI Product Manager Intern",
+    "url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796774320,
+    "date_updated": 1796774447,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
     "functions": [
       "Product Management",
       "Product"
