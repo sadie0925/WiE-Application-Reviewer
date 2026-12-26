@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**521 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 06:41 ET
+**529 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 07:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,11 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Constellium | Software Engineer Manufacturing Systems | Ravenswood, WV |  |  |  | 2026-12-26 | [Apply](https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors) |
+| 🔥 Auria | Junior Software Developer | Colorado Springs, CO, Reston, VA |  |  | \$43–\$53/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29e2dc0e438ef) |
+| 🔥 Auria | Software Developer | Colorado Springs, CO, Reston, VA |  |  | \$43–\$53/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839ea2397fdc01a29afa9201675d) |
+| 🔥 Auria | UI/UX Developer | Colorado Springs, CO, Reston, VA |  |  | \$43–\$53/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29ae86b4e1682) |
+| Colas | Business Intelligence Developer | Morristown, NJ |  |  | \$33–\$40/hr | 2026-12-26 | [Apply](https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors) |
 | 🔥 Ayar Labs | AI Automation - HR and Global Operations | San Jose, CA |  |  | \$45–\$55/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa2397f4601a27b997c45066a) |
 | SEACORP | Software Engineer 1 - 4, Tactical Navigation Systems | Norfolk, VA |  | US citizenship, No sponsorship |  | 2026-12-26 | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1775/application?c=seacorp) |
 | 🔥 SEACORP | Software Engineer - Data Analytics | Manassas, VA |  | US citizenship, No sponsorship | \$44–\$66/hr | 2026-12-26 | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1997/application?c=seacorp) |
@@ -134,6 +139,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Johnson Controls | Nextgen Software Engineer | Milwaukee, WI, Westford, MA |  | No sponsorship, US work auth | \$38/hr | 2026-12-17 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273) |
 | 🔥 Procter & Gamble | Data Engineer | Cincinnati, OH |  | No sponsorship, US work auth | \$44–\$59/hr | 2026-12-17 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031) |
 | Q2 | Software Engineer | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193) |
+| 🔥 Rush University System for Health | Forward Deployed Engineer - AI & Healthcare Technology | Chicago, IL |  |  | \$42–\$70/hr | 2026-12-17 | [Apply](https://rush.wd501.myworkdayjobs.com/JoinRush/job/Chicago-Triangle-Office-Building-TOB/Forward-Deployed-Engineer_27108-1) |
 | The Home Depot | Data Engineer 2 | Atlanta, GA |  | US work auth |  | 2026-12-17 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/PENNANT-PARK-ATLANTA---9141/Data-Engineer-II_Req201437) |
 | Trafigura | Associate Forward Deployed Engineer | Houston, TX |  |  |  | 2026-12-17 | [Apply](https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223) |
 | 🔥 Amazon | Software Development Engineer - SoC HAL | Cupertino, CA |  |  | \$71/hr | 2026-12-17 | [Apply](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) |
@@ -391,6 +397,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Digital.ai | Associate Software Engineer | Lafayette, IN |  |  | \$35–\$47/hr | 2026-11-18 | [Apply](https://digitalai.bamboohr.com/careers/75/) |
 | 🔥 CWILL | AI Agent R&D Trainee - Full-Stack Engineer - Bilingual Mandarin | Cary, NC |  |  | \$38–\$53/hr | 2026-11-18 | [Apply](https://apply.workable.com/cwill-us/j/1BC6285A3C/apply) |
 | Cummins | Electronic Systems Engineer - Software | Galesburg, MI |  | US work auth | \$37–\$49/hr | 2026-11-18 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440078) |
+| 🔥 Millennial Software Solutions | Entry Level Full Stack Developer | Chantilly, VA |  |  | \$31–\$56/hr | 2026-11-17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507528) |
 | 🔥 Amazon | Software Development Engineer - Robotics | Austin, TX, North Reading, MA (+1) |  |  | \$59/hr | 2026-11-17 | [Apply](https://amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027) |
 | Booz Allen | Data Engineer | Huntsville, AL |  | US clearance, No sponsorship | \$23–\$47/hr | 2026-11-17 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---Data-Engineer_R0253754) |
 | 🔥 Booz Allen | Full-Stack Developer | Huntsville, AL |  | US clearance, No sponsorship | \$25–\$52/hr | 2026-11-17 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---Full-Stack-Developer_R0253758) |
@@ -491,6 +498,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Target | Technology Leadership Program | Brooklyn Park, MN |  |  | \$35–\$63/hr | 2026-11-03 | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Technology-Leadership-Program---Hybrid--Starting-August-2027-_R0000402314) |
 | Wash U | Neuroimaging Engineer - Psychiatry | St. Louis, MO |  |  | \$26–\$44/hr | 2026-11-03 | [Apply](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Neuroimaging-Engineer---Psychiatry_JR98464) |
 | 🔥 Amazon | Software Development Engineer – Early Career - Embedded Systems | Seattle, WA, Cupertino, CA (+1) |  |  | \$62–\$71/hr | 2026-11-03 | [Apply](https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us) |
+| Aero Simulation | Software Engineer | Tampa, FL |  | US clearance, US citizenship, No sponsorship |  | 2026-11-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4636107) |
 | 🔥 SambaNova Systems | Machine Learning Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$95/hr | 2026-11-03 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) |
 | 🔥 Alarm.com | Software Rotation Program Associate | Tysons, VA |  | No sponsorship, US work auth | \$50–\$53/hr | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/alarmcom/jobs/8923631002) |
 | 🔥 K2 Space | Ground Software Engineer | Torrance, CA |  | US clearance, US citizenship, No sponsorship | \$59–\$72/hr | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5470597008) |

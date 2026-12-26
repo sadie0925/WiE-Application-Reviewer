@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**280 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 06:41 ET
+**285 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 07:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Palomar Products | Hardware Engineering Intern | Rancho Santa Margarita, CA |  | US citizenship, US person, No sponsorship | \$22–\$25/hr | 2026-12-26 | [Apply](https://palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite) |
+| Boats Group | Product Manager Intern | Miami, FL | Summer 2027 | US work auth | \$20/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) |
+| New York Power Authority | Product Development Intern | White Plains, NY | Summer 2027 | No sponsorship, US work auth | \$18–\$25/hr | 2026-12-26 | [Apply](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) |
 | MACOM | Acoustic Wave Device Modeling and Design Intern | Lowell, MA |  |  | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3684/application?c=macomtech) |
 | MACOM | Device Integration Engineer Intern | Lowell, MA |  | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3756/application?c=macomtech) |
 | MACOM | Device Integration Intern | Lowell, MA |  | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3735/application?c=macomtech) |
@@ -96,6 +99,7 @@ Other co-ops and internships in the United States (not software).
 | Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | Summer 2027 |  | \$25–\$30/hr | 2026-12-21 | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 | SharkNinja | Product Development Intern | Needham, MA | Summer 2027 |  | \$27–\$33/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
 | Nsight | Marketing Analytics Intern | Green Bay, WI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1720) |
+| PADNOS | Business Analyst Intern | Livonia, MI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692) |
 | Baxter International | R&D Intern - Electrical Engineering | Round Lake, IL | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-20 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
 | Microchip Technology | Engineering Intern - Product Validation | Chandler, AZ |  |  |  | 2026-12-20 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) |
 | Plexus | Digital Engineer Intern | Neenah, WI | Fall 2027 |  | \$23–\$27/hr | 2026-12-20 | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Engineer--Fall-2027-_R041064) |
@@ -172,6 +176,7 @@ Other co-ops and internships in the United States (not software).
 | Base Power | Hardware Engineer Intern | San Carlos, CA |  |  | \$32–\$38/hr | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true) |
 | Elevance Health | Commercial Product Development Intern | Atlanta, GA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) |
 | Hyundai Motor Company | Network/Electrical Validation Engineer Intern | Superior Township, MI | Summer 2027 | US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457637500/?ats=successfactors) |
+| Tepper Sports & Entertainment | Marketing Analytics Intern | Charlotte, NC |  |  |  | 2026-12-10 | [Apply](https://jobs.dayforcehcm.com/en-US/cp87/CANDIDATEPORTAL/jobs/6083) |
 | ABB | Computer Engineering Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth | \$20–\$34/hr | 2026-12-09 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) |
 | Analog Devices | Design Verification Engineer Intern | Wilmington, MA, Durham, NC |  | US citizenship |  | 2026-12-09 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966) |
 | Etched | Datapath Architecture Intern | San Jose, CA | Winter/Spring 2027, Summer 2027 | US work auth |  | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187/application?embed=true) |

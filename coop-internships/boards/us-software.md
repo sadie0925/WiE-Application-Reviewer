@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**836 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 06:41 ET
+**847 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 07:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,12 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| IPG Photonics | Data Quality Analyst Co-op Intern | Marlborough, MA |  |  |  | 2026-12-26 | [Apply](https://myjobs.adp.com/ipgjobs/cx/job-details?reqId=5001229433800) |
+| Southwire | Senior Analyst Intern - Quality Data & Systems | Carrollton, GA | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors) |
+| New York Power Authority | AI Engineer Intern | White Plains, NY | Summer 2027 | US work auth | \$18–\$25/hr | 2026-12-26 | [Apply](https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors) |
+| New York Power Authority | Data Management Intern | White Plains, NY | Summer 2027 | No sponsorship, US work auth | \$18–\$25/hr | 2026-12-26 | [Apply](https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors) |
+| Schaeffler | Pricing Co-op | Fort Mill, SC |  |  |  | 2026-12-26 | [Apply](https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors) |
+| The Energy Authority | Energy Market Analytics Intern | Bellevue, WA |  |  | \$20.98–\$28.40/hr | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1) |
 | Berkshire Hathaway Specialty Insurance | Technology Intern | Stevens Point, WI | Summer 2027 | No sponsorship, US work auth | \$22–\$25/hr | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1) |
 | Liebherr | Software Development Intern | Newport News, VA | Winter/Spring 2027 | No sponsorship, US work auth | \$18–\$23/hr | 2026-12-26 | [Apply](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors) |
 | JPL | Interactive / Web Development Intern | Harrisburg, PA | Summer 2027 | No sponsorship, US work auth | \$16/hr | 2026-12-26 | [Apply](https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027) |
@@ -296,6 +302,9 @@ Software, data, and AI co-ops and internships in the United States.
 | Ruan | Application Development Intern | Des Moines, IA | Summer 2027 |  |  | 2026-12-20 | [Apply](https://ruan.wd5.myworkdayjobs.com/ruan_careers/job/Des-Moines-IA/Apps-Dev-Intern---Summer-2027_2026-R124) |
 | Samsung | Sales Data Analyst Intern | Plano, TX |  | No sponsorship |  | 2026-12-20 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) |
 | Santander | Risk Model Development Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-20 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055) |
+| Sargent & Lundy | AI & Automation Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$18–\$30/hr | 2026-12-20 | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986) |
+| Sargent & Lundy | AI & Automation Intern | Wilmington, DE | Summer 2027 | No sponsorship, US work auth | \$18–\$30/hr | 2026-12-20 | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857) |
+| Sargent & Lundy | Software Engineer Intern - Summer 2027 | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$18–\$30/hr | 2026-12-20 | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889) |
 | Self-Help Credit Union | Clean Energy Impact Intern | Durham, NC | Summer 2027 |  | \$24/hr | 2026-12-20 | [Apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595) |
 | State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA, Quincy, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-12-20 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
 | T-Mobile | Product Manager Intern - AI Consumer Services | Bellevue, WA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-20 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
@@ -408,6 +417,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Motorola Solutions | Android Platform Software Engineer Intern | Schaumburg, IL, Plantation, FL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-16 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365) |
 | Oregon State University | Student Linux Foundation Vendor Firmware Service Web Developer Intern - CASS Software Development Group | Corvallis, OR | Winter/Spring 2026 | US citizenship |  | 2026-12-16 | [Apply](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266) |
 | Regal Rexnord | Information Technology Co-op | Lincoln, MO |  | No sponsorship, US work auth | \$18–\$20/hr | 2026-12-16 | [Apply](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650) |
+| Selective Insurance | IT Data Engineering Intern | Charlotte, NC | Summer 2027 |  | \$25–\$28/hr | 2026-12-16 | [Apply](https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029) |
 | VELCO | GIS Intern | Rutland, VT | Summer 2027 | US work auth | \$15–\$22/hr | 2026-12-16 | [Apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
 | Figure | Embedded Software Engineer Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
 | Figure | Middleware Intern | San Jose, CA | Summer 2027 |  | \$40–\$45/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736967006) |
@@ -796,6 +806,7 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 ByteDance | Software Engineer Graduate Intern | San Jose, CA | Fall 2027 |  | \$62–\$123/hr | 2026-12-01 | [Apply](https://jobs.bytedance.com/en/position/7714218114375764277/detail) |
 | 🔥 Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | Summer 2027 |  | \$60/hr | 2026-12-01 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735) |
 | 🔥 ByteDance | Software Engineer Intern - CIS | San Jose, CA | Winter/Spring 2027 |  | \$45/hr | 2026-12-01 | [Apply](https://jobs.bytedance.com/en/position/7713877957139810613/detail) |
+| E-gineering | Software Development Intern | Indianapolis, IN | Summer 2027 |  |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) |
 | 🔥 Meta | Research Scientist Intern - Multimodal Agentic Post-Training | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-11-30 | [Apply](https://www.metacareers.com/jobs/4748097332169551) |
 | ASML | Firmware Engineer Intern | San Jose, CA |  |  |  | 2026-11-30 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390) |
 | ASML | Operational Efficiency Engineer Intern | San Diego, CA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669) |

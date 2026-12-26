@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**193 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 06:41 ET
+**196 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 07:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Alstom | Data Science & AI Intern - Quality | St-Bruno-de-Montarville, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-26 | [Apply](https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors) |
+| Alstom | Methods and Tools Intern 1 | St-Bruno-de-Montarville, QC, Canada |  |  |  | 2026-12-26 | [Apply](https://jobsearch.alstom.com/job/Saint-Bruno-Stagiaire-m%C3%A9thodes-et-outils-1-QC/1459891133/?ats=successfactors) |
+| Voith | Software Development & Digital Transformation Intern | Hawkesbury, ON, Canada | Winter/Spring 2027 |  | CA\$22–CA\$27/hr | 2026-12-26 | [Apply](https://jobs.voith.com/job/Hawkesbury,-Ontario-(CA)-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors) |
 | Precision Drilling Corporation | Data Developer Intern | Calgary, AB, Canada | Summer 2027 |  |  | 2026-12-26 | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors) |
 | Precision Drilling Corporation | Drilling Engineering Intern | Calgary, AB, Canada | Summer 2027 |  |  | 2026-12-26 | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Drilling-Engineering-Intern-AB-T2P-1G1/1458751000/?ats=successfactors) |
 | Precision Drilling Corporation | Energy & Emissions Intern | Calgary, AB, Canada | Summer 2027 |  |  | 2026-12-26 | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Energy-&-Emissions-Intern-AB-T2P-1G1/1459884900/?ats=successfactors) |
