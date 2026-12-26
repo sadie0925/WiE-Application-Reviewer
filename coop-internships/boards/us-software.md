@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**864 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 10:42 ET
+**883 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 11:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,22 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Henkel | Pricing and Analytics Intern | Rocky Hill, CT | Summer 2027 |  | \$22–\$27/hr | 2026-12-26 | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel) |
+| Henkel | R&D Consumer Technology & Insights Intern - Summer 2027 | Darien, CT | Summer 2027 |  | \$22–\$27/hr | 2026-12-26 | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel) |
+| Henkel | Business Analytics Intern | Culver City, CA | Summer 2027 |  | \$27/hr | 2026-12-26 | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel) |
+| Linde | AI/Digital Intern | Tonawanda, NY | Summer 2027 |  | \$24–\$25/hr | 2026-12-26 | [Apply](https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde) |
+| Chartway Credit Union | Core Developer Intern - Core Developer | Virginia Beach, VA | Summer 2027 |  | \$18/hr | 2026-12-26 | [Apply](https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway) |
+| Chartway Credit Union | Data Engineering Intern | Virginia Beach, VA | Summer 2027 |  | \$18/hr | 2026-12-26 | [Apply](https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway) |
+| StataCorp | Econometrics Intern | College Station, TX | Summer 2027 |  |  | 2026-12-26 | [Apply](https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply) |
+| University of New Mexico | Student Research Data Assistant Intern | Albuquerque, NM |  |  | \$18/hr | 2026-12-26 | [Apply](https://unm.csod.com/ux/ats/careersite/18/requisition/38627/application?c=unm) |
+| University of New Mexico | Student GIS Analyst Intern | Albuquerque, NM |  |  | \$16/hr | 2026-12-26 | [Apply](https://unm.csod.com/ux/ats/careersite/18/requisition/38773/application?c=unm) |
+| University of New Mexico | Student Technical Specialist Intern | Albuquerque, NM | Winter/Spring 2027 |  | \$23/hr | 2026-12-26 | [Apply](https://unm.csod.com/ux/ats/careersite/18/requisition/38787/application?c=unm) |
+| Allen Institute | ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health | Seattle, WA | Summer 2027 | No sponsorship, US work auth | \$33.35/hr | 2026-12-26 | [Apply](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply) |
+| FEG Investment Advisors | Software Engineer Intern | Cincinnati, OH | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea) |
+| MedPro Group | Application Developer Intern | Fort Wayne, IN | Summer 2027 | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou) |
+| Elmington | Data Analytics Intern - Business Intelligence | Nashville, TN | Summer 2027 |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9) |
+| Design Ready Controls | Software Developer Intern | Brooklyn Park, MN |  |  | \$19–\$23/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715) |
+| Barge Design Solutions | Digital Data and Analytics Intern | Nashville, TN | Summer 2027 |  |  | 2026-12-26 | [Apply](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge) |
 | Teradyne | AI Engineer Intern | North Reading, MA | Winter/Spring 2027 | No sponsorship | \$25.50–\$47/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors) |
 | Electronic Theatre Controls (ETC) | Software Engineer Intern | Middleton, WI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply) |
 | Mitsubishi Electric Research Laboratories | Multi-Modal Sensing and Understanding Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/5b5a8899-71d5-adab-fbe4-0ef527e247f9/apply) |
@@ -241,6 +257,7 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Adobe | GTM AI Engineer Intern | San Jose, CA | Summer 2027 |  | \$38–\$51/hr | 2026-12-22 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
 | 🔥 Adobe | GTM AI Product Management Intern | San Jose, CA | Summer 2027 |  | \$38–\$51/hr | 2026-12-22 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) |
 | Delta Dental | Application Development Intern - Application Development | Okemos, MI | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586) |
+| Midwest Heritage | Financial Data Analyst Intern | West Des Moines, IA | Summer 2027 |  |  | 2026-12-22 | [Apply](https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755) |
 | Moss & Associates | Data Analytics Intern | Fort Lauderdale, FL | Winter/Spring 2027 |  |  | 2026-12-22 | [Apply](https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/FORT-LAUDERDALE-FL/Data-Analytics-Spring-Internship_R-3305) |
 | Motorola Solutions | Data Scientist Intern | Schaumburg, IL | Summer 2027 | No sponsorship, US work auth | \$24–\$26/hr | 2026-12-22 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914) |
 | Neurocrine Biosciences | Clinical Solutions Data Engineering Intern | San Diego, CA | Summer 2027 |  | \$21–\$28.12/hr | 2026-12-22 | [Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
@@ -326,6 +343,7 @@ Software, data, and AI co-ops and internships in the United States.
 | State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA, Quincy, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-12-20 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
 | T-Mobile | Product Manager Intern - AI Consumer Services | Bellevue, WA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-20 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
 | Takeda | Business Excellence Intern | Round Lake, IL | Summer 2027 | No sponsorship, US work auth | \$46/hr | 2026-12-20 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739) |
+| VSE Aviation | Data Management and Governance Intern | Miramar, FL |  |  |  | 2026-12-20 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104263) |
 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-20 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 | DwyerOmega | Applied AI Intern | Remote in USA | Summer 2027 | No sponsorship | \$26–\$31/hr | 2026-12-19 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030) |
 | Exowatt | Physical Systems & AI Intern - Austin | Austin, TX, Miami, FL | Winter/Spring 2027 |  |  | 2026-12-19 | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
@@ -784,6 +802,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Denver, CO | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Philadelphia, PA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Charlotte, NC | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
+| State of Iowa | Data Analytics and Visualization Intern | Des Moines, IA |  | US work auth | \$8–\$26/hr | 2026-12-02 | [Apply](https://www.governmentjobs.com/careers/iowa/jobs/5567242-0) |
 | Ameren | Application Development Co-op | St. Louis, MO | Fall 2027 |  | \$21–\$30/hr | 2026-12-01 | [Apply](https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Application-Development-Co-Op_034623-1) |
 | Arkansas Blue Cross | Data Integration Developer Intern | Little Rock, AR | Summer 2027 |  | \$16–\$18/hr | 2026-12-01 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897) |
 | Bloomberg Industry Group | Engineer Intern - AI Enablement | Arlington County, Arlington, VA |  |  |  | 2026-12-01 | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846) |

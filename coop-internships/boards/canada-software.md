@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**197 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 10:42 ET
+**202 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 11:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,11 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Trench Group | AI & ML Developer Intern | Scarborough, ON, Canada |  |  | CA\$22–CA\$30/hr | 2026-12-26 | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) |
+| Trench Group | AI & Robotics Intern | Scarborough, ON, Canada |  |  | CA\$22–CA\$30/hr | 2026-12-26 | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) |
+| Trench Group | AI & ML Intern | Scarborough, ON, Canada | Winter/Spring 2027 |  | CA\$24–CA\$30/hr | 2026-12-26 | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) |
+| Trench Group | Artificial Intelligence & Machine Learning Intern - Applied Sciences | Scarborough, ON, Canada |  |  | CA\$22–CA\$30/hr | 2026-12-26 | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench) |
+| Brim Financial | Engineer Intern | Remote in Canada |  |  |  | 2026-12-26 | [Apply](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) |
 | Interfor | GIS Intern | Castlegar, BC, Canada, Grand Forks, BC, Canada | Summer 2027 |  | CA\$21.35/hr | 2026-12-26 | [Apply](https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor) |
 | Alstom | Data Science & AI Intern - Quality | St-Bruno-de-Montarville, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-26 | [Apply](https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors) |
 | Alstom | Methods and Tools Intern 1 | St-Bruno-de-Montarville, QC, Canada |  |  |  | 2026-12-26 | [Apply](https://jobsearch.alstom.com/job/Saint-Bruno-Stagiaire-m%C3%A9thodes-et-outils-1-QC/1459891133/?ats=successfactors) |

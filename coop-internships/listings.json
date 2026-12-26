@@ -1,5 +1,814 @@
 [
   {
+    "id": "a3dee8ab-1450-4e20-91e2-a1a252159655",
+    "company_name": "Henkel",
+    "company_url": "https://simplify.jobs/c/Henkel",
+    "title": "Pricing and Analytics Intern",
+    "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel",
+    "locations": [
+      "Rocky Hill, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300606,
+    "date_updated": 1798300704,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$22–$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "99e0eb62-6ebc-4ab0-b64b-25c8386bcb69",
+    "company_name": "Henkel",
+    "company_url": "https://simplify.jobs/c/Henkel",
+    "title": "R&D Consumer Technology & Insights Intern - Summer 2027",
+    "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel",
+    "locations": [
+      "Darien, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300600,
+    "date_updated": 1798300621,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$22–$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "95cf631b-72ea-4db1-b23b-750d4b2c9208",
+    "company_name": "Henkel",
+    "company_url": "https://simplify.jobs/c/Henkel",
+    "title": "Business Analytics Intern",
+    "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel",
+    "locations": [
+      "Culver City, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300599,
+    "date_updated": 1798300621,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "MBA"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "621c3be6-e6b8-497c-bab6-0eae69a80a6a",
+    "company_name": "Linde",
+    "company_url": "https://simplify.jobs/c/Linde",
+    "title": "AI/Digital Intern",
+    "url": "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde",
+    "locations": [
+      "Tonawanda, NY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300566,
+    "date_updated": 1798300674,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$24–$25/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "6c70d32f-af0f-4a1f-8734-89e635d52207",
+    "company_name": "Chartway Credit Union",
+    "company_url": "https://simplify.jobs/c/Chartway-Credit-Union",
+    "title": "Core Developer Intern - Core Developer",
+    "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway",
+    "locations": [
+      "Virginia Beach, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300403,
+    "date_updated": 1798300481,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "e39b65c6-89d7-4783-9f46-13c1a257cdf4",
+    "company_name": "Chartway Credit Union",
+    "company_url": "https://simplify.jobs/c/Chartway-Credit-Union",
+    "title": "Data Engineering Intern",
+    "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway",
+    "locations": [
+      "Virginia Beach, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300402,
+    "date_updated": 1798300480,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "e4f17f6b-1c8a-49a5-8d86-2431b620e198",
+    "company_name": "StataCorp",
+    "company_url": "https://simplify.jobs/c/StataCorp",
+    "title": "Econometrics Intern",
+    "url": "https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply",
+    "locations": [
+      "College Station, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300215,
+    "date_updated": 1798300309,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "75524125-4e1b-4573-9449-8267a80d5230",
+    "company_name": "University of New Mexico",
+    "company_url": "https://simplify.jobs/c/University-Of-New-Mexico",
+    "title": "Student Research Data Assistant Intern",
+    "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38627/application?c=unm",
+    "locations": [
+      "Albuquerque, NM"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300150,
+    "date_updated": 1798300284,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$18/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "1c978b77-f3ba-4e96-ab7b-6b736e437755",
+    "company_name": "University of New Mexico",
+    "company_url": "https://simplify.jobs/c/University-Of-New-Mexico",
+    "title": "Student GIS Analyst Intern",
+    "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38773/application?c=unm",
+    "locations": [
+      "Albuquerque, NM"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300147,
+    "date_updated": 1798300280,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$16/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "717dcd5f-d8e4-446e-a4e8-3e41a447dcac",
+    "company_name": "University of New Mexico",
+    "company_url": "https://simplify.jobs/c/University-Of-New-Mexico",
+    "title": "Student Technical Specialist Intern",
+    "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38787/application?c=unm",
+    "locations": [
+      "Albuquerque, NM"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300147,
+    "date_updated": 1798300281,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "178bbde3-d9d1-45d3-94ad-d23198485a0b",
+    "company_name": "Allen Institute",
+    "company_url": "https://simplify.jobs/c/Allen-Institute",
+    "title": "ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health",
+    "url": "https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300063,
+    "date_updated": 1798300115,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$33.35/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "8f6f604c-9c9d-447b-9a3d-1c13756085a8",
+    "company_name": "Trench Group",
+    "company_url": "https://simplify.jobs/c/Trench-Group",
+    "title": "AI & ML Developer Intern",
+    "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench",
+    "locations": [
+      "Scarborough, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300005,
+    "date_updated": 1798300081,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$22–CA$30/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "7df27851-3b1a-4557-b71e-21abbef02c9d",
+    "company_name": "Trench Group",
+    "company_url": "https://simplify.jobs/c/Trench-Group",
+    "title": "AI & Robotics Intern",
+    "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
+    "locations": [
+      "Scarborough, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300003,
+    "date_updated": 1798300081,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$22–CA$30/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Robotics & Autonomous Systems",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "01d78269-a848-4b15-aa87-bc0e688cfe18",
+    "company_name": "Trench Group",
+    "company_url": "https://simplify.jobs/c/Trench-Group",
+    "title": "AI & ML Intern",
+    "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
+    "locations": [
+      "Scarborough, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300002,
+    "date_updated": 1798300081,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$24–CA$30/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "53b0de24-04d3-4f12-b174-3672c4168b83",
+    "company_name": "Trench Group",
+    "company_url": "https://simplify.jobs/c/Trench-Group",
+    "title": "Artificial Intelligence & Machine Learning Intern - Applied Sciences",
+    "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench",
+    "locations": [
+      "Scarborough, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798300002,
+    "date_updated": 1798300113,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$22–CA$30/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "c0c2fb2a-a52d-4323-babf-3f032163acf5",
+    "company_name": "United Wheels",
+    "company_url": "https://simplify.jobs/c/United-Wheels",
+    "title": "Junior Data Engineer",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981",
+    "locations": [
+      "Miamisburg, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798299694,
+    "date_updated": 1798299721,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "05bd61b2-3c68-43d0-a455-4a65e8f56c9a",
+    "company_name": "FEG Investment Advisors",
+    "company_url": "https://simplify.jobs/c/FEG-Investment-Advisors",
+    "title": "Software Engineer Intern",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798299686,
+    "date_updated": 1798299774,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "77158c7e-6ff1-4623-b43b-2242ef742be6",
+    "company_name": "Brim Financial",
+    "company_url": "https://simplify.jobs/c/Brim-Financial",
+    "title": "Engineer Intern",
+    "url": "https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply",
+    "locations": [
+      "Remote in Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798299354,
+    "date_updated": 1798299426,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "14697fb3-3b9f-431e-84c8-fca0714cd942",
+    "company_name": "MedPro Group",
+    "company_url": "https://simplify.jobs/c/MedPro-Group",
+    "title": "Application Developer Intern",
+    "url": "https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou",
+    "locations": [
+      "Fort Wayne, IN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798299013,
+    "date_updated": 1798299192,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "3d6e6039-b2fb-4b86-8e86-dcce6efb1324",
+    "company_name": "Elmington",
+    "company_url": "https://simplify.jobs/c/Elmington",
+    "title": "Data Analytics Intern - Business Intelligence",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798298945,
+    "date_updated": 1798299030,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "1b9284e4-9f6c-41ef-882e-3ee37b6e468e",
+    "company_name": "Design Ready Controls",
+    "company_url": "https://simplify.jobs/c/Design-Ready-Controls",
+    "title": "Test and Automation Intern",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b",
+    "locations": [
+      "Brooklyn Park, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798298920,
+    "date_updated": 1798299001,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$19–$23/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "b38fbf11-ee49-4c82-9378-8580cb7b7989",
+    "company_name": "Design Ready Controls",
+    "company_url": "https://simplify.jobs/c/Design-Ready-Controls",
+    "title": "Software Developer Intern",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715",
+    "locations": [
+      "Brooklyn Park, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798298919,
+    "date_updated": 1798299001,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$19–$23/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "dc8dfc1c-db1d-47c3-aec9-25529c427c1f",
+    "company_name": "Barge Design Solutions",
+    "company_url": "https://simplify.jobs/c/Barge-Design-Solutions",
+    "title": "Digital Data and Analytics Intern",
+    "url": "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798298916,
+    "date_updated": 1798299001,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "4999daf9-7582-4a5a-8c2c-2c7f0932b910",
     "company_name": "Teradyne",
     "company_url": "https://simplify.jobs/c/Teradyne",
@@ -16719,6 +17528,42 @@
     ]
   },
   {
+    "id": "41d94cee-3cf8-4c44-a764-d32cecc67f0d",
+    "company_name": "Midwest Heritage",
+    "company_url": "https://simplify.jobs/c/Midwest-Heritage",
+    "title": "Financial Data Analyst Intern",
+    "url": "https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755",
+    "locations": [
+      "West Des Moines, IA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797984000,
+    "date_updated": 1798299551,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "cd3f6ab4-0f41-4472-82cd-8242332d54d1",
     "company_name": "Moss & Associates",
     "company_url": "https://simplify.jobs/c/Moss-And-Associates",
@@ -20883,6 +21728,37 @@
     ]
   },
   {
+    "id": "589e95d4-015c-42e6-9819-d5abb2a915fe",
+    "company_name": "Metropolitan Council",
+    "company_url": "https://simplify.jobs/c/Metropolitan-Council",
+    "title": "Associate Data Engineer",
+    "url": "https://www.governmentjobs.com/careers/metrocouncil/jobs/5577248-0",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797832800,
+    "date_updated": 1798299361,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$41–$66/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "ec2467e5-f075-43eb-8445-c1ed5f544daa",
     "company_name": "Nsight",
     "company_url": "https://simplify.jobs/c/Nsight",
@@ -22306,6 +23182,38 @@
     "functions": [
       "Backend Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "5bf48af2-54e8-4c91-89ec-461dc8b549b3",
+    "company_name": "VSE Aviation",
+    "company_url": "https://simplify.jobs/c/VSE-Aviation",
+    "title": "Data Management and Governance Intern",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104263",
+    "locations": [
+      "Miramar, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797811200,
+    "date_updated": 1798299599,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
     ]
   },
   {
@@ -28694,6 +29602,35 @@
     "functions": [
       "Data & Analytics",
       "Business Intelligence"
+    ]
+  },
+  {
+    "id": "4348230e-1613-4329-a340-a216f77a953a",
+    "company_name": "Beemac Logistics",
+    "company_url": "https://simplify.jobs/c/Beemac-Logistics",
+    "title": "Automation Developer",
+    "url": "https://beemaclogistics.clearcompany.com/careers/jobs/faf8b28a-d6e7-8b9f-7346-815a8356e5c2/apply",
+    "locations": [
+      "Beaver, PA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797465600,
+    "date_updated": 1798299931,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
     ]
   },
   {
@@ -55566,6 +56503,41 @@
     ]
   },
   {
+    "id": "98d22a7f-3327-448f-97eb-c8122d194e22",
+    "company_name": "State of Iowa",
+    "company_url": "https://simplify.jobs/c/State-Of-Iowa",
+    "title": "Data Analytics and Visualization Intern",
+    "url": "https://www.governmentjobs.com/careers/iowa/jobs/5567242-0",
+    "locations": [
+      "Des Moines, IA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796191200,
+    "date_updated": 1798300464,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$8–$26/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "ecdb2abc-72be-4afd-ad58-cf5d9596cf5c",
     "company_name": "Qualcomm",
     "company_url": "https://simplify.jobs/c/Qualcomm",
@@ -67501,6 +68473,37 @@
     "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "461f2ed7-f3ab-43bd-bd78-bdbcd15fbc76",
+    "company_name": "Maverick Power",
+    "company_url": "https://simplify.jobs/c/Maverick-Power",
+    "title": "Junior Software Developer - Research and Development",
+    "url": "https://maverickpwr.clearcompany.com/careers/jobs/3f3e4e71-0ad2-6320-60e6-8cef4d2c4a6d/apply",
+    "locations": [
+      "Plano, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793750400,
+    "date_updated": 1798299026,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },

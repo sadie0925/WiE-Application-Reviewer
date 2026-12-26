@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**534 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 10:42 ET
+**538 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 11:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| United Wheels | Junior Data Engineer | Miamisburg, OH |  | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981) |
 | 🔥 Teradyne | Automated Test Applications Engineer - Software Development, System Design & Integration | North Reading, MA |  | US citizenship, US person, No sponsorship | \$47–\$75/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA)-MA/1437994700/?ats=successfactors) |
 | 🔥 Teradyne | Automated Test Applications Engineer - Software Development, System Design & Integration | North Reading, MA |  | US citizenship, US person | \$47–\$75/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA))-MA/1433994500/?ats=successfactors) |
 | 🔥 Identity Digital | Software Engineer 1 | Bellevue, WA |  | No sponsorship | \$43–\$56/hr | 2026-12-26 | [Apply](https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply) |
@@ -119,6 +120,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | PURIS | Business Intelligence Developer | Minneapolis, MN |  |  | \$33–\$41/hr | 2026-12-21 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747656) |
 | ION Group | Software Developer - 2027 Leadership Development Program | Uniondale, NY |  | No sponsorship, US work auth | \$38–\$43/hr | 2026-12-21 | [Apply](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply) |
 | 🔥 Weekday AI | Associate Forward Deployed Engineer | Remote in USA |  |  | \$40–\$60/hr | 2026-12-21 | [Apply](https://apply.workable.com/weekday-1/j/F7299B70B0/apply) |
+| 🔥 Metropolitan Council | Associate Data Engineer | Minneapolis, MN |  |  | \$41–\$66/hr | 2026-12-21 | [Apply](https://www.governmentjobs.com/careers/metrocouncil/jobs/5577248-0) |
 | Donald Danforth Plant Science Center | Data Scientist 1 - Research Software Developer | St. Louis, MO |  | US work auth |  | 2026-12-20 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/0386834d209cd1ea462a147f53a126ff/jobs/441996) |
 | Elliott Davis | Associate Data Engineer | Nashville, TN, Remote in USA (+6) |  |  |  | 2026-12-20 | [Apply](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237) |
 | 🔥 Leidos | Junior Growth Production Engineer | Reston, VA |  | US clearance, US citizenship, No sponsorship | \$29–\$52/hr | 2026-12-20 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Junior-Growth-Production-Engineer_R-00199675) |
@@ -163,6 +165,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Engrain | Junior Software Developer | Greenwood Village, CO |  |  | \$34–\$38/hr | 2026-12-16 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733474) |
 | 🔥 Amentum | Software Engineer 1 | Hanover, MD |  | US clearance, No sponsorship | \$70–\$75/hr | 2026-12-16 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1) |
 | Auto-Owners Insurance | Business Intelligence Developer | Lansing, MI |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099) |
+| Beemac Logistics | Automation Developer | Beaver, PA |  |  |  | 2026-12-16 | [Apply](https://beemaclogistics.clearcompany.com/careers/jobs/faf8b28a-d6e7-8b9f-7346-815a8356e5c2/apply) |
 | Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
 | Red Hawk Technologies | AI Engineer Entry Level | Remote in USA |  | No sponsorship, US work auth | \$40/hr | 2026-12-16 | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
 | Immersion Consulting | Analyst – Junior Software Engineer | Annapolis, MD |  |  |  | 2026-12-16 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154) |
@@ -499,6 +502,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Draper | Software Engineer 1 | Cambridge, MA |  | US clearance | \$40–\$106/hr | 2026-11-03 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Flight-Engr_JR003108) |
 | 🔥 endeavorai.com | Forward Deployed Engineer | Chicago, IL |  |  | \$67/hr | 2026-11-03 | [Apply](https://jobs.ashbyhq.com/endeavorai/00a6bb4f-fccb-4948-a2e9-71b736c2b0b4/application?embed=true) |
 | 🔥 Guidewire | Software Engineer | Exton, PA |  |  | \$41–\$79/hr | 2026-11-03 | [Apply](https://wd5.myworkdaysite.com/en-US/recruiting/guidewire/external/job/United-States---Exton-PA/Software-Engineer_JR_15373-1) |
+| Maverick Power | Junior Software Developer - Research and Development | Plano, TX |  |  |  | 2026-11-03 | [Apply](https://maverickpwr.clearcompany.com/careers/jobs/3f3e4e71-0ad2-6320-60e6-8cef4d2c4a6d/apply) |
 | 🔥 Nooks | Software Engineer | Seattle, WA |  |  | \$96–\$159/hr | 2026-11-03 | [Apply](https://jobs.ashbyhq.com/nooks/6cdc7c9c-d782-415c-91c5-12bdcc31a7b0/application?embed=true) |
 | 🔥 Target | Technology Leadership Program | Brooklyn Park, MN |  |  | \$35–\$63/hr | 2026-11-03 | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Technology-Leadership-Program---Hybrid--Starting-August-2027-_R0000402314) |
 | Wash U | Neuroimaging Engineer - Psychiatry | St. Louis, MO |  |  | \$26–\$44/hr | 2026-11-03 | [Apply](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Neuroimaging-Engineer---Psychiatry_JR98464) |
