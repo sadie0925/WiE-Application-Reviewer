@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**502 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 05:41 ET
+**510 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,11 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Quevera | Python API Developer - Software Engineer 0 | Annapolis Junction, MD |  | US clearance, No sponsorship |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9200752546061_1&requisitionId=9200752546061_1) |
+| Quevera | Junior Software Engineer | Odenton, MD |  | US clearance, No sponsorship |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72) |
+| 🔥 Safari Circuits | Web Application Developer 1 - Army Logistics | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$42–\$55/hr | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5330343c-20f8-4939-818b-05c605dedc1e&jobId=9201019023796_112&requisitionId=9201019023796_112) |
+| Fairwinds Technologies | Entry Level Front End Software Engineer | Middletown, DE, Aberdeen Proving Ground, MD (+1) |  | US clearance, No sponsorship, US work auth | \$36–\$41/hr | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&jobId=9201569063758_1&requisitionId=9201569063758_1) |
+| London Computer Systems | Website Designer/Developer | Cincinnati, OH |  | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=9202094977426_35&requisitionId=9202094977426_35) |
 | 🔥 MIT Lincoln Laboratory | Software Engineer | Lexington, MA |  | US clearance, US citizenship, No sponsorship | \$44–\$62/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Software-Engineer-MA-02420/1451122700/?ats=successfactors) |
 | TSMC | AI Forward Deployed Engineer | Phoenix, AZ |  | US work auth |  | 2026-12-26 | [Apply](https://ro.careers.tsmc.com/job/Phoenix-AI-Forward-Deployed-Engineer-AZ-85083/1367547866/?ats=successfactors) |
 | Britebound | Junior Software Engineer | Boston, MA |  |  | \$37–\$45/hr | 2026-12-25 | [Apply](https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627) |
@@ -115,6 +120,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Nintendo | Associate Engineer | Redmond, WA |  | No sponsorship, US work auth | \$52–\$83/hr | 2026-12-18 | [Apply](https://careers.nintendo.com/?gh_jid=4557423009) |
 | Jack Henry | Software Engineer | Allen, TX, Louisville, KY (+6) |  | No sponsorship, US work auth |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17794) |
 | 🔥 Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL |  | No sponsorship | \$70–\$82/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
+| Savage Services | Software Engineer | Midvale, UT |  |  |  | 2026-12-18 | [Apply](https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47424) |
 | 🔥 AssetMark | Junior Calculations Software Engineer | Austin, TX |  | No sponsorship, US work auth | \$48–\$53/hr | 2026-12-17 | [Apply](https://assetmark.wd5.myworkdayjobs.com/AssetMark_Careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115) |
 | Johnson Controls | Nextgen Software Engineer | Milwaukee, WI, Westford, MA |  | No sponsorship, US work auth | \$38/hr | 2026-12-17 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273) |
 | 🔥 Procter & Gamble | Data Engineer | Cincinnati, OH |  | No sponsorship, US work auth | \$44–\$59/hr | 2026-12-17 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031) |
@@ -135,6 +141,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | NationsBenefits | Data Engineer 1 | Plantation, FL |  |  |  | 2026-12-17 | [Apply](https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply) |
 | WhiteMatter | AI Field Developer | Remote in USA |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) |
 | 🔥 Oddball | Front End Accessibility Engineer | Remote in USA |  | US clearance, US citizenship | \$48–\$60/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/oddball/jobs/8237487003) |
+| Engrain | Junior Software Developer | Greenwood Village, CO |  |  | \$34–\$38/hr | 2026-12-16 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733474) |
 | 🔥 Amentum | Software Engineer 1 | Hanover, MD |  | US clearance, No sponsorship | \$70–\$75/hr | 2026-12-16 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1) |
 | Auto-Owners Insurance | Business Intelligence Developer | Lansing, MI |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099) |
 | Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
@@ -228,6 +235,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | New Jersey Resources | Associate Business Application Developer | Wall Township, NJ |  |  | \$31–\$42/hr | 2026-12-10 | [Apply](https://jobs.dayforcehcm.com/en-US/njr/CANDIDATEPORTAL/jobs/8703) |
 | 🔥 Oracle | Application Software Engineer 1 | United States |  |  | \$29–\$64/hr | 2026-12-09 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) |
 | Amentum | Early Career Flight Software Requirements Engineer - Flight Software - Requirements Engineer | Huntsville, AL |  | US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) |
+| Brillient Corporation | Software Engineer/AI Developer | Reston, VA |  | US clearance, US citizenship, No sponsorship | \$34–\$43/hr | 2026-12-09 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/80ef43593980fecedceb9296e2c34af5/jobs/396088) |
 | 🔥 Broadview Federal Credit Union | AI Context Engineer | Albany, NY |  |  | \$40–\$51/hr | 2026-12-09 | [Apply](https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1) |
 | 🔥 Parsons | Software Developer | Fort Meade, MD |  | US clearance, No sponsorship | \$31–\$54/hr | 2026-12-09 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---MD-Field-Location/Software-Developer_R189505) |
 | Sinclair | Associate Engineer - Software Development | Seattle, WA |  | No sponsorship | \$44/hr | 2026-12-09 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) |

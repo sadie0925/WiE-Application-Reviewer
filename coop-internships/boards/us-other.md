@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**251 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 05:41 ET
+**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,15 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Landis+Gyr | General Engineering Lab and Test Engineer Co-op | Lafayette, IN | Winter/Spring 2027 |  |  | 2026-12-26 | [Apply](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors) |
+| Landis+Gyr | Hardware Engineer Intern | Pequot Lakes, MN |  |  |  | 2026-12-26 | [Apply](https://careers.landisgyr.com/job/Pequot-Lakes-Intern-Hardware-Engineering-MN/1467334333/?ats=successfactors) |
+| Redwire | Hardware Engineering Intern | Marlborough, MA |  | US clearance, US citizenship, No sponsorship | \$28–\$36/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a275b5d6153800) |
+| Hubbell | Test Engineering Intern | St. Louis, MO | Summer 2027 |  | \$22.50–\$29/hr | 2026-12-26 | [Apply](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/?ats=successfactors) |
+| Hubbell | Finance Intern - Reporting & Automation | St. Louis, MO | Summer 2027 |  | \$22.50–\$29/hr | 2026-12-26 | [Apply](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Reporting-&-Automation-MO-63146/1431911200/?ats=successfactors) |
+| Hubbell | Marketing Intern - Digital Analytics | Greenville, SC | Summer 2027 |  | \$22.50–\$29/hr | 2026-12-26 | [Apply](https://careers.hubbell.com/job/Greenville-2027-Summer-Intern-Marketing-Digital-Analytics-SC-29615/1424513600/?ats=successfactors) |
+| Hubbell | Finance Intern - Analytics & Reporting | St. Louis, MO | Summer 2027 |  | \$22.50–\$29/hr | 2026-12-26 | [Apply](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700/?ats=successfactors) |
+| EssilorLuxottica | Claims Operations Strategy & Innovation Intern | Mason, OH | Summer 2027 | US work auth |  | 2026-12-26 | [Apply](https://careers.essilorluxottica.com/job/Mason-EyeMed-Claims-Operations-Strategy-&-Innovation-Summer-2027-Intern-OH-45040/1457797533/?ats=successfactors) |
+| St. Louis CITY SC | Product Management Intern | St. Louis, MO | Summer 2027 |  | \$16/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6) |
 | MIT Lincoln Laboratory | Research Program Microelectronics Intern - Advanced Imager Technology Group | Lexington, MA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$25–\$41/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Microelectronics-Intern-2027,-Advanced-Imager-Technology-(Group-08-87)-MA-02420/1434255100/?ats=successfactors) |
 | MIT Lincoln Laboratory | Printed Circuit Board Designer Co-op - Group | Lexington, MA | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship | \$25–\$32/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Printed%C2%A0Circuit%C2%A0Board-Designer-Co-Op-(6-month-term)-Group-07-76-MA-02420/1431440800/?ats=successfactors) |
 | MIT Lincoln Laboratory | Summer Research Program Intern - Quantum-Enabled Computation Group | Lexington, MA | Summer | US clearance, US citizenship, No sponsorship | \$25–\$43.50/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Quantum-Enabled-Computation-(Group-08-89)-MA-02420/1440162000/?ats=successfactors) |
@@ -72,6 +81,7 @@ Other co-ops and internships in the United States (not software).
 | Westinghouse Electric Company | Summer Intern - Advanced Sensors | Churchill, PA | Summer |  | \$25.40–\$29/hr | 2026-12-21 | [Apply](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
 | Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | Summer 2027 |  | \$25–\$30/hr | 2026-12-21 | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 | SharkNinja | Product Development Intern | Needham, MA | Summer 2027 |  | \$27–\$33/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
+| Nsight | Marketing Analytics Intern | Green Bay, WI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1720) |
 | Baxter International | R&D Intern - Electrical Engineering | Round Lake, IL | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-20 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) |
 | Microchip Technology | Engineering Intern - Product Validation | Chandler, AZ |  |  |  | 2026-12-20 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) |
 | Plexus | Digital Engineer Intern | Neenah, WI | Fall 2027 |  | \$23–\$27/hr | 2026-12-20 | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Engineer--Fall-2027-_R041064) |
@@ -90,6 +100,7 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Marvell | Digital IC Design Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$30–\$59/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) |
 | 🔥 Marvell | Digital IC Design Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$30–\$59/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853) |
 | Moog | Design Engineer Intern - Embedded Systems | Blacksburg, VA | Summer 2027 |  | \$23.42–\$28.92/hr | 2026-12-17 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) |
+| Novonesis | Student Worker Intern - Data Pipeline Operations | Franklinton, NC | Winter/Spring 2027 |  | \$23/hr | 2026-12-17 | [Apply](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212) |
 | OpusClip | Product Manager Intern | Mountain View, CA |  |  | \$25–\$28/hr | 2026-12-17 | [Apply](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939/application?embed=true) |
 | Santander | Digital Product Management & Transformation Intern | Miami, FL | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
 | 🔥 Toshiba America Electronic Components | Servo Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) |

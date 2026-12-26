@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**28 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 05:41 ET
+**32 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 06:11 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,10 @@ Other co-ops and internships in Canada (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Canadian National Railway | Energy Management Intern - Network Operations | Canada |  | US work auth, Canada work auth | CA\$22.70–CA\$30.60/hr | 2026-12-26 | [Apply](https://careers.cn.ca/job/Edmonton-Intern-Energy-Management-Network-Operations-Indigenous-AB-T5L-4X7/609080317/?ats=successfactors) |
+| Canadian National Railway | Energy Management Intern - Network Operations | Canada |  | US work auth | CA\$22.70–CA\$30.60/hr | 2026-12-26 | [Apply](https://careers.cn.ca/job/Edmonton-Stage-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Autochtone-AB-T5L-4X7/609080417/?ats=successfactors) |
+| Canadian National Railway | Energy Management Intern - Network Operations | Canada | Summer 2027 | US work auth, Canada work auth |  | 2026-12-26 | [Apply](https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors) |
+| Canadian National Railway | Railcar Productivity Intern - Network Operations | Canada | Summer 2027 | US work auth, Canada work auth |  | 2026-12-26 | [Apply](https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors) |
 | Autodesk | Product Management Intern - Manufacturing | Toronto, ON, Canada | Winter/Spring 2027 |  |  | 2026-12-25 | [Apply](https://autodesk.eightfold.ai/careers/job/1443154162149) |
 | IBM | Digital Product and Delivery Consultant Intern | Toronto, ON, Canada | Summer 2027 | Canada work auth |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) |
 | 🔥 Amazon | Technical Product Manager Intern | Vancouver, BC, Canada | Summer 2027 |  | CA\$63/hr | 2026-12-24 | [Apply](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) |
