@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**510 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 06:11 ET
+**521 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,15 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Ayar Labs | AI Automation - HR and Global Operations | San Jose, CA |  |  | \$45–\$55/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa2397f4601a27b997c45066a) |
+| SEACORP | Software Engineer 1 - 4, Tactical Navigation Systems | Norfolk, VA |  | US citizenship, No sponsorship |  | 2026-12-26 | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1775/application?c=seacorp) |
+| 🔥 SEACORP | Software Engineer - Data Analytics | Manassas, VA |  | US citizenship, No sponsorship | \$44–\$66/hr | 2026-12-26 | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1997/application?c=seacorp) |
+| SEACORP | Software Engineer 1 | Newport, RI |  | US clearance, US citizenship, No sponsorship |  | 2026-12-26 | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1935/application?c=seacorp) |
+| SEACORP | Software Engineer 1 - Combat Systems Development - Combat Systems Development | Middletown, RI |  | US citizenship, No sponsorship |  | 2026-12-26 | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1963/application?c=seacorp) |
+| 🔥 SEACORP | Software Engineer - Data Platforms | Manassas, VA |  | US citizenship, No sponsorship | \$44–\$66/hr | 2026-12-26 | [Apply](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1995/application?c=seacorp) |
+| 🔥 Huntington Ingalls Industries | Software Engineer | Pocasset, Bourne, MA |  | US clearance | \$32–\$84/hr | 2026-12-26 | [Apply](https://jobs.hii-tsd.com/job/Pocasset,-MA-Software-Engineer-30476-Mass/1435413100/?ats=successfactors) |
+| Huntington Ingalls Industries | Early Career Software Engineer | Annapolis Junction, MD |  | US clearance | \$35–\$50/hr | 2026-12-26 | [Apply](https://jobs.hii-tsd.com/job/Annapolis-Junction,-MD-Early-Career-Software-Engineer-30877-Mary/1444226200/?ats=successfactors) |
+| Huntington Ingalls Industries | Associate Software Engineer | Columbia, MD |  | US clearance, No sponsorship | \$35–\$47/hr | 2026-12-26 | [Apply](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer,-Associate-(Engineer-Software-1)-31585-Mary/1460423800/?ats=successfactors) |
 | Quevera | Python API Developer - Software Engineer 0 | Annapolis Junction, MD |  | US clearance, No sponsorship |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9200752546061_1&requisitionId=9200752546061_1) |
 | Quevera | Junior Software Engineer | Odenton, MD |  | US clearance, No sponsorship |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72) |
 | 🔥 Safari Circuits | Web Application Developer 1 - Army Logistics | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$42–\$55/hr | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5330343c-20f8-4939-818b-05c605dedc1e&jobId=9201019023796_112&requisitionId=9201019023796_112) |
@@ -176,6 +185,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | RFA Engineering | Application Software Engineer 1 | Eden Prairie, MN |  | No sponsorship, US work auth | \$31–\$38/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=2b5688b9-4ce8-4da8-9909-5a8c783c9d03) |
 | 🔥 RFA Engineering | Embedded Software Engineer | Dubuque, IA |  | No sponsorship, US work auth | \$34–\$53/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=82cfbe4e-b3cf-46d9-bb79-a18a9d08c42b) |
 | Peraton | Physical Scientist/Software Developer | John C. Stennis Space Center, MS |  | US clearance, US citizenship, No sponsorship | \$25–\$39/hr | 2026-12-15 | [Apply](https://peraton.jibeapply.com/jobs/184572?icims=1&lang=en-us) |
+| Forj Medical | Software Engineer 2 | St Paul, MN |  | No sponsorship, US work auth |  | 2026-12-15 | [Apply](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1031) |
 | Celestica | Software Engineer Graduate Development Program - Software | Austin, TX |  | US person, Canadian citizen/PR |  | 2026-12-14 | [Apply](https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors) |
 | 🔥 Super Micro Computer | Software Engineer | San Jose, CA |  |  | \$43–\$53/hr | 2026-12-14 | [Apply](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/?ats=successfactors) |
 | Capgemini | Junior AI-Native Software Engineer | Atlanta, GA |  |  | \$29–\$31/hr | 2026-12-14 | [Apply](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors) |
@@ -324,6 +334,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Bluesight | Data Engineer | Remote in USA |  |  | \$53–\$62/hr | 2026-11-25 | [Apply](https://jobs.lever.co/bluesight/8a3408a8-6909-4b66-92c1-98a5c80ba0a9/apply) |
 | 🔥 TikTok | Backend Software Engineer - Data Lifecycle Management | San Jose, CA |  |  | \$62–\$152/hr | 2026-11-25 | [Apply](https://lifeattiktok.com/search/7710030288165996805) |
 | 🔥 Veeva Systems | Associate Software Engineer New Grad | Raleigh, NC |  | No sponsorship, US work auth | \$54/hr | 2026-11-24 | [Apply](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f/apply) |
+| 🔥 Lanteris Space Systems | Simulation Software Engineer | San Jose, CA, Remote in USA |  | US citizenship, US person, No sponsorship | \$32–\$62/hr | 2026-11-24 | [Apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Simulation-Software-Engineer_R24263) |
 | M&T Bank | Technology Development Program - Software Engineering - AI & Engineering Platforms | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-24 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--AI---Engineering-Platforms-_R92449) |
 | M&T Bank | Technology Development Program - Software Engineering - Commercial Application Development | Buffalo, NY |  | No sponsorship, US work auth | \$29.57–\$43.99/hr | 2026-11-24 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Commercial-Application-Development-_R92468) |
 | M&T Bank | Technology Development Program - Software Engineering - Identity & Risk Technology | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-24 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Identity---Risk-Technology-_R92451) |

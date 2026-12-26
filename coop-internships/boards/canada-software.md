@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**188 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 06:11 ET
+**193 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,10 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Precision Drilling Corporation | Data Developer Intern | Calgary, AB, Canada | Summer 2027 |  |  | 2026-12-26 | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors) |
+| Precision Drilling Corporation | Drilling Engineering Intern | Calgary, AB, Canada | Summer 2027 |  |  | 2026-12-26 | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Drilling-Engineering-Intern-AB-T2P-1G1/1458751000/?ats=successfactors) |
+| Precision Drilling Corporation | Energy & Emissions Intern | Calgary, AB, Canada | Summer 2027 |  |  | 2026-12-26 | [Apply](https://jobs.precisiondrilling.com/job/Calgary-Energy-&-Emissions-Intern-AB-T2P-1G1/1459884900/?ats=successfactors) |
+| Precision Drilling Corporation | Rig Automation Software Engineer Intern | Nisku, AB, Canada | Summer 2027 |  |  | 2026-12-26 | [Apply](https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors) |
 | Canadian National Railway | Environmental Data Analytics and Dashboards Intern | Canada |  |  | CA\$22.70–CA\$30.60/hr | 2026-12-26 | [Apply](https://careers.cn.ca/job/Toronto-Stage-Analytique-des-donn%C3%A9es-environnementales-et-tableaux-de-bord-Autochtone-ON-L7J-2E6/609035817/?ats=successfactors) |
 | Canadian National Railway | Software Engineering Intern | Canada | Summer 2027 | US work auth, Canada work auth |  | 2026-12-26 | [Apply](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors) |
 | Canadian National Railway | Engineering Advanced Technology Intern | Canada |  | US work auth, Canada work auth | CA\$22.70–CA\$30.60/hr | 2026-12-26 | [Apply](https://careers.cn.ca/job/Montreal-Est-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-Queb-H1T-5B1/609231117/?ats=successfactors) |
@@ -181,6 +185,7 @@ Software, data, and AI co-ops and internships in Canada.
 | 🔥 NVIDIA | Software Engineer Intern - AI Inference Systems | Canada, Remote in Canada | Summer 2027 |  | CA\$29–CA\$53/hr | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) |
 | SOTI | Software Developer Intern - Full-Stack Development | Mississauga, ON, Canada | Summer 2027 |  | CA\$26/hr | 2026-12-01 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748) |
 | Bruce Power | Data Analytics Development Student Intern | Ontario, Canada | Summer 2027 |  |  | 2026-11-30 | [Apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) |
+| Helm Operations | Software Developer Co-op | British Columbia, Canada |  | Canada work auth |  | 2026-11-30 | [Apply](https://volarisgroup.wd3.myworkdayjobs.com/helmoperations/job/REMOTE---British-Columbia-Canada/Software-Developer_R71079-1) |
 | Magna | AI Vision & Machine Learning Co-op | Brampton, ON, Canada |  |  | CA\$21.60–CA\$26.46/hr | 2026-11-30 | [Apply](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) |
 | 🔥 NVIDIA | Deep Learning Software Engineer Intern | Toronto, ON, Canada, Canada (+1) | Summer 2027 |  | CA\$29–CA\$69/hr | 2026-11-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) |
 | Qualcomm | Embedded Software Engineering Intern - Interim Engineering Intern - Systems | Markham, ON, Canada | Summer 2027 |  | CA\$26–CA\$50/hr | 2026-11-30 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722433802) |

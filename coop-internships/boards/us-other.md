@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**262 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 06:11 ET
+**280 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 06:41 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,20 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| MACOM | Acoustic Wave Device Modeling and Design Intern | Lowell, MA |  |  | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3684/application?c=macomtech) |
+| MACOM | Device Integration Engineer Intern | Lowell, MA |  | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3756/application?c=macomtech) |
+| MACOM | Device Integration Intern | Lowell, MA |  | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3735/application?c=macomtech) |
+| MACOM | GaN Device Characterization & Modeling Intern | Lowell, MA |  |  | \$20–\$47/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3695/application?c=macomtech) |
+| MACOM | Product Engineer Intern | Newport Beach, CA |  |  | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3696/application?c=macomtech) |
+| MACOM | Radio Frequency Product Engineer Intern | Morrisville, NC |  |  |  | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3759/application?c=macomtech) |
+| MACOM | Radio Frequency Product Engineering Intern | Lowell, MA |  | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3683/application?c=macomtech) |
+| MACOM | Reliability Engineering Intern | Lowell, MA |  |  | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3682/application?c=macomtech) |
+| MACOM | RF Electrical Engineer Diode Product Engineering Intern | Lowell, MA |  | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3680/application?c=macomtech) |
+| MACOM | Sales Opportunity Analytics Intern | Lowell, MA |  |  | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3711/application?c=macomtech) |
+| MACOM | Hardware Engineer Intern | Newport Beach, CA |  |  | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3787/application?c=macomtech) |
+| MACOM | Engineering Technician Co-op | Lowell, MA |  | US citizenship, US person, No sponsorship | \$18–\$28/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3924/application?c=macomtech) |
+| MACOM | Microwave and RF IC Design Intern | Lowell, MA |  |  | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3957/application?c=macomtech) |
+| Huntington Ingalls Industries | Engineering Intern | Syracuse, NY | Summer 2026 | US clearance, US citizenship, No sponsorship | \$20–\$37/hr | 2026-12-26 | [Apply](https://jobs.hii-tsd.com/job/Syracuse,-NY-Engineering-Intern-New/1428177600/?ats=successfactors) |
 | Landis+Gyr | General Engineering Lab and Test Engineer Co-op | Lafayette, IN | Winter/Spring 2027 |  |  | 2026-12-26 | [Apply](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors) |
 | Landis+Gyr | Hardware Engineer Intern | Pequot Lakes, MN |  |  |  | 2026-12-26 | [Apply](https://careers.landisgyr.com/job/Pequot-Lakes-Intern-Hardware-Engineering-MN/1467334333/?ats=successfactors) |
 | Redwire | Hardware Engineering Intern | Marlborough, MA |  | US clearance, US citizenship, No sponsorship | \$28–\$36/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a275b5d6153800) |
@@ -86,6 +100,8 @@ Other co-ops and internships in the United States (not software).
 | Microchip Technology | Engineering Intern - Product Validation | Chandler, AZ |  |  |  | 2026-12-20 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) |
 | Plexus | Digital Engineer Intern | Neenah, WI | Fall 2027 |  | \$23–\$27/hr | 2026-12-20 | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Engineer--Fall-2027-_R041064) |
 | Santander | Digital Product Management Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-20 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
+| DwyerOmega | Electrical Engineer Intern | Westerville, OH | Summer 2027 | No sponsorship | \$26–\$31/hr | 2026-12-19 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Electrical-Engineering-Intern_JR_1079) |
+| DwyerOmega | Electrical Engineer Intern | Westerville, OH | Summer 2027 | No sponsorship | \$26–\$31/hr | 2026-12-19 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Electrical-Engineering-Intern_JR_1080) |
 | 🔥 Astera Labs | Signal Integrity Engineer Intern | San Jose, CA | Fall 2027 |  | \$35–\$55/hr | 2026-12-19 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) |
 | Revolution Medicines | R&D Information Operations Intern - Research Informatics | Redwood City, CA | Summer 2027 |  | \$32–\$39/hr | 2026-12-18 | [Apply](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
 | 🔥 DensityAI | Technical Intern | Mountain View, CA | Fall 2027, Summer 2027 | US person, US work auth | \$59–\$60/hr | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/densityai/jobs/4435621009) |
@@ -96,6 +112,7 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Roblox | Analytics Data Product Intern | San Mateo, CA |  | No sponsorship | \$62/hr | 2026-12-17 | [Apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
 | ASML | Optical Engineer Co-op Intern | Wilton, CT |  | US work auth | \$18–\$48/hr | 2026-12-17 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357271) |
 | Brookhaven Lab | Student Assistant Intern - High-Frequency ASIC Design | Upton, Brookhaven, NY | Winter/Spring 2027 | No sponsorship | \$19.25–\$30.25/hr | 2026-12-17 | [Apply](https://bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849) |
+| DwyerOmega | Product Management Intern - Pressure & Force | Michigan City, IN, Sunbury, OH | Summer 2027 | No sponsorship | \$26–\$31/hr | 2026-12-17 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Michigan-City-IN/Product-Management-Intern---Pressure---Force_JR_1175) |
 | Learfield Amplify | Marketing Data & Analyst Intern | Irvine, CA | Summer 2027 |  | \$16.90/hr | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1) |
 | 🔥 Marvell | Digital IC Design Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$30–\$59/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) |
 | 🔥 Marvell | Digital IC Design Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$30–\$59/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853) |
@@ -237,6 +254,7 @@ Other co-ops and internships in the United States (not software).
 | Lennox International | Product Management Intern | Columbia, SC |  |  | \$22.50–\$25/hr | 2026-12-02 | [Apply](https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false) |
 | 🔥 Marvell | Hardware & Design Verification Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$28–\$56/hr | 2026-12-02 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1) |
 | 🔥 Marvell | Hardware & Design Verification Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$28–\$56/hr | 2026-12-02 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865) |
+| Panduit | Product Management Intern | Tinley Park, IL | Summer 2027 | No sponsorship, US work auth | \$19.50/hr | 2026-12-02 | [Apply](https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438) |
 | Starfish Space | Electrical Engineering Intern | Tukwila, WA | Summer 2027 | US person, Citizen/PR only, US work auth | \$30–\$35/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true) |
 | Emerson Electric | Digital Hardware Engineer Intern | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-02 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) |
 | Staples | Print & Marketing Services Intern | Framingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
