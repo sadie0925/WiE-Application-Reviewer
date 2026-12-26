@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**541 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 14:12 ET
+**541 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 14:22 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -459,14 +459,14 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Self Financial | Associate Software Engineer | Austin, TX |  | US citizenship, No sponsorship | \$50–\$62/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/selffinancial/jobs/6255478004) |
 | 🔥 Avante | Product Engineer - Agent Experience | Seattle, WA |  |  | \$55–\$79/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/avante/jobs/4502314009) |
 | 🔥 SharkNinja | Forward Deployed Engineer - Entry Level - THE FIN | Needham, MA |  |  | \$46–\$60/hr | 2026-11-11 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006) |
-| 🔥 Apple | Darwin Runtime Engineer - Core OS | Cupertino, CA |  |  |  | 2026-11-11 | [Apply](https://jobs.apple.com/en-us/details/200678840) |
+| 🔥 Apple | Darwin Runtime Engineer - Core OS | Cupertino, CA |  |  | \$62–\$108/hr | 2026-11-11 | [Apply](https://jobs.apple.com/en-us/details/200678840) |
 | 🔥 Amazon | Software Engineer 1 - Commerce | Seattle, WA |  |  | \$53–\$89/hr | 2026-11-10 | [Apply](https://amazon.jobs/en/jobs/10599912/software-engineer-i-commerce) |
 | 🔥 Amazon | Software Development Engineer Early Career - Amazon Dedicated Cloud | Seattle, WA, Jessup, MD (+3) |  | US clearance, US citizenship, No sponsorship | \$62/hr | 2026-11-10 | [Apply](https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc) |
 | Bask Health | Product Builder, Early Career | Remote in USA |  |  |  | 2026-11-10 | [Apply](https://apply.workable.com/bask-health-1/j/854A2D27D1/apply) |
 | Allegion | Full Stack Software Engineer | Carmel, IN |  |  |  | 2026-11-10 | [Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Carmel-IN/Full-Stack-Software-Engineer_JR38204) |
 | 🔥 CDPHP | AI Engineer | Rochester, NY, De Witt, NY (+4) |  |  | \$31–\$68/hr | 2026-11-10 | [Apply](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/AI-Engineer-I-II_JR103556) |
-| 🔥 Salesforce | Software Engineer New Grad | Palo Alto, CA, Seattle, WA (+3) |  |  | \$55–\$81/hr | 2026-11-10 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047) |
-| 🔥 Salesforce | Software Engineering AMTS New Grad | Palo Alto, CA, Seattle, WA (+3) |  |  | \$55–\$81/hr | 2026-11-10 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) |
+| 🔥 Salesforce | Software Engineer New Grad | Palo Alto, CA, Seattle, WA (+3) |  |  | \$55–\$74/hr | 2026-11-10 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047) |
+| 🔥 Salesforce | Software Engineering AMTS New Grad | Palo Alto, CA, Seattle, WA (+3) |  |  | \$55–\$74/hr | 2026-11-10 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) |
 | 🔥 Shield AI | Engineer 2 New Grad - Software - Autonomous Pilot Integration | Washington, DC |  | US clearance |  | 2026-11-10 | [Apply](https://jobs.ashbyhq.com/shield/a97fe80e-3ff6-427c-8789-2a7480326bc3/application?embed=true) |
 | 🔥 Shield AI | Engineer 2 New Grad - Software - Autonomy Capabilities | Arlington County, Arlington, VA, San Diego, CA |  | US clearance |  | 2026-11-10 | [Apply](https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec/application?embed=true) |
 | 🔥 Shield AI | Engineer 2 New Grad - Software - Perception | United States |  | US clearance |  | 2026-11-10 | [Apply](https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7/application?embed=true) |
