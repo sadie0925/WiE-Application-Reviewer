@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**541 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 14:22 ET
+**538 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 14:32 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -548,6 +548,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | CleanSlate Technology Group | Associate Data Engineer | Austin, TX |  |  |  | 2026-10-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4618996) |
 | Emerson Electric | Software Engineer | Austin, TX |  |  |  | 2026-10-27 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013042) |
 | 🔥 Amazon | Software Developer Engineer 1 - Graviton Software - Annapurna Labs | Austin, TX |  |  | \$62/hr | 2026-10-27 | [Apply](https://amazon.jobs/en/jobs/10526808/software-dev-engineer-i-graviton-software-annapurna-labs) |
-| 🔥 SambaNova Systems | ML Infrastructure Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$95/hr | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004) |
-| 🔥 SambaNova Systems | Runtime Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$94/hr | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004) |
-| 🔥 SambaNova Systems | Compiler Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$95/hr | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004) |
