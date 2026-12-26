@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**908 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 17:42 ET
+**911 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Advanced Assembly Products | AI & Automation Engineer Intern | Van Buren Twp, MI |  |  | \$20/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) |
+| Fishbeck | Data Science and AI/Machine Learning Intern | Grand Rapids, MI |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421) |
 | MonoSol | Application Development Intern | Chicago, IL |  |  | \$24/hr | 2026-12-26 | [Apply](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e) |
 | Air Transport Services Group | Talent Acquisition Systems and Analytics Intern | Wilmington, OH | Summer 2027 |  |  | 2026-12-26 | [Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4) |
 | Air Transport Services Group | ATG Intern Enterprise Data Analytics | Wilmington, OH |  |  |  | 2026-12-26 | [Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65) |
@@ -523,6 +525,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Whisker | Machine Learning Engineer Intern | Auburn Hills, MI | Summer 2027 |  |  | 2026-12-15 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206) |
 | RFA Engineering | Software Engineer Intern | Dubuque, IA | Summer 2027 |  | \$24–\$28/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc) |
 | Red Bull | Data Science Intern | Morristown, NJ | Summer 2027 |  |  | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167090889) |
+| Tampa Bay Water | Demand Management Co-op | Clearwater, FL |  | No sponsorship, US work auth | \$15.45/hr | 2026-12-15 | [Apply](https://www.governmentjobs.com/careers/tampabaywater/jobs/5581153-0) |
 | Celestica | Student Intern - Software & Hardware Engineer | Austin, TX | Summer 2027 | US work auth |  | 2026-12-14 | [Apply](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors) |
 | AMETEK | Engineering Automation and AI Intern | San Diego, CA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors) |
 | AMETEK | AI Automation Intern | Orange, CA, Irvine, CA |  |  |  | 2026-12-14 | [Apply](https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/?ats=successfactors) |
