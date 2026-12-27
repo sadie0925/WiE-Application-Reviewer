@@ -1,5 +1,39 @@
 [
   {
+    "id": "fc11b1ba-e30d-40df-98fc-5e93802147b0",
+    "company_name": "Lockheed Martin",
+    "company_url": "https://simplify.jobs/c/Lockheed-Martin",
+    "title": "Software Engineer Early Career - Space",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477505006",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798373977,
+    "date_updated": 1798374148,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$40–$75/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "88ffd4ee-2656-40f0-9bcd-9d7e37b07e72",
     "company_name": "American Industrial Transport",
     "company_url": "https://simplify.jobs/c/American-Industrial-Transport",

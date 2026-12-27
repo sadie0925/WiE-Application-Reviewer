@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**541 open** · newest first · removed when closed or after 60 days · Updated 2026-12-27 06:42 ET
+**542 open** · newest first · removed when closed or after 60 days · Updated 2026-12-27 07:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Lockheed Martin | Software Engineer Early Career - Space | Sunnyvale, CA |  | US clearance, US citizenship, No sponsorship | \$40–\$75/hr | 2026-12-27 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477505006) |
 | OpenBots | Junior AI Engineer | Sunrise, FL |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) |
 | Mobility Ideal Health | Software Engineer 1 | Edison, NJ |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073) |
 | 🔥 TetraMem | Software Engineer 1 - Compiler & Runtime | San Jose, CA |  |  | \$65–\$79/hr | 2026-12-26 | [Apply](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) |
