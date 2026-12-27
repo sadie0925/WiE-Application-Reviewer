@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**920 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 22:12 ET
+**920 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 22:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -325,7 +325,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Faith Technologies | Digital Analyst Intern | Menasha, WI |  |  |  | 2026-12-21 | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1) |
 | Illinois Tool Works | Software Development Intern | Washington, DC | Summer 2027 |  | \$24–\$28/hr | 2026-12-21 | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) |
 | Micron Technology | System Engineer Intern - HBM | Boise, ID |  | US work auth |  | 2026-12-21 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704) |
-| National Laboratory of the Rockies | Graduate Intern: Quantum Computing Emulation for Optimization | Golden, CO | Winter/Spring 2027 |  | \$21.39–\$34.23/hr | 2026-12-21 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727) |
+| National Laboratory of the Rockies | Graduate Intern: Quantum Computing Emulation for Optimization | Golden, CO | Winter/Spring 2027 |  | \$21–\$34/hr | 2026-12-21 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727) |
 | 🔥 NVIDIA | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA | Summer 2027 |  | \$20–\$71/hr | 2026-12-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
 | Rio Tinto | Data Engineer Intern | Superior, AZ |  | US work auth |  | 2026-12-21 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) |
 | Roche | North America Data Support Intern | Branchburg, NJ | Summer 2027 |  | \$28–\$45/hr | 2026-12-21 | [Apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) |
