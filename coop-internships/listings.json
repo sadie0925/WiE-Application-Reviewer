@@ -71838,40 +71838,5 @@
       "Embedded Engineering",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "0727f717-7671-410b-a2ce-72856c4f8adb",
-    "company_name": "AMD",
-    "company_url": "https://simplify.jobs/c/AMD",
-    "title": "Distributed Systems Software Engineer - Collectives",
-    "url": "https://careers.amd.com/jobs/93894?icims=1",
-    "locations": [
-      "Austin, TX",
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793210760,
-    "date_updated": 1793227141,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering",
-      "Systems Software Engineering"
-    ]
   }
 ]
