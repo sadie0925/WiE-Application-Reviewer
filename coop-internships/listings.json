@@ -58886,7 +58886,7 @@
     ],
     "track": "new_grad",
     "program": "cs",
-    "detail_pay": "",
+    "detail_pay": "$62–$152/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -66427,7 +66427,7 @@
     ],
     "track": "new_grad",
     "program": "cs",
-    "detail_pay": "",
+    "detail_pay": "$56–$84/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
@@ -68977,6 +68977,38 @@
     ]
   },
   {
+    "id": "fa8c7d9d-20a4-4fe9-a1da-5c782f538b96",
+    "company_name": "Apple",
+    "company_url": "https://simplify.jobs/c/Apple",
+    "title": "Darwin Runtime Engineer - Core OS",
+    "url": "https://jobs.apple.com/en-us/details/200678840",
+    "locations": [
+      "Cupertino, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794381911,
+    "date_updated": 1794382025,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
+  },
+  {
     "id": "9b2f86a1-f316-46c9-a13f-5878390ee0e0",
     "company_name": "Amazon",
     "company_url": "https://simplify.jobs/c/Amazon",
@@ -68996,7 +69028,15 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$53–$89/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "794be3df-1425-488c-b884-a8d29f0732f1",
@@ -69024,7 +69064,47 @@
       "PhD"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$62/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "43b8e348-e9a9-41b1-9c10-5bc2b4d1cbce",
+    "company_name": "Bask Health",
+    "company_url": "https://simplify.jobs/c/Bask-Health",
+    "title": "Product Builder, Early Career",
+    "url": "https://apply.workable.com/bask-health-1/j/854A2D27D1/apply",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794362780,
+    "date_updated": 1794362982,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "2f68ce38-b4fc-4642-bec3-0c5a415bdba9",
@@ -69046,7 +69126,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "5423461d-751c-4d41-b637-371f3eab845f",
@@ -69073,7 +69162,17 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$31–$68/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
   },
   {
     "id": "5d1a3f0e-ab9b-430a-affb-25361ff9d644",
@@ -69097,7 +69196,15 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$55–$81/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "c274d687-71f7-4484-8ae0-52884c72e8f8",
@@ -69121,7 +69228,15 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$55–$81/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "61e8b9d9-7c02-4e36-a273-73122433849f",
@@ -69145,7 +69260,17 @@
       "PhD"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "f633b964-2b4e-4cc9-909b-0de4e42c4cc6",
@@ -69170,7 +69295,17 @@
       "PhD"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "735965af-ac15-473a-a2ef-8a15ab46f590",
@@ -69194,7 +69329,18 @@
       "PhD"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Computer Vision",
+      "AI & Machine Learning"
+    ]
   },
   {
     "id": "d218cb23-e4d7-4435-83c7-be934cc67e49",
@@ -69216,7 +69362,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$39–$53/hr",
+    "detail_auth": [
+      "US citizenship"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "60ba5d46-1da9-4411-9d8c-797c4a1811f2",
@@ -69239,7 +69396,16 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "afd2e61c-f545-47bc-a2cc-cd9956d7fa62",
@@ -69262,7 +69428,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$29–$38/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Mobile Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "24aa7d52-aa9b-4268-b17e-c1ea6c59be22",
@@ -69284,7 +69459,15 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "12e1fe90-2686-45e5-a2cb-28ea043f4489",
@@ -69306,7 +69489,82 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$62–$79/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "0120e440-b745-4397-ba25-12ed4f87430c",
+    "company_name": "Salesforce",
+    "company_url": "https://simplify.jobs/c/Salesforce",
+    "title": "AI Labs Rotational Fellow",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794268800,
+    "date_updated": 1794352194,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$55–$71/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "c188f749-5cdc-4a4f-b434-fde546dd23ed",
+    "company_name": "Salesforce",
+    "company_url": "https://simplify.jobs/c/Salesforce",
+    "title": "AI Labs Rotational Fellow",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794268800,
+    "date_updated": 1794353465,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$55–$71/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "102184b9-d71f-4afa-8f8e-48699a21e735",
@@ -69328,7 +69586,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "6d58d484-4f54-48a9-bf20-be2c64214b60",
@@ -69350,7 +69617,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$58–$67/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "a82dc909-49e0-42a7-b73e-88253574710e",
@@ -69373,7 +69651,16 @@
       "Associate's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "4db68403-cd75-4370-8b2b-304162a154ba",
@@ -69395,7 +69682,15 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "3dbb6972-d6ac-421f-a585-0e73f702f92a",
@@ -69418,7 +69713,19 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "09189c3a-8701-428c-a334-fc2353eed8e3",
@@ -69440,7 +69747,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$29.57–$43.99/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "a62bfe3c-827f-4d3c-b91c-b3a6768bd499",
@@ -69462,7 +69780,17 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$29.57–$43.99/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "494ae9a5-3940-4fed-b2d1-5d2eebb4ec8f",
@@ -69486,7 +69814,52 @@
       "PhD"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "c89cb23a-35c0-4ed1-96d9-a1fc5925ab1d",
+    "company_name": "Shield AI",
+    "company_url": "https://simplify.jobs/c/Shield-AI",
+    "title": "Engineer 2 New Grad - Multiple Teams",
+    "url": "https://jobs.ashbyhq.com/shield/e7cb113f-9656-452c-a214-40241dfc04b0/application?embed=true",
+    "locations": [
+      "Washington, DC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794096000,
+    "date_updated": 1794362892,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "b66fea62-a88a-49b8-b4b3-8a1e383f3a74",
@@ -69510,7 +69883,18 @@
       "PhD"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Robotics & Autonomous Systems",
+      "AI & Machine Learning"
+    ]
   },
   {
     "id": "ac1b1e21-ab83-4904-a0cf-7d1d4ff23c17",
@@ -69533,7 +69917,17 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "ecdbd017-708f-4b53-8587-6d05535c32c2",
@@ -69553,7 +69947,17 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "e2c0d408-223c-4ea4-8b0f-7a49bb4b7e1a",
@@ -69575,7 +69979,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$50–$74/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
   },
   {
     "id": "7ff1037a-0d70-4c8f-8e2a-19d7d8f52893",
@@ -69598,7 +70011,15 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "58a39cbd-4604-4dae-9205-3b5ddd7f8b7a",
@@ -69620,7 +70041,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$47–$77/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "02f41834-2a2e-4964-8780-2ad1148d6a18",
@@ -69643,7 +70073,18 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$62/hr",
+    "detail_auth": [
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "28567561-232e-4d86-bb31-e684aa7ae533",
@@ -69667,7 +70108,18 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$62–$67/hr",
+    "detail_auth": [
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "f1b84c8c-ac0f-433a-b986-d3ff93514fc7",
@@ -69690,7 +70142,16 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$46–$55/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "c94d843b-6831-4906-8af6-9b2f52f8c06f",
@@ -69710,7 +70171,16 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "b4c2db2d-3859-453b-823e-8dc517020ce3",
@@ -69732,7 +70202,17 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$54–$86/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "ce803892-6b1b-4656-8557-dade988f25b2",
@@ -69754,7 +70234,15 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "47b0bb99-c1c9-4aef-bd88-5e20f1582549",
@@ -69777,7 +70265,17 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$50.48–$55.29/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "7dbdb832-5f5b-484d-a393-e57c00ed419c",
@@ -69799,7 +70297,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "1ebb8945-a47e-48a3-a181-d6bc174efd7d",
@@ -69822,7 +70331,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$53–$89/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "564f421d-34c1-4db7-885e-4f6f0bd915df",
@@ -69845,7 +70363,20 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$61–$65/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship",
+      "US person"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Desktop Application Development",
+      "Software Engineering"
+    ]
   },
   {
     "id": "6e720c48-39c8-40f5-94d9-e77b402c9808",
@@ -69868,7 +70399,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$53–$89/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "93503435-116f-4656-9090-2c094bb6d6bd",
@@ -69890,7 +70430,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$53–$77/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "094a7b59-d312-4b85-b388-8658a1eb1b02",
@@ -69912,7 +70461,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$40–$106/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "b9a6c4af-0de6-42ab-bf01-0698fa0f5bf1",
@@ -69932,7 +70492,16 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$67/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "f32d93cc-7d00-40f1-97f9-335c7aec4186",
@@ -69955,7 +70524,16 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$41–$79/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "461f2ed7-f3ab-43bd-bd78-bdbcd15fbc76",
@@ -69977,7 +70555,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "2188ec4a-987f-4736-b3c9-2173a826ad74",
@@ -70000,7 +70587,77 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$96–$159/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "1c4ef7cb-dded-4a5a-b3ed-6d0089e22d5d",
+    "company_name": "Target",
+    "company_url": "https://simplify.jobs/c/Target",
+    "title": "Technology Leadership Program",
+    "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Technology-Leadership-Program---Hybrid--Starting-August-2027-_R0000402314",
+    "locations": [
+      "Brooklyn Park, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793750400,
+    "date_updated": 1793844724,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$35–$63/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "ad413e45-a911-4e50-a9f5-67ba03281ad1",
+    "company_name": "Wash U",
+    "company_url": "https://simplify.jobs/c/Wash-U",
+    "title": "Neuroimaging Engineer - Psychiatry",
+    "url": "https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Neuroimaging-Engineer---Psychiatry_JR98464",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793750400,
+    "date_updated": 1793844367,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$26–$44/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "9276c377-0f8e-47c4-b813-b5d5be35a978",
@@ -70025,7 +70682,16 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$62–$71/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "952112cd-2198-4636-808a-38d361447ec4",
@@ -70047,7 +70713,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "20eef2b5-2b76-436c-be94-9a14b28c9a90",
@@ -70072,7 +70749,16 @@
       "PhD"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$63–$95/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
   },
   {
     "id": "74a85429-eafb-40a1-bca4-b27492a2b384",
@@ -70094,7 +70780,17 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$50–$53/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "969a6a47-97c6-4dbe-abf9-34febbd03ced",
@@ -70116,7 +70812,53 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$59–$72/hr",
+    "detail_auth": [
+      "US work auth",
+      "US clearance",
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "b6727774-371f-44d5-bc4e-314ab5defaa4",
+    "company_name": "CrowdStrike",
+    "company_url": "https://simplify.jobs/c/Crowdstrike",
+    "title": "Engineer 3 - OverWatch Labs",
+    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III--OverWatch-Labs--Remote-_R30760",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793664000,
+    "date_updated": 1796386881,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$58–$89/hr",
+    "detail_auth": [
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "b8b1c86d-5736-41e7-b40d-b0f22da261a6",
@@ -70138,7 +70880,15 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$28–$47/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "dd676495-705e-42f9-b036-e687837386ad",
@@ -70160,7 +70910,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$29.57–$43.99/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
   },
   {
     "id": "9e4645b8-cad7-4732-b187-3646d5944df0",
@@ -70182,7 +70943,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$29.57–$43.99/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "749eae8a-d5a2-4c41-8526-4a49d4c969d2",
@@ -70204,7 +70976,15 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$28–$47/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "d7b77c3f-65ce-4841-90b8-a047706110c7",
@@ -70228,7 +71008,16 @@
       "PhD"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "b7e26578-8425-42c2-9cef-eeb79757cbe2",
@@ -70250,7 +71039,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$37–$50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "de9a9ad9-6f04-4abe-91d6-e8d89c552e48",
@@ -70273,7 +71071,15 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "56ba1ae9-168d-4c3c-b927-eb6184efcd76",
@@ -70296,7 +71102,16 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "35ffc35a-a0e8-4fb9-87f9-4f74057ada90",
@@ -70318,7 +71133,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
   },
   {
     "id": "e9db29d3-8963-43ba-8092-0817d1304cc0",
@@ -70341,7 +71167,18 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$58–$67/hr",
+    "detail_auth": [
+      "Sponsors"
+    ],
+    "detail_h1b": true,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "dede37bf-07c6-40e1-9c50-541b1cb5d7d1",
@@ -70364,7 +71201,19 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$45–$101/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
   },
   {
     "id": "1ffcff00-a92b-4393-850a-1accadb25edc",
@@ -70386,7 +71235,19 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$61–$101/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "80041309-8172-42d8-b57f-1a2ab9fbe826",
@@ -70408,7 +71269,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "50699bdf-eacb-419e-8a11-b9803c46092e",
@@ -70430,7 +71302,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "49ac054d-6120-45f3-9704-30823f0c902f",
@@ -70457,7 +71338,16 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$62–$71/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "f96126b1-2518-47bf-8cf3-c60b07118209",
@@ -70477,7 +71367,16 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$38–$53/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "2c9669bc-815a-4c3c-82bf-77b804b9fe70",
@@ -70499,7 +71398,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$44–$52/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "f7888bad-462c-451b-a9e7-6c7506eea223",
@@ -70519,7 +71429,15 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$30/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "857d7fbc-45a0-441d-8636-73d1d6f31989",
@@ -70539,7 +71457,17 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "476b3885-29d1-46c2-9639-18d818a66d49",
@@ -70562,7 +71490,19 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
   },
   {
     "id": "32d3d3e3-69ab-4d15-a0fd-a71e46167a58",
@@ -70585,7 +71525,18 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$40–$52/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "72726ef8-aae1-4aa6-835c-d5e4330af956",
@@ -70607,7 +71558,16 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$65–$88/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "5951a15d-1725-4e7a-96f2-33ccb97e28f5",
@@ -70627,7 +71587,16 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$38–$58/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "b8aedef3-6ea7-4b2b-a4d3-44a04d7b2974",
@@ -70649,7 +71618,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$46–$72/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
   },
   {
     "id": "c51c9374-db0a-4c26-a464-2abd19228e64",
@@ -70681,7 +71661,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$25–$52/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "cdc35a24-ab55-44ca-90d3-c39986ed8c92",
@@ -70704,7 +71695,51 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$28–$56/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "07094ae9-493c-4bbc-a623-42555d77865c",
+    "company_name": "Exelixis",
+    "company_url": "https://simplify.jobs/c/Exelixis",
+    "title": "Associate Engineer - AI and Agentics",
+    "url": "https://exelixis.wd1.myworkdayjobs.com/exel/job/Alameda-CA/Associate-Engineer--AI-and-Agentics_JR7183",
+    "locations": [
+      "Alameda, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793232000,
+    "date_updated": 1793312892,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$55–$70/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "db2e73d9-53a4-44ad-8d27-d8c6bc00acd8",
@@ -70724,7 +71759,17 @@
     "sponsorship": "Other",
     "degrees": [],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "f0518227-634a-49fb-8e4e-eba9d347a10e",
@@ -70746,7 +71791,18 @@
       "Bachelor's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$44/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "5c4d2a11-3b2b-42e0-9642-76a48bd79428",
@@ -70769,7 +71825,19 @@
       "Associate's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "$39–$56/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
   },
   {
     "id": "0727f717-7671-410b-a2ce-72856c4f8adb",
@@ -70793,6 +71861,17 @@
       "Master's"
     ],
     "track": "new_grad",
-    "program": "cs"
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering",
+      "Systems Software Engineering"
+    ]
   }
 ]
