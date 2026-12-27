@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**911 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 19:02 ET
+**913 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 19:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Cuyahoga Community College | Computer Science Intern | Parma, OH |  |  |  | 2026-12-26 | [Apply](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) |
+| ACS Technologies | Software Engineer Intern | Florence, SC, Greenville, SC |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) |
 | Advanced Assembly Products | AI & Automation Engineer Intern | Van Buren Twp, MI |  |  | \$20/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) |
 | Fishbeck | Data Science and AI/Machine Learning Intern | Grand Rapids, MI |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421) |
 | MonoSol | Application Development Intern | Chicago, IL |  |  | \$24/hr | 2026-12-26 | [Apply](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e) |

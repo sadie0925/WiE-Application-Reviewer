@@ -1,5 +1,69 @@
 [
   {
+    "id": "3afb9160-cbc1-43f7-9a4c-8c7fa7c8c6ee",
+    "company_name": "Cuyahoga Community College",
+    "company_url": "https://simplify.jobs/c/Cuyahoga-Community-College",
+    "title": "Computer Science Intern",
+    "url": "https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c",
+    "locations": [
+      "Parma, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798329140,
+    "date_updated": 1798329273,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Mobile Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "571e087e-716f-4487-bf9f-c09142157347",
+    "company_name": "ACS Technologies",
+    "company_url": "https://simplify.jobs/c/ACS-Technologies",
+    "title": "Software Engineer Intern",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3",
+    "locations": [
+      "Florence, SC",
+      "Greenville, SC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798328532,
+    "date_updated": 1798328709,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "500b12c8-fe59-46ee-977d-30dfd503eca2",
     "company_name": "Advanced Assembly Products",
     "company_url": "https://simplify.jobs/c/Advanced-Assembly-Products",
