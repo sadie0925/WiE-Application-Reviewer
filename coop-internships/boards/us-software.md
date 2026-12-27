@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**913 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 19:12 ET
+**919 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 19:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,11 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Data Device Corporation | Software Engineer Intern - Software | Poway, CA |  | US person, US work auth | \$20–\$25/hr | 2026-12-26 | [Apply](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply) |
+| Kentucky Personnel Cabinet | Team Kentucky Internship - Transportation, Department of Highways | Frankfort, KY | Winter/Spring 2027 |  | \$16.77–\$19.48/hr | 2026-12-26 | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet) |
+| Kentucky Personnel Cabinet | Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division | Frankfort, KY | Winter/Spring 2027 |  | \$16.77–\$19.48/hr | 2026-12-26 | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet) |
+| Kentucky Personnel Cabinet | Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics | Frankfort, KY |  |  | \$16.77–\$19.48/hr | 2026-12-26 | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet) |
+| Kentucky Personnel Cabinet | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Winter/Spring 2027 |  | \$16.77–\$19.48/hr | 2026-12-26 | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) |
 | Cuyahoga Community College | Computer Science Intern | Parma, OH |  |  |  | 2026-12-26 | [Apply](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) |
 | ACS Technologies | Software Engineer Intern | Florence, SC, Greenville, SC |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) |
 | Advanced Assembly Products | AI & Automation Engineer Intern | Van Buren Twp, MI |  |  | \$20/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) |
@@ -294,6 +299,7 @@ Software, data, and AI co-ops and internships in the United States.
 | AccuWeather | Forecasting Intern | Wichita, KS | Summer 2027 |  |  | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509792) |
 | Phoenix Contact | Business Intelligence Intern | Harrisburg, PA | Summer 2027 |  |  | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) |
 | 🔥 Bosch Home Comfort | Software Engineer Intern - Agentic AI Platform | Sunnyvale, CA |  |  | \$36–\$70/hr | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
+| Village of Hoffman Estates | Spatial Technology Intern | Hoffman Estates, IL | Summer 2027 |  | \$18–\$20/hr | 2026-12-22 | [Apply](https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0) |
 | 🔥 Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://www.tesla.com/careers/search/job/293543) |
 | Rolls-Royce Motorcars | IT Innovation & Research Intern - Summer 2027 | Greenville, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors) |
 | Rolls-Royce Motorcars | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors) |

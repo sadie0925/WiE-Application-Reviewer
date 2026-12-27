@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**535 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 19:12 ET
+**538 open** · newest first · removed when closed or after 60 days · Updated 2026-12-26 19:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| OpenBots | Junior AI Engineer | Sunrise, FL |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) |
+| Mobility Ideal Health | Software Engineer 1 | Edison, NJ |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073) |
 | 🔥 TetraMem | Software Engineer 1 - Compiler & Runtime | San Jose, CA |  |  | \$65–\$79/hr | 2026-12-26 | [Apply](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) |
 | Lumen Technologies | Software Engineer 2 | San Jose, CA |  |  | \$32–\$47/hr | 2026-12-26 | [Apply](https://lumen.eightfold.ai/careers/job/1133917584274) |
 | Lumen Technologies | Software Engineer 2 - AI-Native Development & Rapid Prototyping | Remote in USA |  |  | \$32–\$47/hr | 2026-12-26 | [Apply](https://lumen.eightfold.ai/careers/job/1133917583857) |
@@ -527,6 +529,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Verkada | Backend Software Engineer | San Mateo, CA |  | Sponsors | \$58–\$67/hr | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5280545007) |
 | 🔥 Integration Innovation (i3) | Junior Machine Learning Engineer | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$45–\$101/hr | 2026-11-02 | [Apply](https://i3-corps.jibeapply.com/jobs/5417?icims=1) |
 | 🔥 Pennsylvania State University | Software Engineer | Reston, VA |  | US clearance, US citizenship, No sponsorship | \$61–\$101/hr | 2026-11-01 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/Software-Engineer_REQ_0000083537-2) |
+| RealCold | Associate Integration Developer | Polk City, FL |  | No sponsorship |  | 2026-11-01 | [Apply](https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply) |
 | Brown & Brown Insurance | Junior HubSpot Developer | Plano, TX |  |  |  | 2026-10-31 | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Junior-HubSpot-Developer_R26_0000003694) |
 | 🔥 Amazon | Software Development Engineer - Database | Boston, MA, Seattle, WA (+3) |  |  | \$62–\$71/hr | 2026-10-30 | [Apply](https://amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us) |
 | 🔥 Built Technologies | Innovation Software Engineer 1 - Marketplace | Nashville, TN |  |  | \$38–\$53/hr | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/getbuilt/jobs/4749545005) |

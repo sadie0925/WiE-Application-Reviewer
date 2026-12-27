@@ -1,5 +1,275 @@
 [
   {
+    "id": "93de17f4-7793-4a49-9295-aa98da2725be",
+    "company_name": "Data Device Corporation",
+    "company_url": "https://simplify.jobs/c/Data-Device-Corporation",
+    "title": "Electrical Engineer Intern",
+    "url": "https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply",
+    "locations": [
+      "Poway, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798330731,
+    "date_updated": 1798330894,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$20–$25/hr",
+    "detail_auth": [
+      "US person"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Board & Electronics Design"
+    ]
+  },
+  {
+    "id": "cde765d9-c93d-44d6-90ce-b197ae2c4ab8",
+    "company_name": "Data Device Corporation",
+    "company_url": "https://simplify.jobs/c/Data-Device-Corporation",
+    "title": "Software Engineer Intern - Software",
+    "url": "https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply",
+    "locations": [
+      "Poway, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798330731,
+    "date_updated": 1798330898,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$20–$25/hr",
+    "detail_auth": [
+      "US work auth",
+      "US person"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "70afa913-db89-4628-8864-09665fd6e0af",
+    "company_name": "OpenBots",
+    "company_url": "https://simplify.jobs/c/OpenBots",
+    "title": "Junior AI Engineer",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454",
+    "locations": [
+      "Sunrise, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798330520,
+    "date_updated": 1798330690,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "01fe81d8-bbe1-47d8-b431-8707f1690156",
+    "company_name": "Kentucky Personnel Cabinet",
+    "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+    "title": "Team Kentucky Internship - Transportation, Department of Highways",
+    "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet",
+    "locations": [
+      "Frankfort, KY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798329600,
+    "date_updated": 1798329666,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$16.77–$19.48/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "39064e86-585b-4609-b95c-07514c8b00c6",
+    "company_name": "Kentucky Personnel Cabinet",
+    "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+    "title": "Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division",
+    "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet",
+    "locations": [
+      "Frankfort, KY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798329600,
+    "date_updated": 1798329651,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$16.77–$19.48/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "fa0e1d40-ec2e-44f8-9a17-f05110b5bba5",
+    "company_name": "Kentucky Personnel Cabinet",
+    "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+    "title": "Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics",
+    "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet",
+    "locations": [
+      "Frankfort, KY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798329599,
+    "date_updated": 1798329601,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$16.77–$19.48/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "0537f8fc-3fb3-4b37-ae38-c582c550dd50",
+    "company_name": "Kentucky Personnel Cabinet",
+    "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+    "title": "Team Kentucky Internship Program - Public Protection, Office of Information Technology",
+    "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet",
+    "locations": [
+      "Frankfort, KY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798329599,
+    "date_updated": 1798329601,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$16.77–$19.48/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "8e242020-2d94-4220-851a-85be8755a785",
+    "company_name": "Mobility Ideal Health",
+    "company_url": "https://simplify.jobs/c/Mobility-Ideal-Health",
+    "title": "Software Engineer 1",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073",
+    "locations": [
+      "Edison, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798329514,
+    "date_updated": 1798329654,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "3afb9160-cbc1-43f7-9a4c-8c7fa7c8c6ee",
     "company_name": "Cuyahoga Community College",
     "company_url": "https://simplify.jobs/c/Cuyahoga-Community-College",
@@ -19795,6 +20065,40 @@
     "functions": [
       "AI Application Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "f86a9f2c-dc54-41eb-9308-474ef2c8d441",
+    "company_name": "Village of Hoffman Estates",
+    "company_url": "https://simplify.jobs/c/Village-Of-Hoffman-Estates",
+    "title": "Spatial Technology Intern",
+    "url": "https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0",
+    "locations": [
+      "Hoffman Estates, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797919200,
+    "date_updated": 1798330690,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18–$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
     ]
   },
   {
@@ -70486,6 +70790,39 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "80041309-8172-42d8-b57f-1a2ab9fbe826",
+    "company_name": "RealCold",
+    "company_url": "https://simplify.jobs/c/RealCold",
+    "title": "Associate Integration Developer",
+    "url": "https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply",
+    "locations": [
+      "Polk City, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1793577600,
+    "date_updated": 1798329820,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
       "Software Engineering"
     ]
   },
