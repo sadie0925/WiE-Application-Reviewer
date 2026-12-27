@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**33 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 18:42 ET
+**31 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -41,5 +41,3 @@ Other co-ops and internships in Canada (not software).
 | Blue Robotics | Electronics Design Co-op | Victoria, BC, Canada | Summer 2027 |  | CA\$30/hr | 2026-12-02 | [Apply](https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c) |
 | WSP | Electrical Engineering Intern - Multiple Teams | Sherbrooke, QC, Canada |  |  | CA\$21.50–CA\$30.25/hr | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100185) |
 | Intercept | Product Co-op | Toronto, ON, Canada | Summer 2027 |  |  | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/48/) |
-| 🔥 Bank of Montreal | Business Analyst Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-11-26 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3) |
-| 🔥 Bank of Montreal | Product Associate Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-11-26 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2) |

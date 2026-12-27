@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**203 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 18:42 ET
+**202 open** · newest first · removed when closed or after 30 days · Updated 2026-12-26 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -212,4 +212,3 @@ Software, data, and AI co-ops and internships in Canada.
 | 🔥 Bank of Montreal | Valuation Product Controls Analyst Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-11-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874) |
 | Intercept | Analytics & Intelligence Co-op | Toronto, ON, Canada | Summer 2027 |  |  | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/50/) |
 | Intercept | Solutions Engineer Co-op | Toronto, ON, Canada | Summer 2027 |  |  | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/49/) |
-| Bank of Montreal | Agile Center of Excellence Co-op Intern - 4 Months | Toronto, ON, Canada | Summer 2027 |  | CA\$19–CA\$38/hr | 2026-11-26 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3) |
