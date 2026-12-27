@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**199 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 18:12 ET
+**197 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -207,5 +207,3 @@ Software, data, and AI co-ops and internships in Canada.
 | 🔥 Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-11-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597) |
 | 🔥 Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-11-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568) |
 | 🔥 Bank of Montreal | Software Developer Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-11-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602) |
-| Intercept | Analytics & Intelligence Co-op | Toronto, ON, Canada | Summer 2027 |  |  | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/50/) |
-| Intercept | Solutions Engineer Co-op | Toronto, ON, Canada | Summer 2027 |  |  | 2026-11-27 | [Apply](https://intercept.bamboohr.com/careers/49/) |

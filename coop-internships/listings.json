@@ -1,5 +1,226 @@
 [
   {
+    "id": "c2791fe4-86ce-49a0-bf10-22f6b2324d23",
+    "company_name": "Beech-Nut Nutrition Company",
+    "company_url": "https://simplify.jobs/c/Beech-Nut-Nutrition-Company",
+    "title": "Category and Business Analytics Intern - Sales",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1",
+    "locations": [
+      "Amsterdam, NY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798413726,
+    "date_updated": 1798413887,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$16.50/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "3a810549-2123-4c4a-9f29-c86db72555c2",
+    "company_name": "Beech-Nut Nutrition Company",
+    "company_url": "https://simplify.jobs/c/Beech-Nut-Nutrition-Company",
+    "title": "Engineering Co-op",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8",
+    "locations": [
+      "Amsterdam, NY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798413726,
+    "date_updated": 1798413903,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23–$25/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "Fall 2027",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "edfed8bc-68b4-4981-afb9-29803a3a0e05",
+    "company_name": "OceanFirst Bank",
+    "company_url": "https://simplify.jobs/c/OceanFirst-Bank",
+    "title": "Department Intern - Data and Engineering",
+    "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700",
+    "locations": [
+      "Red Bank, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798413380,
+    "date_updated": 1798413481,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$21/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "3f1d3a06-f8ec-4c2f-b81c-56f6f9d01fda",
+    "company_name": "OceanFirst Bank",
+    "company_url": "https://simplify.jobs/c/OceanFirst-Bank",
+    "title": "Data and Engineering Intern - Data and Engineering",
+    "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200",
+    "locations": [
+      "Red Bank, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798413379,
+    "date_updated": 1798413507,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$21/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "e3ed02a8-1fa4-49c8-a5ef-5a4beeb7eaf3",
+    "company_name": "Geronimo Power",
+    "company_url": "https://simplify.jobs/c/Geronimo-Power",
+    "title": "Meteorology Performance Analysis Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1",
+    "locations": [
+      "Bloomington, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798413298,
+    "date_updated": 1798413358,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20–$25/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "0a61ecc5-b5f0-409e-846e-4a54efe5a7ad",
+    "company_name": "Geronimo Power",
+    "company_url": "https://simplify.jobs/c/Geronimo-Power",
+    "title": "GIS Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201700806013_1&requisitionId=9201700806013_1",
+    "locations": [
+      "Bloomington, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798413296,
+    "date_updated": 1798413369,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Associate's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$20–$25/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "15f44fe3-53a7-40ff-933f-753f8442c1b9",
     "company_name": "Pioneering Evolution",
     "company_url": "https://simplify.jobs/c/Pioneering-Evolution",
@@ -64590,108 +64811,6 @@
     "functions": [
       "Hardware Engineering",
       "Board & Electronics Design"
-    ]
-  },
-  {
-    "id": "db60c0d9-6ca0-486a-93cd-96de10069fbe",
-    "company_name": "Intercept",
-    "company_url": "https://simplify.jobs/c/Intercept",
-    "title": "Analytics & Intelligence Co-op",
-    "url": "https://intercept.bamboohr.com/careers/50/",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795822851,
-    "date_updated": 1795822921,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
-    "id": "9c944ddf-4d4d-4790-aabc-4b7310fb1042",
-    "company_name": "Intercept",
-    "company_url": "https://simplify.jobs/c/Intercept",
-    "title": "Product Co-op",
-    "url": "https://intercept.bamboohr.com/careers/48/",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795822851,
-    "date_updated": 1795822921,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
-    "id": "5697b42b-a6eb-412b-baa0-0510105eca3d",
-    "company_name": "Intercept",
-    "company_url": "https://simplify.jobs/c/Intercept",
-    "title": "Solutions Engineer Co-op",
-    "url": "https://intercept.bamboohr.com/careers/49/",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1795822851,
-    "date_updated": 1795822973,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
     ]
   },
   {

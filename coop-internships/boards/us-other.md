@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**299 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 18:12 ET
+**300 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Beech-Nut Nutrition Company | Category and Business Analytics Intern - Sales | Amsterdam, NY | Summer 2027 | No sponsorship, US work auth | \$16.50/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1) |
 | Data Device Corporation | Electrical Engineer Intern | Poway, CA |  | US person | \$20–\$25/hr | 2026-12-26 | [Apply](https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply) |
 | Brewer Science | Electro-Mechanical Systems Intern | Strafford, MO |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91) |
 | American Society of Anesthesiologists | Quality Summer Intern - Product Management | Schaumburg, IL | Summer |  | \$18–\$20/hr | 2026-12-26 | [Apply](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) |
