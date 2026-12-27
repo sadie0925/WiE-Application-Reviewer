@@ -71841,38 +71841,5 @@
       "Software Engineering",
       "Systems Software Engineering"
     ]
-  },
-  {
-    "id": "4517ade3-c19e-483b-8589-1506dbcf03c8",
-    "company_name": "Oxbridge Health",
-    "company_url": "https://simplify.jobs/c/Oxbridge-Health",
-    "title": "AI Engineer",
-    "url": "https://ats.rippling.com/oxbridge-health/jobs/196c59b6-8360-4766-a205-f873a3d2c2f4",
-    "locations": [
-      "Norwalk, CT"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793196673,
-    "date_updated": 1793196820,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$38–$53/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
   }
 ]
