@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**541 open** · newest first · removed when closed or after 60 days · Updated 2026-12-27 09:12 ET
+**542 open** · newest first · removed when closed or after 60 days · Updated 2026-12-27 10:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Pioneering Evolution | Junior Software Engineer - .NET/Angular | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$36–\$41/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1) |
 | 🔥 Lockheed Martin | Software Engineer Early Career - Space | Sunnyvale, CA |  | US clearance, US citizenship, No sponsorship | \$40–\$75/hr | 2026-12-27 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477505006) |
 | OpenBots | Junior AI Engineer | Sunrise, FL |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) |
 | Mobility Ideal Health | Software Engineer 1 | Edison, NJ |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073) |
