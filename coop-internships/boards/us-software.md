@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**920 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 04:36 ET
+**923 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 05:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -124,8 +124,11 @@ Software, data, and AI co-ops and internships in the United States.
 | MIT Lincoln Laboratory | Tactical Autonomy Co-op - Group | Lexington, MA | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship | \$25.50–\$43.50/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600/?ats=successfactors) |
 | MIT Lincoln Laboratory | Summer Research Program Intern - Advanced Undersea Systems and Technology Group | Lexington, MA | Summer | US clearance, US citizenship, No sponsorship | \$25–\$43.50/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors) |
 | Purdue University | Undergraduate Realtime Simulation Programmer Intern | West Lafayette, IN | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors) |
+| ENGIE | Application Integration Intern | Houston, TX | Winter/Spring 2027 |  | \$22.50–\$33.50/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors) |
 | Dallas Mavericks | Business Analytics Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37) |
 | ENGIE | GIS Intern - Grid Scale Renewables | Houston, TX | Winter/Spring 2027 | No sponsorship | \$22.50–\$30/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors) |
+| ENGIE | AI Governance & Agent Development Intern | Houston, TX | Winter/Spring 2027 | No sponsorship | \$25.50/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors) |
+| ENGIE | Performance Analytics Intern | Houston, TX | Winter/Spring 2027 | No sponsorship | \$23.50–\$31/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors) |
 | Miller Industries, LLC | Design Automation Development Intern | Fenton, MI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) |
 | Yazaki | Data Management Intern - General Purchasing | Canton, MI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors) |
 | Yazaki | Software Engineer Intern - EI Software | Canton, MI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379258555/?ats=successfactors) |

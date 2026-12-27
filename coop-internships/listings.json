@@ -7852,6 +7852,43 @@
     ]
   },
   {
+    "id": "326ab59d-8d31-46c9-a7ce-64c81a4614e0",
+    "company_name": "ENGIE",
+    "company_url": "https://simplify.jobs/c/ENGIE",
+    "title": "Application Integration Intern",
+    "url": "https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors",
+    "locations": [
+      "Houston, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798280214,
+    "date_updated": 1798364162,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.50–$33.50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "fc0d4854-2345-439e-9ba8-0eb89b1012ab",
     "company_name": "Dallas Mavericks",
     "company_url": "https://simplify.jobs/c/Dallas-Mavericks",
@@ -7927,6 +7964,45 @@
     ]
   },
   {
+    "id": "38199247-7e32-464c-855d-a7f04cf83905",
+    "company_name": "ENGIE",
+    "company_url": "https://simplify.jobs/c/ENGIE",
+    "title": "AI Governance & Agent Development Intern",
+    "url": "https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors",
+    "locations": [
+      "Houston, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798280178,
+    "date_updated": 1798364366,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25.50/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "0c2fb0ab-357f-4c40-ba9b-287a74b98547",
     "company_name": "DZYNE Technologies",
     "company_url": "https://simplify.jobs/c/DZYNE-Technologies",
@@ -7963,6 +8039,45 @@
       "Hardware Engineering",
       "Board & Electronics Design",
       "Hardware Systems Integration"
+    ]
+  },
+  {
+    "id": "31883465-3766-474b-a6f8-fb111d17d6c1",
+    "company_name": "ENGIE",
+    "company_url": "https://simplify.jobs/c/ENGIE",
+    "title": "Performance Analytics Intern",
+    "url": "https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors",
+    "locations": [
+      "Houston, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798280171,
+    "date_updated": 1798364162,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23.50–$31/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
     ]
   },
   {
