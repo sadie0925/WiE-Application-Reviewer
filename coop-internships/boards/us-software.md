@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**919 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 03:12 ET
+**920 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 04:36 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -125,6 +125,7 @@ Software, data, and AI co-ops and internships in the United States.
 | MIT Lincoln Laboratory | Summer Research Program Intern - Advanced Undersea Systems and Technology Group | Lexington, MA | Summer | US clearance, US citizenship, No sponsorship | \$25–\$43.50/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors) |
 | Purdue University | Undergraduate Realtime Simulation Programmer Intern | West Lafayette, IN | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors) |
 | Dallas Mavericks | Business Analytics Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37) |
+| ENGIE | GIS Intern - Grid Scale Renewables | Houston, TX | Winter/Spring 2027 | No sponsorship | \$22.50–\$30/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors) |
 | Miller Industries, LLC | Design Automation Development Intern | Fenton, MI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) |
 | Yazaki | Data Management Intern - General Purchasing | Canton, MI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors) |
 | Yazaki | Software Engineer Intern - EI Software | Canton, MI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379258555/?ats=successfactors) |
