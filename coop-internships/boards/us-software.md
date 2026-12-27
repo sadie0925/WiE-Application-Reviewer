@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**920 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 01:42 ET
+**919 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 03:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -914,7 +914,6 @@ Software, data, and AI co-ops and internships in the United States.
 | SPLC | Development Intern - Systems & Data Integrity | Atlanta, GA, Montgomery, AL | Summer 2027 |  | \$18.40/hr | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002) |
 | 🔥 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007) |
 | Arkansas Blue Cross | Federal Employee Program Developer Intern | Little Rock, AR | Summer 2026 |  |  | 2026-11-29 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890) |
-| Bank of Montreal | Regulatory Data Analyst Co-op Intern | Chicago, IL | Summer 2027 |  | \$22–\$46/hr | 2026-11-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
 | Conning | Investment Data Analyst Intern | Hartford, CT | Summer 2027 |  | \$25/hr | 2026-11-29 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
 | Dairyland Power Cooperative | Software Engineer Intern | La Crosse, WI |  |  | \$18/hr | 2026-11-29 | [Apply](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118) |
 | 🔥 KLA | Engineering AI Analytics for Robotics Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-11-29 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387) |
