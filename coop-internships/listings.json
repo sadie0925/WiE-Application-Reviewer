@@ -16806,6 +16806,40 @@
     ]
   },
   {
+    "id": "06ab8185-decc-4de6-bcec-c5ff55188aae",
+    "company_name": "FedWriters",
+    "company_url": "https://simplify.jobs/c/FedWriters",
+    "title": "Data Engineer",
+    "url": "https://job-boards.greenhouse.io/fedwritersinc/jobs/4568478009",
+    "locations": [
+      "Arlington County, Arlington, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798125284,
+    "date_updated": 1798369923,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$45.38–$49.64/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "343283d1-a695-442e-a975-9cfbf0c12604",
     "company_name": "Cummins",
     "company_url": "https://simplify.jobs/c/Cummins",
@@ -68655,6 +68689,35 @@
     "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "ab0ff825-4776-4c80-804f-5dc624143d56",
+    "company_name": "Bask Health",
+    "company_url": "https://simplify.jobs/c/Bask-Health",
+    "title": "Junior Full Stack Engineer - Merchant Tools",
+    "url": "https://apply.workable.com/bask-health-1/j/A48E0F40EA/apply",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794438467,
+    "date_updated": 1798369923,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$31–$41/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },
