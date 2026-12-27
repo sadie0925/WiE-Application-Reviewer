@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**923 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 05:42 ET
+**929 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 06:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| American Industrial Transport | Software Development & Quality Assurance Intern | St Charles, MO |  |  | \$23/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
+| American Industrial Transport | Data & Analytics Intern | St Charles, MO |  |  | \$23/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114) |
 | Data Device Corporation | Software Engineer Intern - Software | Poway, CA |  | US person, US work auth | \$20–\$25/hr | 2026-12-26 | [Apply](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship - Transportation, Department of Highways | Frankfort, KY | Winter/Spring 2027 |  | \$16.77–\$19.48/hr | 2026-12-26 | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division | Frankfort, KY | Winter/Spring 2027 |  | \$16.77–\$19.48/hr | 2026-12-26 | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet) |
@@ -125,8 +127,12 @@ Software, data, and AI co-ops and internships in the United States.
 | MIT Lincoln Laboratory | Summer Research Program Intern - Advanced Undersea Systems and Technology Group | Lexington, MA | Summer | US clearance, US citizenship, No sponsorship | \$25–\$43.50/hr | 2026-12-26 | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors) |
 | Purdue University | Undergraduate Realtime Simulation Programmer Intern | West Lafayette, IN | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors) |
 | ENGIE | Application Integration Intern | Houston, TX | Winter/Spring 2027 |  | \$22.50–\$33.50/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors) |
+| ENGIE | Data Transformation Intern | Houston, TX | Winter/Spring 2027 |  | \$22.50–\$33.50/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors) |
 | Dallas Mavericks | Business Analytics Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37) |
 | ENGIE | GIS Intern - Grid Scale Renewables | Houston, TX | Winter/Spring 2027 | No sponsorship | \$22.50–\$30/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors) |
+| ENGIE | Application Development Intern - Grid Scale Renewables GIS | Houston, TX | Winter/Spring 2027 | No sponsorship | \$25.50/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors) |
+| ENGIE | GIS Intern - Grid Scale Renewables | Houston, TX | Winter/Spring 2027 | No sponsorship | \$25.50/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)%E2%80%8B-TX-77056/1377256755/?ats=successfactors) |
+| ENGIE | Performance Reporting Intern | Houston, TX | Winter/Spring 2027 | No sponsorship | \$25.50/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355/?ats=successfactors) |
 | ENGIE | AI Governance & Agent Development Intern | Houston, TX | Winter/Spring 2027 | No sponsorship | \$25.50/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors) |
 | ENGIE | Performance Analytics Intern | Houston, TX | Winter/Spring 2027 | No sponsorship | \$23.50–\$31/hr | 2026-12-26 | [Apply](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors) |
 | Miller Industries, LLC | Design Automation Development Intern | Fenton, MI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) |
