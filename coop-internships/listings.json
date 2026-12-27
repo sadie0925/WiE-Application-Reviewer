@@ -58177,6 +58177,78 @@
     ]
   },
   {
+    "id": "6ae6fedd-2bf1-4a8e-8194-1a1583ecc04f",
+    "company_name": "Spotlight",
+    "company_url": "https://simplify.jobs/c/SpotlightIO",
+    "title": "Software Development Intern",
+    "url": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor",
+    "locations": [
+      "Kansas City, MO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796226642,
+    "date_updated": 1798339861,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "a53e79f0-6c0f-49e2-be18-b2ef76a9ab9a",
+    "company_name": "Trackman",
+    "company_url": "https://simplify.jobs/c/Trackman",
+    "title": "Baseball Data Operations Intern",
+    "url": "https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1",
+    "locations": [
+      "Stamford, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796219811,
+    "date_updated": 1798339148,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$18/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "a63a3a7d-47ef-4e36-9d51-def99541d2d8",
     "company_name": "City of Saint Paul",
     "company_url": "https://simplify.jobs/c/City-Of-Saint-Paul",
