@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**941 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 10:42 ET
+**940 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 11:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| KiddeFenwal | Embedded Software Engineering Co-op Intern | Ashland, MA | Winter/Spring 2027 |  | \$25–\$32/hr | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44) |
 | The Opportunity Network | Graduate Intern - Partnerships Data and Evaluation | Remote in USA | Winter/Spring 2027 |  | \$21/hr | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3) |
 | ICM | Commercial Analyst Intern | Colwich, KS | Summer 2027 |  |  | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106) |
 | Ball | Sustainability Engineer Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$24–\$26/hr | 2026-12-28 | [Apply](https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors) |
@@ -469,7 +470,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Proofpoint | Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) |
 | Publishers Circulation Fulfillment | IT Intern - Software Development | Remote in USA | Summer 2027 | No sponsorship | \$18–\$20/hr | 2026-12-17 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) |
 | Santander | Data & Analytics Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) |
-| SIDEARM Sports | Partner Intelligence Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680) |
 | Sunoco | Data Analytics Intern | Dallas, TX |  | US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1) |
 | Sunoco | Data Analytics Intern | Dallas, TX |  | US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics---UNB_JR_2610003377-1) |
 | Sunoco | Scheduling Intern | Newtown Square, PA |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1) |
@@ -599,7 +599,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Embedded Software Engineer Intern - High Voltage Systems | Palo Alto, CA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://www.tesla.com/careers/search/job/283996) |
 | 🔥 Tesla | Content Integration Engineer Intern - Vehicle Firmware | Palo Alto, CA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://www.tesla.com/careers/search/job/292993) |
 | Ralliant | Firmware Engineer Co-op | Solon, OH | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505) |
-| CoServ | Software Engineer Intern | Corinth, TX | Summer 2027 |  |  | 2026-12-14 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) |
 | DMC Engineering | Test Systems Engineer Intern | Seattle, WA | Summer 2027 |  | \$30–\$32/hr | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008) |
 | Keyfactor | Software Development Intern - Analytics & AI | Remote in USA |  | US work auth |  | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004) |
 | Illinois Housing Development Authority | Software Engineer Intern | Chicago, IL | Summer 2027 |  | \$18–\$20/hr | 2026-12-14 | [Apply](https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23) |
