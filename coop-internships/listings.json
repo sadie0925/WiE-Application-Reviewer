@@ -145,6 +145,42 @@
     ]
   },
   {
+    "id": "1788c70e-16af-4360-9e60-8f2e8da3d0fc",
+    "company_name": "Applied Technical Services",
+    "company_url": "https://simplify.jobs/c/Applied-Technical-Services",
+    "title": "Agentic AI Developer Intern",
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564",
+    "locations": [
+      "Marietta, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798416000,
+    "date_updated": 1798455999,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "82af7cfb-fc68-4edc-9c32-26e29d2255ba",
     "company_name": "Bank of Montreal",
     "company_url": "https://simplify.jobs/c/BMO",
@@ -521,6 +557,40 @@
     "detail_desc_terms": "Summer 2027",
     "functions": [
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "087a6cac-7431-4aff-9bca-0ba3aa637d10",
+    "company_name": "Canadian Tire",
+    "company_url": "https://simplify.jobs/c/Canadian-Tire",
+    "title": "Digital Customer Experience Student Intern",
+    "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644",
+    "locations": [
+      "Oakville, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798416000,
+    "date_updated": 1798456952,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "CA$23–CA$37/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
     ]
   },
   {
