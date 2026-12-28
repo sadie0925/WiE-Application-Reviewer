@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**940 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 11:12 ET
+**942 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 11:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -17,6 +17,8 @@ Software, data, and AI co-ops and internships in the United States.
 | Milwaukee Bucks | Research and Insights Intern | Milwaukee, WI | Fall 2026 |  | \$15/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1) |
 | Milwaukee Bucks | Digital Platforms Developer Intern | Milwaukee, WI | Summer 2027 |  | \$15/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38) |
 | Applied Technical Services | Agentic AI Developer Intern | Marietta, GA | Summer 2027 |  | \$18/hr | 2026-12-27 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564) |
+| CareSource | 2027 Summer Internship - IT Encounter modernization and Automation | Remote in USA | Summer |  | \$20–\$32/hr | 2026-12-27 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786) |
+| CareSource | Workforce Analytics Intern | Dayton, OH, United States |  |  | \$20–\$32/hr | 2026-12-27 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766) |
 | RouteOne | Business Intelligence Intern | Farmington Hills, MI | Summer 2027 |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1) |
 | RouteOne | Software Engineer Intern | Farmington Hills, MI | Summer 2027 |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1) |
 | RouteOne | Software Engineer Intern - Java | Farmington Hills, MI | Summer 2027 |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1) |
