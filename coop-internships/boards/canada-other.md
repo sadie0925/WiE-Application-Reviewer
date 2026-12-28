@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**30 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 03:12 ET
+**33 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 05:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Other co-ops and internships in Canada (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Bank of Montreal | Business Analyst Co-op Intern - Summer 2027, 4 Months | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-12-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1) |
+| Bank of Montreal | Product and Strategy Intern Co-op | Toronto, ON, Canada | Summer 2027 |  | CA\$19–CA\$38/hr | 2026-12-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601-1) |
+| 🔥 Bank of Montreal | Product Associate Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-12-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145) |
 | Canadian National Railway | Energy Management Intern - Network Operations | Canada |  | US work auth, Canada work auth | CA\$22.70–CA\$30.60/hr | 2026-12-26 | [Apply](https://careers.cn.ca/job/Edmonton-Intern-Energy-Management-Network-Operations-Indigenous-AB-T5L-4X7/609080317/?ats=successfactors) |
 | Canadian National Railway | Energy Management Intern - Network Operations | Canada |  | US work auth | CA\$22.70–CA\$30.60/hr | 2026-12-26 | [Apply](https://careers.cn.ca/job/Edmonton-Stage-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Autochtone-AB-T5L-4X7/609080417/?ats=successfactors) |
 | Canadian National Railway | Energy Management Intern - Network Operations | Canada | Summer 2027 | US work auth, Canada work auth |  | 2026-12-26 | [Apply](https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors) |
