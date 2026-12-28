@@ -1,5 +1,750 @@
 [
   {
+    "id": "e7dc5882-85aa-417e-ba50-a01d9a728ab7",
+    "company_name": "Apex Tool Group",
+    "company_url": "https://simplify.jobs/c/Apex-Tool-Group",
+    "title": "Product Management Intern",
+    "url": "https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors",
+    "locations": [
+      "Hunt Valley, Cockeysville, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798485969,
+    "date_updated": 1798486044,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "199c0b7f-1164-4aeb-9327-16c093b1dabf",
+    "company_name": "Leonardo DRS",
+    "company_url": "https://simplify.jobs/c/Leonardo-DRS-Inc",
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors",
+    "locations": [
+      "Goleta, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798485653,
+    "date_updated": 1798485661,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$30/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "31d91250-a356-4fc3-ac3e-e09052e0d112",
+    "company_name": "Leonardo DRS",
+    "company_url": "https://simplify.jobs/c/Leonardo-DRS-Inc",
+    "title": "Software Engineer 1/2 - Radar Software",
+    "url": "https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors",
+    "locations": [
+      "Germantown, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798485648,
+    "date_updated": 1798485726,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$44–$57/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "e29d9cc2-dd73-440d-af3d-db7104fc6e3b",
+    "company_name": "Brightstar Lottery",
+    "company_url": "https://simplify.jobs/c/Brightstar-Lottery",
+    "title": "AI & Automation Analyst Intern",
+    "url": "https://careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533/?ats=successfactors",
+    "locations": [
+      "Providence, RI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798485330,
+    "date_updated": 1798485491,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$25.50–$30/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "c4d24e35-5a7f-441f-a368-2bff406450fc",
+    "company_name": "MaRS Discovery District",
+    "company_url": "https://simplify.jobs/c/MaRS-Discovery-District",
+    "title": "Content Intern",
+    "url": "https://marsdd.bamboohr.com/careers/141/",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798485184,
+    "date_updated": 1798485329,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20.19–$24.52/hr",
+    "detail_auth": [
+      "Canada work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "e6fa2cce-d024-405c-8ae0-1027746316c3",
+    "company_name": "IMP Group",
+    "company_url": "https://simplify.jobs/c/IMP-Group",
+    "title": "IT Systems Developer/Analyst",
+    "url": "https://careers.impgroup.com/Aerospace/job/Halifax-IT-Systems-DeveloperAnalyst-Nova/607301017/?ats=successfactors",
+    "locations": [
+      "Halifax Regional Municipality, NS, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798485122,
+    "date_updated": 1798485124,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US person",
+      "Canadian citizen/PR"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "9d9abf7d-5b13-4e95-b646-da3dcce296c3",
+    "company_name": "MTSI",
+    "company_url": "https://simplify.jobs/c/MTSI",
+    "title": "Software Engineer",
+    "url": "https://mtsi-va.eightfold.ai/careers/job/1133916401127",
+    "locations": [
+      "Annapolis Junction, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798485043,
+    "date_updated": 1798485124,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$43–$60/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "1bb9c87b-6f68-43e2-82e6-236286c7a19e",
+    "company_name": "MTSI",
+    "company_url": "https://simplify.jobs/c/MTSI",
+    "title": "Software Development Intern",
+    "url": "https://mtsi-va.eightfold.ai/careers/job/1133916568075",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798485042,
+    "date_updated": 1798485124,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$19–$23/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "bdbd46d0-1a03-4729-ad5e-40f408aaeb4a",
+    "company_name": "MTSI",
+    "company_url": "https://simplify.jobs/c/MTSI",
+    "title": "Modeling & Simulation Analysis Intern",
+    "url": "https://mtsi-va.eightfold.ai/careers/job/1133916569076",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798485041,
+    "date_updated": 1798485124,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$19–$23/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "a8ac69c3-3842-42aa-a166-8a393cca356c",
+    "company_name": "Briggs & Stratton",
+    "company_url": "https://simplify.jobs/c/Briggs-And-Stratton",
+    "title": "Software Engineer Intern",
+    "url": "https://careers.basco.com/job/Wauwatosa-Intern-Software-Engineer-WI-53222/1460742100/?ats=successfactors",
+    "locations": [
+      "Wauwatosa, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484971,
+    "date_updated": 1798485135,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2026"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2026"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "44079231-b349-4423-b873-128bc91ee1af",
+    "company_name": "Trans Mountain",
+    "company_url": "https://simplify.jobs/c/Trans-Mountain",
+    "title": "IT Enablement & Innovation Intern",
+    "url": "https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447/?ats=successfactors",
+    "locations": [
+      "Calgary, AB, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484891,
+    "date_updated": 1798485085,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$24.19–$32.90/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "fdf0052f-3659-4651-af72-1c9ea7448319",
+    "company_name": "Trans Mountain",
+    "company_url": "https://simplify.jobs/c/Trans-Mountain",
+    "title": "IT Optimization and Innovation Intern",
+    "url": "https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d'%C3%A9t%C3%A9-Albe/1291874347/?ats=successfactors",
+    "locations": [
+      "Calgary, AB, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484891,
+    "date_updated": 1798485089,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$24.19–CA$32.90/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "54c8a009-33e3-4ff0-85f5-634fbd3f0670",
+    "company_name": "Trans Mountain",
+    "company_url": "https://simplify.jobs/c/Trans-Mountain",
+    "title": "Student Intern - Indigenous Relations",
+    "url": "https://careers.transmountain.com/job/Calgary-%C3%89tudiant(e)-d'%C3%A9t%C3%A9,-Relations-avec-les-Autochtones-Albe/1291849447/?ats=successfactors",
+    "locations": [
+      "Calgary, AB, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484891,
+    "date_updated": 1798485087,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$24.19–CA$32.90/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "3f930d7e-4091-4e23-b7a0-ba5f06d89e45",
+    "company_name": "Trans Mountain",
+    "company_url": "https://simplify.jobs/c/Trans-Mountain",
+    "title": "Indigenous Relations Summer Student Intern",
+    "url": "https://careers.transmountain.com/job/Calgary-Indigenous-Relations,-Summer-Student-Albe/1291849547/?ats=successfactors",
+    "locations": [
+      "Calgary, AB, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484888,
+    "date_updated": 1798485083,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$24.19–CA$32.90/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "b8af33ca-8b39-4890-8edf-8aa1f5463521",
+    "company_name": "NorthPoint Development",
+    "company_url": "https://simplify.jobs/c/NorthPoint-Development",
+    "title": "Software Engineer Intern",
+    "url": "https://northpoint.clearcompany.com/careers/jobs/e4308b39-9076-8167-8524-d03a47194905/apply",
+    "locations": [
+      "Kansas City, MO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484787,
+    "date_updated": 1798485038,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "233d4b13-1b2f-45fb-af4d-07a5fe14a3b0",
+    "company_name": "Ingersoll Rand",
+    "company_url": "https://simplify.jobs/c/Ingersoll-Rand",
+    "title": "Power Tools and Lifting Engineering Intern",
+    "url": "https://careers.irco.com/job/Hampton-PTL-Engineering-Intern-2027-NJ-08827/1428129900/?ats=successfactors",
+    "locations": [
+      "Hampton, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484734,
+    "date_updated": 1798485002,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$22.50–$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Board & Electronics Design"
+    ]
+  },
+  {
+    "id": "cc1e216b-6cbf-46c9-a743-a88ef981240e",
+    "company_name": "Ingersoll Rand",
+    "company_url": "https://simplify.jobs/c/Ingersoll-Rand",
+    "title": "AI SAP Center of Excellence Intern",
+    "url": "https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors",
+    "locations": [
+      "Davidson, NC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484728,
+    "date_updated": 1798484996,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "7d6e37d9-db35-4019-b9be-f9178bd3b1c4",
+    "company_name": "RWE",
+    "company_url": "https://simplify.jobs/c/RWE",
+    "title": "AI Engineer Intern",
+    "url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors",
+    "locations": [
+      "Austin, TX",
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484667,
+    "date_updated": 1798484761,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "c7b311b6-4e64-42c6-a52e-16613beeb8a5",
+    "company_name": "ARC Resources",
+    "company_url": "https://simplify.jobs/c/ARC-Resources",
+    "title": "Data Services Co-op",
+    "url": "https://careers.arcresources.com/job/Calgary-Data-Services-Co-op-Student-Albe/606239017/?ats=successfactors",
+    "locations": [
+      "Calgary, AB, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484583,
+    "date_updated": 1798484663,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "a4463479-b733-4820-bf3b-cb9115019f9d",
+    "company_name": "ARC Resources",
+    "company_url": "https://simplify.jobs/c/ARC-Resources",
+    "title": "Information Management Summer Intern",
+    "url": "https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors",
+    "locations": [
+      "Calgary, AB, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484575,
+    "date_updated": 1798484641,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "4013b8ac-45ef-4bd1-9e17-0ec4a0300e6b",
+    "company_name": "ARC Resources",
+    "company_url": "https://simplify.jobs/c/ARC-Resources",
+    "title": "Enablement and Reporting Summer Student Intern",
+    "url": "https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117/?ats=successfactors",
+    "locations": [
+      "Calgary, AB, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798484574,
+    "date_updated": 1798484646,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "ae9ad977-6a24-4748-bc42-0bcdc92e6acc",
     "company_name": "KiddeFenwal",
     "company_url": "https://simplify.jobs/c/KiddeFenwal",
@@ -314,6 +1059,84 @@
     "functions": [
       "Frontend Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "a7276a46-d7be-4786-9fa1-401e6138934b",
+    "company_name": "AriensCo",
+    "company_url": "https://simplify.jobs/c/AriensCo",
+    "title": "Data Scientist Intern",
+    "url": "https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360",
+    "locations": [
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798416000,
+    "date_updated": 1798485481,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "2353a450-46b0-4ac0-b8ae-8c070ab4d853",
+    "company_name": "AriensCo",
+    "company_url": "https://simplify.jobs/c/AriensCo",
+    "title": "Product Management Intern",
+    "url": "https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353",
+    "locations": [
+      "Brillion, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798416000,
+    "date_updated": 1798485481,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
     ]
   },
   {
@@ -1174,6 +1997,39 @@
       "Data Analysis",
       "Data & Analytics",
       "Business Intelligence"
+    ]
+  },
+  {
+    "id": "aafd2d2c-a77d-4a5b-aa99-8551c5adf077",
+    "company_name": "CoxHealth",
+    "company_url": "https://simplify.jobs/c/CoxHealth",
+    "title": "General Intern - IT Software Engineer",
+    "url": "https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1",
+    "locations": [
+      "Springfield, MO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798416000,
+    "date_updated": 1798484944,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
     ]
   },
   {
@@ -15284,45 +16140,6 @@
     "functions": [
       "Data Engineering",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "5c2594d9-d523-48e4-908b-598df09eaeac",
-    "company_name": "IBM",
-    "company_url": "https://simplify.jobs/c/IBM",
-    "title": "Quantum Control Distributed Runtime Intern",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
-    "locations": [
-      "Cambridge, MA",
-      "Yorktown Heights, NY"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798213360,
-    "date_updated": 1798213557,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering",
-      "Systems Software Engineering"
     ]
   },
   {
@@ -30204,42 +31021,6 @@
     ]
   },
   {
-    "id": "57cc8a1b-b03b-4434-a85d-ea4519640146",
-    "company_name": "Learfield Amplify",
-    "company_url": "https://simplify.jobs/c/Learfield-Amplify",
-    "title": "Marketing Data & Analyst Intern",
-    "url": "https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1",
-    "locations": [
-      "Irvine, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797552000,
-    "date_updated": 1797622742,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$16.90/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "fbe6f1fa-c018-441b-8981-2206f3192d10",
     "company_name": "Marvell",
     "company_url": "https://simplify.jobs/c/Marvell",
@@ -33062,40 +33843,6 @@
     ]
   },
   {
-    "id": "57703a97-60b6-414b-a6dd-3e9a07b890df",
-    "company_name": "Lozier",
-    "company_url": "https://simplify.jobs/c/Lozier",
-    "title": "Enterprise Analytics Intern",
-    "url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420",
-    "locations": [
-      "Omaha, NE"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797465600,
-    "date_updated": 1797552181,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "89e7916d-4328-4fcd-8259-a7bbcfa1a6af",
     "company_name": "McGill University",
     "company_url": "https://simplify.jobs/c/McGill-University",
@@ -35828,36 +36575,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "afeb94cf-496d-4745-9e0c-1de13cc40b03",
-    "company_name": "Trimble",
-    "company_url": "https://simplify.jobs/c/Trimble",
-    "title": "AI Agentic Software Engineer",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806",
-    "locations": [
-      "Westminster, CO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797379200,
-    "date_updated": 1797449222,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$38–$52/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },
@@ -45254,40 +45971,6 @@
     ]
   },
   {
-    "id": "77e65a94-151e-41d8-b704-d774a496fa6d",
-    "company_name": "Atlas Copco Group",
-    "company_url": "https://simplify.jobs/c/Atlas-Copco-Group",
-    "title": "Applications Engineer Intern - AI",
-    "url": "https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors",
-    "locations": [
-      "Houston, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796984299,
-    "date_updated": 1796984498,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$22–$26/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "984eb8f6-f7e8-45b5-a7cc-40cf8f0d68cc",
     "company_name": "Passive Logic",
     "company_url": "https://simplify.jobs/c/Passive-Logic",
@@ -46149,43 +46832,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "7b952c20-6bff-4c79-875a-285380a9c49a",
-    "company_name": "CarMax",
-    "company_url": "https://simplify.jobs/c/CarMax",
-    "title": "Technology Intern",
-    "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796947200,
-    "date_updated": 1797032188,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$23–$35/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
     ]
   },
   {

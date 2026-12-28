@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**299 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 14:12 ET
+**301 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 14:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,8 +10,11 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Apex Tool Group | Product Management Intern | Hunt Valley, Cockeysville, MD | Summer 2027 |  |  | 2026-12-28 | [Apply](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) |
+| Ingersoll Rand | Power Tools and Lifting Engineering Intern | Hampton, NJ |  |  | \$22.50–\$27/hr | 2026-12-28 | [Apply](https://careers.irco.com/job/Hampton-PTL-Engineering-Intern-2027-NJ-08827/1428129900/?ats=successfactors) |
 | Spectral AI | Hardware Engineering Intern | Dallas, TX |  |  |  | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6) |
 | Milwaukee Bucks | Business Strategy & Analytics Intern | Milwaukee, WI | Summer 2027 |  | \$15/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38) |
+| AriensCo | Product Management Intern | Brillion, WI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-27 | [Apply](https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353) |
 | Teledyne | College Intern - Technical | Woodridge, IL |  | US citizenship, US person |  | 2026-12-27 | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433) |
 | HORIBA | Technical Intern | United States |  |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1) |
 | Advantest | Electrical Engineer Intern | San Jose, CA |  |  | \$37/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700) |
@@ -134,7 +137,6 @@ Other co-ops and internships in the United States (not software).
 | ASML | Optical Engineer Co-op Intern | Wilton, CT |  | US work auth | \$18–\$48/hr | 2026-12-17 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357271) |
 | Brookhaven Lab | Student Assistant Intern - High-Frequency ASIC Design | Upton, Brookhaven, NY | Winter/Spring 2027 | No sponsorship | \$19.25–\$30.25/hr | 2026-12-17 | [Apply](https://bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849) |
 | DwyerOmega | Product Management Intern - Pressure & Force | Michigan City, IN, Sunbury, OH | Summer 2027 | No sponsorship | \$26–\$31/hr | 2026-12-17 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Michigan-City-IN/Product-Management-Intern---Pressure---Force_JR_1175) |
-| Learfield Amplify | Marketing Data & Analyst Intern | Irvine, CA | Summer 2027 |  | \$16.90/hr | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1) |
 | 🔥 Marvell | Digital IC Design Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$30–\$59/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) |
 | 🔥 Marvell | Digital IC Design Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$30–\$59/hr | 2026-12-17 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853) |
 | Moog | Design Engineer Intern - Embedded Systems | Blacksburg, VA | Summer 2027 |  | \$23.42–\$28.92/hr | 2026-12-17 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) |

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**535 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 14:12 ET
+**536 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 14:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Leonardo DRS | Software Engineer 1/2 - Radar Software | Germantown, MD |  | US clearance, US citizenship, No sponsorship | \$44–\$57/hr | 2026-12-28 | [Apply](https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors) |
+| 🔥 MTSI | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$43–\$60/hr | 2026-12-28 | [Apply](https://mtsi-va.eightfold.ai/careers/job/1133916401127) |
 | DigiFlight | Software Engineer L1 | Fort Meade, MD |  | US clearance, No sponsorship |  | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1) |
 | NIKSUN | Junior Engineer - Products, Python | Princeton, NJ |  |  | \$26–\$29/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1) |
 | Toyota Automated Logistics | Software Developer | Noblesville, IN |  | No sponsorship, US work auth |  | 2026-12-27 | [Apply](https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500) |
@@ -186,7 +188,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Red Cat Holdings | Junior Autonomy and Applied AI Software Engineer | Fort Pierce, FL |  | US citizenship, US person, No sponsorship |  | 2026-12-15 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464) |
 | 🔥 RTX | Embedded Software Engineer | Cedar Rapids, IA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-12-15 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095) |
 | 🔥 Tepa | Application Developer | Alexandria, VA |  | US clearance | \$46–\$58/hr | 2026-12-15 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340) |
-| 🔥 Trimble | AI Agentic Software Engineer | Westminster, CO |  |  | \$38–\$52/hr | 2026-12-15 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806) |
 | 🔥 ManTech | Associate Software Engineer | Fort Meade, MD |  | US clearance, No sponsorship | \$37–\$62/hr | 2026-12-15 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67589) |
 | 🔥 ManTech | Associate Software Engineer | Fort Meade, MD |  | US clearance, No sponsorship | \$37–\$62/hr | 2026-12-15 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67590) |
 | 🔥 Roblox | Software Engineer – Early Career | San Mateo, CA |  | No sponsorship | \$74/hr | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |

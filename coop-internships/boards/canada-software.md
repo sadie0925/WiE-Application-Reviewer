@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**207 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 14:12 ET
+**215 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 14:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,14 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| MaRS Discovery District | Content Intern | Toronto, ON, Canada | Summer 2027 | Canada work auth | CA\$20.19–CA\$24.52/hr | 2026-12-28 | [Apply](https://marsdd.bamboohr.com/careers/141/) |
+| Trans Mountain | IT Enablement & Innovation Intern | Calgary, AB, Canada | Summer 2027 |  | CA\$24.19–CA\$32.90/hr | 2026-12-28 | [Apply](https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447/?ats=successfactors) |
+| Trans Mountain | IT Optimization and Innovation Intern | Calgary, AB, Canada | Summer 2027 |  | CA\$24.19–CA\$32.90/hr | 2026-12-28 | [Apply](https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d'%C3%A9t%C3%A9-Albe/1291874347/?ats=successfactors) |
+| Trans Mountain | Student Intern - Indigenous Relations | Calgary, AB, Canada | Summer 2027 |  | CA\$24.19–CA\$32.90/hr | 2026-12-28 | [Apply](https://careers.transmountain.com/job/Calgary-%C3%89tudiant(e)-d'%C3%A9t%C3%A9,-Relations-avec-les-Autochtones-Albe/1291849447/?ats=successfactors) |
+| Trans Mountain | Indigenous Relations Summer Student Intern | Calgary, AB, Canada | Summer |  | CA\$24.19–CA\$32.90/hr | 2026-12-28 | [Apply](https://careers.transmountain.com/job/Calgary-Indigenous-Relations,-Summer-Student-Albe/1291849547/?ats=successfactors) |
+| ARC Resources | Data Services Co-op | Calgary, AB, Canada | Winter/Spring 2027 |  |  | 2026-12-28 | [Apply](https://careers.arcresources.com/job/Calgary-Data-Services-Co-op-Student-Albe/606239017/?ats=successfactors) |
+| ARC Resources | Information Management Summer Intern | Calgary, AB, Canada | Summer |  |  | 2026-12-28 | [Apply](https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors) |
+| ARC Resources | Enablement and Reporting Summer Student Intern | Calgary, AB, Canada | Summer |  |  | 2026-12-28 | [Apply](https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117/?ats=successfactors) |
 | Bank of Montreal | Agile Center of Excellence Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$19–CA\$38/hr | 2026-12-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-1) |
 | Bank of Montreal | Agile Center of Excellence Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$19–CA\$38/hr | 2026-12-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148) |
 | Bank of Montreal | Cloud Business & Strategy Analytics Analyst Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$22–CA\$48/hr | 2026-12-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-2) |
