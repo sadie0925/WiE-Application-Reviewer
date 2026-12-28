@@ -1,5 +1,44 @@
 [
   {
+    "id": "fcf8c020-5064-42ee-86a2-be3fad6d027a",
+    "company_name": "Ball",
+    "company_url": "https://simplify.jobs/c/Ball",
+    "title": "Sustainability Engineer Intern",
+    "url": "https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors",
+    "locations": [
+      "Westminster, CO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798455289,
+    "date_updated": 1798455454,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$24–$26/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "052185ba-4b96-4d6c-9c03-210134fddb0a",
     "company_name": "Milwaukee Bucks",
     "company_url": "https://simplify.jobs/c/Milwaukee-Bucks",
@@ -63371,45 +63410,6 @@
     "company_url": "https://simplify.jobs/c/Trimble",
     "title": "Product Management Intern",
     "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
-    "locations": [
-      "Westminster, CO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796083200,
-    "date_updated": 1796166376,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$22.69–$34.04/hr",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
-    "id": "3e046cae-e4a7-4f8c-a987-25789925a7f3",
-    "company_name": "Trimble",
-    "company_url": "https://simplify.jobs/c/Trimble",
-    "title": "Product Management Intern",
-    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295",
     "locations": [
       "Westminster, CO"
     ],

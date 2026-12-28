@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**300 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 05:42 ET
+**299 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 06:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -301,7 +301,6 @@ Other co-ops and internships in the United States (not software).
 | Lennox International | Product Management Intern | Richardson, TX |  |  | \$22.50–\$25/hr | 2026-11-30 | [Apply](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) |
 | Micron Technology | Mask Technology Intern | Boise, ID |  | US work auth |  | 2026-11-30 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347) |
 | Trimble | Product Management Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$34.04/hr | 2026-11-30 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296) |
-| Trimble | Product Management Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$22.69–\$34.04/hr | 2026-11-30 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295) |
 | Veradigm | Product Management Intern | Raleigh, NC | Winter/Spring 2027 | No sponsorship, US work auth, Canada work auth |  | 2026-11-30 | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) |
 | Washington Nationals | Major League Operations Intern | Washington, DC | Summer 2027 | US work auth | \$18.40/hr | 2026-11-30 | [Apply](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72) |
 | 🔥 Meta | Research Scientist Intern - Optical Metrology | Redmond, WA |  |  |  | 2026-11-30 | [Apply](https://www.metacareers.com/jobs/1454731929468335) |
