@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**538 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 17:32 ET
+**537 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 17:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -177,7 +177,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Amentum | Software Engineer 1 | Hanover, MD |  | US clearance, No sponsorship | \$70–\$75/hr | 2026-12-16 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1) |
 | Auto-Owners Insurance | Business Intelligence Developer | Lansing, MI |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer_R_15099) |
 | Beemac Logistics | Automation Developer | Beaver, PA |  |  |  | 2026-12-16 | [Apply](https://beemaclogistics.clearcompany.com/careers/jobs/faf8b28a-d6e7-8b9f-7346-815a8356e5c2/apply) |
-| Martin Sprocket & Gear | Analytics Developer 1 | Arlington, TX |  | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/MAR1022/JobBoard/7db9926f-7564-3521-4a93-13c1764fdae3/OpportunityDetail?opportunityId=95aa08d2-a291-4403-adfb-6c8d571e8e61) |
 | Red Hawk Technologies | AI Engineer Entry Level | Remote in USA |  | No sponsorship, US work auth | \$40/hr | 2026-12-16 | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
 | Immersion Consulting | Analyst – Junior Software Engineer | Annapolis, MD |  |  |  | 2026-12-16 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154) |
 | Cummins | Electronic Systems Engineer - Software | Columbus, IN |  | US work auth | \$37–\$49/hr | 2026-12-16 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441628) |

@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 17:32 ET
+**305 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 17:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -120,7 +120,6 @@ Other co-ops and internships in the United States (not software).
 | Acuity | Data & Business Analyst Intern | Atlanta, GA |  |  |  | 2026-12-21 | [Apply](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) |
 | Western Midstream | Operations Intern | Longmont, CO |  |  |  | 2026-12-21 | [Apply](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
 | AMETEK | Electrical Engineer Intern - Power Electronics | San Diego, CA |  |  | \$26–\$30/hr | 2026-12-21 | [Apply](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) |
-| AMETEK | Integrated Production Services Design Intern | Pasadena, CA |  |  |  | 2026-12-21 | [Apply](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/?ats=successfactors) |
 | 🔥 Verkada | Hardware Engineer Co-op | San Mateo, CA | Summer 2027 | Sponsors | \$45/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) |
 | General Motors | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI | Summer | US citizenship, US person, No sponsorship |  | 2026-12-21 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
 | Henry Ford Health | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
@@ -294,7 +293,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Tesla | Test Engineer Intern - Vehicle Engineering | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291555) |
 | Trane Technologies | Electronics Technician Intern | La Crosse, WI |  |  | \$22/hr | 2026-12-01 | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-18168) |
 | Analog Devices | Product Applications Intern | Colorado Springs, CO |  | US citizenship | \$19–\$35/hr | 2026-12-01 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CO-Colorado-Springs-Centennial/Product-Applications-Intern_R267465) |
-| Arch Capital Group | Digital Product Management Intern | Greensboro, NC | Summer 2027 |  | \$26–\$28/hr | 2026-12-01 | [Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) |
 | Boston Dynamics | Electrical Engineer Co-op | Waltham, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$37/hr | 2026-12-01 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432) |
 | Philips | MBA Marketing Intern | San Diego, CA | Summer 2027 | No sponsorship, US work auth | \$33–\$46/hr | 2026-12-01 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) |
 | Rivet Industries | Hardware Engineer Intern | San Jose, CA, Bellevue, WA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$21/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true) |
