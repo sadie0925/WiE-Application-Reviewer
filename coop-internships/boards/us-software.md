@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**941 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 13:12 ET
+**938 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 13:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -16,7 +16,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Ball | Sustainability Engineer Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$24–\$26/hr | 2026-12-28 | [Apply](https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors) |
 | Milwaukee Bucks | Research and Insights Intern | Milwaukee, WI | Fall 2026 |  | \$15/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1) |
 | Milwaukee Bucks | Digital Platforms Developer Intern | Milwaukee, WI | Summer 2027 |  | \$15/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38) |
-| Applied Technical Services | Agentic AI Developer Intern | Marietta, GA | Summer 2027 |  | \$18/hr | 2026-12-27 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564) |
 | CareSource | 2027 Summer Internship - IT Encounter modernization and Automation | Remote in USA | Summer |  | \$20–\$32/hr | 2026-12-27 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786) |
 | CareSource | Workforce Analytics Intern | Dayton, OH, United States |  |  | \$20–\$32/hr | 2026-12-27 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766) |
 | RouteOne | Business Intelligence Intern | Farmington Hills, MI | Summer 2027 |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1) |
@@ -32,7 +31,6 @@ Software, data, and AI co-ops and internships in the United States.
 | OceanFirst Bank | Department Intern - Data and Engineering | Red Bank, NJ | Summer 2027 |  | \$21/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700) |
 | OceanFirst Bank | Data and Engineering Intern - Data and Engineering | Red Bank, NJ | Summer 2027 |  | \$21/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200) |
 | Geronimo Power | Meteorology Performance Analysis Intern | Bloomington, MN | Summer 2027 |  | \$20–\$25/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1) |
-| Geronimo Power | GIS Intern | Bloomington, MN |  |  | \$20–\$25/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201700806013_1&requisitionId=9201700806013_1) |
 | American Industrial Transport | Software Development & Quality Assurance Intern | St Charles, MO |  |  | \$23/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
 | American Industrial Transport | Data & Analytics Intern | St Charles, MO |  |  | \$23/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114) |
 | Data Device Corporation | Software Engineer Intern - Software | Poway, CA |  | US person, US work auth | \$20–\$25/hr | 2026-12-26 | [Apply](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply) |
@@ -690,7 +688,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us) |
 | 🔥 Nokia | Quantum Information Research Intern | New Providence, NJ | Summer 2027 |  | \$20.10–\$70.40/hr | 2026-12-10 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
-| City of Lawrence, Kansas | Homeless Solutions Data and Performance Intern | Lawrence, KS |  |  |  | 2026-12-10 | [Apply](https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865) |
 | City of College Station | GIS Intern | College Station, TX |  |  | \$15.34/hr | 2026-12-10 | [Apply](https://www.governmentjobs.com/careers/cstx/jobs/5576276-0) |
 | Landmark Credit Union | Data Analytics Intern | Brookfield, WI | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382) |
 | UntilLabs | Robotics & Software Intern | United States | Winter/Spring 2027 |  | \$40–\$50/hr | 2026-12-09 | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) |

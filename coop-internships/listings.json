@@ -317,42 +317,6 @@
     ]
   },
   {
-    "id": "1788c70e-16af-4360-9e60-8f2e8da3d0fc",
-    "company_name": "Applied Technical Services",
-    "company_url": "https://simplify.jobs/c/Applied-Technical-Services",
-    "title": "Agentic AI Developer Intern",
-    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564",
-    "locations": [
-      "Marietta, GA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798416000,
-    "date_updated": 1798455999,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$18/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "82af7cfb-fc68-4edc-9c32-26e29d2255ba",
     "company_name": "Bank of Montreal",
     "company_url": "https://simplify.jobs/c/BMO",
@@ -1871,41 +1835,6 @@
     "detail_desc_terms": "Summer 2027",
     "functions": [
       "Data Science",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "0a61ecc5-b5f0-409e-846e-4a54efe5a7ad",
-    "company_name": "Geronimo Power",
-    "company_url": "https://simplify.jobs/c/Geronimo-Power",
-    "title": "GIS Intern",
-    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201700806013_1&requisitionId=9201700806013_1",
-    "locations": [
-      "Bloomington, MN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798413296,
-    "date_updated": 1798413369,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Associate's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$20–$25/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Management",
       "Data & Analytics"
     ]
   },
@@ -47602,39 +47531,6 @@
     "functions": [
       "AI Research",
       "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "13238274-b311-4d6f-a2d1-a3a3342ee7c6",
-    "company_name": "City of Lawrence, Kansas",
-    "company_url": "https://simplify.jobs/c/LawrenceKS",
-    "title": "Homeless Solutions Data and Performance Intern",
-    "url": "https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865",
-    "locations": [
-      "Lawrence, KS"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796886000,
-    "date_updated": 1798301386,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics",
-      "Business Intelligence"
     ]
   },
   {
