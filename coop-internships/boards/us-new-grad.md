@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**536 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 12:42 ET
+**535 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 13:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -435,7 +435,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | InterImage | Software Engineer Level 0 | Fort Meade, MD |  | US clearance |  | 2026-11-17 | [Apply](https://apply.workable.com/interimage/j/89601AD3BE/apply) |
 | Fantom | Software Engineer Level 0 | Hanover, MD |  | US clearance, No sponsorship |  | 2026-11-17 | [Apply](https://jobs.lever.co/fantom-corporation/814d8302-21a4-420c-90d2-925644524af7/apply) |
 | 🔥 Wyetech | Software Engineer 0 or 1 | United States |  | US clearance, US citizenship, No sponsorship | \$49.26–\$66.71/hr | 2026-11-16 | [Apply](https://wyetech.applytojob.com/apply/7d200RlbqP/Software-Engineer-Skill-Level-0-Or-1) |
-| Laborie Medical Technologies | Software Engineer 1 | Portsmouth, NH |  | No sponsorship, US work auth |  | 2026-11-16 | [Apply](https://jobs.jobvite.com/laborie/job/oQOXAfwV?nl=1&nl=1&fr=false) |
 | 🔥 Booz Allen | ML Engineer | Washington, DC |  | US clearance | \$27–\$61/hr | 2026-11-16 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University--ML-Engineer_R0253519) |
 | DraftKings | Associate Data Engineer | Boston, MA |  |  | \$40–\$50/hr | 2026-11-16 | [Apply](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Associate-Data-Engineer_JR15400) |
 | 🔥 Fortinet | Early Careers: Software Engineer | Sunnyvale, CA |  | No sponsorship, US work auth | \$44–\$73/hr | 2026-11-16 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960) |
