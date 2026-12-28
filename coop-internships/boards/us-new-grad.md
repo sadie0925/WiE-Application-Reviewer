@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**536 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 09:42 ET
+**535 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 10:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -99,7 +99,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Hewlett Packard Enterprise | Software Engineer 1 | Sunnyvale, CA |  |  | \$40–\$82/hr | 2026-12-23 | [Apply](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2) |
 | 🔥 Hewlett Packard Enterprise | Software Engineer 1 | Sunnyvale, CA |  |  | \$40–\$82/hr | 2026-12-23 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543) |
 | AFL | Business Intelligence Developer | Duncan, SC |  |  |  | 2026-12-23 | [Apply](https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=3563f809-988a-4d83-9539-470631b8500c) |
-| Soleo Health | Junior Software Engineer | Chesterfield, MO |  |  |  | 2026-12-23 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796) |
 | Datalab USA | Production Programmer – Entry Level SQL Developer | Germantown, MD |  | No sponsorship | \$31–\$36/hr | 2026-12-23 | [Apply](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply) |
 | 🔥 Siemens | Software Engineer - C++ / Digital Logic Design | Burlington, MA |  | US person, No sponsorship, US work auth | \$43–\$78/hr | 2026-12-23 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/534061) |
 | 🔥 Cognitiv | Machine Learning Engineer New Grad - Features | San Mateo, CA |  |  | \$70–\$84/hr | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) |
