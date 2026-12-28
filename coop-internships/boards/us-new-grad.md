@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**537 open** · newest first · removed when closed or after 60 days · Updated 2026-12-27 20:22 ET
+**536 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 00:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -122,7 +122,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Amentum | Junior C or C++ Developer | Dahlgren, VA |  | US clearance, US citizenship, No sponsorship | \$38–\$48/hr | 2026-12-21 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112) |
 | Dow Chemical Company | Associate Software Engineer | Houston, TX, Midland, MI |  | Citizen/PR only, No sponsorship, US work auth |  | 2026-12-21 | [Apply](https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479) |
 | Iowa State University | Software Developer 1 | Ames, IA |  | No sponsorship, US work auth |  | 2026-12-21 | [Apply](https://isu.wd1.myworkdayjobs.com/IowaStateJobs/job/Ames-IA/Software-Developer-I_R20451) |
-| 🔥 NVIDIA | Software Engineer New Grad - Full Stack | United States |  |  | \$52–\$119/hr | 2026-12-21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) |
 | Alloy Partners | Software Engineer - Digital Health & AI | Atlanta, GA |  |  | \$36–\$43/hr | 2026-12-21 | [Apply](https://apply.workable.com/alloy-partners/j/427D8B6A74/apply) |
 | UMRF Ventures Website | Associate AI Solutions Developer | Memphis, TN |  |  |  | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) |
 | CenturyLink | Software Engineer 2 | San Jose, CA |  |  | \$32–\$43/hr | 2026-12-21 | [Apply](https://internaljobs.centurylink.com/job/WORKS-FROM-HOME-SOFTWARE-ENGINEER-II-San-Jose,-California-CA/1460335300/?ats=successfactors) |
