@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**964 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 17:52 ET
+**961 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 18:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -275,7 +275,6 @@ Software, data, and AI co-ops and internships in the United States.
 | IBM | Data Engineer Intern - AI & Analytics | Baton Rouge, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137095) |
 | IBM | AI Foundations Research Intern - Research Scientist | Cambridge, MA, San Jose, CA (+1) | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827) |
-| IBM | Back End Developer Intern | Poughkeepsie, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876) |
 | IBM | Hardware Developer Intern | Austin, TX | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094) |
 | IBM | Software Developer Intern | Austin, TX, San Jose, CA (+2) | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137106) |
@@ -351,7 +350,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Primordiant | Robot Software Intern | Menlo Park, CA |  |  |  | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true) |
 | SPS Commerce | Software Engineer Intern | Minneapolis, MN | Summer 2027 |  | \$26/hr | 2026-12-22 | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
 | Takeda | Manufacturing Science AI/ML Intern | Round Lake, IL | Summer 2027 | No sponsorship, US work auth | \$46/hr | 2026-12-22 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740) |
-| Viavi Solutions | Software Engineering Co-op | Bothell, WA |  |  | \$19–\$35/hr | 2026-12-22 | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) |
 | Weave | Data Engineer Intern | Lehi, UT |  |  |  | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true) |
 | Synopsys | AI Intern | Sunnyvale, CA | Summer 2027 |  | \$34–\$41/hr | 2026-12-22 | [Apply](https://synopsys.avature.net/careers/JobDetail/20168) |
 | Infleqtion | Quantum Software Intern | Chicago, IL | Summer 2027 |  |  | 2026-12-22 | [Apply](https://apply.workable.com/infleqtion/j/EB77DE8198/apply) |
@@ -415,7 +413,6 @@ Software, data, and AI co-ops and internships in the United States.
 | ASML | Software Engineer Intern | Wilton, CT | Summer 2027 | US work auth | \$18–\$48/hr | 2026-12-20 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) |
 | Baxter International | Embedded Software Intern - R&D | Raleigh, NC | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-20 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) |
 | Baxter International | Research and Development Intern - Embedded Software | Round Lake, IL | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-20 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1) |
-| Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA | Summer 2027 | US work auth | \$25/hr | 2026-12-20 | [Apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029) |
 | Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-12-20 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) |
 | Nissan | Customer Loyalty Data Analytics Intern | Franklin, TN | Summer 2027 | US work auth |  | 2026-12-20 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) |
 | 🔥 NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA, United States | Summer 2027 |  | \$20–\$71/hr | 2026-12-20 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
