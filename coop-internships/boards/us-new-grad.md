@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**538 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 15:12 ET
+**540 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Fiery | Software Engineer | Fremont, CA |  |  |  | 2026-12-28 | [Apply](https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors) |
+| Fiery | Software Engineer - Color, RIP & Imaging | Fremont, CA |  |  |  | 2026-12-28 | [Apply](https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors) |
 | 🔥 Microsoft | Software Engineer | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-28 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557159027) |
 | 🔥 Leonardo DRS | Software Engineer 1/2 - Radar Software | Germantown, MD |  | US clearance, US citizenship, No sponsorship | \$44–\$57/hr | 2026-12-28 | [Apply](https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors) |
 | 🔥 MTSI | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$43–\$60/hr | 2026-12-28 | [Apply](https://mtsi-va.eightfold.ai/careers/job/1133916401127) |

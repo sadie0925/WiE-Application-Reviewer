@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**303 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 15:12 ET
+**308 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,11 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Murata Americas | RFIC Design Intern | San Diego, CA | Fall 2026 |  | \$32.20–\$58.32/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1433722100/?ats=successfactors) |
+| 🔥 Murata Americas | Analog Design Intern | San Diego, CA | Winter/Spring 2027 |  | \$32.20–\$58.32/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) |
+| Murata Americas | Analog Mixed-Signal ASIC Automation/Characterization Intern | Austin, TX | Winter/Spring 2027 |  | \$25.63–\$48.60/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/Austin-Intern,-Analog-Mixed-Signal-ASIC-AutomationCharacterization-Spring-2027-TX-73301/1439670400/?ats=successfactors) |
+| 🔥 Murata Americas | RFIC Design Intern | San Diego, CA | Fall 2026 |  | \$32.20–\$58.32/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1434048800/?ats=successfactors) |
+| Murata Americas | Intern – Radio Frequency Integrated Circuit Design Validation and Characterization | Arlington Heights, IL | Winter/Spring 2027 |  | \$25.63–\$48.60/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/Arlington-Heights-Intern,-RFIC-Design-Validation-and-Characterization-Spring-2027-IL-60004/1449019800/?ats=successfactors) |
 | Infineon Technologies | Applications Engineer Intern | Warwick, RI |  | US work auth | \$20–\$36.50/hr | 2026-12-28 | [Apply](https://infineon.eightfold.ai/careers/job/563808970287558) |
 | Infineon Technologies | PDK Engineer Intern | Lexington, KY |  | US work auth | \$29–\$42.50/hr | 2026-12-28 | [Apply](https://infineon.eightfold.ai/careers/job/563808971999082) |
 | Infineon Technologies | Analog Design Intern | Austin, TX |  | US work auth | \$21–\$36/hr | 2026-12-28 | [Apply](https://infineon.eightfold.ai/careers/job/563808972303150) |

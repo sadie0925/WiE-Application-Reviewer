@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**956 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 15:12 ET
+**964 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,14 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Crown Equipment Corporation | Data Services Analyst Co-op | New Bremen, OH | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-12-28 | [Apply](https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors) |
+| Murata Americas | Test Engineering Software Development Intern | Nashua, NH |  |  | \$25.63–\$48.60/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800/?ats=successfactors) |
+| Murata Americas | Test Engineering Software Development Intern | Nashua, NH |  |  | \$25.63–\$48.60/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235500/?ats=successfactors) |
+| IBM | Hardware Developer Intern | Tucson, AZ | Summer 2027 |  |  | 2026-12-28 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928) |
+| J. Wagner | Analytics and AI Intern | Plymouth, MN | Summer 2027 |  | \$22/hr | 2026-12-28 | [Apply](https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors) |
+| GROWMARK | MiField Agronomy Intern | Vandalia, IL |  |  | \$16–\$17/hr | 2026-12-28 | [Apply](https://jobs.growmark.com/fssystem/job/Vandalia-MiField-Agronomy-Intern-South-Central-FS,-Inc_-Bond,-Marion,-Fayette-County,-IL-IL-62471/1426331700/?ats=successfactors) |
+| WEC Energy Group | GIS and Survey Mapping Intern | Green Bay, WI | Summer 2027 | No sponsorship, US work auth | \$21.30–\$24.60/hr | 2026-12-28 | [Apply](https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors) |
+| Herschend | Insights & Analytics Intern | Peachtree Corners, GA | Summer 2027 |  |  | 2026-12-28 | [Apply](https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312) |
 | Knights of Columbus | Data Analytics & AI Intern | New Haven, CT |  |  |  | 2026-12-28 | [Apply](https://careers.kofc.org/job/New-Haven-Data,-Analytics-&-AI-Intern-CT-06510/1459800400/?ats=successfactors) |
 | Boehringer Ingelheim | Digital Pathology Intern | Ridgefield, CT |  | US work auth | \$24–\$33/hr | 2026-12-28 | [Apply](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Digital-Pathology-Intern-Unit/1466523433/?ats=successfactors) |
 | Boehringer Ingelheim | IT Advanced Applications Co-op - AI | Athens, GA |  | No sponsorship, US work auth |  | 2026-12-28 | [Apply](https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors) |

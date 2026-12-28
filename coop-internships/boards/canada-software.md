@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**215 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 15:12 ET
+**217 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Lactalis | Category Management & Insights Intern | Longueuil, QC, Canada | Summer 2027 |  | CA\$22–CA\$23/hr | 2026-12-28 | [Apply](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Category-Management-&-Insights-Intern-Summer-2027-8-months-Queb-J4G-2V2/1468422533/?ats=successfactors) |
+| Lactalis | Category Management and Data Analysis Intern - 8 months | Longueuil, QC, Canada | Summer 2027 |  | CA\$22–CA\$25/hr | 2026-12-28 | [Apply](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-(8-mois)-Queb-J4G-2V2/1468422433/?ats=successfactors) |
 | MaRS Discovery District | Content Intern | Toronto, ON, Canada | Summer 2027 | Canada work auth | CA\$20.19–CA\$24.52/hr | 2026-12-28 | [Apply](https://marsdd.bamboohr.com/careers/141/) |
 | Trans Mountain | IT Enablement & Innovation Intern | Calgary, AB, Canada | Summer 2027 |  | CA\$24.19–CA\$32.90/hr | 2026-12-28 | [Apply](https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447/?ats=successfactors) |
 | Trans Mountain | IT Optimization and Innovation Intern | Calgary, AB, Canada | Summer 2027 |  | CA\$24.19–CA\$32.90/hr | 2026-12-28 | [Apply](https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d'%C3%A9t%C3%A9-Albe/1291874347/?ats=successfactors) |
