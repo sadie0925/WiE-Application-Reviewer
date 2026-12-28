@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**300 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 07:12 ET
+**299 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 09:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -199,7 +199,6 @@ Other co-ops and internships in the United States (not software).
 | Etched | Datapath Architecture Intern | San Jose, CA | Winter/Spring 2027, Summer 2027 | US work auth |  | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187/application?embed=true) |
 | 🔥 Micron Technology | Design Engineer Intern | San Jose, CA |  | US work auth | \$40.62–\$55.82/hr | 2026-12-09 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379) |
 | Micron Technology | DRAM Product Engineer Intern | Boise, ID |  | US work auth |  | 2026-12-09 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Product-Engineer_JR119794) |
-| Radiance Technologies | Engineering Technician Co-op | Dayton, OH |  | US clearance, No sponsorship |  | 2026-12-09 | [Apply](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Dayton-Office/Engineering-Technician-Co-op_HR102613) |
 | UMB | Data Product Management Intern | Kansas City, MO | Summer 2027 | No sponsorship, US work auth | \$16–\$24/hr | 2026-12-09 | [Apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) |
 | Smartsheet | Product Management Intern - Vsactual Team | Bellevue, WA | Summer 2027 | US work auth | \$40–\$45/hr | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
 | Skyworks | RISC-5 Processing Intern | United States | Summer 2027 |  | \$23–\$49/hr | 2026-12-09 | [Apply](https://careers.skyworksinc.com/job/San-Jose-RISC-V-Processing-Summer-Internship-(May-Aug-'27)-CA-95134/1457345000/?ats=successfactors) |

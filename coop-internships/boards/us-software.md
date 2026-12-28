@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**944 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 07:12 ET
+**942 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 09:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -302,7 +302,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Engelhart | Quantitative Research Intern | Houston, TX | Summer 2027 | US work auth |  | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8267059) |
 | 🔥 Qube Research & Technologies | Quantitative Research Intern | Houston, TX |  |  |  | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) |
 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-23 | [Apply](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
-| CACI | Configuration Control/Data Management Co-op - Spring & Summer 2027 | Danbury, CT | Winter/Spring, Summer 2027 | No sponsorship, US work auth | \$22–\$44/hr | 2026-12-23 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005) |
 | Engelhart | Power & Gas Research Intern | Houston, TX | Winter/Spring 2027 | US work auth |  | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/engelhart/jobs/8511545) |
 | Honda | Information Technology/Data Analytics Co-op Intern | Alpharetta, GA, Marysville, OH | Fall 2027 | No sponsorship, US work auth | \$23.35–\$34.38/hr | 2026-12-23 | [Apply](https://careers.honda.com/us/en/job/13758) |
 | City of Huntsville | GIS Technical Assistant Intern | Huntsville, AL | Summer 2027 |  | \$13.28/hr | 2026-12-23 | [Apply](https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0) |
@@ -460,7 +459,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Energy Transfer Partners | Commodity Trading Analyst Intern | Overland Park, KS | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/ET/job/Overland-Park-Kansas/Intern---Commodity-Trading-Analyst_JR_2610003520) |
 | Energy Transfer Partners | Engineering Intern | Houston, TX |  | US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/ET/job/Houston-Texas/Intern---Engineering---DIG_JR_2610003882-1) |
 | Energy Transfer Partners | Power Optimization Intern | Houston, TX | Summer 2026 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/ET/job/Houston-Texas/Intern---Power-Opt_JR_2610003535-1) |
-| Envita Solutions | Data Analyst Intern - Operations | United States |  |  | \$18–\$21/hr | 2026-12-17 | [Apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
 | EPRI | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC |  |  | \$16–\$36/hr | 2026-12-17 | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) |
 | Galderma | Sales Capabilities Data Analyst Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$35/hr | 2026-12-17 | [Apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
 | Great American Insurance Company | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | Summer 2027 |  |  | 2026-12-17 | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) |
