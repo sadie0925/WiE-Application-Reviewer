@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**942 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 11:42 ET
+**941 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 12:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -57,7 +57,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Linde | Generative Artificial Intelligence & Machine Learning Intern | Tonawanda, NY |  |  | \$43/hr | 2026-12-26 | [Apply](https://linde.csod.com/ux/ats/careersite/22/requisition/35599/application?c=linde) |
 | RevSpring | Software Co-op | Boston, MA |  |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526) |
 | Americo Financial Life and Annuity | Software Development Intern | Kansas City, MO | Summer 2027 | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply) |
-| NorthPoint Development | Software Engineer Intern | Kansas City, MO |  |  |  | 2026-12-26 | [Apply](https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply) |
 | Henkel | Pricing and Analytics Intern | Rocky Hill, CT | Summer 2027 |  | \$22–\$27/hr | 2026-12-26 | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel) |
 | Henkel | R&D Consumer Technology & Insights Intern - Summer 2027 | Darien, CT | Summer 2027 |  | \$22–\$27/hr | 2026-12-26 | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel) |
 | Henkel | Business Analytics Intern | Culver City, CA | Summer 2027 |  | \$27/hr | 2026-12-26 | [Apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel) |
