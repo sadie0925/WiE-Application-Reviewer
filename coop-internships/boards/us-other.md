@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**301 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 14:42 ET
+**303 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Infineon Technologies | Applications Engineer Intern | Warwick, RI |  | US work auth | \$20–\$36.50/hr | 2026-12-28 | [Apply](https://infineon.eightfold.ai/careers/job/563808970287558) |
+| Infineon Technologies | PDK Engineer Intern | Lexington, KY |  | US work auth | \$29–\$42.50/hr | 2026-12-28 | [Apply](https://infineon.eightfold.ai/careers/job/563808971999082) |
+| Infineon Technologies | Analog Design Intern | Austin, TX |  | US work auth | \$21–\$36/hr | 2026-12-28 | [Apply](https://infineon.eightfold.ai/careers/job/563808972303150) |
 | Apex Tool Group | Product Management Intern | Hunt Valley, Cockeysville, MD | Summer 2027 |  |  | 2026-12-28 | [Apply](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) |
 | Ingersoll Rand | Power Tools and Lifting Engineering Intern | Hampton, NJ |  |  | \$22.50–\$27/hr | 2026-12-28 | [Apply](https://careers.irco.com/job/Hampton-PTL-Engineering-Intern-2027-NJ-08827/1428129900/?ats=successfactors) |
 | Spectral AI | Hardware Engineering Intern | Dallas, TX |  |  |  | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6) |
@@ -209,7 +212,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Meta | Research Scientist Intern - Display Optics & Photonics | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-09 | [Apply](https://www.metacareers.com/jobs/1816476056131136) |
 | 🔥 Meta | Research Scientist Intern - Image Sensor Design and Characterization | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-09 | [Apply](https://www.metacareers.com/jobs/2317716962106354) |
 | 🔥 Meta | Research Scientist Intern - Optical System Researcher | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-09 | [Apply](https://www.metacareers.com/jobs/1837238490757659) |
-| Businessolver | Product Manager Intern - Accounting Majors | Remote in USA |  |  | \$23.40/hr | 2026-12-09 | [Apply](https://www.businessolver.com/careers/openings/?gh_jid=8360510) |
 | Rivian | ADAS HW Systems Validation Intern | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-09 | [Apply](https://careers.rivian.com/jobs/39947?icims=1&lang=en-us) |
 | Schneider Electric | Electrical Engineer Intern | Cedar Rapids, IA | Summer 2027 | No sponsorship, US work auth | \$23–\$47.50/hr | 2026-12-09 | [Apply](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us) |
 | Acquired Data Solutions | Test Integration Engineer Intern | Rockville, MD | Fall 2027, Summer 2027 | US citizenship, No sponsorship |  | 2026-12-09 | [Apply](https://acquiredata.bamboohr.com/careers/26/) |

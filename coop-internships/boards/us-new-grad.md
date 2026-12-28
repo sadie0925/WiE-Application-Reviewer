@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**536 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 14:42 ET
+**538 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Microsoft | Software Engineer | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-28 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557159027) |
 | 🔥 Leonardo DRS | Software Engineer 1/2 - Radar Software | Germantown, MD |  | US clearance, US citizenship, No sponsorship | \$44–\$57/hr | 2026-12-28 | [Apply](https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors) |
 | 🔥 MTSI | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$43–\$60/hr | 2026-12-28 | [Apply](https://mtsi-va.eightfold.ai/careers/job/1133916401127) |
 | DigiFlight | Software Engineer L1 | Fort Meade, MD |  | US clearance, No sponsorship |  | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1) |
@@ -146,7 +147,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 SteerBridge | Junior Software Engineer | Vienna, VA |  | US clearance, US citizenship, No sponsorship | \$36–\$53/hr | 2026-12-18 | [Apply](https://jobs.lever.co/steerbridge/1dc234b6-6fc2-4f2f-b713-23eef905d67a/apply) |
 | 🔥 Amazon | Software Development Engineer | Seattle, WA, Cupertino, CA |  |  | \$62–\$71/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10508336/software-development-engineer) |
 | 🔥 Amazon | Software Development Engineer New Grad - Product Knowledge Store | Seattle, WA |  |  | \$69–\$93/hr | 2026-12-18 | [Apply](https://amazon.jobs/en/jobs/10633785/software-dev-engineer-product-knowledge-store) |
-| Jack Henry | Software Engineer Early Career | Monett, MO, Springfield, MO |  | No sponsorship |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17462) |
 | 🔥 Nintendo | Associate Engineer | Redmond, WA |  | No sponsorship, US work auth | \$52–\$83/hr | 2026-12-18 | [Apply](https://careers.nintendo.com/?gh_jid=4557423009) |
 | Jack Henry | Software Engineer | Allen, TX, Louisville, KY (+6) |  | No sponsorship, US work auth |  | 2026-12-18 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17794) |
 | 🔥 Infleqtion | Quantum Software Engineer - Compiler & Control Systems | Chicago, IL |  | No sponsorship | \$70–\$82/hr | 2026-12-18 | [Apply](https://apply.workable.com/infleqtion/j/DA0D4B3975/apply) |
@@ -188,6 +188,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Red Cat Holdings | Junior Autonomy and Applied AI Software Engineer | Fort Pierce, FL |  | US citizenship, US person, No sponsorship |  | 2026-12-15 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/df82f4fec533913ce59d380dc7829351/jobs/441464) |
 | 🔥 RTX | Embedded Software Engineer | Cedar Rapids, IA |  | US clearance, US citizenship, No sponsorship | \$28–\$52/hr | 2026-12-15 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer--Onsite_01895095) |
 | 🔥 Tepa | Application Developer | Alexandria, VA |  | US clearance | \$46–\$58/hr | 2026-12-15 | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Alexandria-VA---Office/Application-Developer_R-00340) |
+| 🔥 Trimble | AI Agentic Software Engineer | Westminster, CO |  |  | \$38–\$52/hr | 2026-12-15 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806) |
 | 🔥 ManTech | Associate Software Engineer | Fort Meade, MD |  | US clearance, No sponsorship | \$37–\$62/hr | 2026-12-15 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67589) |
 | 🔥 ManTech | Associate Software Engineer | Fort Meade, MD |  | US clearance, No sponsorship | \$37–\$62/hr | 2026-12-15 | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67590) |
 | 🔥 Roblox | Software Engineer – Early Career | San Mateo, CA |  | No sponsorship | \$74/hr | 2026-12-15 | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
@@ -282,6 +283,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Salesforce | AI Builder New Grad - Emerging Talent | Chicago, IL | Summer 2027 |  | \$49/hr | 2026-12-08 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD, Redmond, WA (+1) |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-08 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
 | 🔥 Rocket Lab Corporation | Flight Software Engineer 1 | Littleton, CO |  | US clearance, US citizenship, No sponsorship | \$39–\$54/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
+| MetroStar | Associate Software Engineer | Reston, VA |  | US work auth | \$38–\$41/hr | 2026-12-08 | [Apply](https://metrostar.com/job-post/?gh_jid=8228702003) |
 | Pathward | Software Engineer 1 | Remote in USA |  |  | \$29–\$48/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/pathward/jobs/6275418004) |
 | 🔥 FanDuel | Software Engineer | Atlanta, GA |  |  | \$56–\$70/hr | 2026-12-08 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8430228) |
 | 🔥 GRVTY | Junior Software Engineer | Sterling, VA, Denver, CO |  | US clearance, No sponsorship | \$55–\$75/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540894009) |

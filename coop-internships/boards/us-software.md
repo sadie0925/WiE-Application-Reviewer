@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**941 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 14:42 ET
+**956 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,21 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Knights of Columbus | Data Analytics & AI Intern | New Haven, CT |  |  |  | 2026-12-28 | [Apply](https://careers.kofc.org/job/New-Haven-Data,-Analytics-&-AI-Intern-CT-06510/1459800400/?ats=successfactors) |
+| Boehringer Ingelheim | Digital Pathology Intern | Ridgefield, CT |  | US work auth | \$24–\$33/hr | 2026-12-28 | [Apply](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Digital-Pathology-Intern-Unit/1466523433/?ats=successfactors) |
+| Boehringer Ingelheim | IT Advanced Applications Co-op - AI | Athens, GA |  | No sponsorship, US work auth |  | 2026-12-28 | [Apply](https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors) |
+| Cintas | Data Analytics Intern | Mason, OH |  |  |  | 2026-12-28 | [Apply](https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357600/?ats=successfactors) |
+| Cintas | Data Analytics Intern | Mason, OH |  |  |  | 2026-12-28 | [Apply](https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357800/?ats=successfactors) |
+| Miller Industries, LLC | Software Development Intern | Fenton, MI | Summer 2027 |  |  | 2026-12-28 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f) |
+| Doosan | Embedded Software Engineer Intern | Bismarck, ND, Fargo, ND | Summer 2027 |  | \$23–\$26/hr | 2026-12-28 | [Apply](https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors) |
+| Maximus | Software Engineer Intern - Digital Solutions | Princeton, NJ | Summer 2027 |  | \$27–\$40/hr | 2026-12-28 | [Apply](https://maximus.avature.net/careers/Job-Description/45786) |
+| Keurig Dr Pepper | Maintenance Excellence Data Analyst/Industrial Engineer Co-op - Engineering/Technology | Essex Junction, VT | Winter/Spring 2027 | No sponsorship, US work auth | \$31/hr | 2026-12-28 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714520995) |
+| Keurig Dr Pepper | Quality Systems Co-op | Burlington, MA | Fall 2027 | No sponsorship, US work auth | \$31/hr | 2026-12-28 | [Apply](https://kdrp.eightfold.ai/careers/job/1305713741829) |
+| Keurig Dr Pepper | Mobile App Development Co-op - Mobile App Development, Information Technology | Burlington, MA | Fall 2027 | No sponsorship, US work auth | \$31/hr | 2026-12-28 | [Apply](https://kdrp.eightfold.ai/careers/job/1305713747044) |
+| Keurig Dr Pepper | Platform Integrations/eCommerce Co-op - Platform Integrations/eCommerce, Engineering/Technology | Burlington, MA | Fall 2027 | No sponsorship, US work auth | \$31/hr | 2026-12-28 | [Apply](https://kdrp.eightfold.ai/careers/job/1305713746420) |
+| Keurig Dr Pepper | Quality Data Analytics Co-op - Quality Data Analytics, Research & Development | Frisco, TX | Fall 2027 | No sponsorship, US work auth | \$31/hr | 2026-12-28 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714951840) |
+| Keurig Dr Pepper | Quality Data Analytics Intern - Quality Data Analytics, Research & Development | Frisco, TX | Summer 2027 | No sponsorship, US work auth | \$31/hr | 2026-12-28 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714951841) |
+| Gallo | Geospatial Data Science Intern | Modesto, CA | Summer 2027 | US clearance, No sponsorship, US work auth | \$26.50–\$27.50/hr | 2026-12-28 | [Apply](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) |
 | Leonardo DRS | Embedded Software Engineer Intern | Goleta, CA | Summer 2027 |  | \$30/hr | 2026-12-28 | [Apply](https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors) |
 | Brightstar Lottery | AI & Automation Analyst Intern | Providence, RI |  | No sponsorship | \$25.50–\$30/hr | 2026-12-28 | [Apply](https://careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533/?ats=successfactors) |
 | MTSI | Software Development Intern | St. Louis, MO | Summer 2027 | US clearance, US citizenship, No sponsorship | \$19–\$23/hr | 2026-12-28 | [Apply](https://mtsi-va.eightfold.ai/careers/job/1133916568075) |
@@ -28,6 +43,10 @@ Software, data, and AI co-ops and internships in the United States.
 | CareSource | 2027 Summer Internship - IT Encounter modernization and Automation | Remote in USA | Summer |  | \$20–\$32/hr | 2026-12-27 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786) |
 | CareSource | Workforce Analytics Intern | Dayton, OH, United States |  |  | \$20–\$32/hr | 2026-12-27 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766) |
 | CoxHealth | General Intern - IT Software Engineer | Springfield, MO |  |  |  | 2026-12-27 | [Apply](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) |
+| Trinzic | Software Application Developer Intern | Remote in USA, Silver Spring, MD |  |  | \$19.86–\$29.81/hr | 2026-12-27 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570) |
+| Trinzic | Software Application Developer Intern - GOES-R Series Satellites | Remote in USA, Silver Spring, MD |  |  | \$19.86–\$29.81/hr | 2026-12-27 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568) |
+| Trinzic | Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA, Silver Spring, MD |  |  | \$19.86–\$29.81/hr | 2026-12-27 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571) |
+| Trinzic | Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA, Silver Spring, MD |  |  | \$19.86–\$29.81/hr | 2026-12-27 | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572) |
 | RouteOne | Business Intelligence Intern | Farmington Hills, MI | Summer 2027 |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1) |
 | RouteOne | Software Engineer Intern | Farmington Hills, MI | Summer 2027 |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1) |
 | RouteOne | Software Engineer Intern - Java | Farmington Hills, MI | Summer 2027 |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1) |
@@ -131,7 +150,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Chiesi | Data Governance Intern | Cary, NC | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.chiesi.com/job/Cary,-NC-Intern,-Data-Governance-Summer-2027-NC/1380111957/?ats=successfactors) |
 | Chiesi | Compliance Analyst Intern | Cary, NC | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.chiesi.com/job/Cary,-NC-Intern,-Compliance-Analyst-Summer-2027-NC/1379851857/?ats=successfactors) |
 | London Computer Systems | Software Development Co-op Intern | Cincinnati, OH |  | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=9202089036254_22&requisitionId=9202089036254_22) |
-| Arrow Senior Living | Analytics Intern | St Charles, MO |  |  |  | 2026-12-26 | [Apply](https://jobs.jobvite.com/arrowseniorliving/job/ogK7Afwr?nl=1&nl=1&fr=false) |
 | TGS | Data Science Intern - R&T | Houston, TX |  |  |  | 2026-12-26 | [Apply](https://careers.tgs.com/job/Houston-Data-Science-Intern-(R&T)-TX-77001/1376626855/?ats=successfactors) |
 | EssilorLuxottica | Business Transformation & Analytics Intern | Mason, OH | Summer 2027 | US work auth |  | 2026-12-26 | [Apply](https://careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833/?ats=successfactors) |
 | Mativ Holdings | Data Science and Business Analytics Intern | Alpharetta, GA | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400/?ats=successfactors) |
@@ -270,7 +288,6 @@ Software, data, and AI co-ops and internships in the United States.
 | LG Energy Solution Vertech | Fleet Performance Co-op | Westborough, MA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855928831_1&requisitionId=9201855928831_1) |
 | LG Energy Solution Vertech | Data Quality Co-op | Westborough, MA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855994081_1&requisitionId=9201855994081_1) |
 | LG Energy Solution Vertech | Product Analyst Co-op | Westborough, MA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856284397_1&requisitionId=9201856284397_1) |
-| Ruan | Application Development Intern | Des Moines, IA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306) |
 | Halff | GIS Intern - Infrastructure Management & Data Analytics | Austin, TX |  |  |  | 2026-12-25 | [Apply](https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088) |
 | Brady | Embedded Firmware Engineer Intern | Lexington, KY | Summer 2027 | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806) |
 | Brady | Software Development Intern | Milwaukee, WI |  |  |  | 2026-12-25 | [Apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506) |
@@ -495,7 +512,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Honeywell | Full Stack Software Engineer Co-op | Atlanta, GA |  |  | \$20–\$45/hr | 2026-12-17 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306) |
 | NinjaHoldings | Software Engineer Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://ninjaholdings.breezy.hr/p/23a015fea536/apply) |
 | NinjaHoldings | Data Science Intern | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-17 | [Apply](https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply) |
-| Vertiv | AI Intern | Westerville, OH, Fort Lauderdale, FL (+1) | Winter/Spring 2027 |  |  | 2026-12-17 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061) |
 | Steelhead Technologies | Software Engineer Co-op | Calumet, MI |  | US citizenship, US person |  | 2026-12-17 | [Apply](https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0) |
 | GreenLancer | Software Engineer Intern - Summer 2027 Internship | Detroit, MI | Summer 2027 | No sponsorship, US work auth | \$20/hr | 2026-12-17 | [Apply](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) |
 | Central Arizona Project | Data Science Intern - Water Resources | Phoenix, AZ | Summer 2027 |  | \$23/hr | 2026-12-17 | [Apply](https://www.governmentjobs.com/careers/capaz/jobs/5582298-0) |
@@ -522,7 +538,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Endeavour | BIM & VDC AI Automation Intern | Remote in USA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) |
 | TerraPower | AI Developer Intern | Bellevue, WA | Summer 2027 | US citizenship | \$23.15–\$40.22/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | CoServ | GIS Real Estate Intern | Corinth, TX | Summer 2027 |  |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) |
-| Barracuda Networks | Data Engineer Intern | Campbell, CA | Summer 2027 | No sponsorship | \$30–\$40/hr | 2026-12-16 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false) |
 | 🔥 TikTok | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-12-16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
 | Amtrak | System Engineer Intern | Wilmington, DE | Summer 2027 |  | \$18–\$35/hr | 2026-12-16 | [Apply](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) |
 | 🔥 Meta | Robotics Intern | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-12-16 | [Apply](https://www.metacareers.com/jobs/1019098644606906) |

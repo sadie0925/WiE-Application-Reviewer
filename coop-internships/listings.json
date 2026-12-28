@@ -1,5 +1,691 @@
 [
   {
+    "id": "9b1f9a0f-f3c7-4e7d-aca7-4787526f4fb1",
+    "company_name": "Microsoft",
+    "company_url": "https://simplify.jobs/c/Microsoft",
+    "title": "Software Engineer",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487754,
+    "date_updated": 1798487854,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$41–$88/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "84b3215a-0960-400c-bb6a-385c23a267c2",
+    "company_name": "Knights of Columbus",
+    "company_url": "https://simplify.jobs/c/Knights-Of-Columbus",
+    "title": "Data Analytics & AI Intern",
+    "url": "https://careers.kofc.org/job/New-Haven-Data,-Analytics-&-AI-Intern-CT-06510/1459800400/?ats=successfactors",
+    "locations": [
+      "New Haven, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487708,
+    "date_updated": 1798487849,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "5e8acd15-c2e8-4684-a801-75a21e408a78",
+    "company_name": "Boehringer Ingelheim",
+    "company_url": "https://simplify.jobs/c/Boehringer-Ingelheim",
+    "title": "Digital Pathology Intern",
+    "url": "https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Digital-Pathology-Intern-Unit/1466523433/?ats=successfactors",
+    "locations": [
+      "Ridgefield, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487509,
+    "date_updated": 1798487678,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$24–$33/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Computer Vision",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "964d444d-29a7-4571-9799-d60c169ff0ab",
+    "company_name": "Boehringer Ingelheim",
+    "company_url": "https://simplify.jobs/c/Boehringer-Ingelheim",
+    "title": "IT Advanced Applications Co-op - AI",
+    "url": "https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors",
+    "locations": [
+      "Athens, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487499,
+    "date_updated": 1798487677,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "2677633c-24fb-43c4-9f05-cb565f10fa7b",
+    "company_name": "Infineon Technologies",
+    "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+    "title": "Applications Engineer Intern",
+    "url": "https://infineon.eightfold.ai/careers/job/563808970287558",
+    "locations": [
+      "Warwick, RI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487304,
+    "date_updated": 1798487481,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$20–$36.50/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "40597e39-ee1d-4521-b9d2-213743ef0d3e",
+    "company_name": "Infineon Technologies",
+    "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+    "title": "PDK Engineer Intern",
+    "url": "https://infineon.eightfold.ai/careers/job/563808971999082",
+    "locations": [
+      "Lexington, KY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487295,
+    "date_updated": 1798487474,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$29–$42.50/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "d65b9e27-a9e8-4a2f-b3ec-f7d5964b7a69",
+    "company_name": "Infineon Technologies",
+    "company_url": "https://simplify.jobs/c/Infineon-Technologies",
+    "title": "Analog Design Intern",
+    "url": "https://infineon.eightfold.ai/careers/job/563808972303150",
+    "locations": [
+      "Austin, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487269,
+    "date_updated": 1798487363,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$21–$36/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering",
+      "Silicon & ASIC Design"
+    ]
+  },
+  {
+    "id": "5080c6b2-679f-497b-9f76-8bdd45f15aaf",
+    "company_name": "Cintas",
+    "company_url": "https://simplify.jobs/c/Cintas",
+    "title": "Data Analytics Intern",
+    "url": "https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357600/?ats=successfactors",
+    "locations": [
+      "Mason, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487182,
+    "date_updated": 1798487327,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "5d24594f-2403-4795-85d7-bff750db0747",
+    "company_name": "Cintas",
+    "company_url": "https://simplify.jobs/c/Cintas",
+    "title": "Data Analytics Intern",
+    "url": "https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357800/?ats=successfactors",
+    "locations": [
+      "Mason, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487181,
+    "date_updated": 1798487308,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "de191b7b-6642-4f16-ac0e-dcb5dd6b55cf",
+    "company_name": "Miller Industries, LLC",
+    "company_url": "https://simplify.jobs/c/Miller-Industries-LLC",
+    "title": "Software Development Intern",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f",
+    "locations": [
+      "Fenton, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487178,
+    "date_updated": 1798487326,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "f34b9be0-f677-43de-9907-9b7b2900e0fc",
+    "company_name": "Doosan",
+    "company_url": "https://simplify.jobs/c/Doosan",
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors",
+    "locations": [
+      "Bismarck, ND",
+      "Fargo, ND"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487110,
+    "date_updated": 1798487312,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23–$26/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "5677d956-cc9a-4210-8718-135659fb83a8",
+    "company_name": "Maximus",
+    "company_url": "https://simplify.jobs/c/Maximus",
+    "title": "Software Engineer Intern - Digital Solutions",
+    "url": "https://maximus.avature.net/careers/Job-Description/45786",
+    "locations": [
+      "Princeton, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798487096,
+    "date_updated": 1798487140,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$27–$40/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Frontend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "e57d306c-dfd6-49d7-8ef0-702733d06526",
+    "company_name": "Keurig Dr Pepper",
+    "company_url": "https://simplify.jobs/c/Keurig-Dr-Pepper",
+    "title": "Maintenance Excellence Data Analyst/Industrial Engineer Co-op - Engineering/Technology",
+    "url": "https://kdrp.eightfold.ai/careers/job/1305714520995",
+    "locations": [
+      "Essex Junction, VT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798486623,
+    "date_updated": 1798486678,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Incomplete"
+    ],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$31/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "Winter/Spring 2027",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "bef58391-ff8d-4a0b-98f8-8f1d717b2e3b",
+    "company_name": "Keurig Dr Pepper",
+    "company_url": "https://simplify.jobs/c/Keurig-Dr-Pepper",
+    "title": "Quality Systems Co-op",
+    "url": "https://kdrp.eightfold.ai/careers/job/1305713741829",
+    "locations": [
+      "Burlington, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798486623,
+    "date_updated": 1798486667,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Fall 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$31/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "Fall 2027",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "50ac592a-c742-4a9f-b98a-cdae892bdfd4",
+    "company_name": "Keurig Dr Pepper",
+    "company_url": "https://simplify.jobs/c/Keurig-Dr-Pepper",
+    "title": "Mobile App Development Co-op - Mobile App Development, Information Technology",
+    "url": "https://kdrp.eightfold.ai/careers/job/1305713747044",
+    "locations": [
+      "Burlington, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798486622,
+    "date_updated": 1798486665,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Fall 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$31/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "Fall 2027",
+    "functions": [
+      "Mobile Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "0d9ccc1c-c768-41f1-bd2e-0198ea98afd5",
+    "company_name": "Keurig Dr Pepper",
+    "company_url": "https://simplify.jobs/c/Keurig-Dr-Pepper",
+    "title": "Platform Integrations/eCommerce Co-op - Platform Integrations/eCommerce, Engineering/Technology",
+    "url": "https://kdrp.eightfold.ai/careers/job/1305713746420",
+    "locations": [
+      "Burlington, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798486621,
+    "date_updated": 1798486665,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Fall 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$31/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "Fall 2027",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "684008ee-42e6-4a7f-b309-7ca7378bbcfd",
+    "company_name": "Keurig Dr Pepper",
+    "company_url": "https://simplify.jobs/c/Keurig-Dr-Pepper",
+    "title": "Quality Data Analytics Co-op - Quality Data Analytics, Research & Development",
+    "url": "https://kdrp.eightfold.ai/careers/job/1305714951840",
+    "locations": [
+      "Frisco, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798486621,
+    "date_updated": 1798486666,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Fall 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$31/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "Fall 2027",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "cec99eca-72ea-4bd6-ab6c-49d4883261a8",
+    "company_name": "Keurig Dr Pepper",
+    "company_url": "https://simplify.jobs/c/Keurig-Dr-Pepper",
+    "title": "Quality Data Analytics Intern - Quality Data Analytics, Research & Development",
+    "url": "https://kdrp.eightfold.ai/careers/job/1305714951841",
+    "locations": [
+      "Frisco, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798486620,
+    "date_updated": 1798486665,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$31/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship",
+      "Work auth required"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "47bd67f8-9b9b-4dba-824e-4db253b33b87",
+    "company_name": "Gallo",
+    "company_url": "https://simplify.jobs/c/Gallo",
+    "title": "Geospatial Data Science Intern",
+    "url": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors",
+    "locations": [
+      "Modesto, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798486420,
+    "date_updated": 1798486577,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$26.50–$27.50/hr",
+    "detail_auth": [
+      "US work auth",
+      "US clearance",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "e7dc5882-85aa-417e-ba50-a01d9a728ab7",
     "company_name": "Apex Tool Group",
     "company_url": "https://simplify.jobs/c/Apex-Tool-Group",
@@ -2068,6 +2754,134 @@
     "functions": [
       "Hardware Validation & Testing",
       "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "eb53aa20-2c94-498f-a1d4-dbc7d65c298c",
+    "company_name": "Trinzic",
+    "company_url": "https://simplify.jobs/c/Trinzic",
+    "title": "Software Application Developer Intern",
+    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570",
+    "locations": [
+      "Remote in USA",
+      "Silver Spring, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798416000,
+    "date_updated": 1798487703,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$19.86–$29.81/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "6332e653-e93e-4031-a9dd-5dce9796d8db",
+    "company_name": "Trinzic",
+    "company_url": "https://simplify.jobs/c/Trinzic",
+    "title": "Software Application Developer Intern - GOES-R Series Satellites",
+    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568",
+    "locations": [
+      "Remote in USA",
+      "Silver Spring, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798416000,
+    "date_updated": 1798487702,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$19.86–$29.81/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "0e76eeaf-6fbe-4324-87ba-1e4b4c8da2c0",
+    "company_name": "Trinzic",
+    "company_url": "https://simplify.jobs/c/Trinzic",
+    "title": "Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S)",
+    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571",
+    "locations": [
+      "Remote in USA",
+      "Silver Spring, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798416000,
+    "date_updated": 1798487703,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$19.86–$29.81/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "4ccd94ae-93be-4a98-8f45-4a9548a3ce05",
+    "company_name": "Trinzic",
+    "company_url": "https://simplify.jobs/c/Trinzic",
+    "title": "Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S)",
+    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572",
+    "locations": [
+      "Remote in USA",
+      "Silver Spring, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798416000,
+    "date_updated": 1798487703,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$19.86–$29.81/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
     ]
   },
   {
@@ -9307,41 +10121,6 @@
     "functions": [
       "Data & Analytics",
       "Business Intelligence"
-    ]
-  },
-  {
-    "id": "8dfb35f9-4dc3-450a-b656-02bf9eaa0a4b",
-    "company_name": "Arrow Senior Living",
-    "company_url": "https://simplify.jobs/c/Arrow-Senior-Living",
-    "title": "Analytics Intern",
-    "url": "https://jobs.jobvite.com/arrowseniorliving/job/ogK7Afwr?nl=1&nl=1&fr=false",
-    "locations": [
-      "St Charles, MO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798281393,
-    "date_updated": 1798281609,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
     ]
   },
   {
@@ -18244,40 +19023,6 @@
     "functions": [
       "Data Analysis",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "a4fc229d-038d-4d44-9884-426b4ca7356a",
-    "company_name": "Ruan",
-    "company_url": "https://simplify.jobs/c/Ruan",
-    "title": "Application Development Intern",
-    "url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306",
-    "locations": [
-      "Des Moines, IA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798211712,
-    "date_updated": 1798211897,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
     ]
   },
   {
@@ -28165,37 +28910,6 @@
     ]
   },
   {
-    "id": "54b21254-9142-4483-9c6d-a0186697bf7f",
-    "company_name": "Jack Henry",
-    "company_url": "https://simplify.jobs/c/Jack-Henry",
-    "title": "Software Engineer Early Career",
-    "url": "https://jackhenry.avature.net/careers/JobDetail/17462",
-    "locations": [
-      "Monett, MO",
-      "Springfield, MO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797637277,
-    "date_updated": 1797637384,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "51d48261-01f8-4ec1-86ff-726615139a8c",
     "company_name": "Tesla",
     "company_url": "https://simplify.jobs/c/Tesla",
@@ -32839,44 +33553,6 @@
     ]
   },
   {
-    "id": "982b1685-1a9e-499f-9fcf-11149f9625c6",
-    "company_name": "Vertiv",
-    "company_url": "https://simplify.jobs/c/Vertiv",
-    "title": "AI Intern",
-    "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
-    "locations": [
-      "Westerville, OH",
-      "Fort Lauderdale, FL",
-      "Huntsville, AL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797520787,
-    "date_updated": 1797520891,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI & Machine Learning",
-      "Natural Language Processing & LLMs"
-    ]
-  },
-  {
     "id": "81fd4aa4-8dc3-46fd-986a-9b247deedee5",
     "company_name": "Gauntlet Networks",
     "company_url": "https://simplify.jobs/c/Gauntlet-Networks",
@@ -34673,43 +35349,6 @@
     "detail_desc_terms": "Summer 2027",
     "functions": [
       "Data Management",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "9a819415-9ae8-48b6-9f55-a2e29f9b264c",
-    "company_name": "Barracuda Networks",
-    "company_url": "https://simplify.jobs/c/BarracudaNetworks",
-    "title": "Data Engineer Intern",
-    "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
-    "locations": [
-      "Campbell, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797451035,
-    "date_updated": 1797451220,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$30–$40/hr",
-    "detail_auth": [],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Data Engineering",
       "Data & Analytics"
     ]
   },
@@ -36575,6 +37214,36 @@
     "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "afeb94cf-496d-4745-9e0c-1de13cc40b03",
+    "company_name": "Trimble",
+    "company_url": "https://simplify.jobs/c/Trimble",
+    "title": "AI Agentic Software Engineer",
+    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/AI-Agentic-Software-Engineer_R57806",
+    "locations": [
+      "Westminster, CO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797379200,
+    "date_updated": 1797449222,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$52/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },
@@ -50018,41 +50687,6 @@
     ]
   },
   {
-    "id": "9c558558-ee71-49f1-b2e6-a7f6cef769d1",
-    "company_name": "Businessolver",
-    "company_url": "https://simplify.jobs/c/Businessolver",
-    "title": "Product Manager Intern - Accounting Majors",
-    "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796840561,
-    "date_updated": 1796859631,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "$23.40/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
     "id": "3f20ccc1-67d1-495b-8542-c3d6aa2307a3",
     "company_name": "Post Holdings",
     "company_url": "https://simplify.jobs/c/Post-Holdings",
@@ -52432,6 +53066,39 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "16d15172-a33e-465c-8d23-095d0910da42",
+    "company_name": "MetroStar",
+    "company_url": "https://simplify.jobs/c/MetroStarSystems",
+    "title": "Associate Software Engineer",
+    "url": "https://metrostar.com/job-post/?gh_jid=8228702003",
+    "locations": [
+      "Reston, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796759063,
+    "date_updated": 1796772601,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$41/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },
