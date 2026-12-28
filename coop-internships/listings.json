@@ -1,5 +1,381 @@
 [
   {
+    "id": "a65f6baf-17a2-4352-b9da-cc9071534345",
+    "company_name": "United Airlines",
+    "company_url": "https://simplify.jobs/c/United-Airlines",
+    "title": "Junior Full Stack Developer",
+    "url": "https://careers.united.com/us/en/job/WHQ00027118",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798499123,
+    "date_updated": 1798499161,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$29–$38/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship",
+      "US person",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "5452222a-dc6f-48d3-86bf-61a66337d95d",
+    "company_name": "Boston Children's Hospital",
+    "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+    "title": "AI + Healthcare Intern - COACH College Program",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798499086,
+    "date_updated": 1798499277,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$17.50–$21.50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "92244b74-0451-4481-bb25-43a1547e0efd",
+    "company_name": "Boston Children's Hospital",
+    "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+    "title": "Clinical Informatics Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798499086,
+    "date_updated": 1798499161,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$17.50–$21.50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "102703bf-9f5d-4b55-b9f0-ebc0623ac0dc",
+    "company_name": "Boston Children's Hospital",
+    "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+    "title": "Machine Learning in Brain Image Analysis Intern - COACH College",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798499086,
+    "date_updated": 1798499275,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$17.50–$21.50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Computer Vision",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "9935aa14-83b8-40e3-986a-50d68aed06e6",
+    "company_name": "Boston Children's Hospital",
+    "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+    "title": "Software Engineer Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798499086,
+    "date_updated": 1798499273,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$17.50–$21.50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "b21f6463-ceaf-4556-b729-89471b41e9c3",
+    "company_name": "Boston Children's Hospital",
+    "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+    "title": "Innovation Intern - COACH College Program",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798499085,
+    "date_updated": 1798499161,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$17.50–$21.50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "7e770186-8504-46c6-9367-f335a57d0572",
+    "company_name": "Boston Children's Hospital",
+    "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+    "title": "People Analytics Intern",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798499085,
+    "date_updated": 1798499272,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$17.50–$21.50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "d73c6bee-29fe-40ab-968c-2fea38d5e318",
+    "company_name": "Boston Children's Hospital",
+    "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+    "title": "Research Data Quality Intern - College COACH Program",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798499085,
+    "date_updated": 1798499161,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$17.50–$21.50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "937d2288-4aac-4f0b-8325-25491bd5d80f",
+    "company_name": "AMETEK",
+    "company_url": "https://simplify.jobs/c/AMETEK",
+    "title": "Integrated Production Services Design Intern",
+    "url": "https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1461499500/?ats=successfactors",
+    "locations": [
+      "Pasadena, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798499061,
+    "date_updated": 1798499259,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Silicon & ASIC Design"
+    ]
+  },
+  {
+    "id": "60c0b1d6-bda5-4811-92ec-728d03e44766",
+    "company_name": "Mobius Logic",
+    "company_url": "https://simplify.jobs/c/Mobius-Logic",
+    "title": "Computational Research & Autonomous Systems Intern",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798499017,
+    "date_updated": 1798499218,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Robotics & Autonomous Systems",
+      "AI Research",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "f80b2255-62b0-4b59-8fd2-2a301b4e6f92",
+    "company_name": "Codal",
+    "company_url": "https://simplify.jobs/c/Codal",
+    "title": "Full Stack Software Engineer Intern",
+    "url": "http://codal.jobs/?gh_jid=5520773008",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798493613,
+    "date_updated": 1798500251,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$27–$34/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "53a3abbb-973b-4c68-bec0-5d48bbc88249",
     "company_name": "Crown Equipment Corporation",
     "company_url": "https://simplify.jobs/c/Crown-Equipment-Corporation",
@@ -3484,6 +3860,43 @@
     "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "eba259a3-0909-41e5-8491-e4fede983234",
+    "company_name": "United Airlines",
+    "company_url": "https://simplify.jobs/c/United-Airlines",
+    "title": "Junior Full Stack Developer",
+    "url": "https://united.wd108.myworkdayjobs.com/United_Airlines/job/WHQ---Corporate-Support-Center-Willis-Tower/Junior-Full-Stack-Developer_WHQ00027118-1",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798416000,
+    "date_updated": 1798499161,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Associate's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$29–$38/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship",
+      "US person",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
       "Software Engineering"
     ]
   },
@@ -14913,42 +15326,6 @@
     "functions": [
       "Embedded Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "1b52a9ce-ac6b-4155-84d0-a68c56231cea",
-    "company_name": "Northrop Grumman Federal Credit Union",
-    "company_url": "https://simplify.jobs/c/Northrop-Grumman-Federal-Credit-Union",
-    "title": "Data Analyst Intern",
-    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23",
-    "locations": [
-      "Gardena, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798228278,
-    "date_updated": 1798228457,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$27–$32/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
     ]
   },
   {
@@ -31862,42 +32239,6 @@
     "functions": [
       "Embedded Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "fcc7fdf1-9e08-456e-b23b-eaf30b709838",
-    "company_name": "Elevance Health",
-    "company_url": "https://simplify.jobs/c/Elevance-Health",
-    "title": "Data Analytics Intern",
-    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613",
-    "locations": [
-      "Indianapolis, IN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797552000,
-    "date_updated": 1797621344,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
     ]
   },
   {
@@ -70148,6 +70489,38 @@
     "detail_desc_terms": "",
     "functions": [
       "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "728b4a21-cf12-475c-89a7-3b69f5c529b0",
+    "company_name": "AAA Northeast",
+    "company_url": "https://simplify.jobs/c/AAA-Northeast",
+    "title": "Google Dialogflow Developer 1",
+    "url": "https://aaanortheast.pinpointhq.com/en/postings/6487a980-4b9c-4b35-96f7-e8c3c0194162?ats=pinpointhq",
+    "locations": [
+      "Providence, RI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1794949194,
+    "date_updated": 1798500084,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Associate's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$36–$45/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
       "Software Engineering"
     ]
   },

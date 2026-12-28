@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**536 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 18:12 ET
+**539 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,12 +10,14 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| United Airlines | Junior Full Stack Developer | Chicago, IL |  | US citizenship, US person, No sponsorship | \$29–\$38/hr | 2026-12-28 | [Apply](https://careers.united.com/us/en/job/WHQ00027118) |
 | Fiery | Software Engineer | Fremont, CA |  |  |  | 2026-12-28 | [Apply](https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors) |
 | Fiery | Software Engineer - Color, RIP & Imaging | Fremont, CA |  |  |  | 2026-12-28 | [Apply](https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors) |
 | 🔥 Microsoft | Software Engineer | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-28 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557159027) |
 | 🔥 Leonardo DRS | Software Engineer 1/2 - Radar Software | Germantown, MD |  | US clearance, US citizenship, No sponsorship | \$44–\$57/hr | 2026-12-28 | [Apply](https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors) |
 | 🔥 MTSI | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$43–\$60/hr | 2026-12-28 | [Apply](https://mtsi-va.eightfold.ai/careers/job/1133916401127) |
 | DigiFlight | Software Engineer L1 | Fort Meade, MD |  | US clearance, No sponsorship |  | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1) |
+| United Airlines | Junior Full Stack Developer | Chicago, IL |  | US citizenship, US person, No sponsorship | \$29–\$38/hr | 2026-12-27 | [Apply](https://united.wd108.myworkdayjobs.com/United_Airlines/job/WHQ---Corporate-Support-Center-Willis-Tower/Junior-Full-Stack-Developer_WHQ00027118-1) |
 | NIKSUN | Junior Engineer - Products, Python | Princeton, NJ |  |  | \$26–\$29/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1) |
 | Toyota Automated Logistics | Software Developer | Noblesville, IN |  | No sponsorship, US work auth |  | 2026-12-27 | [Apply](https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500) |
 | Pioneering Evolution | Junior Software Engineer - .NET/Angular | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$36–\$41/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1) |
@@ -436,6 +438,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | TMS International | Manufacturing Systems Software Engineer | Hammond, IN |  |  |  | 2026-11-17 | [Apply](https://tmsinternationalrawmaterialsandoptmization.applytojob.com/apply/a0i667jprM/Software-Engineer) |
 | 🔥 Virtu Financial | Hardware Platform Engineer | Austin, TX |  |  |  | 2026-11-17 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/8469926002) |
 | 🔥 Nokia Federal Solutions | Software Engineer 1 - AI/ML | Chantilly, VA |  | US citizenship, No sponsorship | \$38–\$58/hr | 2026-11-17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4429904) |
+| AAA Northeast | Google Dialogflow Developer 1 | Providence, RI |  |  | \$36–\$45/hr | 2026-11-17 | [Apply](https://aaanortheast.pinpointhq.com/en/postings/6487a980-4b9c-4b35-96f7-e8c3c0194162?ats=pinpointhq) |
 | InterImage | Software Engineer Level 0 | Fort Meade, MD |  | US clearance |  | 2026-11-17 | [Apply](https://apply.workable.com/interimage/j/89601AD3BE/apply) |
 | Fantom | Software Engineer Level 0 | Hanover, MD |  | US clearance, No sponsorship |  | 2026-11-17 | [Apply](https://jobs.lever.co/fantom-corporation/814d8302-21a4-420c-90d2-925644524af7/apply) |
 | 🔥 Wyetech | Software Engineer 0 or 1 | United States |  | US clearance, US citizenship, No sponsorship | \$49.26–\$66.71/hr | 2026-11-16 | [Apply](https://wyetech.applytojob.com/apply/7d200RlbqP/Software-Engineer-Skill-Level-0-Or-1) |

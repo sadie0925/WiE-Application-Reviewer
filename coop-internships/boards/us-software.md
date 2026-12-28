@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**961 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 18:12 ET
+**968 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,15 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Boston Children's Hospital | AI + Healthcare Intern - COACH College Program | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854) |
+| Boston Children's Hospital | Clinical Informatics Intern | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) |
+| Boston Children's Hospital | Machine Learning in Brain Image Analysis Intern - COACH College | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774) |
+| Boston Children's Hospital | Software Engineer Intern | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762) |
+| Boston Children's Hospital | Innovation Intern - COACH College Program | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055) |
+| Boston Children's Hospital | People Analytics Intern | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841) |
+| Boston Children's Hospital | Research Data Quality Intern - College COACH Program | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765) |
+| Mobius Logic | Computational Research & Autonomous Systems Intern | Remote in USA | Summer 2027 |  |  | 2026-12-28 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845) |
+| Codal | Full Stack Software Engineer Intern | Chicago, IL | Summer 2027 |  | \$27–\$34/hr | 2026-12-28 | [Apply](http://codal.jobs/?gh_jid=5520773008) |
 | Crown Equipment Corporation | Data Services Analyst Co-op | New Bremen, OH | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-12-28 | [Apply](https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors) |
 | Murata Americas | Test Engineering Software Development Intern | Nashua, NH |  |  | \$25.63–\$48.60/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800/?ats=successfactors) |
 | Murata Americas | Test Engineering Software Development Intern | Nashua, NH |  |  | \$25.63–\$48.60/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235500/?ats=successfactors) |
@@ -225,7 +234,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Lockheed Martin | Software Engineer Intern - RMS Core | Orlando, FL | Summer 2027 | US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478758564) |
 | Oceaneering | C++ Software Intern | Austin, TX, Lafayette, LA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514) |
 | Oceaneering | Software Engineer Intern | Hanover, MD | Summer 2027 | US citizenship, No sponsorship | \$30/hr | 2026-12-25 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988) |
-| Northrop Grumman Federal Credit Union | Data Analyst Intern | Gardena, CA | Summer 2027 |  | \$27–\$32/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23) |
 | Tenet Healthcare | Data Engineer Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-25 | [Apply](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291) |
 | Glenmede | Automation and AI Co-op | Philadelphia, PA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403) |
 | Mapei | Analytics Specialist Intern | Deerfield Beach, FL | Summer 2027 |  | \$23/hr | 2026-12-25 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868) |
@@ -485,7 +493,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Boston Dynamics | Software Intern - Multiple Teams | Waltham, MA | Summer 2027 |  | \$32–\$37/hr | 2026-12-17 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1) |
 | Copart | Software Engineer Intern - ERP | Dallas, TX |  | US citizenship |  | 2026-12-17 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) |
 | DwyerOmega | Software Engineer Intern | Westerville, OH | Summer 2027 | No sponsorship | \$26–\$31/hr | 2026-12-17 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Software-Engineering-Intern_JR_1213) |
-| Elevance Health | Data Analytics Intern | Indianapolis, IN | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613) |
 | Energy Transfer Partners | Commodity Trading Analyst Intern | Overland Park, KS | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/ET/job/Overland-Park-Kansas/Intern---Commodity-Trading-Analyst_JR_2610003520) |
 | Energy Transfer Partners | Engineering Intern | Houston, TX |  | US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/ET/job/Houston-Texas/Intern---Engineering---DIG_JR_2610003882-1) |
 | Energy Transfer Partners | Power Optimization Intern | Houston, TX | Summer 2026 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/ET/job/Houston-Texas/Intern---Power-Opt_JR_2610003535-1) |
