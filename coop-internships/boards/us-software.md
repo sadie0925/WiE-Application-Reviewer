@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**941 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 10:12 ET
+**941 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 10:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| The Opportunity Network | Graduate Intern - Partnerships Data and Evaluation | Remote in USA | Winter/Spring 2027 |  | \$21/hr | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3) |
+| ICM | Commercial Analyst Intern | Colwich, KS | Summer 2027 |  |  | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106) |
 | Ball | Sustainability Engineer Intern | Westminster, CO | Summer 2027 | No sponsorship, US work auth | \$24–\$26/hr | 2026-12-28 | [Apply](https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors) |
 | Milwaukee Bucks | Research and Insights Intern | Milwaukee, WI | Fall 2026 |  | \$15/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1) |
 | Milwaukee Bucks | Digital Platforms Developer Intern | Milwaukee, WI | Summer 2027 |  | \$15/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38) |
@@ -70,7 +72,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Design Ready Controls | Software Developer Intern | Brooklyn Park, MN |  |  | \$19–\$23/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715) |
 | Barge Design Solutions | Digital Data and Analytics Intern | Nashville, TN | Summer 2027 |  |  | 2026-12-26 | [Apply](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge) |
 | Teradyne | AI Engineer Intern | North Reading, MA | Winter/Spring 2027 | No sponsorship | \$25.50–\$47/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors) |
-| Electronic Theatre Controls (ETC) | Software Engineer Intern | Middleton, WI | Summer 2027 |  |  | 2026-12-26 | [Apply](https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply) |
 | Mitsubishi Electric Research Laboratories | Multi-Modal Sensing and Understanding Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/5b5a8899-71d5-adab-fbe4-0ef527e247f9/apply) |
 | Mitsubishi Electric Research Laboratories | Anomaly Localization for Industrial Inspection Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/8a5a17ba-e5d8-c75a-018c-127369b6a9ed/apply) |
 | Mitsubishi Electric Research Laboratories | Audio Research Intern - Multiple Teams | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/8b60e0da-438a-580f-0975-4bb5524bdbcf/apply) |
@@ -382,7 +383,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Baxter International | Research and Development Intern - Embedded Software | Round Lake, IL | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-20 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1) |
 | Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA | Summer 2027 | US work auth | \$25/hr | 2026-12-20 | [Apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029) |
 | Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-12-20 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) |
-| General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | Summer 2027 | US citizenship | \$22.70–\$27/hr | 2026-12-20 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) |
 | Nissan | Customer Loyalty Data Analytics Intern | Franklin, TN | Summer 2027 | US work auth |  | 2026-12-20 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) |
 | 🔥 NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA, United States | Summer 2027 |  | \$20–\$71/hr | 2026-12-20 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
 | Ruan | Application Development Intern | Des Moines, IA | Summer 2027 |  |  | 2026-12-20 | [Apply](https://ruan.wd5.myworkdayjobs.com/ruan_careers/job/Des-Moines-IA/Apps-Dev-Intern---Summer-2027_2026-R124) |

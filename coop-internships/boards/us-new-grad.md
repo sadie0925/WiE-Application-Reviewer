@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**535 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 10:12 ET
+**535 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 10:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| DigiFlight | Software Engineer L1 | Fort Meade, MD |  | US clearance, No sponsorship |  | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1) |
 | NIKSUN | Junior Engineer - Products, Python | Princeton, NJ |  |  | \$26–\$29/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1) |
 | Toyota Automated Logistics | Software Developer | Noblesville, IN |  | No sponsorship, US work auth |  | 2026-12-27 | [Apply](https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500) |
 | Pioneering Evolution | Junior Software Engineer - .NET/Angular | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$36–\$41/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1) |
@@ -107,7 +108,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Argonne National Laboratory | Assistant Software Engineer - Data Systems | Lemont, IL |  | US citizenship, No sponsorship | \$30–\$46/hr | 2026-12-22 | [Apply](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1) |
 | Axos Bank | AI Engineer | Irvine, CA, San Diego, CA |  | US citizenship | \$34–\$38/hr | 2026-12-22 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer_JR6032-1) |
 | Axos Bank | AI Engineer | Centennial, CO, Omaha, NE |  | US citizenship | \$34–\$38/hr | 2026-12-22 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/AI-Engineer---Securities_JR6035) |
-| Frost | Software Engineer 1 - Financial Crimes | Houston, TX, Austin, TX (+3) |  |  |  | 2026-12-22 | [Apply](https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568) |
 | Genuine Parts Company | Software Engineer 1 | Birmingham, AL |  |  |  | 2026-12-22 | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860) |
 | GreatAmerica Financial Services | Software Engineer 1 | Cedar Rapids, IA |  | No sponsorship, US work auth |  | 2026-12-22 | [Apply](https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1) |
 | 🔥 Walmart | Software Engineer 2 | Bentonville, AR |  |  | \$43–\$87/hr | 2026-12-22 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2) |
