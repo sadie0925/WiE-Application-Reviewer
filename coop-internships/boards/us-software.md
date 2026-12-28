@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**938 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 13:42 ET
+**935 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 14:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -462,7 +462,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Galderma | Sales Capabilities Data Analyst Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$35/hr | 2026-12-17 | [Apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
 | Great American Insurance Company | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | Summer 2027 |  |  | 2026-12-17 | [Apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) |
 | Kontoor Brands | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) |
-| Learfield | Partner Intelligence Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-17 | [Apply](https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1) |
 | Micron Technology | SSD Firmware Intern | San Jose, CA |  |  | \$43.15/hr | 2026-12-17 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703) |
 | MillerKnoll | AI Solutions Engineering Intern | Holland, MI | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2) |
 | MillerKnoll | Product Data Intern | Holland, MI | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
@@ -615,7 +614,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Airbus | Engineering Applications Developer Intern | Wichita, KS |  | No sponsorship, US work auth |  | 2026-12-13 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) |
 | Bloom Energy | Procurement Data Analyst Intern | San Jose, CA | Fall 2027, Winter/Spring 2027, Summer 2027, Winter/Spring 2028, Summer 2028 | No sponsorship | \$36–\$39/hr | 2026-12-13 | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) |
 | Constellation Brands | Engineering Intern | San Antonio, TX |  |  | \$22–\$28/hr | 2026-12-13 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686) |
-| Costco | Costco Digital Services Intern - Payment Services | Issaquah, WA | Summer 2027 | No sponsorship, US work auth | \$21–\$32.90/hr | 2026-12-13 | [Apply](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053) |
 | Ewing Marion Kauffman Foundation | Data & AI Analyst Intern | Kansas City, MO |  |  |  | 2026-12-13 | [Apply](https://kauffman.wd1.myworkdayjobs.com/External/job/Headquarters/Data---AI-Analyst-Intern_R215) |
 | Freddie Mac | Software Engineering and Data Intern | McLean, VA | Summer 2027 |  | \$32/hr | 2026-12-13 | [Apply](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) |
 | Global Partners | Data Science Intern | Newton, MA | Summer 2027 |  | \$18/hr | 2026-12-13 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) |
@@ -792,7 +790,6 @@ Software, data, and AI co-ops and internships in the United States.
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 |  |  | 2026-12-06 | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989) |
 | Parspec | Application Engineer Intern | San Mateo, CA | Summer 2027 |  |  | 2026-12-06 | [Apply](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application?embed=true) |
 | Proofpoint | Software Engineer Intern | Toronto, ON, Canada, Pittsburgh, PA (+1) | Summer 2027 |  |  | 2026-12-06 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) |
-| Underwriters Laboratories | Data Science Intern | Remote in USA | Summer 2027 |  |  | 2026-12-06 | [Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) |
 | RTX | Statistics & Data Analytics Intern | East Hartford, CT | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-05 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) |
 | KLA | Materials Science & Data Analytics R&D Intern | Milpitas, CA | Winter/Spring 2027, Winter/Spring 2028, Summer 2028 |  |  | 2026-12-04 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463) |
 | 🔥 KLA | Software Engineer Intern | Milpitas, CA | Winter/Spring 2027, Winter/Spring 2028, Summer 2028 |  | \$37–\$58/hr | 2026-12-04 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462) |
