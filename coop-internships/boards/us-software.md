@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**934 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 19:02 ET
+**943 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 19:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,15 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| RouteOne | Business Intelligence Intern | Farmington Hills, MI | Summer 2027 |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1) |
+| RouteOne | Software Engineer Intern | Farmington Hills, MI | Summer 2027 |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1) |
+| RouteOne | Software Engineer Intern - Java | Farmington Hills, MI | Summer 2027 |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1) |
+| TransTech Group | Business Data Analyst Intern - AI & Fabric | Chagrin Falls, OH |  |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1) |
+| Associated | Lifecycle Analyst Intern | Hanover Park, IL |  |  | \$25/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/associated/cx/job-details?reqId=5001243193106) |
+| Seminole Electric Cooperative | Load Forecasting Co-op | Tampa, FL |  |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=63c8eb61-8f10-4ecf-bbae-279ca27342ae&jobId=9201109824191_1&requisitionId=9201109824191_1) |
+| 🔥 Simmonds Precision Products | Software Engineer Co-op | Vergennes, VT |  |  | \$27.50–\$52.31/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406) |
+| Boston Public Health Commission | AI Engineer Intern | Boston, MA |  |  | \$20–\$25/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006) |
+| Boston Public Health Commission | Health System Navigator Intern - School Based Health Centers | Boston, MA |  |  | \$20–\$25/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243716606) |
 | Beech-Nut Nutrition Company | Engineering Co-op | Amsterdam, NY | Fall 2027, Summer 2027 | US work auth | \$23–\$25/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8) |
 | OceanFirst Bank | Department Intern - Data and Engineering | Red Bank, NJ | Summer 2027 |  | \$21/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700) |
 | OceanFirst Bank | Data and Engineering Intern - Data and Engineering | Red Bank, NJ | Summer 2027 |  | \$21/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200) |

@@ -1,5 +1,443 @@
 [
   {
+    "id": "69111ce7-003b-471b-ac27-5daf3fcce344",
+    "company_name": "NIKSUN",
+    "company_url": "https://simplify.jobs/c/NIKSUN",
+    "title": "Junior Engineer - Products, Python",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1",
+    "locations": [
+      "Princeton, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798415579,
+    "date_updated": 1798415676,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$26–$29/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Backend Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "f286d4ad-8c70-4786-a938-e304284f3b9b",
+    "company_name": "RouteOne",
+    "company_url": "https://simplify.jobs/c/RouteOne",
+    "title": "Business Intelligence Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1",
+    "locations": [
+      "Farmington Hills, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798415499,
+    "date_updated": 1798415651,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "0f6b86d9-4675-4785-95d0-5e1eb7c60a7b",
+    "company_name": "RouteOne",
+    "company_url": "https://simplify.jobs/c/RouteOne",
+    "title": "Software Engineer Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1",
+    "locations": [
+      "Farmington Hills, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798415499,
+    "date_updated": 1798415653,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "1019488b-b98c-449c-b169-9ebcc6a1d9c5",
+    "company_name": "RouteOne",
+    "company_url": "https://simplify.jobs/c/RouteOne",
+    "title": "Software Engineer Intern - Java",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1",
+    "locations": [
+      "Farmington Hills, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798415499,
+    "date_updated": 1798415651,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "26fbfec7-c9e7-41b6-b2ae-a82a58c7fc92",
+    "company_name": "TransTech Group",
+    "company_url": "https://simplify.jobs/c/TransTech-Group",
+    "title": "Business Data Analyst Intern - AI & Fabric",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1",
+    "locations": [
+      "Chagrin Falls, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798415279,
+    "date_updated": 1798415319,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "64ac7dd6-2579-4c8b-a5dc-991753a57fca",
+    "company_name": "Toyota Automated Logistics",
+    "company_url": "https://simplify.jobs/c/Toyota-Automated-Logistics",
+    "title": "Software Developer",
+    "url": "https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500",
+    "locations": [
+      "Noblesville, IN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798415217,
+    "date_updated": 1798415314,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "3fac1920-0d6d-48e7-8a5f-c1dd11817f59",
+    "company_name": "HORIBA",
+    "company_url": "https://simplify.jobs/c/HORIBA",
+    "title": "Technical Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1",
+    "locations": [
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798415015,
+    "date_updated": 1798415155,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Board & Electronics Design"
+    ]
+  },
+  {
+    "id": "5f03d209-17b9-4faa-80c1-bfa0abab06c7",
+    "company_name": "Advantest",
+    "company_url": "https://simplify.jobs/c/Advantest",
+    "title": "Electrical Engineer Intern",
+    "url": "https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798414813,
+    "date_updated": 1798414953,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$37/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Hardware Systems Integration"
+    ]
+  },
+  {
+    "id": "f82cf093-2110-4a0c-8316-bce6662b77de",
+    "company_name": "Associated",
+    "company_url": "https://simplify.jobs/c/Associated-Solutions",
+    "title": "Lifecycle Analyst Intern",
+    "url": "https://myjobs.adp.com/associated/cx/job-details?reqId=5001243193106",
+    "locations": [
+      "Hanover Park, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798414595,
+    "date_updated": 1798414758,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$25/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "529ac514-7af5-411a-adbe-302634e3d4d6",
+    "company_name": "Seminole Electric Cooperative",
+    "company_url": "https://simplify.jobs/c/SeminoleElectricCooperative",
+    "title": "Load Forecasting Co-op",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=63c8eb61-8f10-4ecf-bbae-279ca27342ae&jobId=9201109824191_1&requisitionId=9201109824191_1",
+    "locations": [
+      "Tampa, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798414590,
+    "date_updated": 1798414753,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "a608baba-5b05-435d-8b46-c39ff80b3ee0",
+    "company_name": "Simmonds Precision Products",
+    "company_url": "https://simplify.jobs/c/SimmondsPrecisionProducts",
+    "title": "Software Engineer Co-op",
+    "url": "https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406",
+    "locations": [
+      "Vergennes, VT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798414511,
+    "date_updated": 1798414636,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$27.50–$52.31/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "f3e708b5-ce6e-4a3c-91f6-6cf8b45c4d95",
+    "company_name": "Boston Public Health Commission",
+    "company_url": "https://simplify.jobs/c/BostonPublicHealthCommission",
+    "title": "AI Engineer Intern",
+    "url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798414293,
+    "date_updated": 1798414381,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$20–$25/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "e5f6277a-9b8e-4ecc-8d00-10525d4b8209",
+    "company_name": "Boston Public Health Commission",
+    "company_url": "https://simplify.jobs/c/BostonPublicHealthCommission",
+    "title": "Health System Navigator Intern - School Based Health Centers",
+    "url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243716606",
+    "locations": [
+      "Boston, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798414291,
+    "date_updated": 1798414401,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$20–$25/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "c2791fe4-86ce-49a0-bf10-22f6b2324d23",
     "company_name": "Beech-Nut Nutrition Company",
     "company_url": "https://simplify.jobs/c/Beech-Nut-Nutrition-Company",
