@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 16:42 ET
+**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 17:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -104,7 +104,7 @@ Other co-ops and internships in the United States (not software).
 | TE Connectivity | Product Management Intern | Middletown, PA | Summer 2027 | US work auth | \$20.31–\$27.33/hr | 2026-12-23 | [Apply](https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors) |
 | INNIO | Product Management Intern | Waukesha, WI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-23 | [Apply](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
 | Analog Devices | Analog Design Engineer Intern | Chandler, AZ |  | US citizenship |  | 2026-12-22 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180) |
-| 🔥 Booz Allen | Hardware Test Engineer Intern | Rome, NY |  | US clearance | \$26.54–\$60.58/hr | 2026-12-22 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869) |
+| 🔥 Booz Allen | Hardware Test Engineer Intern | Rome, NY |  | US clearance | \$27–\$61/hr | 2026-12-22 | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869) |
 | Heron Power | Electronics Design Engineer Intern | Scotts Valley, CA |  |  |  | 2026-12-22 | [Apply](http://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48/application?embed=true) |
 | Micron Technology | DRAM and Emerging Memory Test Development Engineer Intern | Boise, ID |  |  |  | 2026-12-22 | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333) |
 | Overview Energy | Electrical Engineering Intern | Ashburn, VA | Summer 2027 | US citizenship, US person, No sponsorship | \$30–\$40/hr | 2026-12-22 | [Apply](https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true) |
