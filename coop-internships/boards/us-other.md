@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**300 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 18:42 ET
+**299 open** · newest first · removed when closed or after 30 days · Updated 2026-12-27 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -309,4 +309,3 @@ Other co-ops and internships in the United States (not software).
 | Philips | Upstream Marketing MBA Intern | San Diego, CA | Summer 2027 | No sponsorship, US work auth | \$33–\$46/hr | 2026-11-29 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) |
 | Rambus | System Validation Engineering Intern | San Jose, CA |  |  |  | 2026-11-29 | [Apply](https://careers-rambus.icims.com/jobs/23431/job?mobile=true&needsRedirect=false) |
 | Trimble | Electrical Engineer Intern | Dayton, OH |  |  | \$21.39–\$26.73/hr | 2026-11-29 | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162) |
-| General Dynamics Mission Systems | Electrical Design Engineer-Hardware Intern | Pittsfield, MA |  | US clearance, US citizenship, No sponsorship | \$26–\$29.25/hr | 2026-11-27 | [Apply](https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false) |
