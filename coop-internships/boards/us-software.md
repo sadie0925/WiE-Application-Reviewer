@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**988 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 18:12 ET
+**991 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Loop | AI Software Engineer Intern | Chicago, IL | Summer 2027 | Citizen/PR only, Sponsors | \$63.46/hr | 2026-12-29 | [Apply](https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1) |
+| Teradyne | Software Engineering Co-op | North Reading, MA | Winter/Spring 2027 | No sponsorship | \$25.50–\$47/hr | 2026-12-29 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors) |
 | CareSource | 2027 Summer Internship - Quality and Performance Outcomes | Remote in USA | Summer |  | \$20–\$32/hr | 2026-12-29 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177) |
 | SAIC | Junior Embedded Software Engineer Intern | Panama City Beach, FL |  | US clearance, US citizenship, No sponsorship |  | 2026-12-29 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251) |
 | 🔥 Qualcomm | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | Boulder, CO, San Diego, CA | Summer 2027 | US citizenship, No sponsorship | \$17–\$98/hr | 2026-12-29 | [Apply](https://qualcomm.eightfold.ai/careers/job/446723037891) |
@@ -45,6 +47,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Cologix | Business Intelligence & Data Analytics Intern | Ashburn, VA, Columbus, OH (+1) | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) |
 | Bitdeer | Research Engineer Model Efficiency Intern | Austin, TX |  |  |  | 2026-12-28 | [Apply](https://bitdeer.breezy.hr/p/c45e44fa50c6/apply) |
+| Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-12-28 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572) |
 | Boston Children's Hospital | AI + Healthcare Intern - COACH College Program | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854) |
 | Boston Children's Hospital | Clinical Informatics Intern | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) |
 | Boston Children's Hospital | Machine Learning in Brain Image Analysis Intern - COACH College | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774) |
