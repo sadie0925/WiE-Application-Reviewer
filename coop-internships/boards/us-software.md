@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**987 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 14:12 ET
+**986 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 14:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Redwire | Simulation Software Engineer Intern | Denver, CO | Summer 2027 | US clearance, US citizenship, No sponsorship | \$28–\$36/hr | 2026-12-29 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59) |
 | 🔥 Woven | Software Engineer Intern - Embedded | Palo Alto, CA, Ann Arbor, MI |  |  | \$30–\$55/hr | 2026-12-29 | [Apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply) |
 | Woven | Software Engineer Intern - Tooling | Ann Arbor, MI |  |  |  | 2026-12-29 | [Apply](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply) |
 | Jack Henry | AI Platform Support Engineer Intern | Allen, TX, Springfield, MO | Summer 2027 | US citizenship, No sponsorship | \$25/hr | 2026-12-29 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17712) |
@@ -85,7 +86,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Milwaukee Bucks | Research and Insights Intern | Milwaukee, WI | Fall 2026 |  | \$15/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1) |
 | Milwaukee Bucks | Digital Platforms Developer Intern | Milwaukee, WI | Summer 2027 |  | \$15/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38) |
 | AriensCo | Data Scientist Intern | United States | Summer 2027 | No sponsorship, US work auth |  | 2026-12-27 | [Apply](https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360) |
-| CareSource | 2027 Summer Internship - IT Encounter modernization and Automation | Remote in USA | Summer |  | \$20–\$32/hr | 2026-12-27 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786) |
 | CareSource | Workforce Analytics Intern | Dayton, OH, United States |  |  | \$20–\$32/hr | 2026-12-27 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766) |
 | CoxHealth | General Intern - IT Software Engineer | Springfield, MO |  |  |  | 2026-12-27 | [Apply](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) |
 | 🔥 NVIDIA | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | Summer 2027 |  | \$38–\$94/hr | 2026-12-27 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) |
@@ -107,7 +107,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Boston Public Health Commission | AI Engineer Intern | Boston, MA |  |  | \$20–\$25/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006) |
 | Boston Public Health Commission | Health System Navigator Intern - School Based Health Centers | Boston, MA |  |  | \$20–\$25/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243716606) |
 | Beech-Nut Nutrition Company | Engineering Co-op | Amsterdam, NY | Fall 2027, Summer 2027 | US work auth | \$23–\$25/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8) |
-| OceanFirst Bank | Data and Engineering Intern - Data and Engineering | Red Bank, NJ | Summer 2027 |  | \$21/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200) |
 | Geronimo Power | Meteorology Performance Analysis Intern | Bloomington, MN | Summer 2027 |  | \$20–\$25/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1) |
 | American Industrial Transport | Software Development & Quality Assurance Intern | St Charles, MO |  |  | \$23/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
 | American Industrial Transport | Data & Analytics Intern | St Charles, MO |  |  | \$23/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114) |

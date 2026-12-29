@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**565 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 14:12 ET
+**564 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 14:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -574,4 +574,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | RealCold | Associate Integration Developer | Polk City, FL |  | No sponsorship |  | 2026-11-01 | [Apply](https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply) |
 | Brown & Brown Insurance | Junior HubSpot Developer | Plano, TX |  |  |  | 2026-10-31 | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Junior-HubSpot-Developer_R26_0000003694) |
 | 🔥 Amazon | Software Development Engineer - Database | Boston, MA, Seattle, WA (+3) |  |  | \$62–\$71/hr | 2026-10-30 | [Apply](https://amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us) |
-| 🔥 Built Technologies | Innovation Software Engineer 1 - Marketplace | Nashville, TN |  |  | \$38–\$53/hr | 2026-10-30 | [Apply](https://job-boards.greenhouse.io/getbuilt/jobs/4749545005) |

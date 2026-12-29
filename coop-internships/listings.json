@@ -1,5 +1,77 @@
 [
   {
+    "id": "e72b938f-9bf8-43ac-9e12-e1a5701b62bf",
+    "company_name": "Redwire",
+    "company_url": "https://simplify.jobs/c/Redwire",
+    "title": "Simulation Software Engineer Intern",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59",
+    "locations": [
+      "Denver, CO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798571252,
+    "date_updated": 1798571465,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$28–$36/hr",
+    "detail_auth": [
+      "US work auth",
+      "US clearance",
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "8241b067-79f7-4f6d-a19b-ed40bae307ef",
+    "company_name": "Turner & Townsend",
+    "company_url": "https://simplify.jobs/c/Turner-And-Townsend",
+    "title": "Digital Intern Co-op",
+    "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798567869,
+    "date_updated": 1798571456,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$20–CA$28/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "0e171132-404c-4a1b-806e-b874af12883d",
     "company_name": "RidgeTech Automation",
     "company_url": "https://simplify.jobs/c/RidgeTech-Automation",
@@ -6158,40 +6230,6 @@
     ]
   },
   {
-    "id": "2dd321ff-215f-444e-8318-c743bd542c39",
-    "company_name": "CareSource",
-    "company_url": "https://simplify.jobs/c/Care-Source",
-    "title": "2027 Summer Internship - IT Encounter modernization and Automation",
-    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798416000,
-    "date_updated": 1798473830,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$20–$32/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "95e0e3f8-93d3-459b-8daf-f4b12853909a",
     "company_name": "CareSource",
     "company_url": "https://simplify.jobs/c/Care-Source",
@@ -7148,42 +7186,6 @@
     "detail_desc_terms": "Fall 2027",
     "functions": [
       "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
-    "id": "3f1d3a06-f8ec-4c2f-b81c-56f6f9d01fda",
-    "company_name": "OceanFirst Bank",
-    "company_url": "https://simplify.jobs/c/OceanFirst-Bank",
-    "title": "Data and Engineering Intern - Data and Engineering",
-    "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200",
-    "locations": [
-      "Red Bank, NJ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798413379,
-    "date_updated": 1798413507,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$21/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
       "Data & Analytics"
     ]
   },
@@ -67265,44 +67267,6 @@
     ]
   },
   {
-    "id": "0dcd7b9d-3561-44b4-bdb4-212b537d935e",
-    "company_name": "Micron Technology",
-    "company_url": "https://simplify.jobs/c/Micron-Technology",
-    "title": "Mask Technology Intern",
-    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347",
-    "locations": [
-      "Boise, ID"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796083200,
-    "date_updated": 1796169818,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Validation & Testing",
-      "Hardware Engineering"
-    ]
-  },
-  {
     "id": "c3c4633b-4ed0-4909-b215-f1f701843bcf",
     "company_name": "NVIDIA",
     "company_url": "https://simplify.jobs/c/NVIDIA",
@@ -76037,35 +76001,6 @@
     "track": "new_grad",
     "program": "cs",
     "detail_pay": "$62–$71/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "f96126b1-2518-47bf-8cf3-c60b07118209",
-    "company_name": "Built Technologies",
-    "company_url": "https://simplify.jobs/c/Built-Technologies",
-    "title": "Innovation Software Engineer 1 - Marketplace",
-    "url": "https://job-boards.greenhouse.io/getbuilt/jobs/4749545005",
-    "locations": [
-      "Nashville, TN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793388725,
-    "date_updated": 1793400841,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$38–$53/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [],
