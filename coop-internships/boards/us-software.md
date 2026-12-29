@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**989 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 17:42 ET
+**988 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 18:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -642,7 +642,6 @@ Software, data, and AI co-ops and internships in the United States.
 | M&T Bank | Corporate Summer Internship Program - Mortgage Servicing Analytics Intern | Amherst, NY | Summer | No sponsorship | \$18–\$28/hr | 2026-12-14 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326) |
 | ORAU | Applied Super Intelligence Intern - SI | Oak Ridge, TN |  |  | \$18.63–\$24.91/hr | 2026-12-14 | [Apply](https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false) |
 | Pennsylvania State University | Undergraduate Research Assistant Intern | University Park, State College, PA |  |  |  | 2026-12-14 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Undergraduate-Research-Assistant---Rajabipour_REQ_0000085044-1) |
-| 🔥 Shield AI | Software Engineer Co-op - Hardware Test | Seattle, WA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) |
 | Commonwealth of Massachusetts | Environmental, Social, and Governance Co-op - Social | Boston, MA | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TY) |
 | Commonwealth of Massachusetts | AI Engineering Co-op Intern | Boston, MA | Summer 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1) |
 | Commonwealth of Massachusetts | GIS AI Data Engineer Co-op | Boston, MA | Winter/Spring 2027 |  |  | 2026-12-14 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TM) |
