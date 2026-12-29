@@ -76075,33 +76075,5 @@
       "Embedded Engineering",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "f7888bad-462c-451b-a9e7-6c7506eea223",
-    "company_name": "BodySpec",
-    "company_url": "https://simplify.jobs/c/BodySpec",
-    "title": "Junior Software Engineer",
-    "url": "https://bodyspec.applytojob.com/apply/YsrsS9yEg7/Junior-Developer",
-    "locations": [
-      "Austin, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793370878,
-    "date_updated": 1793370990,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$30/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
   }
 ]
