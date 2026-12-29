@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**995 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 03:12 ET
+**994 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 05:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -34,7 +34,6 @@ Software, data, and AI co-ops and internships in the United States.
 | General Atomics | Undergraduate Intern - Technical | Charlottesville, VA | Summer 2027 | US citizenship, No sponsorship | \$30–\$32/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938) |
 | Cologix | Business Intelligence & Data Analytics Intern | Ashburn, VA, Columbus, OH (+1) | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) |
-| Bitdeer | Research Engineer Model Efficiency Intern | Austin, TX |  |  |  | 2026-12-28 | [Apply](https://bitdeer.breezy.hr/p/c45e44fa50c6/apply) |
 | Boston Children's Hospital | AI + Healthcare Intern - COACH College Program | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854) |
 | Boston Children's Hospital | Clinical Informatics Intern | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) |
 | Boston Children's Hospital | Machine Learning in Brain Image Analysis Intern - COACH College | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774) |
