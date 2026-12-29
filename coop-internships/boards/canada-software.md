@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**216 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 10:12 ET
+**220 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 10:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,10 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| OMERS | Data Analyst Intern - Capital Market Finance | Toronto, ON, Canada | Summer 2027 |  | CA\$21.56–CA\$27.19/hr | 2026-12-28 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) |
+| OMERS | Data Engineering Student Intern - Analytics & AI, 8 Months | Toronto, ON, Canada | Summer 2027 |  | CA\$24.38–CA\$33.75/hr | 2026-12-28 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653) |
+| OMERS | Full-Stack Developer Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$24.38–CA\$33.75/hr | 2026-12-28 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654) |
+| OMERS | Software Engineer Co-op | Toronto, ON, Canada | Summer 2027 |  | CA\$24.38–CA\$33.75/hr | 2026-12-28 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655) |
 | Lactalis | Category Management & Insights Intern | Longueuil, QC, Canada | Summer 2027 |  | CA\$22–CA\$23/hr | 2026-12-28 | [Apply](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Category-Management-&-Insights-Intern-Summer-2027-8-months-Queb-J4G-2V2/1468422533/?ats=successfactors) |
 | Lactalis | Category Management and Data Analysis Intern - 8 months | Longueuil, QC, Canada | Summer 2027 |  | CA\$22–CA\$25/hr | 2026-12-28 | [Apply](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-(8-mois)-Queb-J4G-2V2/1468422433/?ats=successfactors) |
 | MaRS Discovery District | Content Intern | Toronto, ON, Canada | Summer 2027 | Canada work auth | CA\$20.19–CA\$24.52/hr | 2026-12-28 | [Apply](https://marsdd.bamboohr.com/careers/141/) |
