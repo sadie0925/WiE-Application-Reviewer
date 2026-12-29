@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**306 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 19:02 ET
+**303 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 19:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -87,7 +87,6 @@ Other co-ops and internships in the United States (not software).
 | IBM | Product Manager Co-op | Austin, TX, San Jose, CA (+2) | Winter/Spring 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508) |
 | Siemens | Cross-Domain Manufacturing Systems Engineering Intern - T&I | Detroit, MI, Wilsonville, OR | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/519896) |
 | IBM | Product Manager Intern | Austin, TX, San Jose, CA (+2) | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509) |
-| IBM | Quantum Hardware Test Engineer Intern | Poughkeepsie, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130) |
 | IBM | Research Intern - Superconducting Circuit Design for Quantum Computing | Yorktown Heights, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129) |
 | IBM | Quantum Hardware EDA & Circuit Design Intern | Yorktown Heights, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901) |
 | IBM | Hardware Intern - Advanced Solder Processes | Yorktown Heights, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134618) |
@@ -159,7 +158,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1) |
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-intern_2643797) |
 | State Street | Product Intern - Data Intelligence | Boston, MA | Summer 2027 |  | \$20–\$31/hr | 2026-12-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
-| 🔥 Salesforce | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | No sponsorship |  | 2026-12-16 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) |
 | Klein Tools | Product Management Intern | Lincolnshire, IL |  |  | \$26/hr | 2026-12-16 | [Apply](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13506) |
 | Ambiq | Validation Intern | Austin, TX |  | US work auth |  | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |
 | General Dynamics Mission Systems | Electrical Engineer Intern | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$37–\$42/hr | 2026-12-15 | [Apply](https://careers-gdms.icims.com/jobs/75676/job?mobile=true&needsRedirect=false) |
@@ -254,7 +252,6 @@ Other co-ops and internships in the United States (not software).
 | Analog Devices | Test Engineering Intern | San Jose, CA, United States |  | US citizenship | \$22–\$41/hr | 2026-12-06 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868) |
 | Boston Dynamics | Platform Electrical Engineer Co-op | Waltham, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$37/hr | 2026-12-06 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) |
 | CoStar Group | Product Intern | Richmond, VA | Summer 2027 | No sponsorship, US work auth | \$26–\$30/hr | 2026-12-06 | [Apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1) |
-| Draper | Systems Integration & Test Intern | Cambridge, MA | Summer 2027 |  | \$20–\$45/hr | 2026-12-06 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
 | Firefly Aerospace | Electrical Engineer Intern | Cedar Park, TX | Summer 2027 | US citizenship, US person, No sponsorship |  | 2026-12-06 | [Apply](https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Electrical-Engineering---Summer-2027_JR100493) |
 | KLA | Electrical Engineer Intern | Milpitas, CA | Summer 2027 |  | \$35–\$47/hr | 2026-12-06 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2643759-1) |
 | KLA | Electrical Engineer Intern | Milpitas, CA | Summer 2027 |  | \$35–\$47/hr | 2026-12-06 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Electrical-Engineering-Intern_2643759) |

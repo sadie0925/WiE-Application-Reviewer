@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**968 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 19:02 ET
+**967 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 19:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -400,7 +400,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Takeda | Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN | Summer 2027 | No sponsorship, US work auth | \$46/hr | 2026-12-21 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) |
 | TD Synnex | AI Pioneer Internship | Greenville, SC, Gilbert, AZ (+1) | Summer 2027 | US citizenship, No sponsorship | \$32/hr | 2026-12-21 | [Apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) |
 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Summer 2027 |  | \$40–\$45/hr | 2026-12-21 | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
-| AMETEK | Artificial Intelligence Co-op | Rochester, NY |  |  |  | 2026-12-21 | [Apply](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
 | Entergy | Student Intern - Data Scientist/Engineering | New Orleans, LA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-21 | [Apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |
 | Corbion | Data Lab Intern | Lenexa, KS | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors) |
 | Element Biosciences | Software Development Intern | San Diego, CA | Summer 2027 |  | \$25–\$40/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) |

@@ -351,7 +351,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798502470,
+"page_checked": 1798503056,
 "page_status": "error: HTTPSConnectionPool(host='jobs-woodcons.icims.com', port=443): Max retries excee",
 "page_tries": 1,
 "pay": "$38–$48/hr",
@@ -2040,11 +2040,11 @@
 "Product Management",
 "Product"
 ],
-"page_checked": 1798480858,
+"page_checked": 1798503031,
 "page_pay": "",
 "page_src": "",
 "page_status": 429,
-"page_tries": 4,
+"page_tries": 5,
 "page_v": 3,
 "pay": "CA$23–CA$37/hr",
 "pay_src": "fields",
@@ -2628,28 +2628,6 @@
 "pay": "",
 "pay_src": "",
 "seasons": [],
-"sponsors_h1b": false,
-"v": 4
-},
-"0bcd1553-be4e-462f-af10-239ed6c8ebe9": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1797451822,
-"functions": [
-"Data & Analytics",
-"Business Intelligence"
-],
-"page_checked": 1797451822,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [
-"Summer 2027"
-],
 "sponsors_h1b": false,
 "v": 4
 },
@@ -4634,28 +4612,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"16d15172-a33e-465c-8d23-095d0910da42": {
-"auth": [
-"US work auth"
-],
-"desc_terms": "",
-"fetched": 1798488646,
-"functions": [
-"Full-Stack Engineering",
-"Software Engineering"
-],
-"page_checked": 1798488673,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "$38–$41/hr",
-"pay_src": "text",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "16d15ac6-d225-49ab-ad07-9e26a2359023": {
 "auth": [],
 "desc_terms": "",
@@ -5410,7 +5366,7 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798502470,
+"page_checked": 1798503056,
 "page_status": "error: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exc",
 "page_tries": 1,
 "pay": "$32–$51/hr",
@@ -6296,7 +6252,7 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1798502472,
+"page_checked": 1798503057,
 "page_status": "error: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exc",
 "page_tries": 1,
 "pay": "$25–$39/hr",
@@ -8766,26 +8722,6 @@
 "sponsors_h1b": null,
 "v": 4
 },
-"2dcad6f3-2e23-4372-b889-614ca06346b7": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1797898228,
-"functions": [
-"AI Application Engineering",
-"Software Engineering"
-],
-"page_checked": 1797898228,
-"page_pay": "",
-"page_src": "",
-"page_status": 200,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [],
-"sponsors_h1b": null,
-"v": 4
-},
 "2dd321ff-215f-444e-8318-c743bd542c39": {
 "auth": [],
 "desc_terms": "",
@@ -9064,28 +9000,6 @@
 "sponsors_h1b": false,
 "v": 4
 },
-"2f2931fd-7994-4761-9130-2bd2b5c8d110": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1798215026,
-"functions": [
-"Hardware Validation & Testing",
-"Hardware Engineering"
-],
-"page_checked": 1798215029,
-"page_pay": "",
-"page_src": "",
-"page_status": 202,
-"page_tries": 1,
-"page_v": 3,
-"pay": "",
-"pay_src": "",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
 "2f29b3a8-2136-4b6b-8718-d92c37e373da": {
 "auth": [],
 "desc_terms": "",
@@ -9352,28 +9266,6 @@
 "page_tries": 1,
 "page_v": 3,
 "pay": "$33.33–$48.72/hr",
-"pay_src": "fields",
-"seasons": [
-"Summer 2027"
-],
-"sponsors_h1b": null,
-"v": 4
-},
-"30560729-bbca-40c3-a3fc-eddd74f595c5": {
-"auth": [],
-"desc_terms": "",
-"fetched": 1796819766,
-"functions": [
-"Hardware Validation & Testing",
-"Hardware Engineering"
-],
-"page_checked": 1797116435,
-"page_pay": "$20–$45/hr",
-"page_src": "visible",
-"page_status": 200,
-"page_tries": 14,
-"page_v": 3,
-"pay": "$20–$45/hr",
 "pay_src": "fields",
 "seasons": [
 "Summer 2027"
@@ -11761,7 +11653,7 @@
 "Frontend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798502445,
+"page_checked": 1798503031,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -18015,7 +17907,7 @@
 "functions": [
 "Software Engineering"
 ],
-"page_checked": 1798502445,
+"page_checked": 1798503032,
 "page_status": "error: HTTPSConnectionPool(host='peraton.jibeapply.com', port=443): Max retries exceede",
 "page_tries": 1,
 "pay": "$25–$39/hr",
@@ -21086,7 +20978,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798502445,
+"page_checked": 1798503031,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "CA$70/hr",
@@ -23387,7 +23279,7 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798502471,
+"page_checked": 1798503056,
 "page_status": "error: HTTPSConnectionPool(host='eb-eidebailly.icims.com', port=443): Max retries excee",
 "page_tries": 1,
 "pay": "$43–$60/hr",
@@ -24655,7 +24547,7 @@
 "Game Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798502445,
+"page_checked": 1798503031,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -27014,7 +26906,7 @@
 "Data Engineering",
 "Data & Analytics"
 ],
-"page_checked": 1798502445,
+"page_checked": 1798503031,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$62/hr",
@@ -32792,7 +32684,7 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798502470,
+"page_checked": 1798503056,
 "page_status": "error: HTTPSConnectionPool(host='careers-peraton.icims.com', port=443): Max retries exc",
 "page_tries": 1,
 "pay": "$25–$39/hr",
@@ -37249,7 +37141,7 @@
 "Backend Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798502470,
+"page_checked": 1798503056,
 "page_status": "error: HTTPSConnectionPool(host='jobs-selectmedicalcorp.icims.com', port=443): Max retr",
 "page_tries": 1,
 "pay": "",
@@ -37333,7 +37225,7 @@
 "AI Application Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798502470,
+"page_checked": 1798503056,
 "page_status": "error: HTTPSConnectionPool(host='careers-gdms.icims.com', port=443): Max retries exceed",
 "page_tries": 1,
 "pay": "$37–$42/hr",
@@ -38973,7 +38865,7 @@
 "Full-Stack Engineering",
 "Software Engineering"
 ],
-"page_checked": 1798502470,
+"page_checked": 1798503056,
 "page_status": "error: HTTPSConnectionPool(host='careers-powerschool.icims.com', port=443): Max retries",
 "page_tries": 1,
 "pay": "$28–$44/hr",
@@ -42651,7 +42543,7 @@
 "Applied Machine Learning",
 "AI & Machine Learning"
 ],
-"page_checked": 1798502445,
+"page_checked": 1798503031,
 "page_status": "error: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read ",
 "page_tries": 1,
 "pay": "$74/hr",
@@ -47462,7 +47354,7 @@
 "Hardware Engineering",
 "Board & Electronics Design"
 ],
-"page_checked": 1798502521,
+"page_checked": 1798503107,
 "page_status": "error: HTTPSConnectionPool(host='careers-rambus.icims.com', port=443): Max retries exce",
 "page_tries": 1,
 "pay": "$42–$78/hr",
