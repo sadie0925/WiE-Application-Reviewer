@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**996 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 23:22 ET
+**995 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 02:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -535,7 +535,6 @@ Software, data, and AI co-ops and internships in the United States.
 | MillerKnoll | Product Data Intern | Holland, MI | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
 | Proofpoint | Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) |
 | Publishers Circulation Fulfillment | IT Intern - Software Development | Remote in USA | Summer 2027 | No sponsorship | \$18–\$20/hr | 2026-12-17 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) |
-| Santander | Data & Analytics Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) |
 | Sunoco | Data Analytics Intern | Dallas, TX |  | US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1) |
 | Sunoco | Data Analytics Intern | Dallas, TX |  | US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics---UNB_JR_2610003377-1) |
 | Sunoco | Scheduling Intern | Newtown Square, PA |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1) |
