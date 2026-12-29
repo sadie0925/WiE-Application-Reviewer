@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**992 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 17:12 ET
+**989 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 17:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -243,7 +243,6 @@ Software, data, and AI co-ops and internships in the United States.
 | SPX Technologies | Procurement Analytics Intern | Elk Grove Village, IL | Summer 2027 |  | \$20–\$25/hr | 2026-12-26 | [Apply](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors) |
 | SPX Technologies | Embedded Software Engineer Intern | Fremont, CA |  |  | \$25–\$30/hr | 2026-12-26 | [Apply](https://careers.spx.com/job/Fremont-Intern,-Embedded-Software-Engineer-Cali-94538/1456504000/?ats=successfactors) |
 | SMS group | Systems Engineering Co-op Intern | Pittsburgh, PA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201056207466_58&requisitionId=9201056207466_58) |
-| SMS group | Software Developer Intern | Pittsburgh, PA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201077083372_131&requisitionId=9201077083372_131) |
 | SMS group | Engineering Intern | East Pittsburgh, PA | Winter/Spring 2027 |  | \$18–\$22/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184) |
 | Areté Associates | Scientific Computing Intern | Northridge, LA |  | US clearance, US citizenship, No sponsorship | \$30–\$35/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079646533_1&requisitionId=9201079646533_1) |
 | Areté Associates | Physics and Scientific Computing Intern - Math | Northridge, LA |  | US clearance, US citizenship, No sponsorship | \$30–\$35/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201091522967_126&requisitionId=9201091522967_126) |
@@ -582,7 +581,6 @@ Software, data, and AI co-ops and internships in the United States.
 | TerraPower | AI Developer Intern | Bellevue, WA | Summer 2027 | US citizenship | \$23.15–\$40.22/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | CoServ | GIS Real Estate Intern | Corinth, TX | Summer 2027 |  |  | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) |
 | 🔥 TikTok | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-12-16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
-| Amtrak | System Engineer Intern | Wilmington, DE | Summer 2027 |  | \$18–\$35/hr | 2026-12-16 | [Apply](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) |
 | 🔥 Meta | Robotics Intern | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-12-16 | [Apply](https://www.metacareers.com/jobs/1019098644606906) |
 | Keysight Technologies | Application Engineer Intern | Santa Rosa, CA |  | No sponsorship | \$32.03–\$34.49/hr | 2026-12-16 | [Apply](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) |
 | Merced County | Geographic Information Systems (GIS) Intern | Merced, CA |  |  | \$16.90–\$23/hr | 2026-12-16 | [Apply](https://www.governmentjobs.com/careers/merced/jobs/5583123-0) |
@@ -681,7 +679,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Freddie Mac | Software Engineering and Data Intern | McLean, VA | Summer 2027 |  | \$32/hr | 2026-12-13 | [Apply](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) |
 | Global Partners | Data Science Intern | Newton, MA | Summer 2027 |  | \$18/hr | 2026-12-13 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) |
 | Global Partners | IT Retail Level 2 Support Intern | Newton, MA | Summer 2027 |  |  | 2026-12-13 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) |
-| Invenergy | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$22–\$25/hr | 2026-12-13 | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) |
 | Invenergy | Data Engineer Intern - Operations Engineering | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$22–\$27/hr | 2026-12-13 | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) |
 | KION Group | Quality Intern | Grand Rapids, MI |  |  | \$21–\$23/hr | 2026-12-13 | [Apply](https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334) |
 | KION Group | Quality Intern | Grand Rapids, MI |  |  | \$21–\$23/hr | 2026-12-13 | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334-1) |

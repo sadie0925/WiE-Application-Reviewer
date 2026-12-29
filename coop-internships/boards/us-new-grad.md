@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**563 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 17:12 ET
+**562 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 17:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -143,7 +143,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Cognitiv | Machine Learning Engineer New Grad - Features | San Mateo, CA |  |  | \$70–\$84/hr | 2026-12-23 | [Apply](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) |
 | Starbucks | Full Stack Engineer 1 - Data & AI Experience Engineering, Engineering | Seattle, WA |  |  |  | 2026-12-23 | [Apply](https://starbucks.eightfold.ai/careers/job/481082499488) |
 | Aflac | IT Data Engineer 1 - AI/LLM | Remote in USA, United States |  |  | \$34–\$43/hr | 2026-12-23 | [Apply](https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors) |
-| 🔥 Argonne National Laboratory | Assistant Software Engineer - Data Systems | Lemont, IL |  | US citizenship, No sponsorship | \$30–\$54/hr | 2026-12-22 | [Apply](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1) |
+| Argonne National Laboratory | Assistant Software Engineer - Data Systems | Lemont, IL |  | US citizenship, No sponsorship | \$30–\$46/hr | 2026-12-22 | [Apply](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1) |
 | Axos Bank | AI Engineer | Irvine, CA, San Diego, CA |  | US citizenship | \$34–\$38/hr | 2026-12-22 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer_JR6032-1) |
 | Axos Bank | AI Engineer | Centennial, CO, Omaha, NE |  | US citizenship | \$34–\$38/hr | 2026-12-22 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/AI-Engineer---Securities_JR6035) |
 | Genuine Parts Company | Software Engineer 1 | Birmingham, AL |  |  |  | 2026-12-22 | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860) |
@@ -572,4 +572,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Pennsylvania State University | Software Engineer | Reston, VA |  | US clearance, US citizenship, No sponsorship | \$61–\$101/hr | 2026-11-01 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/Software-Engineer_REQ_0000083537-2) |
 | RealCold | Associate Integration Developer | Polk City, FL |  | No sponsorship |  | 2026-11-01 | [Apply](https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply) |
 | Brown & Brown Insurance | Junior HubSpot Developer | Plano, TX |  |  |  | 2026-10-31 | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Junior-HubSpot-Developer_R26_0000003694) |
-| 🔥 Amazon | Software Development Engineer - Database | Boston, MA, Seattle, WA (+3) |  |  | \$62–\$71/hr | 2026-10-30 | [Apply](https://amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us) |
