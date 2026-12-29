@@ -7152,42 +7152,6 @@
     ]
   },
   {
-    "id": "edfed8bc-68b4-4981-afb9-29803a3a0e05",
-    "company_name": "OceanFirst Bank",
-    "company_url": "https://simplify.jobs/c/OceanFirst-Bank",
-    "title": "Department Intern - Data and Engineering",
-    "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700",
-    "locations": [
-      "Red Bank, NJ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798413380,
-    "date_updated": 1798413481,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$21/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "3f1d3a06-f8ec-4c2f-b81c-56f6f9d01fda",
     "company_name": "OceanFirst Bank",
     "company_url": "https://simplify.jobs/c/OceanFirst-Bank",
@@ -51302,45 +51266,6 @@
     "functions": [
       "Data Science",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "d5b80281-eb08-4994-b198-c12799af19d8",
-    "company_name": "Southwest Power Pool",
-    "company_url": "https://simplify.jobs/c/Southwest-Power-Pool",
-    "title": "IT Corporate Applications Internship - Programmer/Developer",
-    "url": "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0",
-    "locations": [
-      "Little Rock, AR"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796944674,
-    "date_updated": 1796944724,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
     ]
   },
   {

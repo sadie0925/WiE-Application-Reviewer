@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**989 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 13:42 ET
+**987 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 14:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -107,7 +107,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Boston Public Health Commission | AI Engineer Intern | Boston, MA |  |  | \$20–\$25/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006) |
 | Boston Public Health Commission | Health System Navigator Intern - School Based Health Centers | Boston, MA |  |  | \$20–\$25/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243716606) |
 | Beech-Nut Nutrition Company | Engineering Co-op | Amsterdam, NY | Fall 2027, Summer 2027 | US work auth | \$23–\$25/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8) |
-| OceanFirst Bank | Department Intern - Data and Engineering | Red Bank, NJ | Summer 2027 |  | \$21/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700) |
 | OceanFirst Bank | Data and Engineering Intern - Data and Engineering | Red Bank, NJ | Summer 2027 |  | \$21/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200) |
 | Geronimo Power | Meteorology Performance Analysis Intern | Bloomington, MN | Summer 2027 |  | \$20–\$25/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1) |
 | American Industrial Transport | Software Development & Quality Assurance Intern | St Charles, MO |  |  | \$23/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
@@ -733,7 +732,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Pacific Northwest National Laboratory | Post Bachelors Research Associate Intern - Embedded Systems Engineer | Richland, WA |  | US clearance, US citizenship, No sponsorship | \$27.50–\$35.77/hr | 2026-12-10 | [Apply](https://careers.pnnl.gov/jobs/12133?icims=1&lang=en-us) |
 | IDEMIA | Full Stack Software Engineer Intern | Eden Prairie, MN | Summer 2027 |  | \$25/hr | 2026-12-10 | [Apply](https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false) |
 | John Deere | Student Data Science and Engineering Intern - Data Science and Engineering | Urbandale, IA, Ames, IA |  | No sponsorship | \$15–\$40/hr | 2026-12-10 | [Apply](https://johndeere.eightfold.ai/careers/job/137484901046) |
-| Southwest Power Pool | IT Corporate Applications Internship - Programmer/Developer | Little Rock, AR | Summer 2027 | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) |
 | Tactile Medical | Integration Engineer Intern | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$24/hr | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) |
 | Bosch Home Comfort | AI Integration Intern | Albion, IN |  | No sponsorship, US work auth |  | 2026-12-10 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) |
 | ENFOS | Software Engineer Intern | Durham, NC, Chicago, IL | Summer 2027 |  | \$50/hr | 2026-12-10 | [Apply](https://job-boards.greenhouse.io/enfos/jobs/4547269009) |
