@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**992 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 09:42 ET
+**989 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 10:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -268,7 +268,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Mapei | Analytics Specialist Intern | Deerfield Beach, FL | Summer 2027 |  | \$23/hr | 2026-12-25 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868) |
 | First Solar | Product Strategy & AI Intern | Perrysburg, OH | Winter/Spring 2027 | US work auth | \$22–\$25/hr | 2026-12-25 | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166) |
 | First Solar | Software Engineer Intern | Perrysburg, OH | Winter/Spring 2027 |  | \$22–\$25/hr | 2026-12-25 | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352) |
-| First Solar | Data Science Intern - Device Characterization | Perrysburg, OH | Winter/Spring 2027 |  | \$22–\$25/hr | 2026-12-25 | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161) |
 | Hidden Level | Full Stack Software Engineer Intern - Summer 2027 | Syracuse, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1) |
 | Hidden Level | Embedded Software Engineer Intern | Syracuse, NY | Summer 2027 | US clearance, US citizenship, No sponsorship | \$23–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1) |
 | Harmonic | Software Engineer Intern | San Jose, CA |  |  | \$30–\$35/hr | 2026-12-25 | [Apply](https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Harmonic/job/260188) |
@@ -411,7 +410,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Seagate Technology | Semiconductor Equipment Engineering Intern | United States | Summer 2027 |  | \$24–\$36/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors) |
 | Paylocity | Implementation Software Engineer Intern | Schaumburg, IL | Summer 2027 |  |  | 2026-12-21 | [Apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49510) |
 | Bosch Home Comfort | AI/ML: Foundation Models Intern | Sunnyvale, CA |  |  | \$27–\$43/hr | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
-| Riddell | AI and Automation Intern | Irving, TX | Summer 2027 |  |  | 2026-12-21 | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
 | AeroVironment | Software Engineer Intern | Simi Valley, CA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$46/hr | 2026-12-21 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) |
 | AeroVironment | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Summer 2027 | US citizenship, US person, No sponsorship | \$18–\$46/hr | 2026-12-21 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) |
 | Amentum | Software Engineer Intern | Huntsville, AL | Summer 2027 | US citizenship, No sponsorship |  | 2026-12-21 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) |
@@ -580,7 +578,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 TikTok | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA | Summer 2027 |  | \$45/hr | 2026-12-16 | [Apply](https://lifeattiktok.com/search/7670281449669790005) |
 | Amtrak | System Engineer Intern | Wilmington, DE | Summer 2027 |  | \$18–\$35/hr | 2026-12-16 | [Apply](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) |
 | 🔥 Meta | Robotics Intern | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-12-16 | [Apply](https://www.metacareers.com/jobs/1019098644606906) |
-| CareSource | AI Healthcare Operations Intern | Remote in USA | Summer 2027 |  | \$20–\$32/hr | 2026-12-16 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
 | Keysight Technologies | Application Engineer Intern | Santa Rosa, CA |  | No sponsorship | \$32.03–\$34.49/hr | 2026-12-16 | [Apply](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) |
 | Merced County | Geographic Information Systems (GIS) Intern | Merced, CA |  |  | \$16.90–\$23/hr | 2026-12-16 | [Apply](https://www.governmentjobs.com/careers/merced/jobs/5583123-0) |
 | 🔥 Intuitive Surgical | Manufacturing Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  | \$37–\$58/hr | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
