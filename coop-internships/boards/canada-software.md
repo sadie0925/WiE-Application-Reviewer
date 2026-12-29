@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**224 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 14:42 ET
+**229 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -13,7 +13,12 @@ Software, data, and AI co-ops and internships in Canada.
 | Turner & Townsend | Digital Intern Co-op | Toronto, ON, Canada |  |  | CA\$20–CA\$28/hr | 2026-12-29 | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) |
 | RidgeTech Automation | Integrated Software Co-op | Cambridge, ON, Canada | Winter/Spring 2027 |  | CA\$22.71–CA\$28.12/hr | 2026-12-29 | [Apply](https://ridgetech.bamboohr.com/careers/112/) |
 | Co-operators | Systems Developer Intern - Digital Technology | Guelph, ON, Canada |  | Canada work auth | CA\$23–CA\$28/hr | 2026-12-29 | [Apply](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb) |
+| Bank of Montreal | Data Analyst Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$22–CA\$48/hr | 2026-12-28 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1) |
+| Bank of Montreal | Data Analyst Co-op Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$22–CA\$48/hr | 2026-12-28 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-2) |
+| 🔥 Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada | Summer 2027 |  | CA\$26–CA\$55/hr | 2026-12-28 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1) |
+| 🔥 Bank of Montreal | Data Science Analyst Co-op Intern - Audit AI & Analytics | Toronto, ON, Canada | Summer 2027 |  | CA\$26–CA\$55/hr | 2026-12-28 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-2) |
 | 🔥 Bank of Montreal | Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-12-28 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2) |
+| 🔥 Bank of Montreal | Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-12-28 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-1) |
 | OMERS | Data Analyst Intern - Capital Market Finance | Toronto, ON, Canada | Summer 2027 |  | CA\$21.56–CA\$27.19/hr | 2026-12-28 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) |
 | OMERS | Data Engineering Student Intern - Analytics & AI, 8 Months | Toronto, ON, Canada | Summer 2027 |  | CA\$24.38–CA\$33.75/hr | 2026-12-28 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653) |
 | OMERS | Full-Stack Developer Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$24.38–CA\$33.75/hr | 2026-12-28 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654) |

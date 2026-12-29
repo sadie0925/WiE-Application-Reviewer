@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**564 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 14:42 ET
+**565 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -38,6 +38,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Microsoft | Software Engineer | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-28 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557073452) |
 | Matrix Global | AI Engineer | Miami, FL |  |  |  | 2026-12-28 | [Apply](https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E) |
 | 🔥 Bitdeer | Site Reliability Engineer Monitoring Platform Software Engineer | Austin, TX, San Jose, CA |  |  | \$50–\$75/hr | 2026-12-28 | [Apply](https://bitdeer.breezy.hr/p/ed6314823d0c/apply) |
+| 🔥 Parsons | Software Engineer | Centreville, VA |  | US clearance, US citizenship, No sponsorship | \$31–\$54/hr | 2026-12-28 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027) |
 | United Airlines | Junior Full Stack Developer | Chicago, IL |  | US citizenship, US person, No sponsorship | \$29–\$38/hr | 2026-12-28 | [Apply](https://careers.united.com/us/en/job/WHQ00027118) |
 | 🔥 SpaceX | Embedded Software Engineer - Wireless, Starlink | Palo Alto, CA |  | US citizenship, US person, No sponsorship | \$65–\$89/hr | 2026-12-28 | [Apply](https://boards.greenhouse.io/spacex/jobs/9001001002) |
 | 🔥 SpaceX | Embedded Software Engineer - Wireless | Redmond, WA |  | US citizenship, US person | \$60–\$84/hr | 2026-12-28 | [Apply](https://boards.greenhouse.io/spacex/jobs/9001002002) |

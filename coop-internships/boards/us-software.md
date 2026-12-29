@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**986 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 14:42 ET
+**989 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,10 +10,13 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Qualcomm | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | Boulder, CO, San Diego, CA | Summer 2027 | US citizenship, No sponsorship | \$17–\$98/hr | 2026-12-29 | [Apply](https://qualcomm.eightfold.ai/careers/job/446723037891) |
 | Redwire | Simulation Software Engineer Intern | Denver, CO | Summer 2027 | US clearance, US citizenship, No sponsorship | \$28–\$36/hr | 2026-12-29 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59) |
 | 🔥 Woven | Software Engineer Intern - Embedded | Palo Alto, CA, Ann Arbor, MI |  |  | \$30–\$55/hr | 2026-12-29 | [Apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply) |
 | Woven | Software Engineer Intern - Tooling | Ann Arbor, MI |  |  |  | 2026-12-29 | [Apply](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply) |
 | Jack Henry | AI Platform Support Engineer Intern | Allen, TX, Springfield, MO | Summer 2027 | US citizenship, No sponsorship | \$25/hr | 2026-12-29 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17712) |
+| Forj Medical | Design Software Engineer Intern | St Paul, MN | Summer 2027 |  |  | 2026-12-29 | [Apply](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085) |
+| Forj Medical | Software Engineer Intern - Summer 2027 | Vadnais Heights, MN | Summer 2027 |  |  | 2026-12-29 | [Apply](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073) |
 | Redwire | Software Engineer Intern | Centennial, CO | Summer 2027 | US clearance, US citizenship | \$28–\$36/hr | 2026-12-28 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f) |
 | United States Steel | Software Engineer Intern | Pittsburgh, PA |  |  |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655) |
 | United States Steel | IT / Software Intern | Fairfield, AL | Summer 2027 | No sponsorship, US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) |
