@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**308 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 02:42 ET
+**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 03:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -154,7 +154,6 @@ Other co-ops and internships in the United States (not software).
 | Moog | Design Engineer Intern - Embedded Systems | Blacksburg, VA | Summer 2027 |  | \$23.42–\$28.92/hr | 2026-12-17 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) |
 | Novonesis | Student Worker Intern - Data Pipeline Operations | Franklinton, NC | Winter/Spring 2027 |  | \$23/hr | 2026-12-17 | [Apply](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212) |
 | OpusClip | Product Manager Intern | Mountain View, CA |  |  | \$25–\$28/hr | 2026-12-17 | [Apply](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939/application?embed=true) |
-| Santander | Digital Product Management & Transformation Intern | Miami, FL | Summer 2027 | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
 | 🔥 Toshiba America Electronic Components | Servo Engineer Intern | San Jose, CA | Summer 2027 |  | \$52–\$55/hr | 2026-12-17 | [Apply](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) |
 | Extant Aerospace | Test Engineer Intern | Melbourne, FL | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://extantaero.bamboohr.com/careers/206/) |
 | WEG | Product Management Intern | Duluth, GA | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-12-17 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) |
