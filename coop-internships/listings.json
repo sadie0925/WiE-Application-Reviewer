@@ -1,5 +1,108 @@
 [
   {
+    "id": "bb4ef25b-c750-4105-b31a-d7fdde364ed7",
+    "company_name": "CareSource",
+    "company_url": "https://simplify.jobs/c/Care-Source",
+    "title": "2027 Summer Internship - Quality and Performance Outcomes",
+    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798575488,
+    "date_updated": 1798575672,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20–$32/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "7bb7897f-8b6d-4a77-a6e3-8317c8fe9469",
+    "company_name": "SAIC",
+    "company_url": "https://simplify.jobs/c/SAIC",
+    "title": "Junior Embedded Software Engineer Intern",
+    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251",
+    "locations": [
+      "Panama City Beach, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798575160,
+    "date_updated": 1798575303,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "64db36c1-1e77-4738-a54d-b5e96ae0cf1a",
+    "company_name": "Just Born",
+    "company_url": "https://simplify.jobs/c/Just-Born",
+    "title": "Innovation Intern - Summer 2027",
+    "url": "https://justborn.csod.com/ux/ats/careersite/1/requisition/373/application?c=justborn",
+    "locations": [
+      "Bethlehem, PA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798574813,
+    "date_updated": 1798574960,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
     "id": "3e673fbd-e6e1-461e-9ba1-e1164cb220a0",
     "company_name": "Qualcomm",
     "company_url": "https://simplify.jobs/c/Qualcomm",
@@ -75,6 +178,45 @@
     "detail_desc_terms": "",
     "functions": [
       "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "3aff9e7e-9ff3-4aa0-acfa-72564da20a3d",
+    "company_name": "Sharp Electronics",
+    "company_url": "https://simplify.jobs/c/Sharp-Electronics",
+    "title": "AI & Automation Intern",
+    "url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009",
+    "locations": [
+      "Montvale, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798570962,
+    "date_updated": 1798575348,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$23/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
       "Software Engineering"
     ]
   },

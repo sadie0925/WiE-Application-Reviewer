@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 15:12 ET
+**308 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Just Born | Innovation Intern - Summer 2027 | Bethlehem, PA | Summer 2027 |  |  | 2026-12-29 | [Apply](https://justborn.csod.com/ux/ats/careersite/1/requisition/373/application?c=justborn) |
 | Progress Rail | Product Management Intern - Student Support | La Grange, IL |  |  | \$22.16–\$36.90/hr | 2026-12-28 | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) |
 | BAE Systems | Technical Intern 2 | United States | Summer 2027 | US clearance, US citizenship, No sponsorship | \$24–\$33/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222) |
 | BAE Systems | Technical Intern 1 | Cedar Rapids, IA | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship | \$19–\$26/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355) |

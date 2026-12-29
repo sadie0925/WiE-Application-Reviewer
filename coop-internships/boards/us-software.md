@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**989 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 15:12 ET
+**992 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,8 +10,11 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| CareSource | 2027 Summer Internship - Quality and Performance Outcomes | Remote in USA | Summer |  | \$20–\$32/hr | 2026-12-29 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177) |
+| SAIC | Junior Embedded Software Engineer Intern | Panama City Beach, FL |  | US clearance, US citizenship, No sponsorship |  | 2026-12-29 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251) |
 | 🔥 Qualcomm | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | Boulder, CO, San Diego, CA | Summer 2027 | US citizenship, No sponsorship | \$17–\$98/hr | 2026-12-29 | [Apply](https://qualcomm.eightfold.ai/careers/job/446723037891) |
 | Redwire | Simulation Software Engineer Intern | Denver, CO | Summer 2027 | US clearance, US citizenship, No sponsorship | \$28–\$36/hr | 2026-12-29 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59) |
+| Sharp Electronics | AI & Automation Intern | Montvale, NJ | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-12-29 | [Apply](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) |
 | 🔥 Woven | Software Engineer Intern - Embedded | Palo Alto, CA, Ann Arbor, MI |  |  | \$30–\$55/hr | 2026-12-29 | [Apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply) |
 | Woven | Software Engineer Intern - Tooling | Ann Arbor, MI |  |  |  | 2026-12-29 | [Apply](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply) |
 | Jack Henry | AI Platform Support Engineer Intern | Allen, TX, Springfield, MO | Summer 2027 | US citizenship, No sponsorship | \$25/hr | 2026-12-29 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17712) |
