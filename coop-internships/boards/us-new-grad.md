@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**564 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 16:42 ET
+**563 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 17:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -147,7 +147,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Axos Bank | AI Engineer | Irvine, CA, San Diego, CA |  | US citizenship | \$34–\$38/hr | 2026-12-22 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/AI-Engineer_JR6032-1) |
 | Axos Bank | AI Engineer | Centennial, CO, Omaha, NE |  | US citizenship | \$34–\$38/hr | 2026-12-22 | [Apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/AI-Engineer---Securities_JR6035) |
 | Genuine Parts Company | Software Engineer 1 | Birmingham, AL |  |  |  | 2026-12-22 | [Apply](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860) |
-| GreatAmerica Financial Services | Software Engineer 1 | Cedar Rapids, IA |  | No sponsorship, US work auth |  | 2026-12-22 | [Apply](https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1) |
 | 🔥 Walmart | Software Engineer 2 | Bentonville, AR |  |  | \$43–\$87/hr | 2026-12-22 | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2) |
 | Zendrop | AI-First Fullstack Developer – Early Career | West Palm Beach, FL |  | No sponsorship, US work auth |  | 2026-12-22 | [Apply](https://zendrop.bamboohr.com/careers/53/) |
 | Tangram Flex | Software Engineer 1 | Dayton, OH |  | US clearance, US citizenship, No sponsorship |  | 2026-12-22 | [Apply](https://tangramflex.bamboohr.com/careers/157/) |
