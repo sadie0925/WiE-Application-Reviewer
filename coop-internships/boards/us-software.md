@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**993 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 06:42 ET
+**992 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 07:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -460,7 +460,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Sargent & Lundy | Software Engineer Intern - Summer 2027 | Chicago, IL | Summer 2027 | No sponsorship, US work auth | \$18–\$30/hr | 2026-12-20 | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889) |
 | Self-Help Credit Union | Clean Energy Impact Intern | Durham, NC | Summer 2027 |  | \$24/hr | 2026-12-20 | [Apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595) |
 | State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA, Quincy, MA | Winter/Spring 2027, Summer 2027 |  | \$20–\$31/hr | 2026-12-20 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
-| T-Mobile | Product Manager Intern - AI Consumer Services | Bellevue, WA | Summer 2027 | US work auth | \$27–\$50/hr | 2026-12-20 | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
 | Takeda | Business Excellence Intern | Round Lake, IL | Summer 2027 | No sponsorship, US work auth | \$46/hr | 2026-12-20 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739) |
 | VSE Aviation | Data Management and Governance Intern | Miramar, FL |  |  |  | 2026-12-20 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104263) |
 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-20 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
