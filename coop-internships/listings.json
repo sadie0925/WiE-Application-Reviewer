@@ -76255,38 +76255,5 @@
       "Backend Engineering",
       "Software Engineering"
     ]
-  },
-  {
-    "id": "2c9669bc-815a-4c3c-82bf-77b804b9fe70",
-    "company_name": "Kairos Power",
-    "company_url": "https://simplify.jobs/c/KairosPower",
-    "title": "Firmware Development Engineer",
-    "url": "https://job-boards.greenhouse.io/kairospower/jobs/6193295004",
-    "locations": [
-      "Alameda, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793380723,
-    "date_updated": 1793398147,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$44–$52/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
   }
 ]
