@@ -1,5 +1,116 @@
 [
   {
+    "id": "7119f020-9012-41a5-b092-03ec352bcda9",
+    "company_name": "Woven",
+    "company_url": "https://simplify.jobs/c/Woven-Planet",
+    "title": "Software Engineer Intern - Embedded",
+    "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply",
+    "locations": [
+      "Palo Alto, CA",
+      "Ann Arbor, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798559609,
+    "date_updated": 1798559669,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$30–$55/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "03967ffc-ce70-443d-8843-811a97dc3320",
+    "company_name": "Woven",
+    "company_url": "https://simplify.jobs/c/Woven-Planet",
+    "title": "Software Engineer Intern - Tooling",
+    "url": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply",
+    "locations": [
+      "Ann Arbor, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798559608,
+    "date_updated": 1798559668,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "bd5b03cb-9c5e-44be-88d9-cb1a8be7d0c7",
+    "company_name": "Jack Henry",
+    "company_url": "https://simplify.jobs/c/Jack-Henry",
+    "title": "AI Platform Support Engineer Intern",
+    "url": "https://jackhenry.avature.net/careers/JobDetail/17712",
+    "locations": [
+      "Allen, TX",
+      "Springfield, MO"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798559165,
+    "date_updated": 1798559327,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$25/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "4e81e707-3e88-46a8-8e12-2e6d8d599a4b",
     "company_name": "Treatspace",
     "company_url": "https://simplify.jobs/c/Treatspace",
@@ -2064,6 +2175,42 @@
     "functions": [
       "Backend Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "ae393586-ec51-4396-bd7d-27bc404e67d8",
+    "company_name": "GlobalFoundries",
+    "company_url": "https://simplify.jobs/c/GlobalFoundries",
+    "title": "Design Engineer Intern - CPU IP Engineering",
+    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798502400,
+    "date_updated": 1798559281,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$20–$40/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Silicon & ASIC Design"
     ]
   },
   {
@@ -38546,38 +38693,6 @@
     "functions": [
       "Data Management",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "bb3e311b-dcae-4eeb-b622-647a89359ada",
-    "company_name": "Klein Tools",
-    "company_url": "https://simplify.jobs/c/Klein-Tools",
-    "title": "Product Management Intern",
-    "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13506",
-    "locations": [
-      "Lincolnshire, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797404400,
-    "date_updated": 1798240681,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "$26/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
-      "Product"
     ]
   },
   {

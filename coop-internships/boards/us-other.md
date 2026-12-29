@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 10:42 ET
+**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 11:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -15,6 +15,7 @@ Other co-ops and internships in the United States (not software).
 | BAE Systems | Technical Intern 1 | Cedar Rapids, IA | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship | \$19–\$26/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355) |
 | BAE Systems | Technical Intern 1 | Endicott, NY |  | US citizenship, US person, No sponsorship | \$19–\$26/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307594) |
 | General Atomics | Undergraduate Intern - Technical | Fredericksburg, VA | Summer 2027 | US citizenship, No sponsorship | \$30–\$32/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238083) |
+| GlobalFoundries | Design Engineer Intern - CPU IP Engineering | Santa Clara, CA | Summer 2027 |  | \$20–\$40/hr | 2026-12-28 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1) |
 | AMETEK | Integrated Production Services Design Intern | Pasadena, CA |  |  |  | 2026-12-28 | [Apply](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1461499500/?ats=successfactors) |
 | 🔥 Murata Americas | RFIC Design Intern | San Diego, CA | Fall 2026 |  | \$32.20–\$58.32/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1433722100/?ats=successfactors) |
 | 🔥 Murata Americas | Analog Design Intern | San Diego, CA | Winter/Spring 2027 |  | \$32.20–\$58.32/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) |
@@ -162,7 +163,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1) |
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-intern_2643797) |
 | State Street | Product Intern - Data Intelligence | Boston, MA | Summer 2027 |  | \$20–\$31/hr | 2026-12-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
-| Klein Tools | Product Management Intern | Lincolnshire, IL |  |  | \$26/hr | 2026-12-16 | [Apply](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13506) |
 | Ambiq | Validation Intern | Austin, TX |  | US work auth |  | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |
 | General Dynamics Mission Systems | Electrical Engineer Intern | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$37–\$42/hr | 2026-12-15 | [Apply](https://careers-gdms.icims.com/jobs/75676/job?mobile=true&needsRedirect=false) |
 | 🔥 NVIDIA | Technical Marketing Engineer Intern | United States | Summer 2027 |  | \$20–\$71/hr | 2026-12-15 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938) |
