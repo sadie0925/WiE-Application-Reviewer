@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**992 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 12:22 ET
+**991 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 13:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -178,7 +178,6 @@ Software, data, and AI co-ops and internships in the United States.
 | MACOM | Linear Photonics Software Engineer Intern | Hamilton Township, NJ | Summer 2027 | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech) |
 | The Davey Tree Expert Company | GIS Intern | Richfield, OH |  |  |  | 2026-12-26 | [Apply](https://jobs.davey.com/job/Richfield-GIS-Intern-OH-44286/1268649600/?ats=successfactors) |
 | Modine | Engineering/Program Management Intern | Remote in USA |  | No sponsorship, US work auth | \$24–\$26/hr | 2026-12-26 | [Apply](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors) |
-| Huntington Ingalls Industries | Software Engineer Intern | Columbia, MD | Summer 2027 | US clearance | \$28.40–\$37.13/hr | 2026-12-26 | [Apply](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors) |
 | Huntington Ingalls Industries | Software Engineer Intern | Crane, IN | Summer 2027 | US clearance | \$19–\$31/hr | 2026-12-26 | [Apply](https://jobs.hii-tsd.com/job/Crane,-IN-Software-Engineer,-Intern-Summer-2027-30942-Indi/1445119200/?ats=successfactors) |
 | Huntington Ingalls Industries | Software Engineer Intern | Roanoke, VA |  | US clearance, No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://jobs.hii-tsd.com/job/Roanoke,-VA-Software-Engineer-(SkillBridge-Intern)-23875-Virg/1306553600/?ats=successfactors) |
 | Teleflex | Software Engineer Intern | Morrisville, NC | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors) |
