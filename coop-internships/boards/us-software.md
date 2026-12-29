@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**994 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 05:42 ET
+**994 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 06:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -34,6 +34,7 @@ Software, data, and AI co-ops and internships in the United States.
 | General Atomics | Undergraduate Intern - Technical | Charlottesville, VA | Summer 2027 | US citizenship, No sponsorship | \$30–\$32/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938) |
 | Cologix | Business Intelligence & Data Analytics Intern | Ashburn, VA, Columbus, OH (+1) | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) |
+| Bitdeer | Research Engineer Model Efficiency Intern | Austin, TX |  |  |  | 2026-12-28 | [Apply](https://bitdeer.breezy.hr/p/c45e44fa50c6/apply) |
 | Boston Children's Hospital | AI + Healthcare Intern - COACH College Program | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854) |
 | Boston Children's Hospital | Clinical Informatics Intern | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) |
 | Boston Children's Hospital | Machine Learning in Brain Image Analysis Intern - COACH College | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774) |
@@ -429,7 +430,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Takeda | Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN | Summer 2027 | No sponsorship, US work auth | \$46/hr | 2026-12-21 | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) |
 | TD Synnex | AI Pioneer Internship | Greenville, SC, Gilbert, AZ (+1) | Summer 2027 | US citizenship, No sponsorship | \$32/hr | 2026-12-21 | [Apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) |
 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Summer 2027 |  | \$40–\$45/hr | 2026-12-21 | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
-| Entergy | Student Intern - Data Scientist/Engineering | New Orleans, LA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-21 | [Apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |
 | Corbion | Data Lab Intern | Lenexa, KS | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors) |
 | Element Biosciences | Software Development Intern | San Diego, CA | Summer 2027 |  | \$25–\$40/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) |
 | 🔥 Tesla | Embedded Software Engineer Intern | Palo Alto, CA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://www.tesla.com/careers/search/job/293546) |

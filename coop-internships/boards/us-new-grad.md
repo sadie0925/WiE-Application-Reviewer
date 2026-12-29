@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**565 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 05:42 ET
+**566 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 06:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -231,6 +231,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Oracle | Core Infrastructure Engineer 2 | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-15 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352953) |
 | 🔥 Impiricus | Software Engineer | Remote in USA, Atlanta, GA |  |  | \$48–\$55/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) |
 | 🔥 iManage | Applied AI Engineer | Chicago, IL |  | No sponsorship, US work auth | \$48–\$62/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/imanage/jobs/4551677009) |
+| 🔥 Visa | Data Engineer | Foster City, CA |  | No sponsorship, US work auth | \$49–\$76/hr | 2026-12-15 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W) |
 | 🔥 SpaceX | Full Stack Software Engineer (CI/CD) - CI/CD | Hawthorne, CA |  | US citizenship, US person, No sponsorship | \$65–\$94/hr | 2026-12-15 | [Apply](https://boards.greenhouse.io/spacex/jobs/8987261002) |
 | L3Harris Technologies | Associate Software Engineer New Grad | Salt Lake City, UT |  |  |  | 2026-12-15 | [Apply](https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors) |
 | DMC Engineering | Entry Level Software Engineer | Seattle, WA, Chicago, IL |  | No sponsorship, US work auth | \$42–\$47/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008) |

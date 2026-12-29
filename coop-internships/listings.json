@@ -2001,6 +2001,42 @@
     ]
   },
   {
+    "id": "958d922c-dbfb-4ad5-a6ec-26c67edcfcd4",
+    "company_name": "Bitdeer",
+    "company_url": "https://simplify.jobs/c/Bitdeer",
+    "title": "Research Engineer Model Efficiency Intern",
+    "url": "https://bitdeer.breezy.hr/p/c45e44fa50c6/apply",
+    "locations": [
+      "Austin, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798508209,
+    "date_updated": 1798508394,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Research",
+      "AI & Machine Learning"
+    ]
+  },
+  {
     "id": "a6494f89-b792-4e21-a940-91bcdf3e72e4",
     "company_name": "Bitdeer",
     "company_url": "https://simplify.jobs/c/Bitdeer",
@@ -28880,45 +28916,6 @@
     ]
   },
   {
-    "id": "b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
-    "company_name": "Entergy",
-    "company_url": "https://simplify.jobs/c/Entergy",
-    "title": "Student Intern - Data Scientist/Engineering",
-    "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors",
-    "locations": [
-      "New Orleans, LA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797894705,
-    "date_updated": 1797894810,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "c40ec364-8064-4f13-a84e-daa57dbf68c2",
     "company_name": "Corbion",
     "company_url": "https://simplify.jobs/c/Corbion",
@@ -40803,6 +40800,40 @@
     "detail_desc_terms": "",
     "functions": [
       "Hardware Engineering"
+    ]
+  },
+  {
+    "id": "463d4cb7-745a-4d1d-bb97-59f5e71f6c69",
+    "company_name": "Visa",
+    "company_url": "https://simplify.jobs/c/Visa",
+    "title": "Data Engineer",
+    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W",
+    "locations": [
+      "Foster City, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797364908,
+    "date_updated": 1798541644,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$49–$76/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
     ]
   },
   {
