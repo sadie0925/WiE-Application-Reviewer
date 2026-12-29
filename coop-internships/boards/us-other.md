@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**303 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 20:52 ET
+**308 open** · newest first · removed when closed or after 30 days · Updated 2026-12-28 21:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,11 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Progress Rail | Product Management Intern - Student Support | La Grange, IL |  |  | \$22.16–\$36.90/hr | 2026-12-28 | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) |
+| BAE Systems | Technical Intern 2 | United States | Summer 2027 | US clearance, US citizenship, No sponsorship | \$24–\$33/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222) |
+| BAE Systems | Technical Intern 1 | Cedar Rapids, IA | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship | \$19–\$26/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355) |
+| BAE Systems | Technical Intern 1 | Endicott, NY |  | US citizenship, US person, No sponsorship | \$19–\$26/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307594) |
+| General Atomics | Undergraduate Intern - Technical | Fredericksburg, VA | Summer 2027 | US citizenship, No sponsorship | \$30–\$32/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238083) |
 | AMETEK | Integrated Production Services Design Intern | Pasadena, CA |  |  |  | 2026-12-28 | [Apply](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1461499500/?ats=successfactors) |
 | 🔥 Murata Americas | RFIC Design Intern | San Diego, CA | Fall 2026 |  | \$32.20–\$58.32/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1433722100/?ats=successfactors) |
 | 🔥 Murata Americas | Analog Design Intern | San Diego, CA | Winter/Spring 2027 |  | \$32.20–\$58.32/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) |

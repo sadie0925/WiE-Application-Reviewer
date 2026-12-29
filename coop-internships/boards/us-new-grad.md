@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**535 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 20:52 ET
+**566 open** · newest first · removed when closed or after 60 days · Updated 2026-12-28 21:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,7 +10,37 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Treatspace | Associate Full-Stack Product Engineer | Pittsburgh, PA |  |  |  | 2026-12-28 | [Apply](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) |
+| Infosys | Generative AI Engineer | Houston, TX, Dallas, TX (+3) |  | US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350) |
+| 🔥 Infosys | Java Fullstack Developer | Richardson, TX |  | No sponsorship, US work auth | \$37–\$57/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255403) |
+| Infosys | Java Developer | Richardson, TX |  | US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255401) |
+| Infosys | Java Developer | Hartford, CT |  | No sponsorship, US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255597) |
+| 🔥 BAE Systems | Software Engineer 2 | Manchester, NH, Nashua, NH (+2) |  | US clearance, US citizenship, No sponsorship | \$38–\$65/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=303429) |
+| 🔥 BAE Systems | Software Engineer 1 | Wayne, NJ |  | US clearance, US citizenship, No sponsorship | \$34–\$58/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305466) |
+| 🔥 BAE Systems | Software Engineer 2 | Manchester, NH, Nashua, NH (+2) |  | US clearance, US citizenship, No sponsorship | \$38–\$65/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306693) |
+| 🔥 BAE Systems | Engineering Leadership Development Program 1 | Austin, TX, Dallas, TX (+5) |  | US clearance, US citizenship, No sponsorship | \$31–\$53/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306934) |
+| 🔥 BAE Systems | Software Engineer 2 | United States |  | US clearance, US citizenship, No sponsorship | \$38–\$65/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307227) |
+| 🔥 BAE Systems | Engineer 2 – Sw | Hudson, NH, Merrimack, NH |  | US clearance, US citizenship, No sponsorship | \$38–\$65/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307735) |
+| BAE Systems | Software Engineer 1 | Fort Wayne, IN |  | US clearance, US citizenship, No sponsorship | \$26–\$43/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308277) |
+| 🔥 General Atomics | Software Developer 1 | United States |  | US clearance, US citizenship, No sponsorship | \$33–\$56/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5232607) |
+| 🔥 General Atomics | Software Developer 1 | United States |  | US clearance, US citizenship, No sponsorship | \$33–\$56/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5221148) |
+| 🔥 General Atomics | Software Developer 1 | United States |  | US clearance, US citizenship, No sponsorship | \$33–\$56/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5239334) |
+| 🔥 General Atomics | Software Developer 1 | United States |  | US clearance, US citizenship, No sponsorship | \$33–\$56/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237499) |
+| 🔥 General Atomics | Software Developer 1 | United States |  | US clearance, US citizenship, No sponsorship | \$33–\$56/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237488) |
+| 🔥 General Atomics | Machine Learning Engineer 1 | Poway, CA |  | US clearance, US citizenship, No sponsorship | \$40–\$68/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877) |
+| 🔥 General Atomics | Software Developer 1 | Poway, CA |  | US clearance, US citizenship, No sponsorship | \$33–\$56/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5239122) |
+| 🔥 General Atomics | Software Developer 1 | Poway, CA |  | US clearance, US citizenship, No sponsorship | \$33–\$56/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5239106) |
+| 🔥 General Atomics | Software Developer 2 | Poway, CA |  | US clearance, US citizenship, No sponsorship | \$40–\$68/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236870) |
+| 🔥 General Atomics | Software Developer 1 | United States |  | US clearance, US citizenship, No sponsorship | \$33–\$56/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5232608) |
+| 🔥 General Atomics | Software Developer 2 | United States |  | US clearance, US citizenship, No sponsorship | \$40–\$68/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5223369) |
+| 🔥 General Atomics | Software Developer 1 | Poway, CA |  | US clearance, US citizenship, No sponsorship | \$33–\$56/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240100) |
+| 🔥 General Atomics | Software Developer 1 | United States |  | US clearance, US citizenship, No sponsorship | \$33–\$56/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5241170) |
+| 🔥 Microsoft | Software Engineer | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-28 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557073452) |
+| Matrix Global | AI Engineer | Miami, FL |  |  |  | 2026-12-28 | [Apply](https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E) |
+| 🔥 Bitdeer | Site Reliability Engineer Monitoring Platform Software Engineer | Austin, TX, San Jose, CA |  |  | \$50–\$75/hr | 2026-12-28 | [Apply](https://bitdeer.breezy.hr/p/ed6314823d0c/apply) |
 | United Airlines | Junior Full Stack Developer | Chicago, IL |  | US citizenship, US person, No sponsorship | \$29–\$38/hr | 2026-12-28 | [Apply](https://careers.united.com/us/en/job/WHQ00027118) |
+| 🔥 SpaceX | Embedded Software Engineer - Wireless, Starlink | Palo Alto, CA |  | US citizenship, US person, No sponsorship | \$65–\$89/hr | 2026-12-28 | [Apply](https://boards.greenhouse.io/spacex/jobs/9001001002) |
+| 🔥 SpaceX | Embedded Software Engineer - Wireless | Redmond, WA |  | US citizenship, US person | \$60–\$84/hr | 2026-12-28 | [Apply](https://boards.greenhouse.io/spacex/jobs/9001002002) |
 | Fiery | Software Engineer | Fremont, CA |  |  |  | 2026-12-28 | [Apply](https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors) |
 | Fiery | Software Engineer - Color, RIP & Imaging | Fremont, CA |  |  |  | 2026-12-28 | [Apply](https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors) |
 | 🔥 Microsoft | Software Engineer | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-28 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557159027) |
@@ -180,6 +210,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | Beemac Logistics | Automation Developer | Beaver, PA |  |  |  | 2026-12-16 | [Apply](https://beemaclogistics.clearcompany.com/careers/jobs/faf8b28a-d6e7-8b9f-7346-815a8356e5c2/apply) |
 | Red Hawk Technologies | AI Engineer Entry Level | Remote in USA |  | No sponsorship, US work auth | \$40/hr | 2026-12-16 | [Apply](https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level) |
 | Immersion Consulting | Analyst – Junior Software Engineer | Annapolis, MD |  |  |  | 2026-12-16 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738154) |
+| KEB America | Software Design Engineer | Shakopee, MN |  |  | \$36–\$48/hr | 2026-12-16 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736656) |
 | Cummins | Electronic Systems Engineer - Software | Columbus, IN |  | US work auth | \$37–\$49/hr | 2026-12-16 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441628) |
 | 🔥 Red Arch Solutions | Junior Cloud Software Engineer | Laurel, MD |  | US clearance, No sponsorship | \$58–\$62/hr | 2026-12-16 | [Apply](https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer) |
 | SAIC | Software Engineer | Chantilly, VA |  | US clearance, No sponsorship |  | 2026-12-15 | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073) |
