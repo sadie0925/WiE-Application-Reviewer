@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**994 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 06:12 ET
+**993 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 06:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -748,7 +748,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Universal Health Services | Software Engineer Intern | King of Prussia, PA | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us) |
 | 🔥 Nokia | Quantum Information Research Intern | New Providence, NJ | Summer 2027 |  | \$20.10–\$70.40/hr | 2026-12-10 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
 | City of College Station | GIS Intern | College Station, TX |  |  | \$15.34/hr | 2026-12-10 | [Apply](https://www.governmentjobs.com/careers/cstx/jobs/5576276-0) |
-| Landmark Credit Union | Data Analytics Intern | Brookfield, WI | Summer 2027 |  |  | 2026-12-10 | [Apply](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382) |
 | UntilLabs | Robotics & Software Intern | United States | Winter/Spring 2027 |  | \$40–\$50/hr | 2026-12-09 | [Apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) |
 | 🔥 Adobe | Design Engineer Intern | San Jose, CA | Summer 2027 |  | \$25–\$30/hr | 2026-12-09 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) |
 | AeroVironment | Software Quality Assurance Engineering Intern | Melbourne, FL | Summer 2027 | US citizenship, US person | \$31/hr | 2026-12-09 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) |
