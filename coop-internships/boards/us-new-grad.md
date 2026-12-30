@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 04:42 ET
+**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 05:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -426,6 +426,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Honeywell Aerospace | Software Engineer Recent Grad | United States |  | US citizenship, No sponsorship | \$46–\$59/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120265) |
 | 🔥 Honeywell Aerospace | Software Engineering New Grad | United States |  | No sponsorship, US work auth | \$46–\$59/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524) |
 | 🔥 Apple | AR/VR Software Engineer - Spatial System UI - Vision Products Software | Sunnyvale, CA, Boulder, CO |  |  | \$56–\$84/hr | 2026-11-20 | [Apply](https://jobs.apple.com/en-us/details/200696147) |
+| Rise Internet | Software Engineer 1 | Irving, TX |  | US work auth |  | 2026-11-20 | [Apply](https://workforcenow.adp.com/job?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=9204447887026_1) |
 | 🔥 Qualcomm | DSP Applications Software Engineer - ASICS Engineering | Austin, TX |  |  | \$49–\$73/hr | 2026-11-20 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722230518) |
 | Lattice Semiconductor | Junior BMC Firmware Engineer | Duluth, GA |  | US citizenship, No sponsorship |  | 2026-11-19 | [Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309) |
 | 🔥 Microsoft | Software Engineer | United States |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-11-19 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075456) |
@@ -510,7 +511,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Shield AI | Engineer 2 New Grad - Software - Autonomy Capabilities | Arlington County, Arlington, VA, San Diego, CA |  | US clearance |  | 2026-11-10 | [Apply](https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec/application?embed=true) |
 | 🔥 Shield AI | Engineer 2 New Grad - Software - Perception | United States |  | US clearance |  | 2026-11-10 | [Apply](https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7/application?embed=true) |
 | 🔥 ZT Systems | Test Software Developer | Secaucus, NJ |  | US citizenship | \$39–\$53/hr | 2026-11-10 | [Apply](https://connect.wd1.myworkdayjobs.com/ztsystemscareers/job/Secaucus-NJ/Test-Software-Developer_R-105519-1) |
-| Goldman Sachs | Software Engineer - Software Engineering | Dallas, TX |  |  |  | 2026-11-10 | [Apply](https://higher.gs.com/roles/188640) |
 | Biointellisense | Android Engineer | Redwood City, CA, Golden, CO |  |  | \$29–\$38/hr | 2026-11-10 | [Apply](https://jobs.lever.co/biointellisense/52cc3af7-e615-4f5f-9d4a-5eec094b3e28/apply) |
 | Promega | Software Integration Engineer | Madison, WI |  |  |  | 2026-11-10 | [Apply](https://careers.promega.com/jobs/4373?icims=1&lang=en-us) |
 | 🔥 Multi Media | Software Engineer 1/2 | Remote in USA |  | No sponsorship, US work auth | \$62–\$79/hr | 2026-11-09 | [Apply](https://apply.workable.com/multimediallc/j/24DBCDDF27/apply#jobs) |
