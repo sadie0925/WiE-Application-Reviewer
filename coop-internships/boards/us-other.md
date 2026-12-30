@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 22:42 ET
+**306 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 01:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -168,7 +168,6 @@ Other co-ops and internships in the United States (not software).
 | 3M | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Summer 2027 | No sponsorship, US work auth |  | 2026-12-16 | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) |
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1) |
 | 🔥 KLA | Product Development Engineer Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-12-16 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Product-Development-Engineering-intern_2643797) |
-| State Street | Product Intern - Data Intelligence | Boston, MA | Summer 2027 |  | \$20–\$31/hr | 2026-12-16 | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
 | Ambiq | Validation Intern | Austin, TX |  | US work auth |  | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |
 | General Dynamics Mission Systems | Electrical Engineer Intern | Scottsdale, AZ |  | US clearance, US citizenship, No sponsorship | \$37–\$42/hr | 2026-12-15 | [Apply](https://careers-gdms.icims.com/jobs/75676/job?mobile=true&needsRedirect=false) |
 | 🔥 NVIDIA | Technical Marketing Engineer Intern | United States | Summer 2027 |  | \$20–\$71/hr | 2026-12-15 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938) |
