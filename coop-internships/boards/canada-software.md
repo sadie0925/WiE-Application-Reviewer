@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**229 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 01:42 ET
+**228 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 02:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -107,7 +107,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Kepler Communications | Guidance, Navigation and Control Software Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$29.75–CA\$39/hr | 2026-12-23 | [Apply](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) |
 | Connor, Clark & Lunn Financial Group | Investment Data Architecture Intern | Vancouver, BC, Canada | Summer 2027 |  | CA\$24–CA\$29/hr | 2026-12-23 | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) |
 | Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada | Winter/Spring 2027 |  |  | 2026-12-23 | [Apply](https://jobs.smartrecruiters.com/techo-bloc/744000168741929) |
-| Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | Winter/Spring 2027 | Canada work auth | CA\$27.51–CA\$28.61/hr | 2026-12-23 | [Apply](https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors) |
 | Chubb | Summer Intern - Analytics | Markham, ON, Canada | Summer |  | CA\$26–CA\$27/hr | 2026-12-22 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) |
 | BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | Toronto, ON, Canada, Calgary, AB, Canada (+4) | Summer 2027 |  | CA\$25–CA\$38/hr | 2026-12-22 | [Apply](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) |
 | Thomson Reuters | Research Engineer Intern | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$23/hr | 2026-12-22 | [Apply](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059) |
