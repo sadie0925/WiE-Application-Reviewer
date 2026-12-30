@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 06:12 ET
+**306 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 06:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -137,7 +137,6 @@ Other co-ops and internships in the United States (not software).
 | General Motors | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI | Summer | US citizenship, US person, No sponsorship |  | 2026-12-21 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) |
 | Henry Ford Health | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
 | Westinghouse Electric Company | Summer Intern - Advanced Sensors | Churchill, PA | Summer |  | \$25.40–\$29/hr | 2026-12-21 | [Apply](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) |
-| Paccar | Pricing & Sales Analytics Intern | Bellevue, WA | Summer 2027 |  | \$25–\$30/hr | 2026-12-21 | [Apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 | SharkNinja | Product Development Intern | Needham, MA | Summer 2027 |  | \$27–\$33/hr | 2026-12-21 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
 | Nsight | Marketing Analytics Intern | Green Bay, WI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1720) |
 | PADNOS | Business Analyst Intern | Livonia, MI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692) |
