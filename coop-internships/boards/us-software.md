@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**994 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 15:12 ET
+**995 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -28,6 +28,7 @@ Software, data, and AI co-ops and internships in the United States.
 | ENGIE | Utility Performance Engineer Intern | Iowa City, IA | Winter/Spring 2027 | No sponsorship | \$22.50–\$32/hr | 2026-12-29 | [Apply](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) |
 | Haemonetics | Service Org Analytics Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$21.15–\$35.95/hr | 2026-12-29 | [Apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354) |
 | Haemonetics | Software Development Intern - R&D | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$21.15–\$35.95/hr | 2026-12-29 | [Apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359) |
+| Moog | Software Engineer Intern | Torrance, CA | Summer 2027 | US work auth | \$28.79–\$34.29/hr | 2026-12-29 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102) |
 | United Airlines | Digital Technology Intern | Houston, TX, Chicago, IL | Summer 2027 | US citizenship, US person, No sponsorship | \$30/hr | 2026-12-29 | [Apply](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602) |
 | L3Harris Technologies | Software Engineering Intern | Lynchburg, VA |  |  | \$24.50–\$46.50/hr | 2026-12-29 | [Apply](https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors) |
 | Qualitest | Enablement/Center of Excellence Intern | Remote in USA |  |  | \$25/hr | 2026-12-29 | [Apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors) |
