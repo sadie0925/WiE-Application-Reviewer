@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 17:32 ET
+**557 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 17:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -20,7 +20,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Infosys | Java Fullstack Developer | Richardson, TX |  | No sponsorship, US work auth | \$37–\$57/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255403) |
 | Infosys | Java Developer | Richardson, TX |  | US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255401) |
 | Infosys | Java Developer | Hartford, CT |  | No sponsorship, US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255597) |
-| 🔥 BAE Systems | Software Engineer 2 | Manchester, NH, Nashua, NH (+2) |  | US clearance, US citizenship, No sponsorship | \$38–\$65/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=303429) |
 | 🔥 BAE Systems | Software Engineer 1 | Wayne, NJ |  | US clearance, US citizenship, No sponsorship | \$34–\$58/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305466) |
 | 🔥 BAE Systems | Software Engineer 2 | Manchester, NH, Nashua, NH (+2) |  | US clearance, US citizenship, No sponsorship | \$38–\$65/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306693) |
 | 🔥 BAE Systems | Engineering Leadership Development Program 1 | Austin, TX, Dallas, TX (+5) |  | US clearance, US citizenship, No sponsorship | \$31–\$53/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306934) |

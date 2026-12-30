@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**228 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 17:32 ET
+**227 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 17:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -214,7 +214,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Mackenzie Investments | Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering | Ontario, Canada | Summer 2027 |  | CA\$33–CA\$38/hr | 2026-12-09 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false) |
 | Mackenzie Investments | Summer Intern - Multiple Teams | Winnipeg, MB, Canada, Toronto, ON, Canada | Summer |  | CA\$24–CA\$25/hr | 2026-12-09 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false) |
 | Proofpoint | AI Integration Intern | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-09 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131) |
-| Validus Risk Management | Macro Strategies Intern Co-op | Toronto, ON, Canada | Winter/Spring 2027 |  | CA\$22–CA\$25/hr | 2026-12-08 | [Apply](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) |
 | 🔥 NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada, Santa Clara, CA (+1) | Summer 2027 |  | \$38–\$94/hr | 2026-12-07 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | 🔥 Huawei | Researcher Intern - Embodied AI | Montreal, QC, Canada |  |  | CA\$50–CA\$74/hr | 2026-12-07 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4) |
 | Cboe | Data Analyst Co-op Intern - Equities Execution Consulting | Toronto, ON, Canada | Winter/Spring 2027 | Canada work auth |  | 2026-12-06 | [Apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) |

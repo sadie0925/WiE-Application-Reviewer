@@ -2438,43 +2438,6 @@
     ]
   },
   {
-    "id": "18b7a1f2-ef91-496a-bd47-9a144e03292f",
-    "company_name": "BAE Systems",
-    "company_url": "https://simplify.jobs/c/BAE-Systems",
-    "title": "Software Engineer 2",
-    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=303429",
-    "locations": [
-      "Manchester, NH",
-      "Nashua, NH",
-      "Hudson, NH",
-      "Merrimack, NH"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798508662,
-    "date_updated": 1798508911,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$38–$65/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "45514632-c89a-4e28-8154-347319617d0a",
     "company_name": "BAE Systems",
     "company_url": "https://simplify.jobs/c/BAE-Systems",
@@ -57546,40 +57509,6 @@
     "functions": [
       "Applied Machine Learning",
       "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "1f769c65-0ee5-4abb-a597-1eae68f446da",
-    "company_name": "Validus Risk Management",
-    "company_url": "https://simplify.jobs/c/Validus-Risk-Management",
-    "title": "Macro Strategies Intern Co-op",
-    "url": "https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796743097,
-    "date_updated": 1796743278,
-    "category": "Quant",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "CA$22–CA$25/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "Winter/Spring 2027",
-    "functions": [
-      "Quantitative Research",
-      "Quantitative Finance"
     ]
   },
   {
