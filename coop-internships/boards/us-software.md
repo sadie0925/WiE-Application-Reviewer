@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**991 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 18:42 ET
+**978 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -988,16 +988,3 @@ Software, data, and AI co-ops and internships in the United States.
 | PatientPoint | Data Governance Engineer Intern | Cincinnati, OH |  |  |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) |
 | Aptima | AI Engineer Intern | Woburn, MA | Summer 2027 | US clearance | \$25–\$27/hr | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571) |
 | 🔥 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007) |
-| Arkansas Blue Cross | Federal Employee Program Developer Intern | Little Rock, AR | Summer 2026 |  |  | 2026-11-29 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890) |
-| Conning | Investment Data Analyst Intern | Hartford, CT | Summer 2027 |  | \$25/hr | 2026-11-29 | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
-| Dairyland Power Cooperative | Software Engineer Intern | La Crosse, WI |  |  | \$18/hr | 2026-11-29 | [Apply](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118) |
-| 🔥 KLA | Engineering AI Analytics for Robotics Intern | Milpitas, CA |  |  | \$35–\$58/hr | 2026-11-29 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387) |
-| Lennar | Data Engineer Intern - Growth Specialist | Miami, FL | Summer 2027 | No sponsorship, US work auth |  | 2026-11-29 | [Apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516) |
-| Live Nation Entertainment | Strategy and Analytics Intern | Beverly Hills, CA | Winter/Spring 2027 |  | \$16.90–\$20/hr | 2026-11-29 | [Apply](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525) |
-| 🔥 NVIDIA | Hardware Applications Engineer Intern - Physical AI | Santa Clara, CA | Summer 2027 |  | \$20–\$86/hr | 2026-11-29 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
-| RaceTrac | Payment Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-29 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043) |
-| RaceTrac | Software Developer Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-29 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
-| S&T Bank | Analytics Intern - Commercial Banking | United States | Summer 2027 |  | \$15–\$22.21/hr | 2026-11-29 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
-| S&T Bank | Analytics Intern - Consumer Banking | United States | Summer 2027 |  | \$15–\$22.21/hr | 2026-11-29 | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
-| Signet Jewelers | Developer Intern | Dallas, TX | Summer 2027 |  | \$18–\$19.50/hr | 2026-11-29 | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731) |
-| University Corporation for Atmospheric Research | EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams | Boulder, CO | Summer 2027 | No sponsorship, US work auth | \$23.41/hr | 2026-11-29 | [Apply](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) |

@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**308 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 18:42 ET
+**304 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -314,7 +314,3 @@ Other co-ops and internships in the United States (not software).
 | Washington Nationals | Major League Operations Intern | Washington, DC | Summer 2027 | US work auth | \$18.40/hr | 2026-11-30 | [Apply](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72) |
 | 🔥 Meta | Research Scientist Intern - Optical Metrology | Redmond, WA |  |  |  | 2026-11-30 | [Apply](https://www.metacareers.com/jobs/1454731929468335) |
 | Paccar | Electrical Validation Engineering Intern | Mount Vernon, WA | Summer 2027 |  | \$25–\$30/hr | 2026-11-30 | [Apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors) |
-| Lattice Semiconductor | Product Engineer Intern | Hillsboro, OR |  | No sponsorship, US work auth |  | 2026-11-29 | [Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Hillsboro-OR/Intern---Product-Engineering_R-103602) |
-| Lattice Semiconductor | Product Engineer Intern | Hillsboro, OR |  | No sponsorship, US work auth |  | 2026-11-29 | [Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Hillsboro-OR/Intern---Product-Engineering_R-103601) |
-| Philips | Upstream Marketing MBA Intern | San Diego, CA | Summer 2027 | No sponsorship, US work auth | \$33–\$46/hr | 2026-11-29 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) |
-| Rambus | System Validation Engineering Intern | San Jose, CA |  |  |  | 2026-11-29 | [Apply](https://careers-rambus.icims.com/jobs/23431/job?mobile=true&needsRedirect=false) |
