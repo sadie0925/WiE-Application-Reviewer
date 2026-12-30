@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**994 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 13:42 ET
+**991 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 14:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -87,7 +87,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Herschend | Insights & Analytics Intern | Peachtree Corners, GA | Summer 2027 |  |  | 2026-12-28 | [Apply](https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312) |
 | Knights of Columbus | Data Analytics & AI Intern | New Haven, CT |  |  |  | 2026-12-28 | [Apply](https://careers.kofc.org/job/New-Haven-Data,-Analytics-&-AI-Intern-CT-06510/1459800400/?ats=successfactors) |
 | Boehringer Ingelheim | Digital Pathology Intern | Ridgefield, CT |  | US work auth | \$24–\$33/hr | 2026-12-28 | [Apply](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Digital-Pathology-Intern-Unit/1466523433/?ats=successfactors) |
-| Boehringer Ingelheim | IT Advanced Applications Co-op - AI | Athens, GA |  | No sponsorship, US work auth |  | 2026-12-28 | [Apply](https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors) |
 | Cintas | Data Analytics Intern | Mason, OH |  |  |  | 2026-12-28 | [Apply](https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357600/?ats=successfactors) |
 | Cintas | Data Analytics Intern | Mason, OH |  |  |  | 2026-12-28 | [Apply](https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357800/?ats=successfactors) |
 | Miller Industries, LLC | Software Development Intern | Fenton, MI | Summer 2027 |  |  | 2026-12-28 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a299e8673c5d3f) |
@@ -374,7 +373,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Boise Cascade | Data Integration Intern | Boise, ID |  |  | \$20/hr | 2026-12-24 | [Apply](https://recruiting2.ultipro.com/BOI1001BOIS/JobBoard/d37b562e-1487-4cc9-8cc4-d95be5cacd55/OpportunityDetail?opportunityId=d89b2c0c-72f1-4514-be38-7811b328abad) |
 | Airborne Maintenance and Engineering Services | Software Engineer Intern | Wilmington, OH |  |  |  | 2026-12-24 | [Apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) |
 | American Trim | Artificial Intelligence Co-op | Sidney, OH |  |  |  | 2026-12-24 | [Apply](https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d) |
-| Kaiser Permanente | Data Analytics Intern | Tustin, CA |  |  |  | 2026-12-24 | [Apply](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655) |
 | Public Service Enterprise Group | IT Intern - EAPS Integration | Newark, NJ | Summer 2027 | US citizenship, No sponsorship | \$18–\$28/hr | 2026-12-24 | [Apply](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors) |
 | Evolve Technology | Applied Scientist Intern - CV & Sensor Fusion | Waltham, MA | Summer 2027 |  | \$20–\$27/hr | 2026-12-24 | [Apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
 | Summit Credit Union | Data Analyst Intern | Cottage Grove, WI | Summer 2027 |  |  | 2026-12-24 | [Apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) |
@@ -740,7 +738,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Barry-Wehmiller | Market Data and Product Value Intern | Green Bay, WI |  |  |  | 2026-12-10 | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) |
 | 🔥 Bose | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 |  | \$40–\$51.25/hr | 2026-12-10 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) |
 | CarMax | Software Engineer Intern - HR Platform | Richmond, VA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462) |
-| CarMax | Software Engineering & AI Intern | Richmond, VA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447) |
 | KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) |
 | MiTek | AI Intern | Greenwood Village, CO |  |  |  | 2026-12-10 | [Apply](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6) |
 | Philadelphia Gas Works | Data Science Intern - Engineering Services | Philadelphia, PA | Summer 2027 |  | \$16–\$21/hr | 2026-12-10 | [Apply](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) |
