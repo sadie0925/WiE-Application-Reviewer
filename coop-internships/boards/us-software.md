@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**1006 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 18:42 ET
+**1005 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 18:52 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -1015,4 +1015,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Wayve | Intern | Sunnyvale, CA | Summer 2027 |  | \$106/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true) |
 | West Bend Insurance | IT Intern - IT Software Engineer | Madison, WI, West Bend, WI | Summer 2027 |  | \$20–\$24/hr | 2026-11-30 | [Apply](https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false) |
 | MarshBerry | Data Analyst Intern | Beachwood, OH | Summer 2027 |  |  | 2026-11-30 | [Apply](https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e) |
-| Solidigm | AI Software Engineer Intern | San Jose, CA |  |  | \$32/hr | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164417609) |
