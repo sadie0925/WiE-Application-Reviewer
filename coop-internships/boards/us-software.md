@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**978 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 19:02 ET
+**982 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 19:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,9 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Qualitest | Enablement/Center of Excellence Intern | Remote in USA |  |  | \$25/hr | 2026-12-29 | [Apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors) |
+| Qualitest | Enablement Intern - AI Center of Excellence | Remote in USA |  |  | \$25/hr | 2026-12-29 | [Apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors) |
+| SWD INC | Data Analytics/Business Intelligence Intern | Addison, IL | Winter/Spring 2027 |  | \$18/hr | 2026-12-29 | [Apply](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) |
 | 🔥 Loop | AI Software Engineer Intern | Chicago, IL | Summer 2027 | Citizen/PR only, Sponsors | \$63.46/hr | 2026-12-29 | [Apply](https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1) |
 | Teradyne | Software Engineering Co-op | North Reading, MA | Winter/Spring 2027 | No sponsorship | \$25.50–\$47/hr | 2026-12-29 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors) |
 | CareSource | 2027 Summer Internship - Quality and Performance Outcomes | Remote in USA | Summer |  | \$20–\$32/hr | 2026-12-29 | [Apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177) |
@@ -48,6 +51,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | Summer 2027 | No sponsorship, US work auth | \$23/hr | 2026-12-28 | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) |
 | Bitdeer | Research Engineer Model Efficiency Intern | Austin, TX |  |  |  | 2026-12-28 | [Apply](https://bitdeer.breezy.hr/p/c45e44fa50c6/apply) |
 | Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-12-28 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572) |
+| FHLBank Topeka | Data Management and Analytics Intern | Topeka, KS |  |  |  | 2026-12-28 | [Apply](https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410) |
 | Boston Children's Hospital | AI + Healthcare Intern - COACH College Program | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854) |
 | Boston Children's Hospital | Clinical Informatics Intern | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) |
 | Boston Children's Hospital | Machine Learning in Brain Image Analysis Intern - COACH College | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774) |

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**561 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 19:02 ET
+**562 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 19:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Ventura Foods | Associate AI Engineer | Irvine, CA |  |  | \$42–\$54/hr | 2026-12-29 | [Apply](https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors) |
 | Treatspace | Associate Full-Stack Product Engineer | Pittsburgh, PA |  |  |  | 2026-12-28 | [Apply](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) |
 | Infosys | Generative AI Engineer | Houston, TX, Dallas, TX (+3) |  | US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350) |
 | 🔥 Infosys | Java Fullstack Developer | Richardson, TX |  | No sponsorship, US work auth | \$37–\$57/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255403) |

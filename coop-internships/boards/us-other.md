@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**304 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 19:02 ET
+**305 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 19:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -18,6 +18,8 @@ Other co-ops and internships in the United States (not software).
 | General Atomics | Undergraduate Intern - Technical | Fredericksburg, VA | Summer 2027 | US citizenship, No sponsorship | \$30–\$32/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238083) |
 | GlobalFoundries | Design Engineer Intern - CPU IP Engineering | Santa Clara, CA | Summer 2027 |  | \$20–\$40/hr | 2026-12-28 | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1) |
 | Parsons | Electro-Optical Systems / Computer Vision Intern | Westminster, CO | Summer 2027 | US clearance | \$22.93–\$40.14/hr | 2026-12-28 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936) |
+| 🔥 Salesforce | Product Management Intern - Enterprise Security | Seattle, WA, Bellevue, WA | Summer 2027 |  | \$43–\$52/hr | 2026-12-28 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) |
+| 🔥 Salesforce | Product Management Intern - Enterprise Security | Seattle, WA, Bellevue, WA | Summer 2027 |  | \$43–\$52/hr | 2026-12-28 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2) |
 | AMETEK | Integrated Production Services Design Intern | Pasadena, CA |  |  |  | 2026-12-28 | [Apply](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1461499500/?ats=successfactors) |
 | 🔥 Murata Americas | RFIC Design Intern | San Diego, CA | Fall 2026 |  | \$32.20–\$58.32/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1433722100/?ats=successfactors) |
 | 🔥 Murata Americas | Analog Design Intern | San Diego, CA | Winter/Spring 2027 |  | \$32.20–\$58.32/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) |
@@ -193,7 +195,6 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Keysight Technologies | R&D Hardware Engineering Intern | Santa Clara, CA |  | US citizenship, US person, No sponsorship | \$35.96–\$58.88/hr | 2026-12-14 | [Apply](https://jobs.keysight.com/jobs/61623?icims=1&lang=en-us) |
 | Figure | Systems Integration Engineer Intern | San Jose, CA | Winter/Spring 2027 |  | \$40–\$45/hr | 2026-12-14 | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006) |
 | Boardwalk Pipelines | Innovation & Product Management Intern | Houston, TX | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585) |
-| Klein Tools | Product Management Intern | Mansfield, TX |  |  |  | 2026-12-14 | [Apply](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13466) |
 | General Dynamics Mission Systems | Digital Engineering Intern | Canonsburg, PA | Summer 2027 | US citizenship, No sponsorship | \$26.25–\$29.25/hr | 2026-12-13 | [Apply](https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false) |
 | Parsons | Computer Engineer Intern | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.93–\$40.14/hr | 2026-12-13 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637) |
 | 🔥 Tesla | Product Engineer Intern - Applications Engineering | Fremont, CA | Summer 2027 |  |  | 2026-12-11 | [Apply](https://www.tesla.com/careers/search/job/292724) |
