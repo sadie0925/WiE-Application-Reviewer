@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**992 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 16:52 ET
+**991 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 17:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -86,7 +86,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Crown Equipment Corporation | Data Services Analyst Co-op | New Bremen, OH | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-12-28 | [Apply](https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors) |
 | Murata Americas | Test Engineering Software Development Intern | Nashua, NH |  |  | \$25.63–\$48.60/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800/?ats=successfactors) |
 | Murata Americas | Test Engineering Software Development Intern | Nashua, NH |  |  | \$25.63–\$48.60/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235500/?ats=successfactors) |
-| IBM | Hardware Developer Intern | Tucson, AZ | Summer 2027 |  |  | 2026-12-28 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928) |
 | J. Wagner | Analytics and AI Intern | Plymouth, MN | Summer 2027 |  | \$22/hr | 2026-12-28 | [Apply](https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors) |
 | GROWMARK | MiField Agronomy Intern | Vandalia, IL |  |  | \$16–\$17/hr | 2026-12-28 | [Apply](https://jobs.growmark.com/fssystem/job/Vandalia-MiField-Agronomy-Intern-South-Central-FS,-Inc_-Bond,-Marion,-Fayette-County,-IL-IL-62471/1426331700/?ats=successfactors) |
 | WEC Energy Group | GIS and Survey Mapping Intern | Green Bay, WI | Summer 2027 | No sponsorship, US work auth | \$21.30–\$24.60/hr | 2026-12-28 | [Apply](https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors) |
