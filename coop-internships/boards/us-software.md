@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**991 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 14:12 ET
+**991 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 14:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Rocket Lab Corporation | Information Systems Intern | Albuquerque, NM | Summer 2027 | US citizenship, US person |  | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) |
 | Green Bay Packaging | Data Analytics Intern | Green Bay, WI | Summer 2027 |  |  | 2026-12-30 | [Apply](https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5) |
 | DC Water | GIS Intern - GIS | Washington, DC | Summer 2027 |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) |
 | DC Water | Summer Intern Project Management Information Systems Analyst | Washington, DC | Summer |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) |
@@ -472,6 +473,7 @@ Software, data, and AI co-ops and internships in the United States.
 | ASML | Software Engineer Intern | Wilton, CT | Summer 2027 | US work auth | \$18–\$48/hr | 2026-12-20 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) |
 | Baxter International | Embedded Software Intern - R&D | Raleigh, NC | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-20 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) |
 | Baxter International | Research and Development Intern - Embedded Software | Round Lake, IL | Summer 2027 | No sponsorship, US work auth | \$26/hr | 2026-12-20 | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1) |
+| Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA | Summer 2027 | US work auth | \$25/hr | 2026-12-20 | [Apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029) |
 | Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-12-20 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) |
 | Nissan | Customer Loyalty Data Analytics Intern | Franklin, TN | Summer 2027 | US work auth |  | 2026-12-20 | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) |
 | 🔥 NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA, United States | Summer 2027 |  | \$20–\$71/hr | 2026-12-20 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
@@ -605,7 +607,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Keysight Technologies | Application Engineer Intern | Santa Rosa, CA |  | No sponsorship | \$32.03–\$34.49/hr | 2026-12-16 | [Apply](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) |
 | Merced County | Geographic Information Systems (GIS) Intern | Merced, CA |  |  | \$16.90–\$23/hr | 2026-12-16 | [Apply](https://www.governmentjobs.com/careers/merced/jobs/5583123-0) |
 | 🔥 Intuitive Surgical | Manufacturing Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  | \$37–\$58/hr | 2026-12-15 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199) |
-| WPS Health Solutions | Data Analyst Intern | Madison, WI | Summer 2027 |  | \$23/hr | 2026-12-15 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
 | Airbus | Data Analyst Intern - Support & Services | Grand Prairie, TX | Winter/Spring 2027 | US citizenship, US person |  | 2026-12-15 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376) |
 | Alexion | Statistical Programming Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$39–\$41/hr | 2026-12-15 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
 | ASML | E-Beam Inspection Algorithm Intern | San Jose, CA |  | US work auth |  | 2026-12-15 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---E-Beam-Inspection-Algorithm_J-00360937) |
@@ -737,7 +738,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Barr | GIS Intern - GIS | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$22.66–\$25.78/hr | 2026-12-10 | [Apply](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467) |
 | Barry-Wehmiller | Market Data and Product Value Intern | Green Bay, WI |  |  |  | 2026-12-10 | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) |
 | 🔥 Bose | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 |  | \$40–\$51.25/hr | 2026-12-10 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) |
-| CarMax | Software Engineer Intern - HR Platform | Richmond, VA |  | No sponsorship, US work auth | \$23–\$35/hr | 2026-12-10 | [Apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462) |
 | KLA | Software Engineer Intern | Ann Arbor, MI |  |  | \$29–\$50/hr | 2026-12-10 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) |
 | MiTek | AI Intern | Greenwood Village, CO |  |  |  | 2026-12-10 | [Apply](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6) |
 | Philadelphia Gas Works | Data Science Intern - Engineering Services | Philadelphia, PA | Summer 2027 |  | \$16–\$21/hr | 2026-12-10 | [Apply](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) |

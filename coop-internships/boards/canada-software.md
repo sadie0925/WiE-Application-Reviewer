@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**227 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 14:12 ET
+**228 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 14:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Royal Bank of Canada | Data Engineer Intern | Toronto, ON, Canada |  |  |  | 2026-12-29 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458) |
 | Turner & Townsend | Digital Intern Co-op | Toronto, ON, Canada |  |  | CA\$20–CA\$28/hr | 2026-12-29 | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) |
 | RidgeTech Automation | Integrated Software Co-op | Cambridge, ON, Canada | Winter/Spring 2027 |  | CA\$22.71–CA\$28.12/hr | 2026-12-29 | [Apply](https://ridgetech.bamboohr.com/careers/112/) |
 | Co-operators | Systems Developer Intern - Digital Technology | Guelph, ON, Canada |  | Canada work auth | CA\$23–CA\$28/hr | 2026-12-29 | [Apply](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb) |
