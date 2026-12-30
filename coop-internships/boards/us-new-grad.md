@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**562 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 19:12 ET
+**563 open** · newest first · removed when closed or after 60 days · Updated 2026-12-29 19:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| IBM | Associate Data Engineer - AI & Analytics | Monroe, LA |  |  |  | 2026-12-29 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129114) |
 | 🔥 Ventura Foods | Associate AI Engineer | Irvine, CA |  |  | \$42–\$54/hr | 2026-12-29 | [Apply](https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors) |
 | Treatspace | Associate Full-Stack Product Engineer | Pittsburgh, PA |  |  |  | 2026-12-28 | [Apply](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) |
 | Infosys | Generative AI Engineer | Houston, TX, Dallas, TX (+3) |  | US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350) |
@@ -38,7 +39,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 General Atomics | Software Developer 1 | United States |  | US clearance, US citizenship, No sponsorship | \$33–\$56/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5241170) |
 | 🔥 Microsoft | Software Engineer | Redmond, WA |  |  | \$41–\$88/hr | 2026-12-28 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557073452) |
 | Matrix Global | AI Engineer | Miami, FL |  |  |  | 2026-12-28 | [Apply](https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E) |
-| 🔥 Bitdeer | Site Reliability Engineer Monitoring Platform Software Engineer | Austin, TX, San Jose, CA |  |  | \$50–\$75/hr | 2026-12-28 | [Apply](https://bitdeer.breezy.hr/p/ed6314823d0c/apply) |
 | 🔥 Parsons | Software Engineer | Centreville, VA |  | US clearance, US citizenship, No sponsorship | \$31–\$54/hr | 2026-12-28 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027) |
 | United Airlines | Junior Full Stack Developer | Chicago, IL |  | US citizenship, US person, No sponsorship | \$29–\$38/hr | 2026-12-28 | [Apply](https://careers.united.com/us/en/job/WHQ00027118) |
 | 🔥 SpaceX | Embedded Software Engineer - Wireless, Starlink | Palo Alto, CA |  | US citizenship, US person, No sponsorship | \$65–\$89/hr | 2026-12-28 | [Apply](https://boards.greenhouse.io/spacex/jobs/9001001002) |
@@ -202,6 +202,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Gauntlet Networks | Software Engineer – Early Career | Remote in USA, Remote in Canada |  |  | \$58–\$72/hr | 2026-12-17 | [Apply](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) |
 | 🔥 Boston Engineering | Embedded Software Engineer | Waltham, MA |  | US clearance, US citizenship | \$41–\$62/hr | 2026-12-17 | [Apply](https://jobs.smartrecruiters.com/BostonEngineeringCorporation/744000167692629) |
 | Steelhead Technologies | Software Engineer | Calumet, MI |  | US citizenship, US person | \$31–\$48/hr | 2026-12-17 | [Apply](https://ats.rippling.com/steelhead-technologies-inc/jobs/c21fa91c-1028-4442-9319-617d84ef64ed) |
+| 🔥 Cyngyn | Software Engineer - Multiple Teams | Mountain View, CA |  |  | \$77–\$87/hr | 2026-12-17 | [Apply](https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a) |
 | NationsBenefits | Data Engineer 1 | Plantation, FL |  |  |  | 2026-12-17 | [Apply](https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply) |
 | WhiteMatter | AI Field Developer | Remote in USA |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae) |
 | 🔥 Oddball | Front End Accessibility Engineer | Remote in USA |  | US clearance, US citizenship | \$48–\$60/hr | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/oddball/jobs/8237487003) |

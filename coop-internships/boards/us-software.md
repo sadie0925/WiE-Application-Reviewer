@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**982 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 19:12 ET
+**985 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 19:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| ENGIE | Utility Performance Engineer Intern | Iowa City, IA | Winter/Spring 2027 | No sponsorship | \$22.50–\$32/hr | 2026-12-29 | [Apply](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) |
+| L3Harris Technologies | Software Engineering Intern | Lynchburg, VA |  |  | \$24.50–\$46.50/hr | 2026-12-29 | [Apply](https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors) |
 | Qualitest | Enablement/Center of Excellence Intern | Remote in USA |  |  | \$25/hr | 2026-12-29 | [Apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors) |
 | Qualitest | Enablement Intern - AI Center of Excellence | Remote in USA |  |  | \$25/hr | 2026-12-29 | [Apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors) |
 | SWD INC | Data Analytics/Business Intelligence Intern | Addison, IL | Winter/Spring 2027 |  | \$18/hr | 2026-12-29 | [Apply](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) |
@@ -52,6 +54,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Bitdeer | Research Engineer Model Efficiency Intern | Austin, TX |  |  |  | 2026-12-28 | [Apply](https://bitdeer.breezy.hr/p/c45e44fa50c6/apply) |
 | Copart | Software Engineer Intern | Dallas, TX |  | US citizenship |  | 2026-12-28 | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572) |
 | FHLBank Topeka | Data Management and Analytics Intern | Topeka, KS |  |  |  | 2026-12-28 | [Apply](https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410) |
+| Imerys | Engineering Intern | Johns Creek, GA | Summer 2027 | No sponsorship | \$22–\$34.70/hr | 2026-12-28 | [Apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12418) |
 | Boston Children's Hospital | AI + Healthcare Intern - COACH College Program | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854) |
 | Boston Children's Hospital | Clinical Informatics Intern | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) |
 | Boston Children's Hospital | Machine Learning in Brain Image Analysis Intern - COACH College | Boston, MA | Summer 2027 |  | \$17.50–\$21.50/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774) |

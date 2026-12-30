@@ -1,5 +1,108 @@
 [
   {
+    "id": "64ef8b1a-e8d3-473b-965e-817ff23e1568",
+    "company_name": "IBM",
+    "company_url": "https://simplify.jobs/c/IBM",
+    "title": "Associate Data Engineer - AI & Analytics",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129114",
+    "locations": [
+      "Monroe, LA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798589965,
+    "date_updated": 1798590061,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "aa7b0a07-5766-463b-ac3f-4d6cc2eba1cf",
+    "company_name": "ENGIE",
+    "company_url": "https://simplify.jobs/c/ENGIE",
+    "title": "Utility Performance Engineer Intern",
+    "url": "https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors",
+    "locations": [
+      "Iowa City, IA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798588801,
+    "date_updated": 1798588895,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Winter 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.50–$32/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Winter 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "93c391b7-a30b-4d2c-a2eb-6e6f6ec9a998",
+    "company_name": "L3Harris Technologies",
+    "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+    "title": "Software Engineering Intern",
+    "url": "https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors",
+    "locations": [
+      "Lynchburg, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798588767,
+    "date_updated": 1798588822,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$24.50–$46.50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "7a96e9a3-bd1e-4fb6-8910-7c6ce34b490a",
     "company_name": "Qualitest",
     "company_url": "https://simplify.jobs/c/Qualitest",
@@ -2752,36 +2855,6 @@
     ]
   },
   {
-    "id": "a6494f89-b792-4e21-a940-91bcdf3e72e4",
-    "company_name": "Bitdeer",
-    "company_url": "https://simplify.jobs/c/Bitdeer",
-    "title": "Site Reliability Engineer Monitoring Platform Software Engineer",
-    "url": "https://bitdeer.breezy.hr/p/ed6314823d0c/apply",
-    "locations": [
-      "Austin, TX",
-      "San Jose, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798508205,
-    "date_updated": 1798508395,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$50–$75/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "c8656933-62e1-4200-bf2f-604d36c8569c",
     "company_name": "Bank of Montreal",
     "company_url": "https://simplify.jobs/c/BMO",
@@ -3099,6 +3172,42 @@
     "functions": [
       "Hardware Engineering",
       "Silicon & ASIC Design"
+    ]
+  },
+  {
+    "id": "1f848145-7080-4e90-93d2-c9aa90a18448",
+    "company_name": "Imerys",
+    "company_url": "https://simplify.jobs/c/Imerys",
+    "title": "Engineering Intern",
+    "url": "https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12418",
+    "locations": [
+      "Johns Creek, GA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798502400,
+    "date_updated": 1798589039,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$22–$34.70/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
     ]
   },
   {
@@ -37680,6 +37789,38 @@
     "functions": [
       "Full-Stack Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "db4b8fb7-217a-4f0e-99f9-bbad029d2ecf",
+    "company_name": "Cyngyn",
+    "company_url": "https://simplify.jobs/c/Cyngyn",
+    "title": "Software Engineer - Multiple Teams",
+    "url": "https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797506576,
+    "date_updated": 1797506745,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$77–$87/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Robotics & Autonomous Systems",
+      "AI & Machine Learning"
     ]
   },
   {
