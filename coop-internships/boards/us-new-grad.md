@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**557 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 17:42 ET
+**555 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 18:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -267,7 +267,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | TXSE | Core Exchange Developer | Dallas, TX |  |  |  | 2026-12-14 | [Apply](https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21/apply) |
 | Wolverine Trading | Entry Level C++ Software Engineer | Chicago, IL | Summer 2027 | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq) |
 | 🔥 Johns Hopkins Applied Physics Laboratory | Quantum Software Engineer New Grad | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$79/hr | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us) |
-| 🔥 Weekday AI | Software Engineer - AI Expert | Remote in USA |  | No sponsorship | \$40–\$140/hr | 2026-12-14 | [Apply](https://apply.workable.com/weekday-1/j/06CE642BF0/apply) |
 | 🔥 Leidos | Software Developer | Eagan, MN |  | US citizenship, No sponsorship | \$29–\$52/hr | 2026-12-13 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) |
 | Rocket Companies | Software Engineer 1 | Detroit, MI |  |  |  | 2026-12-13 | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858) |
 | 🔥 Oracle | Software Engineer - Core Infrastructure | Nashville, TN |  |  | \$34–\$80/hr | 2026-12-11 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352948) |
@@ -415,7 +414,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Oracle | Software Engineer New Grad - Oracle Cloud Infrastructure | Nashville, TN |  | Citizen/PR only, No sponsorship, US work auth | \$36–\$71/hr | 2026-11-20 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824) |
 | Encore | Associate Application Developer | Schiller Park, IL |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=bf6ce5bb-f991-46de-a0cb-50f4f9577ee9) |
 | Daikin Comfort | Data Engineer 1 | Waller, TX |  |  |  | 2026-11-20 | [Apply](https://recruiting2.ultipro.com/goo1038gomn/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=0ed8d9f2-0ee7-4ce3-b41e-34a935f42532) |
-| Vertex Service Partners | Junior AI Engineer | Charlotte, NC |  |  |  | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009) |
 | 🔥 STR | Software Engineer | Woburn, MA |  | US clearance, US citizenship, No sponsorship | \$53–\$67/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4727235006) |
 | Further | Analytics Developer New Grad | Cleveland, OH |  | No sponsorship | \$31–\$33/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002) |
 | Further | Entry-Level AI/Data Engineer | Cleveland, OH |  | No sponsorship | \$31–\$33/hr | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932674002) |

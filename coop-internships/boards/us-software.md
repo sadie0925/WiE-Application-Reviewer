@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**990 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 17:42 ET
+**987 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 18:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -937,7 +937,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Ameren | Application Development Co-op | St. Louis, MO | Fall 2027 |  | \$21–\$30/hr | 2026-12-01 | [Apply](https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Application-Development-Co-Op_034623-1) |
 | Arkansas Blue Cross | Data Integration Developer Intern | Little Rock, AR | Summer 2027 |  | \$16–\$18/hr | 2026-12-01 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897) |
 | Bloomberg Industry Group | Engineer Intern - AI Enablement | Arlington County, Arlington, VA |  |  |  | 2026-12-01 | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846) |
-| First PREMIER Bank | Software Development Intern | Sioux Falls, SD |  |  |  | 2026-12-01 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1) |
 | General Dynamics Mission Systems | Engineer Intern | Scottsdale, AZ |  | US citizenship, No sponsorship | \$29.25/hr | 2026-12-01 | [Apply](https://careers-gdms.icims.com/jobs/84936/job?mobile=true&needsRedirect=false) |
 | General Dynamics Mission Systems | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC, Chantilly, VA (+2) |  | US clearance, US citizenship, No sponsorship | \$26.25–\$29.25/hr | 2026-12-01 | [Apply](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) |
 | Granite Construction | People Analytics Intern - Data Engineering | Watsonville, CA |  |  | \$25–\$30/hr | 2026-12-01 | [Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545) |
@@ -998,5 +997,3 @@ Software, data, and AI co-ops and internships in the United States.
 | BCM One | AI Automation Intern | Grand Rapids, MI, Alpharetta, GA (+2) |  | No sponsorship, US work auth |  | 2026-11-30 | [Apply](https://bcmone.bamboohr.com/careers/628/) |
 | 🔥 Toyota Research Institute | Robotics Intern - Mobile Manipulation | Los Altos, CA | Summer 2027 |  | \$45–\$70/hr | 2026-11-30 | [Apply](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply) |
 | Emergent Holdings | Patient Experience Intern | Detroit, MI | Summer 2027 |  | \$18–\$33/hr | 2026-11-30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
-| Ralliant | Software Engineer Intern | Beaverton, OR | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320) |
-| Ralliant | Software Platform Engineer Intern | Beaverton, OR | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) |
