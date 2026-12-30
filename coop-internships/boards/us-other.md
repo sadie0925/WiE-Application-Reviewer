@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**305 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 07:12 ET
+**306 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 07:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -37,6 +37,7 @@ Other co-ops and internships in the United States (not software).
 | Spectral AI | Hardware Engineering Intern | Dallas, TX |  |  |  | 2026-12-28 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6) |
 | Milwaukee Bucks | Business Strategy & Analytics Intern | Milwaukee, WI | Summer 2027 |  | \$15/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38) |
 | AriensCo | Product Management Intern | Brillion, WI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-27 | [Apply](https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353) |
+| Teledyne | College Intern - Technical | Woodridge, IL |  | US citizenship, US person, No sponsorship | \$22–\$30/hr | 2026-12-27 | [Apply](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433) |
 | HORIBA | Technical Intern | United States |  |  |  | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1) |
 | Advantest | Electrical Engineer Intern | San Jose, CA |  |  | \$37/hr | 2026-12-27 | [Apply](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700) |
 | Beech-Nut Nutrition Company | Category and Business Analytics Intern - Sales | Amsterdam, NY | Summer 2027 | No sponsorship, US work auth | \$16.50/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1) |
