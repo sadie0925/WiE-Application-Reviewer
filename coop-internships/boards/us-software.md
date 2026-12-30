@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**997 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 13:02 ET
+**996 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 13:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -421,7 +421,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Savannah River National Laboratory | Global Security Software Engineer ASPIRE Undergraduate Intern | Aiken, SC |  | US work auth |  | 2026-12-22 | [Apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
 | AccuWeather | Forecasting Intern | Wichita, KS | Summer 2027 |  |  | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509792) |
 | Phoenix Contact | Business Intelligence Intern | Harrisburg, PA | Summer 2027 |  |  | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) |
-| 🔥 Bosch Home Comfort | Software Engineer Intern - Agentic AI Platform | Sunnyvale, CA |  |  | \$36–\$70/hr | 2026-12-22 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
 | Village of Hoffman Estates | Spatial Technology Intern | Hoffman Estates, IL | Summer 2027 |  | \$18–\$20/hr | 2026-12-22 | [Apply](https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0) |
 | 🔥 Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://www.tesla.com/careers/search/job/293543) |
 | Rolls-Royce Motorcars | IT Innovation & Research Intern - Summer 2027 | Greenville, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors) |
