@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in Canada.
 
-**48 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 10:42 ET
+**49 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 11:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Achievers | Junior Software Engineer | Toronto, ON, Canada |  |  | CA\$41–CA\$51/hr | 2026-12-30 | [Apply](https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed/apply) |
 | IMP Group | IT Systems Developer/Analyst | Halifax Regional Municipality, NS, Canada |  | US person, Canadian citizen/PR |  | 2026-12-28 | [Apply](https://careers.impgroup.com/Aerospace/job/Halifax-IT-Systems-DeveloperAnalyst-Nova/607301017/?ats=successfactors) |
 | Identity Digital | Software Engineer 1 | Toronto, ON, Canada |  |  | CA\$36–CA\$46/hr | 2026-12-26 | [Apply](https://identitydigital.clearcompany.com/careers/jobs/e2007734-a12a-ac58-b89e-f705b0b20f1b/apply) |
 | 🔥 Deloitte | Engineering New Grad - EAI&D | Montreal, QC, Canada, Toronto, ON, Canada (+1) |  | Canada work auth | CA\$31–CA\$59/hr | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Toronto,-ON-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-1-ON-M5H-0A9/1455672200/?ats=successfactors) |
