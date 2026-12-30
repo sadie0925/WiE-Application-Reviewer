@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 07:42 ET
+**560 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 10:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Loop | AI Software Engineer New Grad | Chicago, IL |  | Citizen/PR only, Sponsors | \$72/hr | 2026-12-30 | [Apply](https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16) |
+| Westat | Full Stack AI Engineer - AWS | Bethesda, MD |  | No sponsorship, US work auth | \$34–\$45/hr | 2026-12-30 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891) |
 | IBM | Associate Data Engineer - AI & Analytics | Monroe, LA |  |  |  | 2026-12-29 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129114) |
 | 🔥 Ventura Foods | Associate AI Engineer | Irvine, CA |  |  | \$42–\$54/hr | 2026-12-29 | [Apply](https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors) |
 | Treatspace | Associate Full-Stack Product Engineer | Pittsburgh, PA |  |  |  | 2026-12-28 | [Apply](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) |

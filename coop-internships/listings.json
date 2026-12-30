@@ -1,5 +1,74 @@
 [
   {
+    "id": "9a14fd93-fd38-4aef-b16a-1ab877ceb461",
+    "company_name": "Loop",
+    "company_url": "https://simplify.jobs/c/Loop",
+    "title": "AI Software Engineer New Grad",
+    "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798644346,
+    "date_updated": 1798644451,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$72/hr",
+    "detail_auth": [
+      "Citizen/PR only"
+    ],
+    "detail_h1b": true,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "7cf54d94-bbed-4254-8ad2-096b48f03d5c",
+    "company_name": "Westat",
+    "company_url": "https://simplify.jobs/c/Westat",
+    "title": "Full Stack AI Engineer - AWS",
+    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891",
+    "locations": [
+      "Bethesda, MD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798643957,
+    "date_updated": 1798644061,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$34–$45/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "837e82aa-937b-4c69-b939-eac8bf2ab8de",
     "company_name": "DC Water",
     "company_url": "https://simplify.jobs/c/DC-Water",
