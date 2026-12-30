@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**306 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 18:32 ET
+**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Brooks Running | Footwear Product Line Management Intern | Seattle, WA | Summer 2027 |  | \$27/hr | 2026-12-30 | [Apply](https://careers.brooksrunning.com/us/en/job/P-100094) |
+| Kinetic Vision | Hardware Embedded Co-op | Cincinnati, OH | Summer 2027 |  |  | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321199122_1&requisitionId=9201321199122_1) |
 | Teradyne | Design and Verification Engineer Co-op | North Reading, MA | Winter/Spring 2027 | No sponsorship | \$25.50–\$47/hr | 2026-12-30 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461920800/?ats=successfactors) |
 | SIG SAUER | Electrical Engineering Intern | Exeter, NH | Summer 2027 |  |  | 2026-12-30 | [Apply](https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=a87bc100-66eb-4a87-9d66-888ca67c0ab1) |
 | Muon Space | Product Management Intern - Information Systems | San Jose, CA | Summer 2027 | US citizenship, US person, No sponsorship | \$40–\$50/hr | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) |
@@ -315,4 +317,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Anduril | Optical Engineer Intern | Waltham, MA, Boulder, CO | Summer 2027 | US person, No sponsorship, US work auth | \$28–\$45/hr | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
 | Lennox International | Product Management Intern | Richardson, TX |  |  | \$22.50–\$25/hr | 2026-11-30 | [Apply](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) |
 | Veradigm | Product Management Intern | Raleigh, NC | Winter/Spring 2027 | No sponsorship, US work auth, Canada work auth |  | 2026-11-30 | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) |
-| Washington Nationals | Major League Operations Intern | Washington, DC | Summer 2027 | US work auth | \$18.40/hr | 2026-11-30 | [Apply](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72) |

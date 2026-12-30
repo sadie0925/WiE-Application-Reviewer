@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**555 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 18:32 ET
+**559 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,11 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| MITRE | Associate Cloud Developer | McLean, VA |  | US clearance | \$38–\$48/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117424) |
+| 🔥 MITRE | Associate Software Engineer | McLean, VA, Bedford, MA |  | US clearance, US citizenship, No sponsorship | \$38–\$57/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R118031) |
+| 🔥 MITRE | Modeling and Simulation Engineer - Associate | McLean, VA |  | US clearance, US citizenship, No sponsorship | \$41–\$52/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R118190) |
+| 🔥 MITRE | Associate Embedded Software Engineer | Bedford, MA |  | US clearance, US citizenship, No sponsorship | \$43–\$54/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117606) |
+| 🔥 MITRE | Associate Generative AI Engineer | McLean, VA, Bedford, MA |  | US clearance, US citizenship, No sponsorship | \$47–\$59/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117797) |
 | 🔥 Loop | AI Software Engineer New Grad | Chicago, IL |  | Citizen/PR only, Sponsors | \$72/hr | 2026-12-30 | [Apply](https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16) |
 | Westat | Full Stack AI Engineer - AWS | Bethesda, MD |  | No sponsorship, US work auth | \$34–\$45/hr | 2026-12-30 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891) |
 | Q2 | Software Engineer | Austin, TX, Lincoln, NE |  | No sponsorship, US work auth |  | 2026-12-29 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280) |
@@ -312,7 +317,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Salesforce | AI Builder New Grad - Emerging Talent | Chicago, IL | Summer 2027 |  | \$49/hr | 2026-12-08 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378) |
 | 🔥 Salesforce | AI Builder New Grad - Emerging Talent | Chicago, IL | Summer 2027 |  | \$49/hr | 2026-12-08 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1) |
 | 🔥 Microsoft | Software Engineer | Annapolis Junction, MD, Redmond, WA (+1) |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-12-08 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113820) |
-| 🔥 Rocket Lab Corporation | Flight Software Engineer 1 | Littleton, CO |  | US clearance, US citizenship, No sponsorship | \$39–\$54/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7785980003) |
 | Pathward | Software Engineer 1 | Remote in USA |  |  | \$29–\$48/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/pathward/jobs/6275418004) |
 | 🔥 FanDuel | Software Engineer | Atlanta, GA |  |  | \$56–\$70/hr | 2026-12-08 | [Apply](https://boards.greenhouse.io/embed/job_app?token=8430228) |
 | 🔥 GRVTY | Junior Software Engineer | Sterling, VA, Denver, CO |  | US clearance, No sponsorship | \$55–\$75/hr | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4540894009) |

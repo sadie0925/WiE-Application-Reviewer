@@ -1,5 +1,1062 @@
 [
   {
+    "id": "17193f64-85ce-4d8f-adb7-ade127070c87",
+    "company_name": "Univera Healthcare",
+    "company_url": "https://simplify.jobs/c/Univera-Healthcare",
+    "title": "College Intern - AI Engineering",
+    "url": "https://careers.univerahealthcare.com/us/en/job/JR104463",
+    "locations": [
+      "Rochester, NY",
+      "De Witt, NY",
+      "Utica, NY",
+      "Albany, NY",
+      "Binghamton, NY",
+      "Buffalo, NY"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798673138,
+    "date_updated": 1798673221,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18–$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
+    "id": "0455bf2e-b9b2-4666-948b-9735fcd88d35",
+    "company_name": "Brooks Running",
+    "company_url": "https://simplify.jobs/c/Brooks-Running",
+    "title": "AI & Data Innovation Intern",
+    "url": "https://careers.brooksrunning.com/us/en/job/P-100099",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672979,
+    "date_updated": 1798673041,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$31/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "abcb9657-9e7e-4ff4-9f6c-9d1ad83bc45f",
+    "company_name": "Brooks Running",
+    "company_url": "https://simplify.jobs/c/Brooks-Running",
+    "title": "Footwear Product Line Management Intern",
+    "url": "https://careers.brooksrunning.com/us/en/job/P-100094",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672978,
+    "date_updated": 1798673041,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$27/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "1a20849d-4268-4a26-a6be-7d3093289f38",
+    "company_name": "Brooks Running",
+    "company_url": "https://simplify.jobs/c/Brooks-Running",
+    "title": "Run Research Data Science Intern",
+    "url": "https://careers.brooksrunning.com/us/en/job/P-100095",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672978,
+    "date_updated": 1798673041,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$31/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "f79a96ee-19f6-4376-b231-9f5b5115d446",
+    "company_name": "CAPITAL Services",
+    "company_url": "https://simplify.jobs/c/CAPITAL-Services",
+    "title": "Data Scientist Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89",
+    "locations": [
+      "Sioux Falls, SD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672872,
+    "date_updated": 1798673050,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "01aec8d7-abfb-455f-9cc3-b72b573009cd",
+    "company_name": "CAPITAL Services",
+    "company_url": "https://simplify.jobs/c/CAPITAL-Services",
+    "title": "Software Development Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201943634243_28&requisitionId=9201943634243_28",
+    "locations": [
+      "Sioux Falls, SD"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672872,
+    "date_updated": 1798673048,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "894006df-3055-41aa-8e5c-6758a4437462",
+    "company_name": "Kinetic Vision",
+    "company_url": "https://simplify.jobs/c/Kinetic-Vision",
+    "title": "Engineering Applications Development Co-op",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672796,
+    "date_updated": 1798672918,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "98a4b8f3-6b27-48fe-b9a3-6b44ed2aac73",
+    "company_name": "Kinetic Vision",
+    "company_url": "https://simplify.jobs/c/Kinetic-Vision",
+    "title": "Hardware Embedded Co-op",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321199122_1&requisitionId=9201321199122_1",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672796,
+    "date_updated": 1798672918,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Engineering",
+      "Board & Electronics Design"
+    ]
+  },
+  {
+    "id": "2c3cf9d1-3b56-4cf6-8045-5683873375d1",
+    "company_name": "Kinetic Vision",
+    "company_url": "https://simplify.jobs/c/Kinetic-Vision",
+    "title": "Interactive Applications Development Co-op",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672796,
+    "date_updated": 1798672920,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Game Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "93cdaf7f-b8e8-4c02-94b0-9e6748e51738",
+    "company_name": "Kinetic Vision",
+    "company_url": "https://simplify.jobs/c/Kinetic-Vision",
+    "title": "Web and Cloud Co-op",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672796,
+    "date_updated": 1798672921,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "fb058243-2798-4af2-a917-dfa88aa7a821",
+    "company_name": "Kinetic Vision",
+    "company_url": "https://simplify.jobs/c/Kinetic-Vision",
+    "title": "Firmware Embedded Co-op",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201418758664_305&requisitionId=9201418758664_305",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672795,
+    "date_updated": 1798672918,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "581a3036-142b-434c-8421-16e9bfc5f95c",
+    "company_name": "Kinetic Vision",
+    "company_url": "https://simplify.jobs/c/Kinetic-Vision",
+    "title": "Machine Learning and Data Engineering Co-op",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672795,
+    "date_updated": 1798672918,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "8a9c420a-dbfe-45f1-80ed-569791ba5bf2",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "Associate Cloud Developer",
+    "url": "https://careers.mitre.org/us/en/job/R117424",
+    "locations": [
+      "McLean, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672723,
+    "date_updated": 1798672861,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$48/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "65717b45-7c8b-4976-be24-ae70ec462779",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "Data Science Intern",
+    "url": "https://careers.mitre.org/us/en/job/R118209",
+    "locations": [
+      "McLean, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672722,
+    "date_updated": 1798672861,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.36–$27.88/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "8d44eb00-8cdc-47c1-8172-71206ff52b10",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "Autonomous Systems Intern",
+    "url": "https://careers.mitre.org/us/en/job/R117720",
+    "locations": [
+      "McLean, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672721,
+    "date_updated": 1798672861,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.36–$27.88/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Robotics & Autonomous Systems",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "20288627-8272-4a06-bd69-5b2e1ef65722",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "Associate Software Engineer",
+    "url": "https://careers.mitre.org/us/en/job/R118031",
+    "locations": [
+      "McLean, VA",
+      "Bedford, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672720,
+    "date_updated": 1798672861,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$57/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "4eeaec9b-6e67-4acc-b88e-75aedf35ad8d",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "Modeling and Simulation Engineer - Associate",
+    "url": "https://careers.mitre.org/us/en/job/R118190",
+    "locations": [
+      "McLean, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672720,
+    "date_updated": 1798672861,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$41–$52/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Game Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "3517b097-97f1-40bc-a2e0-656dae0cf036",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "AI Engineer Intern",
+    "url": "https://careers.mitre.org/us/en/job/R117620",
+    "locations": [
+      "McLean, VA",
+      "Bedford, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672718,
+    "date_updated": 1798672883,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.36–$27.88/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Research",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "44f23c4b-9353-4710-9f44-d3de8efa8046",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "Associate Embedded Software Engineer",
+    "url": "https://careers.mitre.org/us/en/job/R117606",
+    "locations": [
+      "Bedford, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672717,
+    "date_updated": 1798672861,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$43–$54/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "6a9c543f-25ba-4584-b576-e3b71e9c2a8a",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "AI Solutions Architect Intern",
+    "url": "https://careers.mitre.org/us/en/job/R117733",
+    "locations": [
+      "McLean, VA",
+      "Bedford, MA",
+      "San Diego, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672715,
+    "date_updated": 1798672861,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.36–$27.88/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "31d5bea8-3e17-4532-882c-fdfe8bdc6018",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "Associate Generative AI Engineer",
+    "url": "https://careers.mitre.org/us/en/job/R117797",
+    "locations": [
+      "McLean, VA",
+      "Bedford, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672715,
+    "date_updated": 1798672861,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$47–$59/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
+    "id": "2c1aaae6-7545-4cc6-9e1b-ec9cee321841",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "Data Science Intern",
+    "url": "https://careers.mitre.org/us/en/job/R117632",
+    "locations": [
+      "McLean, VA",
+      "Bedford, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672715,
+    "date_updated": 1798672861,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.36–$27.88/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "6323d7e3-7115-4f27-aa23-483404da8ece",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "Generative and Agentic AI Intern",
+    "url": "https://careers.mitre.org/us/en/job/R117796",
+    "locations": [
+      "McLean, VA",
+      "Bedford, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672715,
+    "date_updated": 1798672895,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.36–$27.88/hr",
+    "detail_auth": [
+      "US clearance"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
+    "id": "96743149-9e4d-4da4-b1c5-430482a89279",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "Data Science and Engineering Intern",
+    "url": "https://careers.mitre.org/us/en/job/R117661",
+    "locations": [
+      "McLean, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672714,
+    "date_updated": 1798672861,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22.36–$33.41/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "a94cd774-a1ef-438b-abc0-a0155457c347",
+    "company_name": "MITRE",
+    "company_url": "https://simplify.jobs/c/MITRE",
+    "title": "Trustworthy AI Intern",
+    "url": "https://careers.mitre.org/us/en/job/R117833",
+    "locations": [
+      "McLean, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672714,
+    "date_updated": 1798672861,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$24.52–$30.77/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "1236f25c-0ee5-4b73-a6fc-70907fc33333",
+    "company_name": "Genmab",
+    "company_url": "https://simplify.jobs/c/Genmab",
+    "title": "Data Engineer and Analyst Intern - Databricks",
+    "url": "https://careers.genmab.com/global/en/job/R18979",
+    "locations": [
+      "Princeton, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672449,
+    "date_updated": 1798672501,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "f5473b6e-8945-4a40-95e8-806380cd1ed8",
+    "company_name": "Genmab",
+    "company_url": "https://simplify.jobs/c/Genmab",
+    "title": "Clinical Biomarker Data Analytics Intern",
+    "url": "https://careers.genmab.com/global/en/job/R19035",
+    "locations": [
+      "Princeton, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672447,
+    "date_updated": 1798672501,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "fcce3234-0f40-450a-9fc1-d2295c6bd71a",
+    "company_name": "Genmab",
+    "company_url": "https://simplify.jobs/c/Genmab",
+    "title": "US Market Data & Technology Intern",
+    "url": "https://careers.genmab.com/global/en/job/R18523",
+    "locations": [
+      "Princeton, NJ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798672445,
+    "date_updated": 1798672501,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
+    "id": "b8f005da-555e-4f44-ad40-f507db5e90c5",
+    "company_name": "Colorfuel",
+    "company_url": "https://simplify.jobs/c/Colorfuel",
+    "title": "Software Developer Intern",
+    "url": "https://colorfuel.bamboohr.com/careers/59/",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798671944,
+    "date_updated": 1798671962,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$22–$28/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Mobile Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "d60a55b3-d538-4f21-8cad-dc56bdae43bf",
+    "company_name": "UVA Health",
+    "company_url": "https://simplify.jobs/c/UVA-Health",
+    "title": "Undergraduate / Graduate Research Assistant Intern - VR/AR Developer",
+    "url": "https://careers.uvahealth.org/us/en/job/R0089451",
+    "locations": [
+      "Charlottesville, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798671909,
+    "date_updated": 1798672131,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$18–$25/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Game Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "e6df1a31-adcb-4062-82ce-0050eaad9e04",
     "company_name": "Teradyne",
     "company_url": "https://simplify.jobs/c/Teradyne",
@@ -57205,40 +58262,6 @@
     ]
   },
   {
-    "id": "80088410-af92-4bfe-b13f-8aa47db2cf8e",
-    "company_name": "Rocket Lab Corporation",
-    "company_url": "https://simplify.jobs/c/Rocket-Lab-USA",
-    "title": "Flight Software Engineer 1",
-    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7785980003",
-    "locations": [
-      "Littleton, CO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796759199,
-    "date_updated": 1796772835,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$39–$54/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Embedded Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "047a78e5-b88c-4c90-8614-dd43ab6e23f6",
     "company_name": "Pathward",
     "company_url": "https://simplify.jobs/c/Pathward",
@@ -68974,44 +69997,6 @@
     "functions": [
       "Full-Stack Engineering",
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "89b632ca-025b-4c90-b519-c1352a3b37ca",
-    "company_name": "Washington Nationals",
-    "company_url": "https://simplify.jobs/c/Washington-Nationals",
-    "title": "Major League Operations Intern",
-    "url": "https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72",
-    "locations": [
-      "Washington, DC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796081900,
-    "date_updated": 1796081988,
-    "category": "Quant",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$18.40/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Quantitative Finance"
     ]
   },
   {

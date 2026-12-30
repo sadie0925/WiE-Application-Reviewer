@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**983 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 18:32 ET
+**1006 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,29 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Univera Healthcare | College Intern - AI Engineering | Rochester, NY, De Witt, NY (+4) | Winter/Spring 2027 |  | \$18–\$20/hr | 2026-12-30 | [Apply](https://careers.univerahealthcare.com/us/en/job/JR104463) |
+| Brooks Running | AI & Data Innovation Intern | Seattle, WA | Summer 2027 |  | \$31/hr | 2026-12-30 | [Apply](https://careers.brooksrunning.com/us/en/job/P-100099) |
+| Brooks Running | Run Research Data Science Intern | Seattle, WA | Summer 2027 |  | \$31/hr | 2026-12-30 | [Apply](https://careers.brooksrunning.com/us/en/job/P-100095) |
+| CAPITAL Services | Data Scientist Intern | Sioux Falls, SD | Summer 2027 | US work auth |  | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89) |
+| CAPITAL Services | Software Development Intern | Sioux Falls, SD | Summer 2027 |  |  | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201943634243_28&requisitionId=9201943634243_28) |
+| Kinetic Vision | Engineering Applications Development Co-op | Cincinnati, OH | Summer 2027 |  |  | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1) |
+| Kinetic Vision | Interactive Applications Development Co-op | Cincinnati, OH | Summer 2027 |  |  | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1) |
+| Kinetic Vision | Web and Cloud Co-op | Cincinnati, OH | Summer 2027 |  |  | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1) |
+| Kinetic Vision | Firmware Embedded Co-op | Cincinnati, OH | Summer 2027 |  |  | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201418758664_305&requisitionId=9201418758664_305) |
+| Kinetic Vision | Machine Learning and Data Engineering Co-op | Cincinnati, OH | Summer 2027 |  |  | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1) |
+| MITRE | Data Science Intern | McLean, VA |  | US clearance, US citizenship, No sponsorship | \$22.36–\$27.88/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R118209) |
+| MITRE | Autonomous Systems Intern | McLean, VA |  |  | \$22.36–\$27.88/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117720) |
+| MITRE | AI Engineer Intern | McLean, VA, Bedford, MA |  |  | \$22.36–\$27.88/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117620) |
+| MITRE | AI Solutions Architect Intern | McLean, VA, Bedford, MA (+1) |  | US clearance, US citizenship, No sponsorship | \$22.36–\$27.88/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117733) |
+| MITRE | Data Science Intern | McLean, VA, Bedford, MA |  | US clearance, US citizenship, No sponsorship | \$22.36–\$27.88/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117632) |
+| MITRE | Generative and Agentic AI Intern | McLean, VA, Bedford, MA |  | US clearance | \$22.36–\$27.88/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117796) |
+| MITRE | Data Science and Engineering Intern | McLean, VA |  | US clearance, US citizenship, No sponsorship | \$22.36–\$33.41/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117661) |
+| MITRE | Trustworthy AI Intern | McLean, VA |  |  | \$24.52–\$30.77/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117833) |
+| Genmab | Data Engineer and Analyst Intern - Databricks | Princeton, NJ | Summer 2027 | No sponsorship |  | 2026-12-30 | [Apply](https://careers.genmab.com/global/en/job/R18979) |
+| Genmab | Clinical Biomarker Data Analytics Intern | Princeton, NJ | Summer 2027 | No sponsorship |  | 2026-12-30 | [Apply](https://careers.genmab.com/global/en/job/R19035) |
+| Genmab | US Market Data & Technology Intern | Princeton, NJ | Summer 2027 | No sponsorship |  | 2026-12-30 | [Apply](https://careers.genmab.com/global/en/job/R18523) |
+| Colorfuel | Software Developer Intern | Minneapolis, MN |  |  | \$22–\$28/hr | 2026-12-30 | [Apply](https://colorfuel.bamboohr.com/careers/59/) |
+| UVA Health | Undergraduate / Graduate Research Assistant Intern - VR/AR Developer | Charlottesville, VA |  |  | \$18–\$25/hr | 2026-12-30 | [Apply](https://careers.uvahealth.org/us/en/job/R0089451) |
 | Rocket Lab Corporation | Information Systems Intern | Albuquerque, NM | Summer 2027 | US citizenship, US person |  | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) |
 | 🔥 Astera Labs | MRP Data Analyst Intern | San Jose, CA |  |  | \$35–\$55/hr | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
 | Green Bay Packaging | Data Analytics Intern | Green Bay, WI | Summer 2027 |  |  | 2026-12-30 | [Apply](https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5) |
