@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**987 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 18:12 ET
+**985 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 18:22 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -995,5 +995,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Solidigm | AI Software Engineer Intern | San Jose, CA |  |  | \$32/hr | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164417609) |
 | Honeywell | Software Engineer Intern | Des Moines, IA | Summer 2027 | US citizenship, No sponsorship | \$20–\$45/hr | 2026-11-30 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336) |
 | BCM One | AI Automation Intern | Grand Rapids, MI, Alpharetta, GA (+2) |  | No sponsorship, US work auth |  | 2026-11-30 | [Apply](https://bcmone.bamboohr.com/careers/628/) |
-| 🔥 Toyota Research Institute | Robotics Intern - Mobile Manipulation | Los Altos, CA | Summer 2027 |  | \$45–\$70/hr | 2026-11-30 | [Apply](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply) |
-| Emergent Holdings | Patient Experience Intern | Detroit, MI | Summer 2027 |  | \$18–\$33/hr | 2026-11-30 | [Apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
