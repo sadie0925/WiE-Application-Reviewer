@@ -24522,34 +24522,6 @@
     ]
   },
   {
-    "id": "42a06841-fb86-40b0-8e14-39d18fd989ca",
-    "company_name": "Gainwell Technologies",
-    "company_url": "https://simplify.jobs/c/Gainwell-Technologies",
-    "title": "Associate Software Developer",
-    "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors",
-    "locations": [
-      "Remote in USA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798140599,
-    "date_updated": 1798140601,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$22–$32/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "9bb6de6a-b21e-4db2-bf00-bf515d122b99",
     "company_name": "Derex Technologies",
     "company_url": "https://simplify.jobs/c/Derex-Technologies",
@@ -64505,39 +64477,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "4b07c92d-573c-4050-93ff-af4e2063ce2e",
-    "company_name": "JSL Technologies",
-    "company_url": "https://simplify.jobs/c/JSLTechnologies",
-    "title": "Entry Level Software Engineer",
-    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4548662",
-    "locations": [
-      "Port Hueneme, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796252092,
-    "date_updated": 1797895622,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$35–$43/hr",
-    "detail_auth": [
-      "US work auth",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
       "Software Engineering"
     ]
   },
