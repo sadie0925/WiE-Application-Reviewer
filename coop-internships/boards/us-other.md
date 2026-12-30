@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**305 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 19:42 ET
+**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-29 21:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -20,6 +20,8 @@ Other co-ops and internships in the United States (not software).
 | Parsons | Electro-Optical Systems / Computer Vision Intern | Westminster, CO | Summer 2027 | US clearance | \$22.93–\$40.14/hr | 2026-12-28 | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936) |
 | 🔥 Salesforce | Product Management Intern - Enterprise Security | Seattle, WA, Bellevue, WA | Summer 2027 |  | \$43–\$52/hr | 2026-12-28 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) |
 | 🔥 Salesforce | Product Management Intern - Enterprise Security | Seattle, WA, Bellevue, WA | Summer 2027 |  | \$43–\$52/hr | 2026-12-28 | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2) |
+| TSC | Computer Engineer Intern | Plymouth, MA | Winter/Spring 2027 | US clearance, US citizenship, No sponsorship |  | 2026-12-28 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) |
+| TSC | Hardware Engineering Spring Intern | Plymouth, MA | Winter/Spring | US clearance, US citizenship, No sponsorship |  | 2026-12-28 | [Apply](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2) |
 | AMETEK | Integrated Production Services Design Intern | Pasadena, CA |  |  |  | 2026-12-28 | [Apply](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1461499500/?ats=successfactors) |
 | 🔥 Murata Americas | RFIC Design Intern | San Diego, CA | Fall 2026 |  | \$32.20–\$58.32/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1433722100/?ats=successfactors) |
 | 🔥 Murata Americas | Analog Design Intern | San Diego, CA | Winter/Spring 2027 |  | \$32.20–\$58.32/hr | 2026-12-28 | [Apply](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) |
