@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**998 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 11:42 ET
+**997 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 13:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -1007,4 +1007,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Keysight Technologies | Signal Monitoring & Signal Intelligence Intern | Santa Rosa, CA |  | US citizenship, US person, No sponsorship | \$38.31–\$41.25/hr | 2026-11-30 | [Apply](https://jobs.keysight.com/jobs/59379?icims=1&lang=en-us) |
 | PatientPoint | Data Governance Engineer Intern | Cincinnati, OH |  |  |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) |
 | Aptima | AI Engineer Intern | Woburn, MA | Summer 2027 | US clearance | \$25–\$27/hr | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571) |
-| 🔥 Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007) |
