@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**305 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 14:42 ET
+**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| SIG SAUER | Electrical Engineering Intern | Exeter, NH | Summer 2027 |  |  | 2026-12-30 | [Apply](https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=a87bc100-66eb-4a87-9d66-888ca67c0ab1) |
+| Muon Space | Product Management Intern - Information Systems | San Jose, CA | Summer 2027 | US citizenship, US person, No sponsorship | \$40–\$50/hr | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) |
 | DC Water | Summer Intern - Operations Asset Management | Washington, DC | Summer |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) |
 | Just Born | Innovation Intern - Summer 2027 | Bethlehem, PA | Summer 2027 |  |  | 2026-12-29 | [Apply](https://justborn.csod.com/ux/ats/careersite/1/requisition/373/application?c=justborn) |
 | Progress Rail | Product Management Intern - Student Support | La Grange, IL |  |  | \$22.16–\$36.90/hr | 2026-12-28 | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) |

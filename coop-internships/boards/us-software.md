@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**991 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 14:42 ET
+**994 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -11,6 +11,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | Rocket Lab Corporation | Information Systems Intern | Albuquerque, NM | Summer 2027 | US citizenship, US person |  | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) |
+| 🔥 Astera Labs | MRP Data Analyst Intern | San Jose, CA |  |  | \$35–\$55/hr | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
 | Green Bay Packaging | Data Analytics Intern | Green Bay, WI | Summer 2027 |  |  | 2026-12-30 | [Apply](https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5) |
 | DC Water | GIS Intern - GIS | Washington, DC | Summer 2027 |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) |
 | DC Water | Summer Intern Project Management Information Systems Analyst | Washington, DC | Summer |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) |
@@ -25,6 +26,9 @@ Software, data, and AI co-ops and internships in the United States.
 | DC Water | Water Infrastructure Intern | Washington, DC | Summer 2027 |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406) |
 | DC Water | Water Infrastructure Intern | Washington, DC | Summer 2027 |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404) |
 | ENGIE | Utility Performance Engineer Intern | Iowa City, IA | Winter/Spring 2027 | No sponsorship | \$22.50–\$32/hr | 2026-12-29 | [Apply](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) |
+| Haemonetics | Service Org Analytics Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$21.15–\$35.95/hr | 2026-12-29 | [Apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354) |
+| Haemonetics | Software Development Intern - R&D | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$21.15–\$35.95/hr | 2026-12-29 | [Apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359) |
+| United Airlines | Digital Technology Intern | Houston, TX, Chicago, IL | Summer 2027 | US citizenship, US person, No sponsorship | \$30/hr | 2026-12-29 | [Apply](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602) |
 | L3Harris Technologies | Software Engineering Intern | Lynchburg, VA |  |  | \$24.50–\$46.50/hr | 2026-12-29 | [Apply](https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors) |
 | Qualitest | Enablement/Center of Excellence Intern | Remote in USA |  |  | \$25/hr | 2026-12-29 | [Apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors) |
 | Qualitest | Enablement Intern - AI Center of Excellence | Remote in USA |  |  | \$25/hr | 2026-12-29 | [Apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors) |
@@ -188,7 +192,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Mitsubishi Electric Research Laboratories | Radar/Sensor Reasoning Models Intern | Cambridge, MA | Summer 2027 | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply) |
 | Mitsubishi Electric Research Laboratories | Embodied Multi-Agent Cooperation Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/ecf84154-27c2-5e85-2619-24ac7a5093db/apply) |
 | Mitsubishi Electric Research Laboratories | Multimodal Tracking and Imaging Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/1cf7cd2d-0b32-d0a1-3965-55aeeef98905/apply) |
-| Farm Bureau Financial Services | Information Technology Intern | West Des Moines, IA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs) |
 | Farm Bureau Financial Services | Information Technology Intern - Data Management | West Des Moines, IA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://fbfs.csod.com/ux/ats/careersite/1/requisition/6827/application?c=fbfs) |
 | Edible Brands | Data Analytics Intern | Sandy Springs, GA | Summer 2027 |  |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60) |
 | Edible Brands | Software Engineer Intern | Sandy Springs, GA | Summer 2027 |  |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66) |

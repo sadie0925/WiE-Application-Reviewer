@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**557 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 14:42 ET
+**557 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -12,6 +12,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | 🔥 Loop | AI Software Engineer New Grad | Chicago, IL |  | Citizen/PR only, Sponsors | \$72/hr | 2026-12-30 | [Apply](https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16) |
 | Westat | Full Stack AI Engineer - AWS | Bethesda, MD |  | No sponsorship, US work auth | \$34–\$45/hr | 2026-12-30 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891) |
+| Q2 | Software Engineer | Austin, TX, Lincoln, NE |  | No sponsorship, US work auth |  | 2026-12-29 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280) |
 | 🔥 The Jackson Laboratory | Associate Scientific Software Engineer | Bar Harbor, ME, Farmington, CT |  |  | \$36–\$60/hr | 2026-12-29 | [Apply](https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495) |
 | Treatspace | Associate Full-Stack Product Engineer | Pittsburgh, PA |  |  |  | 2026-12-28 | [Apply](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) |
 | Infosys | Generative AI Engineer | Houston, TX, Dallas, TX (+3) |  | US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350) |
@@ -186,7 +187,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Johnson Controls | Nextgen Software Engineer | Milwaukee, WI, Westford, MA |  | No sponsorship, US work auth | \$38/hr | 2026-12-17 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273) |
 | 🔥 Procter & Gamble | Data Engineer | Cincinnati, OH |  | No sponsorship, US work auth | \$44–\$59/hr | 2026-12-17 | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031) |
 | Q2 | Software Engineer | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13193) |
-| 🔥 Rush University System for Health | Forward Deployed Engineer - AI & Healthcare Technology | Chicago, IL |  |  | \$42–\$70/hr | 2026-12-17 | [Apply](https://rush.wd501.myworkdayjobs.com/JoinRush/job/Chicago-Triangle-Office-Building-TOB/Forward-Deployed-Engineer_27108-1) |
 | The Home Depot | Data Engineer 2 | Atlanta, GA |  | US work auth |  | 2026-12-17 | [Apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/PENNANT-PARK-ATLANTA---9141/Data-Engineer-II_Req201437) |
 | Trafigura | Associate Forward Deployed Engineer | Houston, TX |  |  |  | 2026-12-17 | [Apply](https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223) |
 | 🔥 Amazon | Software Development Engineer - SoC HAL | Cupertino, CA |  |  | \$71/hr | 2026-12-17 | [Apply](https://amazon.jobs/en/jobs/10613807/software-development-engineer-soc-hal) |
