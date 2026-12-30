@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**994 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 16:02 ET
+**993 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 16:22 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -1003,4 +1003,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Ralliant | Software Platform Engineer Intern | Beaverton, OR | Summer 2027 | US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) |
 | Keysight Technologies | Applied AI Intern - RAG & Agents | Santa Rosa, CA |  | US citizenship, US person, No sponsorship | \$27.93–\$37.86/hr | 2026-11-30 | [Apply](https://jobs.keysight.com/jobs/58554?icims=1&lang=en-us) |
 | Keysight Technologies | Signal Monitoring & Signal Intelligence Intern | Santa Rosa, CA |  | US citizenship, US person, No sponsorship | \$38.31–\$41.25/hr | 2026-11-30 | [Apply](https://jobs.keysight.com/jobs/59379?icims=1&lang=en-us) |
-| PatientPoint | Data Governance Engineer Intern | Cincinnati, OH |  |  |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) |
