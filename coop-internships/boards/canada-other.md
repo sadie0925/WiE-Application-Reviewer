@@ -2,7 +2,7 @@
 
 Other co-ops and internships in Canada (not software).
 
-**37 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 11:12 ET
+**38 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 11:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in Canada (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Bank of Montreal | Business Analyst Co-op Intern - Data and Change Management | Toronto, ON, Canada | Summer 2027 |  | CA\$22–CA\$48/hr | 2026-12-29 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1) |
 | OMERS | Investment Data Operations Analyst Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$21.56–CA\$27.19/hr | 2026-12-28 | [Apply](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649) |
 | 🔥 Bank of Montreal | Business Analyst Co-op Intern - Summer 2027, 4 Months | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-12-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1) |
 | 🔥 Bank of Montreal | Business Analyst Co-op Intern - Summer 2027, 4 Months | Toronto, ON, Canada | Summer 2027 |  | CA\$27–CA\$58/hr | 2026-12-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168) |
