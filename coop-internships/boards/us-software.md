@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**987 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 10:12 ET
+**987 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 10:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Shamrock Trading | Analytics Engineer Intern | Overland Park, KS | Summer 2027 |  |  | 2026-12-31 | [Apply](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) |
 | 🔥 Nuro | Embedded Software Engineer Intern | Mountain View, CA | Summer 2027 |  | \$66.35–\$80.77/hr | 2026-12-30 | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) |
 | The Church of Jesus Christ of Latter-day Saints | Data Analytics Intern - Meetinghouse Facilities | Salt Lake City, UT |  |  |  | 2026-12-30 | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728) |
 | The Church of Jesus Christ of Latter-day Saints | Data Scientist Intern | Salt Lake City, UT |  |  |  | 2026-12-30 | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723) |
@@ -647,7 +648,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Airbus | Data Analyst Intern - Support & Services | Grand Prairie, TX | Winter/Spring 2027 | US citizenship, US person |  | 2026-12-15 | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376) |
 | Alexion | Statistical Programming Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$39–\$41/hr | 2026-12-15 | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
 | ASML | E-Beam Inspection Algorithm Intern | San Jose, CA |  | US work auth |  | 2026-12-15 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---E-Beam-Inspection-Algorithm_J-00360937) |
-| ASML | Engineering Intern - Data Science & Computer Vision | San Diego, CA |  | No sponsorship, US work auth |  | 2026-12-15 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796) |
 | 🔥 Collaborative Robotics | AI Research Engineer Intern | Seattle, WA | Summer 2027 | No sponsorship, US work auth | \$50–\$55/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) |
 | Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | US work auth | \$35–\$40/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true) |
 | Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | No sponsorship, US work auth | \$20–\$25/hr | 2026-12-15 | [Apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true) |
