@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**987 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 10:42 ET
+**986 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 10:52 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -996,4 +996,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Formlabs | Business Systems Engineer Intern | Somerville, MA | Summer 2027 |  | \$34–\$46/hr | 2026-12-01 | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) |
 | 🔥 Moloco | Machine Learning Engineer Intern | Seattle, WA, Menlo Park, CA | Summer 2027 |  | \$54–\$82/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
 | 🔥 Moloco | Software Engineer Intern | Seattle, WA, Menlo Park, CA | Summer 2027 |  | \$47–\$77/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
-| SharkNinja | Applied AI and Analytics Intern | Miami, FL, Needham, MA | Summer 2027 |  | \$27–\$34/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) |
