@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 06:42 ET
+**557 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 07:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -21,7 +21,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Agiliti | Associate Software Engineer | Eden Prairie, MN |  |  | \$34–\$55/hr | 2026-12-29 | [Apply](https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226) |
 | Q2 | Software Engineer | Austin, TX, Lincoln, NE |  | No sponsorship, US work auth |  | 2026-12-29 | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-13280) |
 | 🔥 The Jackson Laboratory | Associate Scientific Software Engineer | Bar Harbor, ME, Farmington, CT |  |  | \$36–\$60/hr | 2026-12-29 | [Apply](https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495) |
-| 🔥 Visa | Software Engineer | Bellevue, WA |  |  | \$44–\$68/hr | 2026-12-29 | [Apply](https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2) |
 | Treatspace | Associate Full-Stack Product Engineer | Pittsburgh, PA |  |  |  | 2026-12-28 | [Apply](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) |
 | Infosys | Generative AI Engineer | Houston, TX, Dallas, TX (+3) |  | US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350) |
 | 🔥 Infosys | Java Fullstack Developer | Richardson, TX |  | No sponsorship, US work auth | \$37–\$57/hr | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255403) |
