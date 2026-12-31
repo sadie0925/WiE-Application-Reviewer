@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**1000 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 02:42 ET
+**999 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 03:03 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -1009,4 +1009,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Microsoft | UX Engineer Intern | Redmond, WA | Summer 2027 |  | \$32.83–\$70.67/hr | 2026-12-01 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557078228) |
 | Interactive Brokers | Web Applications Intern | Greenwich, CT |  |  |  | 2026-12-01 | [Apply](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2977) |
 | 🔥 ByteDance | Software Engineer Graduate Intern | San Jose, CA | Fall 2027 |  | \$62–\$123/hr | 2026-12-01 | [Apply](https://jobs.bytedance.com/en/position/7714218114375764277/detail) |
-| 🔥 Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | Summer 2027 |  | \$60/hr | 2026-12-01 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735) |
