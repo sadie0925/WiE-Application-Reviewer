@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**990 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 09:12 ET
+**988 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 09:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -392,7 +392,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Siemens | Software Developer Intern - Lifecycle Collaboration Software | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531442) |
 | Siemens | Software Development Intern - LCS | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/526187) |
 | Siemens | Software Development Intern - LCS | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532095) |
-| Southern First Bank | Development/Programming Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321) |
 | Southern First Bank | Information Technology Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783) |
 | iA | Data Analyst Intern | Binghamton, NY | Summer 2027 | No sponsorship, US work auth | \$18–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1) |
 | iA | Software Data Engineer Intern | Indianapolis, IN | Summer 2027 | No sponsorship, US work auth | \$18–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1) |
@@ -774,7 +773,6 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Lucid Motors | ADAS Product Benchmarking & Analytics Intern | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-12-10 | [Apply](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) |
 | Activision-Blizzard | Summer Intern UI/UX Tech Design - UI/UX Tech Design | Middleton, WI | Summer |  | \$20–\$50/hr | 2026-12-10 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) |
 | ASML | EUV End to End Industrialization Intern | Hillsboro, OR |  |  |  | 2026-12-10 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929) |
-| 🔥 ASML | EUV Software Engineer Intern | San Diego, CA |  |  | \$17–\$53/hr | 2026-12-10 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) |
 | Barr | GIS Intern - GIS | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$22.66–\$25.78/hr | 2026-12-10 | [Apply](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467) |
 | Barry-Wehmiller | Market Data and Product Value Intern | Green Bay, WI |  |  |  | 2026-12-10 | [Apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) |
 | 🔥 Bose | Audio Machine Learning Research Intern - Summer 2027 | Framingham, MA | Summer 2027 |  | \$40–\$51.25/hr | 2026-12-10 | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) |
