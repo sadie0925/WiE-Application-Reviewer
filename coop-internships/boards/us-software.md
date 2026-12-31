@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**988 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 09:42 ET
+**987 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 10:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -392,7 +392,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Siemens | Software Developer Intern - Lifecycle Collaboration Software | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531442) |
 | Siemens | Software Development Intern - LCS | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/526187) |
 | Siemens | Software Development Intern - LCS | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532095) |
-| Southern First Bank | Information Technology Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783) |
 | iA | Data Analyst Intern | Binghamton, NY | Summer 2027 | No sponsorship, US work auth | \$18–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1) |
 | iA | Software Data Engineer Intern | Indianapolis, IN | Summer 2027 | No sponsorship, US work auth | \$18–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1) |
 | iA | Software Development Engineer Intern | Binghamton, NY | Summer 2027 | No sponsorship, US work auth | \$18–\$26/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1) |
