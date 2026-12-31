@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**1003 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 01:42 ET
+**1002 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 02:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -389,7 +389,6 @@ Software, data, and AI co-ops and internships in the United States.
 | IBM | Software Developer Intern | Austin, TX, San Jose, CA (+2) | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137106) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137086) |
-| IBM | Application Developer Intern - Oracle | Baton Rouge, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790) |
 | IBM | Research Intern - AI and Quantum Algorithms for Optimization | Yorktown Heights, NY | Winter/Spring 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434) |
 | IBM | Microarchitecture / Software Intern - AI Accelerators Research | Yorktown Heights, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416) |
 | Siemens | Software Developer Intern - Lifecycle Collaboration Software | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531442) |
