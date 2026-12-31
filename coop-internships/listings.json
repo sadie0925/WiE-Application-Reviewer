@@ -1,5 +1,138 @@
 [
   {
+    "id": "2f08fa8e-d05b-4b2b-8e40-e46d4718275a",
+    "company_name": "WK Kellogg Co",
+    "company_url": "https://simplify.jobs/c/WK-Kellogg-Co",
+    "title": "Sales Planning Analyst Intern",
+    "url": "https://jobs.wkkellogg.com/us/en/job/18385",
+    "locations": [
+      "Battle Creek, MI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798676176,
+    "date_updated": 1798676321,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$19–$24/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "5bc49bea-2818-4a06-ad8b-6fa44b0cac7c",
+    "company_name": "The Church of Jesus Christ of Latter-day Saints",
+    "company_url": "https://simplify.jobs/c/The-Church-Of-Jesus-Christ-Of-Latter-Day-Saints",
+    "title": "Data Analytics Intern - Meetinghouse Facilities",
+    "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728",
+    "locations": [
+      "Salt Lake City, UT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798675230,
+    "date_updated": 1798675395,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "f05b6f39-d78a-479e-9c63-350a613c223b",
+    "company_name": "The Church of Jesus Christ of Latter-day Saints",
+    "company_url": "https://simplify.jobs/c/The-Church-Of-Jesus-Christ-Of-Latter-Day-Saints",
+    "title": "Data Scientist Intern",
+    "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723",
+    "locations": [
+      "Salt Lake City, UT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798675230,
+    "date_updated": 1798675397,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "752a8ce5-2428-499e-9dc8-02819ea71194",
+    "company_name": "SpaceX",
+    "company_url": "https://simplify.jobs/c/SpaceX",
+    "title": "Software Engineer - Hardware Test & Automation, Starlink",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003982002",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798675214,
+    "date_updated": 1798675922,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$67–$96/hr",
+    "detail_auth": [
+      "US work auth",
+      "US citizenship",
+      "US person"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
     "id": "b4e2e050-691f-4833-8da0-0b725c8c0f22",
     "company_name": "Qualitest",
     "company_url": "https://simplify.jobs/c/Qualitest",
@@ -1674,6 +1807,80 @@
     ]
   },
   {
+    "id": "ef8e18f8-fd89-45e7-85e9-819c8df026ee",
+    "company_name": "Dalio Family Office",
+    "company_url": "https://simplify.jobs/c/Dalio-Family-Office",
+    "title": "Knowledge Engineer Intern",
+    "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004",
+    "locations": [
+      "Westport, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798667597,
+    "date_updated": 1798675404,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
+    "id": "e0af30c0-eea6-4da4-9d47-44e079f479a0",
+    "company_name": "Dalio Family Office",
+    "company_url": "https://simplify.jobs/c/Dalio-Family-Office",
+    "title": "IT Data Intern - Summer 2027",
+    "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004",
+    "locations": [
+      "Westport, CT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798667513,
+    "date_updated": 1798675403,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20/hr",
+    "detail_auth": [
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "e6df1a31-adcb-4062-82ce-0050eaad9e04",
     "company_name": "Teradyne",
     "company_url": "https://simplify.jobs/c/Teradyne",
@@ -2508,6 +2715,44 @@
     ]
   },
   {
+    "id": "073316eb-5b2d-4352-8b6b-8b4f1d5d80a5",
+    "company_name": "State of Iowa",
+    "company_url": "https://simplify.jobs/c/State-Of-Iowa",
+    "title": "Engineering Data Analytics Intern",
+    "url": "https://www.governmentjobs.com/careers/iowa/jobs/5593990-0",
+    "locations": [
+      "Ames, IA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798610400,
+    "date_updated": 1798675201,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20.16/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2027",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "f67cc59c-d77b-47f2-a7aa-111f07f97956",
     "company_name": "Bank of Montreal",
     "company_url": "https://simplify.jobs/c/BMO",
@@ -2794,6 +3039,74 @@
     "functions": [
       "Full-Stack Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "da5b8e51-155a-4040-860e-3af132e5f01f",
+    "company_name": "Tucson Electric Power",
+    "company_url": "https://simplify.jobs/c/Tucson-Electric-Power",
+    "title": "Enterprise Data & Analytics Intern - Information Systems",
+    "url": "https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798588800,
+    "date_updated": 1798675610,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "d34de94a-211b-4e54-9f0d-059eada3ae3d",
+    "company_name": "Tucson Electric Power",
+    "company_url": "https://simplify.jobs/c/Tucson-Electric-Power",
+    "title": "Student Intern - IS Enterprise Data & Analytics",
+    "url": "https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---1_JR597",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798588800,
+    "date_updated": 1798675561,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
     ]
   },
   {
@@ -3586,6 +3899,40 @@
     "detail_desc_terms": "",
     "functions": [
       "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "063db295-6cfc-4baf-8543-225cfb7c7dc8",
+    "company_name": "Midland Scientific",
+    "company_url": "https://simplify.jobs/c/Midland-Scientific",
+    "title": "Agentic AI Developer Intern",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713",
+    "locations": [
+      "La Vista, NE"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798514129,
+    "date_updated": 1798675741,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$25–$30/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Application Engineering",
       "Software Engineering"
     ]
   },

@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**1000 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 19:12 ET
+**1008 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 19:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| The Church of Jesus Christ of Latter-day Saints | Data Analytics Intern - Meetinghouse Facilities | Salt Lake City, UT |  |  |  | 2026-12-30 | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728) |
+| The Church of Jesus Christ of Latter-day Saints | Data Scientist Intern | Salt Lake City, UT |  |  |  | 2026-12-30 | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723) |
 | Qualitest | Software Development Intern | Remote in USA |  |  | \$25/hr | 2026-12-30 | [Apply](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors) |
 | ROC | SDK Engineering Intern | Denver, CO |  |  | \$25/hr | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bffbc02a-0a2a-4349-8940-5403dfad1135&jobId=9202055532357_1&requisitionId=9202055532357_1) |
 | Sungrow | Service Innovation & Development Intern | Houston, TX |  | No sponsorship | \$25–\$30/hr | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&jobId=9201306470227_21&requisitionId=9201306470227_21) |
@@ -47,6 +49,8 @@ Software, data, and AI co-ops and internships in the United States.
 | Genmab | US Market Data & Technology Intern | Princeton, NJ | Summer 2027 | No sponsorship |  | 2026-12-30 | [Apply](https://careers.genmab.com/global/en/job/R18523) |
 | Colorfuel | Software Developer Intern | Minneapolis, MN |  |  | \$22–\$28/hr | 2026-12-30 | [Apply](https://colorfuel.bamboohr.com/careers/59/) |
 | UVA Health | Undergraduate / Graduate Research Assistant Intern - VR/AR Developer | Charlottesville, VA |  |  | \$18–\$25/hr | 2026-12-30 | [Apply](https://careers.uvahealth.org/us/en/job/R0089451) |
+| Dalio Family Office | Knowledge Engineer Intern | Westport, CT | Summer 2027 | No sponsorship | \$20/hr | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004) |
+| Dalio Family Office | IT Data Intern - Summer 2027 | Westport, CT | Summer 2027 | No sponsorship | \$20/hr | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004) |
 | Rocket Lab Corporation | Information Systems Intern | Albuquerque, NM | Summer 2027 | US citizenship, US person |  | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) |
 | 🔥 Astera Labs | MRP Data Analyst Intern | San Jose, CA |  |  | \$35–\$55/hr | 2026-12-30 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
 | Green Bay Packaging | Data Analytics Intern | Green Bay, WI | Summer 2027 |  |  | 2026-12-30 | [Apply](https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5) |
@@ -62,9 +66,12 @@ Software, data, and AI co-ops and internships in the United States.
 | DC Water | Water Infrastructure Intern | Washington, DC | Summer 2027 |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407) |
 | DC Water | Water Infrastructure Intern | Washington, DC | Summer 2027 |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406) |
 | DC Water | Water Infrastructure Intern | Washington, DC | Summer 2027 |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404) |
+| State of Iowa | Engineering Data Analytics Intern | Ames, IA | Summer 2027 | No sponsorship, US work auth | \$20.16/hr | 2026-12-30 | [Apply](https://www.governmentjobs.com/careers/iowa/jobs/5593990-0) |
 | Haemonetics | Service Org Analytics Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$21.15–\$35.95/hr | 2026-12-29 | [Apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354) |
 | Haemonetics | Software Development Intern - R&D | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$21.15–\$35.95/hr | 2026-12-29 | [Apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359) |
 | Moog | Software Engineer Intern | Torrance, CA | Summer 2027 | US work auth | \$28.79–\$34.29/hr | 2026-12-29 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102) |
+| Tucson Electric Power | Enterprise Data & Analytics Intern - Information Systems | Tucson, AZ |  |  |  | 2026-12-29 | [Apply](https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598) |
+| Tucson Electric Power | Student Intern - IS Enterprise Data & Analytics | Tucson, AZ |  |  |  | 2026-12-29 | [Apply](https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---1_JR597) |
 | United Airlines | Digital Technology Intern | Houston, TX, Chicago, IL | Summer 2027 | US citizenship, US person, No sponsorship | \$30/hr | 2026-12-29 | [Apply](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602) |
 | L3Harris Technologies | Software Engineering Intern | Lynchburg, VA |  |  | \$24.50–\$46.50/hr | 2026-12-29 | [Apply](https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors) |
 | Qualitest | Enablement/Center of Excellence Intern | Remote in USA |  |  | \$25/hr | 2026-12-29 | [Apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors) |
@@ -82,6 +89,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Jack Henry | AI Platform Support Engineer Intern | Allen, TX, Springfield, MO | Summer 2027 | US citizenship, No sponsorship | \$25/hr | 2026-12-29 | [Apply](https://jackhenry.avature.net/careers/JobDetail/17712) |
 | Forj Medical | Design Software Engineer Intern | St Paul, MN | Summer 2027 |  |  | 2026-12-29 | [Apply](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085) |
 | Forj Medical | Software Engineer Intern - Summer 2027 | Vadnais Heights, MN | Summer 2027 |  |  | 2026-12-29 | [Apply](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073) |
+| Midland Scientific | Agentic AI Developer Intern | La Vista, NE |  |  | \$25–\$30/hr | 2026-12-28 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713) |
 | Redwire | Software Engineer Intern | Centennial, CO | Summer 2027 | US clearance, US citizenship | \$28–\$36/hr | 2026-12-28 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f) |
 | United States Steel | Software Engineer Intern | Pittsburgh, PA |  |  |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655) |
 | United States Steel | IT / Software Intern | Fairfield, AL | Summer 2027 | No sponsorship, US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) |

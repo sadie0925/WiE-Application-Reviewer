@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 19:12 ET
+**308 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 19:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| WK Kellogg Co | Sales Planning Analyst Intern | Battle Creek, MI |  | US work auth | \$19–\$24/hr | 2026-12-30 | [Apply](https://jobs.wkkellogg.com/us/en/job/18385) |
 | 🔥 Tesla | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-30 | [Apply](https://www.tesla.com/careers/search/job/292731) |
 | TE Connectivity | Product Manager Intern | Middletown, PA | Summer 2027 | US citizenship, US person | \$20.91–\$45.04/hr | 2026-12-30 | [Apply](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors) |
 | Brooks Running | Footwear Product Line Management Intern | Seattle, WA | Summer 2027 |  | \$27/hr | 2026-12-30 | [Apply](https://careers.brooksrunning.com/us/en/job/P-100094) |
