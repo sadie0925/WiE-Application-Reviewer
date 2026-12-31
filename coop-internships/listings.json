@@ -24150,42 +24150,6 @@
     ]
   },
   {
-    "id": "e8eee0eb-fa42-491d-97ca-47c81b2ad85b",
-    "company_name": "IBM",
-    "company_url": "https://simplify.jobs/c/IBM",
-    "title": "Data Engineer Intern - Data Services",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824",
-    "locations": [
-      "Baton Rouge, LA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798213366,
-    "date_updated": 1798213582,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "f47587ca-0e2f-4efe-91b0-175dd824d1ed",
     "company_name": "IBM",
     "company_url": "https://simplify.jobs/c/IBM",
@@ -28180,6 +28144,45 @@
     "functions": [
       "Data Analysis",
       "Data & Analytics"
+    ]
+  },
+  {
+    "id": "a807fb04-0c96-45b9-8b94-b6d1822f81ea",
+    "company_name": "Cincinnati Financial",
+    "company_url": "https://simplify.jobs/c/Cincinnati-Financial",
+    "title": "Data Science Intern",
+    "url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063",
+    "locations": [
+      "Fairfield, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798069475,
+    "date_updated": 1798069534,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$18/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Applied Machine Learning",
+      "AI & Machine Learning"
     ]
   },
   {

@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**995 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 03:12 ET
+**995 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 03:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -374,7 +374,6 @@ Software, data, and AI co-ops and internships in the United States.
 | IBM | Hardware and Systems Developer Intern | Austin, TX | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110) |
 | IBM | Quantum Data Scientist Intern | Yorktown Heights, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776) |
 | IBM | Power Firmware Developer Intern | Austin, TX, Rochester, MN | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788) |
-| IBM | Data Engineer Intern - Data Services | Baton Rouge, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824) |
 | IBM | AI Foundations Research Co-op | Yorktown Heights, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632) |
 | IBM | AI Software Engineer Intern | San Jose, CA, Durham, NC (+1) | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214) |
 | IBM | AI Foundations Research Intern - Software Engineer | Cambridge, MA, San Jose, CA (+1) | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307) |
@@ -431,6 +430,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Hewlett Packard Enterprise | Technology Solutions Intern | Sunnyvale, CA |  |  | \$35–\$41/hr | 2026-12-23 | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137) |
 | Willis Re | Catastrophe Analytics & Advisory Intern | Atlanta, GA |  |  | \$25/hr | 2026-12-23 | [Apply](https://willisre.wd107.myworkdayjobs.com/careers/job/Atlanta-US/Intern---Catastrophe-Analytics---Advisory_JR309) |
 | Vallourec | Data Analyst Intern | Houston, TX |  |  |  | 2026-12-23 | [Apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b) |
+| Cincinnati Financial | Data Science Intern | Fairfield, OH | Summer 2027 | No sponsorship, US work auth | \$18/hr | 2026-12-23 | [Apply](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) |
 | Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization | Waltham, MA | Summer 2027 |  | \$20–\$27/hr | 2026-12-23 | [Apply](https://apply.workable.com/evolv-technology/j/46D1F60503/apply) |
 | KIPP DC | Data Analyst Intern | Washington, DC | Summer 2027 |  | \$18/hr | 2026-12-23 | [Apply](https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027) |
 | Penta Group | Media Intelligence Intern | Remote in USA |  |  | \$20/hr | 2026-12-23 | [Apply](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) |
