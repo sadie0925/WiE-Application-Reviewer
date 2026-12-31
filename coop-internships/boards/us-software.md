@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**1008 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 22:12 ET
+**1007 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 00:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -1017,4 +1017,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 ByteDance | Software Engineer Graduate Intern | San Jose, CA | Fall 2027 |  | \$62–\$123/hr | 2026-12-01 | [Apply](https://jobs.bytedance.com/en/position/7714218114375764277/detail) |
 | 🔥 Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | Summer 2027 |  | \$60/hr | 2026-12-01 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735) |
 | 🔥 ByteDance | Software Engineer Intern - CIS | San Jose, CA | Winter/Spring 2027 |  | \$45/hr | 2026-12-01 | [Apply](https://jobs.bytedance.com/en/position/7713877957139810613/detail) |
-| E-gineering | Software Development Intern | Indianapolis, IN | Summer 2027 |  |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) |
