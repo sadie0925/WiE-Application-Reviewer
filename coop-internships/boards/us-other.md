@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**308 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 18:32 ET
+**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -317,4 +317,3 @@ Other co-ops and internships in the United States (not software).
 | Sygaldry Technologies | Quantum Hardware Intern | Ann Arbor, MI | Summer 2027 | Sponsors |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true) |
 | Ralliant | Marketing Analyst Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |
 | Skyworks | Component Engineering Co-op | Irvine, CA | Fall 2027, Summer 2027 |  | \$23–\$49/hr | 2026-12-01 | [Apply](https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1454901000/?ats=successfactors) |
-| 🔥 Tesla | Electrical Design Engineer Intern - Battery Electronics | Palo Alto, CA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291586) |

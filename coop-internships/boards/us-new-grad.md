@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 18:32 ET
+**559 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 HMSA | Associate AI Engineer | Honolulu, HI |  |  | \$28–\$56/hr | 2026-12-31 | [Apply](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006) |
 | Red Hawk Technologies | Entry Level AI Engineer | Cincinnati, OH |  | No sponsorship, US work auth | \$40/hr | 2026-12-31 | [Apply](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer) |
 | 🔥 SpaceX | Software Engineer - Hardware Test & Automation, Starlink | Redmond, WA |  | US citizenship, US person | \$67–\$96/hr | 2026-12-30 | [Apply](https://boards.greenhouse.io/spacex/jobs/9003982002) |
 | 🔥 Northwestern Mutual | Data Engineer 1 | Milwaukee, WI |  |  | \$36–\$63/hr | 2026-12-30 | [Apply](https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1) |
