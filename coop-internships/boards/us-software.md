@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**1007 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 00:02 ET
+**1006 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 00:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -382,7 +382,6 @@ Software, data, and AI co-ops and internships in the United States.
 | IBM | AI Foundations Research Intern - Software Engineer | Cambridge, MA, San Jose, CA (+1) | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307) |
 | IBM | Quantum Algorithms and Quantum Machine Learning Intern | Chicago, IL | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433) |
 | IBM | Quantum Error Correction Theory Intern | Yorktown Heights, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910) |
-| IBM | Application Developer Intern - Oracle | Baton Rouge, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815) |
 | IBM | Hardware Developer Intern - Supply Chain | Rochester, NY, Poughkeepsie, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135) |
 | IBM | Data Engineer Intern - AI & Analytics | Baton Rouge, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137095) |
