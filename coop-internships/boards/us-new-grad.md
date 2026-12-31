@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**559 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 03:03 ET
+**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 03:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -121,7 +121,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 OPEX | Unreal Engine C++ Developer - Warehouse Automation | Moorestown, NJ |  |  | \$38–\$53/hr | 2026-12-25 | [Apply](https://cbcz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2504) |
 | IBM | Associate Data Engineer - AI & Analytics | Buffalo, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129429) |
 | IBM | Entry Level Software Engineer | Austin, TX |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407) |
-| IBM | Associate Application Developer IBM Tech & Red Hat | Baton Rouge, LA |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128806) |
 | IBM | Entry Level Hardware Developer | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130874) |
 | IBM | Entry Level Hardware Developer | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130784) |
 | IBM | Quantum Algorithm Engineer | Boston, MA, Research Triangle Park, Durham, NC (+3) |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=143389) |
