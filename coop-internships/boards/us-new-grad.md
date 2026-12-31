@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**559 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 18:52 ET
+**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -568,4 +568,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Integration Innovation (i3) | Junior Machine Learning Engineer | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$45–\$101/hr | 2026-11-02 | [Apply](https://i3-corps.jibeapply.com/jobs/5417?icims=1) |
 | 🔥 Pennsylvania State University | Software Engineer | Reston, VA |  | US clearance, US citizenship, No sponsorship | \$61–\$101/hr | 2026-11-01 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/Software-Engineer_REQ_0000083537-2) |
 | RealCold | Associate Integration Developer | Polk City, FL |  | No sponsorship |  | 2026-11-01 | [Apply](https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply) |
-| Brown & Brown Insurance | Junior HubSpot Developer | Plano, TX |  |  |  | 2026-10-31 | [Apply](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Junior-HubSpot-Developer_R26_0000003694) |

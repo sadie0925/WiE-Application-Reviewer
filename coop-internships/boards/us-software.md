@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**1005 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 18:52 ET
+**986 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -996,22 +996,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 ByteDance | Software Engineer Intern - CIS | San Jose, CA | Winter/Spring 2027 |  | \$45/hr | 2026-12-01 | [Apply](https://jobs.bytedance.com/en/position/7713877957139810613/detail) |
 | E-gineering | Software Development Intern | Indianapolis, IN | Summer 2027 |  |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) |
 | 🔥 Meta | Research Scientist Intern - Multimodal Agentic Post-Training | Menlo Park, CA |  |  | \$44–\$73/hr | 2026-11-30 | [Apply](https://www.metacareers.com/jobs/4748097332169551) |
-| ASML | Firmware Engineer Intern | San Jose, CA |  |  |  | 2026-11-30 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390) |
-| ASML | Operational Efficiency Engineer Intern | San Diego, CA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669) |
-| ASML | Software Engineer Intern | San Diego, CA |  |  |  | 2026-11-30 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214) |
-| ASML | Virtual Training Simulation Engineering Intern - Virtual Training Development | San Diego, CA |  |  |  | 2026-11-30 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208) |
-| By Light Professional IT Services | AI Intern | Orlando, FL |  | US clearance, US citizenship, No sponsorship |  | 2026-11-30 | [Apply](https://jobs-vincir.icims.com/jobs/11365/job?mobile=true&needsRedirect=false) |
-| Constellation Brands | Data Governance Intern | Rochester, NY, Chicago, IL |  |  | \$19–\$32/hr | 2026-11-30 | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Governance_R-41818) |
-| Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA |  | US person, US work auth | \$25–\$30/hr | 2026-11-30 | [Apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
-| Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern | Indianapolis, IN |  |  |  | 2026-11-30 | [Apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) |
-| Girl Scouts of Eastern Missouri | Data Quality Intern | St. Louis, MO | Summer 2027 |  | \$15/hr | 2026-11-30 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679) |
-| RaceTrac | Compliance Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169) |
-| RaceTrac | Data Science Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1) |
-| RaceTrac | Enterprise Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040) |
-| RaceTrac | Fuels and Energy Data and AI Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038) |
-| RaceTrac | Retail Technologies Intern | Atlanta, GA | Summer 2027 |  |  | 2026-11-30 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
-| S&P Global | Summer Intern - Index Design | Dallas, TX | Summer | US work auth | \$20–\$25/hr | 2026-11-30 | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) |
-| University of Virginia | Undergraduate / Graduate Research Assistant Intern - VR/AR Developer | Charlottesville, VA |  |  | \$18–\$25/hr | 2026-11-30 | [Apply](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451) |
-| 🔥 Wayve | Intern | Sunnyvale, CA | Summer 2027 |  | \$106/hr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true) |
-| West Bend Insurance | IT Intern - IT Software Engineer | Madison, WI, West Bend, WI | Summer 2027 |  | \$20–\$24/hr | 2026-11-30 | [Apply](https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false) |
-| MarshBerry | Data Analyst Intern | Beachwood, OH | Summer 2027 |  |  | 2026-11-30 | [Apply](https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e) |

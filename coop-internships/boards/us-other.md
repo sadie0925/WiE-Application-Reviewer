@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 18:52 ET
+**305 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -315,5 +315,3 @@ Other co-ops and internships in the United States (not software).
 | Rivian | FPGA Design Engineering Intern - FPGA Design | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-01 | [Apply](https://careers.rivian.com/jobs/38593?icims=1&lang=en-us) |
 | Podium | Product Intern | Lehi, UT | Winter/Spring 2027, Summer 2027 |  |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930) |
 | 🔥 Anduril | Optical Engineer Intern | Waltham, MA, Boulder, CO | Summer 2027 | US person, No sponsorship, US work auth | \$28–\$45/hr | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
-| Lennox International | Product Management Intern | Richardson, TX |  |  | \$22.50–\$25/hr | 2026-11-30 | [Apply](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) |
-| Veradigm | Product Management Intern | Raleigh, NC | Winter/Spring 2027 | No sponsorship, US work auth, Canada work auth |  | 2026-11-30 | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) |
