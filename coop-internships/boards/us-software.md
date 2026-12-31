@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**994 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 04:42 ET
+**995 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 05:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -187,6 +187,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Beech-Nut Nutrition Company | Engineering Co-op | Amsterdam, NY | Fall 2027, Summer 2027 | US work auth | \$23–\$25/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8) |
 | Geronimo Power | Meteorology Performance Analysis Intern | Bloomington, MN | Summer 2027 |  | \$20–\$25/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1) |
 | American Industrial Transport | Software Development & Quality Assurance Intern | St Charles, MO |  |  | \$23/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
+| American Industrial Transport | Data & Analytics Intern | St Charles, MO |  |  | \$23/hr | 2026-12-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114) |
 | Data Device Corporation | Software Engineer Intern - Software | Poway, CA |  | US person, US work auth | \$20–\$25/hr | 2026-12-26 | [Apply](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship - Transportation, Department of Highways | Frankfort, KY | Winter/Spring 2027 |  | \$16.77–\$19.48/hr | 2026-12-26 | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division | Frankfort, KY | Winter/Spring 2027 |  | \$16.77–\$19.48/hr | 2026-12-26 | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet) |
