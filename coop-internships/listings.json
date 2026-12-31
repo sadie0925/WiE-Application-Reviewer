@@ -1,5 +1,43 @@
 [
   {
+    "id": "04a04c63-f22f-4c1e-8a72-f5086a5cb891",
+    "company_name": "Nuro",
+    "company_url": "https://simplify.jobs/c/Nuro",
+    "title": "Embedded Software Engineer Intern",
+    "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798678899,
+    "date_updated": 1798684770,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$66.35–$80.77/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "2f08fa8e-d05b-4b2b-8e40-e46d4718275a",
     "company_name": "WK Kellogg Co",
     "company_url": "https://simplify.jobs/c/WK-Kellogg-Co",
