@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**988 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 16:32 ET
+**987 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 16:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -997,4 +997,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Keysight Technologies | Software Engineer Intern | Santa Rosa, CA |  | US citizenship, US person | \$38.31–\$41.25/hr | 2026-12-01 | [Apply](https://jobs.keysight.com/jobs/58488?icims=1&lang=en-us) |
 | OpenSesame | AI Intern | Remote in USA | Summer 2027 |  | \$20/hr | 2026-12-01 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8435502) |
 | Data Systems Analysts | Critical Infrastructure Protection Engineer Co-op | Charlottesville, VA |  | US clearance, US citizenship, No sponsorship | \$30–\$32/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/dsa-coop/jobs/5498454008) |
-| Solidigm | Competitive Intelligence Undergraduate Intern | Rancho Cordova, CA |  |  | \$32/hr | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164654760) |
