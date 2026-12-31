@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**307 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 14:52 ET
+**308 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| 🔥 Amazon | Cloud Hardware Development Engineer Intern | Seattle, WA, Cupertino, CA (+1) | Summer 2027 | US work auth | \$53–\$61/hr | 2026-12-31 | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
+| RosaicLabs | Platforms Intern | Santa Clara, CA |  |  | \$30–\$45/hr | 2026-12-31 | [Apply](https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c/apply) |
 | Teradyne | Design Engineer Co-op | North Reading, MA | Winter/Spring 2027 | No sponsorship | \$25.50–\$47/hr | 2026-12-31 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors) |
 | WK Kellogg Co | Sales Planning Analyst Intern | Battle Creek, MI |  | US work auth | \$19–\$24/hr | 2026-12-30 | [Apply](https://jobs.wkkellogg.com/us/en/job/18385) |
 | 🔥 Tesla | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-30 | [Apply](https://www.tesla.com/careers/search/job/292731) |
@@ -68,7 +70,6 @@ Other co-ops and internships in the United States (not software).
 | MACOM | Acoustic Wave Device Modeling and Design Intern | Lowell, MA |  |  | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3684/application?c=macomtech) |
 | MACOM | Device Integration Engineer Intern | Lowell, MA |  | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3756/application?c=macomtech) |
 | MACOM | Device Integration Intern | Lowell, MA |  | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3735/application?c=macomtech) |
-| MACOM | GaN Device Characterization & Modeling Intern | Lowell, MA |  |  | \$20–\$47/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3695/application?c=macomtech) |
 | MACOM | Product Engineer Intern | Newport Beach, CA |  |  | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3696/application?c=macomtech) |
 | MACOM | Radio Frequency Product Engineer Intern | Morrisville, NC |  |  |  | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3759/application?c=macomtech) |
 | MACOM | Radio Frequency Product Engineering Intern | Lowell, MA |  | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3683/application?c=macomtech) |

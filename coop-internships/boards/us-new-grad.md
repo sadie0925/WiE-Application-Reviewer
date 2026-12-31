@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 14:52 ET
+**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 15:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -12,6 +12,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
 | Red Hawk Technologies | Entry Level AI Engineer | Cincinnati, OH |  | No sponsorship, US work auth | \$40/hr | 2026-12-31 | [Apply](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer) |
 | 🔥 SpaceX | Software Engineer - Hardware Test & Automation, Starlink | Redmond, WA |  | US citizenship, US person | \$67–\$96/hr | 2026-12-30 | [Apply](https://boards.greenhouse.io/spacex/jobs/9003982002) |
+| 🔥 Northwestern Mutual | Data Engineer 1 | Milwaukee, WI |  |  | \$36–\$63/hr | 2026-12-30 | [Apply](https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1) |
 | Phenom People | Product Development Engineer 1 - AI-Native | Horsham, PA |  | No sponsorship | \$38–\$43/hr | 2026-12-30 | [Apply](https://careers.phenom.com/global/en/job/P-104781) |
 | MITRE | Associate Cloud Developer | McLean, VA |  | US clearance | \$38–\$48/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117424) |
 | 🔥 MITRE | Associate Software Engineer | McLean, VA, Bedford, MA |  | US clearance, US citizenship, No sponsorship | \$38–\$57/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R118031) |
@@ -478,7 +479,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Integrated Biosciences | Software Engineer - Robotics | Redwood City, CA |  | Sponsors | \$67–\$111/hr | 2026-11-13 | [Apply](https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009) |
 | Cone Health | Analytic Developer | Greensboro, NC |  |  |  | 2026-11-13 | [Apply](https://careers.conehealth.com/us/en/job/JR155338) |
 | Everest | Information Technology Rotational Development Program | Warren, NJ |  | No sponsorship, US work auth | \$36–\$41/hr | 2026-11-12 | [Apply](https://everestre.wd5.myworkdayjobs.com/careers/job/Warren-NJ/XMLNAME-2026-Underwriting-Rotational-Development-Program_R6900) |
-| Fort Bend County | Web Developer - Web Development - Information Technology | Richmond, TX |  |  | \$25/hr | 2026-11-12 | [Apply](https://fortbendcountytx.wd5.myworkdayjobs.com/externalcareers/job/Richmond-TX/Temporary-Position---Web-Development---Information-Technology_JR1694-11-26) |
 | 🔥 Shield AI | Software Engineer 1 New Grad | Washington, DC |  | US clearance |  | 2026-11-12 | [Apply](https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?embed=true) |
 | 🔥 Sierra Nevada Corporation | Software Engineer 1 | Lone Tree, CO |  | US clearance, US citizenship, No sponsorship | \$41–\$57/hr | 2026-11-12 | [Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292) |
 | 🔥 SpaceX | Aerospace Software Engineer New Grad - Aerospace Software | Hawthorne, CA |  | US citizenship, US person | \$60–\$94/hr | 2026-11-12 | [Apply](https://boards.greenhouse.io/spacex/jobs/8939697002) |
