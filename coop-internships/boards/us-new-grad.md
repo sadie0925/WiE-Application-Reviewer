@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 05:32 ET
+**559 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 05:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -75,6 +75,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Identity Digital | Software Engineer 1 | Bellevue, WA |  | No sponsorship | \$43–\$56/hr | 2026-12-26 | [Apply](https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply) |
 | Constellium | Software Engineer Manufacturing Systems | Ravenswood, WV |  |  |  | 2026-12-26 | [Apply](https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors) |
 | 🔥 Auria | Junior Software Developer | Colorado Springs, CO, Reston, VA |  |  | \$43–\$53/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29e2dc0e438ef) |
+| 🔥 Auria | Junior-Mid Software Engineer - Sentinel | Ogden, UT |  | US clearance, US citizenship, No sponsorship | \$38–\$67/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a7883aca184742f01a1c583303d71ac) |
 | 🔥 Auria | Software Developer | Colorado Springs, CO, Reston, VA |  |  | \$43–\$53/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839ea2397fdc01a29afa9201675d) |
 | 🔥 Auria | UI/UX Developer | Colorado Springs, CO, Reston, VA |  |  | \$43–\$53/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29ae86b4e1682) |
 | Colas | Business Intelligence Developer | Morristown, NJ |  |  | \$33–\$40/hr | 2026-12-26 | [Apply](https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors) |

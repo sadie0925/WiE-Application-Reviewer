@@ -14622,6 +14622,40 @@
     ]
   },
   {
+    "id": "63195d74-aea2-4010-848b-9cbadba7f72e",
+    "company_name": "Auria",
+    "company_url": "https://simplify.jobs/c/Auria",
+    "title": "Junior-Mid Software Engineer - Sentinel",
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a7883aca184742f01a1c583303d71ac",
+    "locations": [
+      "Ogden, UT"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798284702,
+    "date_updated": 1798712142,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$38–$67/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "cdb52af0-30c5-484c-8232-d7438318d803",
     "company_name": "Auria",
     "company_url": "https://simplify.jobs/c/Auria",
@@ -35150,6 +35184,45 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "66ff1643-ca2d-40fa-b776-a8e795b3eaee",
+    "company_name": "SetPoint Medical",
+    "company_url": "https://simplify.jobs/c/SetPoint-Medical",
+    "title": "Systems Engineering Intern",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293",
+    "locations": [
+      "Valencia, Santa Clarita, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797657053,
+    "date_updated": 1798712306,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$24–$27/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering",
+      "Hardware Systems Integration"
     ]
   },
   {
