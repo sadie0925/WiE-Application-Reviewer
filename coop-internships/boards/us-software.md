@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**986 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 11:12 ET
+**988 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 11:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| CNH Industrial | Firmware Software Intern | Oak Brook, IL | Summer 2027 |  | \$28.84–\$38.11/hr | 2026-12-31 | [Apply](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) |
+| UBS | AI & Automation Intern | Birmingham, MI |  |  | \$20/hr | 2026-12-31 | [Apply](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) |
 | Shamrock Trading | Analytics Engineer Intern | Overland Park, KS | Summer 2027 |  |  | 2026-12-31 | [Apply](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) |
 | 🔥 Nuro | Embedded Software Engineer Intern | Mountain View, CA | Summer 2027 |  | \$66.35–\$80.77/hr | 2026-12-30 | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) |
 | The Church of Jesus Christ of Latter-day Saints | Data Analytics Intern - Meetinghouse Facilities | Salt Lake City, UT |  |  |  | 2026-12-30 | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728) |

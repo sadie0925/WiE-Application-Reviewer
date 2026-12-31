@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 11:12 ET
+**559 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 11:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Red Hawk Technologies | Entry Level AI Engineer | Cincinnati, OH |  | No sponsorship, US work auth | \$40/hr | 2026-12-31 | [Apply](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer) |
 | 🔥 SpaceX | Software Engineer - Hardware Test & Automation, Starlink | Redmond, WA |  | US citizenship, US person | \$67–\$96/hr | 2026-12-30 | [Apply](https://boards.greenhouse.io/spacex/jobs/9003982002) |
 | Phenom People | Product Development Engineer 1 - AI-Native | Horsham, PA |  | No sponsorship | \$38–\$43/hr | 2026-12-30 | [Apply](https://careers.phenom.com/global/en/job/P-104781) |
 | MITRE | Associate Cloud Developer | McLean, VA |  | US clearance | \$38–\$48/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117424) |
