@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**992 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 06:12 ET
+**991 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 06:32 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -1001,4 +1001,3 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Moloco | Software Engineer Intern | Seattle, WA, Menlo Park, CA | Summer 2027 |  | \$47–\$77/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
 | SharkNinja | Applied AI and Analytics Intern | Miami, FL, Needham, MA | Summer 2027 |  | \$27–\$34/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) |
 | Bandwidth | Data Platform Engineer Intern | Raleigh, NC | Summer 2027 |  |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) |
-| Daycos | Software Engineer Intern | Norfolk, NE |  |  |  | 2026-12-01 | [Apply](https://daycos.bamboohr.com/careers/32/) |
