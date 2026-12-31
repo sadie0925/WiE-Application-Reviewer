@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**986 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 10:52 ET
+**986 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 11:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -224,7 +224,6 @@ Software, data, and AI co-ops and internships in the United States.
 | FEG Investment Advisors | Software Engineer Intern | Cincinnati, OH | Winter/Spring 2027 | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea) |
 | MedPro Group | Application Developer Intern | Fort Wayne, IN | Summer 2027 | No sponsorship, US work auth |  | 2026-12-26 | [Apply](https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou) |
 | Elmington | Data Analytics Intern - Business Intelligence | Nashville, TN | Summer 2027 |  |  | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9) |
-| Design Ready Controls | Software Developer Intern | Brooklyn Park, MN |  |  | \$19–\$23/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715) |
 | Barge Design Solutions | Digital Data and Analytics Intern | Nashville, TN | Summer 2027 |  |  | 2026-12-26 | [Apply](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge) |
 | Teradyne | AI Engineer Intern | North Reading, MA | Winter/Spring 2027 | No sponsorship | \$25.50–\$47/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors) |
 | Mitsubishi Electric Research Laboratories | Multi-Modal Sensing and Understanding Intern | Cambridge, MA |  | US work auth, Sponsors | \$34.62–\$46.15/hr | 2026-12-26 | [Apply](https://merl.clearcompany.com/careers/jobs/5b5a8899-71d5-adab-fbe4-0ef527e247f9/apply) |
@@ -620,6 +619,7 @@ Software, data, and AI co-ops and internships in the United States.
 | 🔥 Tesla | Embedded Software Engineer Intern - Silicon Development | Palo Alto, CA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://www.tesla.com/careers/search/job/289496) |
 | 🔥 Tesla | Software Engineer Intern - Service Engineering Toolbox Team | Palo Alto, CA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://www.tesla.com/careers/search/job/293239) |
 | 🔥 Tesla | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | Summer 2027 |  |  | 2026-12-16 | [Apply](https://www.tesla.com/careers/search/job/293242) |
+| University of Phoenix | Data Engineer Intern | Remote in USA | Summer 2027 |  | \$21.97–\$28.85/hr | 2026-12-16 | [Apply](https://uop.avature.net/careers/JobDetail/26122) |
 | WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI | Summer 2027 | US citizenship, No sponsorship | \$20–\$22/hr | 2026-12-16 | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
 | Global Partners | Data Engineer Intern | Newton, MA |  |  | \$18/hr | 2026-12-16 | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
 | Jain Global | Commodities Quantitative Research Extern Intern | Houston, TX |  |  |  | 2026-12-16 | [Apply](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684) |
