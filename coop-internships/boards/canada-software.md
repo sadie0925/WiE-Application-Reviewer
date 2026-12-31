@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**227 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 01:12 ET
+**227 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 01:32 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -131,7 +131,7 @@ Software, data, and AI co-ops and internships in Canada.
 | iA Financial Group | Investment Data Management and Governance Analyst Student Intern | Montreal, QC, Canada, Québec City, QC, Canada |  |  |  | 2026-12-19 | [Apply](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) |
 | Mirego | Software Developer Intern | Montreal, QC, Canada, Québec City, QC, Canada | Summer 2027 |  |  | 2026-12-18 | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) |
 | Eaton | Software Engineering Intern - Research & Development Engineering | Burlington, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$25–CA\$30/hr | 2026-12-18 | [Apply](https://eaton.eightfold.ai/careers/job/687240420337) |
-| Activision-Blizzard | Data Analytics Co-op - Data Analytics | Vancouver, BC, Canada | Summer 2027 |  | CA\$21.73–CA\$45.99/hr | 2026-12-17 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406) |
+| Activision-Blizzard | Data Analytics Co-op - Data Analytics | Vancouver, BC, Canada | Summer 2027 |  | CA\$22–CA\$46/hr | 2026-12-17 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406) |
 | Activision-Blizzard | Engine Programming Intern | Montreal, QC, Canada | Summer 2027 |  |  | 2026-12-17 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420) |
 | Activision-Blizzard | Gameplay Programmer Intern | Montreal, QC, Canada | Summer 2027 |  |  | 2026-12-17 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Programmation-en-Jouabilit_R028424) |
 | Activision-Blizzard | Programming and Automation Intern | Québec City, QC, Canada | Summer 2027 |  |  | 2026-12-17 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Beenox-t-2027---Stagiaire-en-programmation-et-automatisation_R028425-1) |
