@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**1006 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 00:42 ET
+**1004 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 01:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -327,7 +327,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Lockheed Martin | Software Engineer Intern - Space | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783255) |
 | Drive Medical | Firmware Intern 1 | Somerset, PA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201600327972_17&requisitionId=9201600327972_17) |
 | Drive Medical | Software Engineer 1 Intern | Somerset, PA |  | No sponsorship | \$17/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101) |
-| Lockheed Martin | Systems Engineer Intern - Integration & Test, RMS Core | Moorestown, NJ |  | US clearance, US citizenship, No sponsorship | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478257452) |
 | Lockheed Martin | Software Intern - Technical, RMS Sikorsky Core | Jupiter, FL |  |  | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478410895) |
 | Lockheed Martin | Engineering Intern - RMS Core | Mt Laurel Township, NJ | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478131488) |
 | Lockheed Martin | AI Software Engineer Intern - Enterprise Business Services | Atlanta, GA |  |  | \$18.31–\$35.19/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478497993) |
@@ -391,7 +390,6 @@ Software, data, and AI co-ops and internships in the United States.
 | IBM | Back End Developer Intern | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137106) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY |  |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137086) |
 | IBM | Application Developer Intern - Oracle | Baton Rouge, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790) |
-| IBM | Data Engineer Intern - AI & Analytics | Monroe, LA | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628) |
 | IBM | Research Intern - AI and Quantum Algorithms for Optimization | Yorktown Heights, NY | Winter/Spring 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434) |
 | IBM | Microarchitecture / Software Intern - AI Accelerators Research | Yorktown Heights, NY | Summer 2027 |  |  | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416) |
 | Siemens | Software Developer Intern - Lifecycle Collaboration Software | Mason, OH | Summer 2027 | No sponsorship, US work auth | \$18–\$50/hr | 2026-12-25 | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531442) |

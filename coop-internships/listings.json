@@ -21291,43 +21291,6 @@
     ]
   },
   {
-    "id": "2ad3a6cb-0d1c-41b6-b3ae-bc790525f2ca",
-    "company_name": "Lockheed Martin",
-    "company_url": "https://simplify.jobs/c/Lockheed-Martin",
-    "title": "Systems Engineer Intern - Integration & Test, RMS Core",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257452",
-    "locations": [
-      "Moorestown, NJ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798228491,
-    "date_updated": 1798228643,
-    "category": "Hardware",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$22.66–$31.67/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Hardware Engineering",
-      "Hardware Systems Integration"
-    ]
-  },
-  {
     "id": "b5280d63-518a-4482-b34f-885cc0fb72d0",
     "company_name": "Lockheed Martin",
     "company_url": "https://simplify.jobs/c/Lockheed-Martin",
@@ -25794,42 +25757,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"
-    ]
-  },
-  {
-    "id": "2a9c09c1-58d5-49a2-8b2b-3525a9930975",
-    "company_name": "IBM",
-    "company_url": "https://simplify.jobs/c/IBM",
-    "title": "Data Engineer Intern - AI & Analytics",
-    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628",
-    "locations": [
-      "Monroe, LA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798213259,
-    "date_updated": 1798213416,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
     ]
   },
   {
