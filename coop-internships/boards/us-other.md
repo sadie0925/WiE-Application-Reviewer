@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**308 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 15:12 ET
+**311 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -14,6 +14,8 @@ Other co-ops and internships in the United States (not software).
 | RosaicLabs | Platforms Intern | Santa Clara, CA |  |  | \$30–\$45/hr | 2026-12-31 | [Apply](https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c/apply) |
 | Teradyne | Design Engineer Co-op | North Reading, MA | Winter/Spring 2027 | No sponsorship | \$25.50–\$47/hr | 2026-12-31 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors) |
 | WK Kellogg Co | Sales Planning Analyst Intern | Battle Creek, MI |  | US work auth | \$19–\$24/hr | 2026-12-30 | [Apply](https://jobs.wkkellogg.com/us/en/job/18385) |
+| Boston Dynamics | Systems Test Engineer Co-op | Waltham, MA |  |  | \$32–\$37/hr | 2026-12-30 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565) |
+| Hypertherm Associates | Product Marketing Co-op Intern - Laser Business | Lebanon, NH, Hanover, NH | Fall 2027, Summer 2027 |  |  | 2026-12-30 | [Apply](https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221) |
 | 🔥 Tesla | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-30 | [Apply](https://www.tesla.com/careers/search/job/292731) |
 | TE Connectivity | Product Manager Intern | Middletown, PA | Summer 2027 | US citizenship, US person | \$20.91–\$45.04/hr | 2026-12-30 | [Apply](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors) |
 | Brooks Running | Footwear Product Line Management Intern | Seattle, WA | Summer 2027 |  | \$27/hr | 2026-12-30 | [Apply](https://careers.brooksrunning.com/us/en/job/P-100094) |
@@ -216,6 +218,7 @@ Other co-ops and internships in the United States (not software).
 | Ralliant | Silicon Photonics Engineer Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-10 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) |
 | Analog Devices | Design Evaluation Engineer Intern | Wilmington, MA |  | US citizenship | \$22–\$41/hr | 2026-12-10 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483) |
 | Base Power | Hardware Engineer Intern | San Carlos, CA |  |  | \$32–\$38/hr | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true) |
+| Greenheck Group | Product Application Engineer Co-op | Schofield, WI | Winter/Spring 2027 |  | \$22–\$28/hr | 2026-12-10 | [Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Product-Application-Engineer-Co-op-Opportunities_JR105141) |
 | Hyundai Motor Company | Network/Electrical Validation Engineer Intern | Superior Township, MI | Summer 2027 | US work auth |  | 2026-12-10 | [Apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457637500/?ats=successfactors) |
 | Tepper Sports & Entertainment | Marketing Analytics Intern | Charlotte, NC |  |  |  | 2026-12-10 | [Apply](https://jobs.dayforcehcm.com/en-US/cp87/CANDIDATEPORTAL/jobs/6083) |
 | ABB | Computer Engineering Intern | Greenville, SC | Summer 2027 | No sponsorship, US work auth | \$20–\$34/hr | 2026-12-09 | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) |

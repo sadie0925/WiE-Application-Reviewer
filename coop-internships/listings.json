@@ -1,5 +1,80 @@
 [
   {
+    "id": "153b89f0-693d-4f1e-89eb-828dfb0f7f5d",
+    "company_name": "Overwatch Imaging",
+    "company_url": "https://simplify.jobs/c/Overwatch-Imaging",
+    "title": "Computer Vision Intern - Computer Vision/AI",
+    "url": "https://overwatchimaging.bamboohr.com/careers/102/",
+    "locations": [
+      "Hood River, OR"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798748150,
+    "date_updated": 1798748291,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US work auth",
+      "US person",
+      "Work auth required"
+    ],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Computer Vision",
+      "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "0a47b375-9aec-49a6-a569-720296f7b702",
+    "company_name": "Microsoft",
+    "company_url": "https://simplify.jobs/c/Microsoft",
+    "title": "Research Intern - Azure Research, Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+    "locations": [
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798747462,
+    "date_updated": 1798747585,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$32.83–$70.67/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI Research",
+      "AI & Machine Learning"
+    ]
+  },
+  {
     "id": "0a849048-3b88-4b87-9328-eee279e53d5d",
     "company_name": "Mayo Clinic",
     "company_url": "https://simplify.jobs/c/Mayo-Clinic",
@@ -536,6 +611,41 @@
     ]
   },
   {
+    "id": "157ac158-230c-45d7-9e21-d31bf5d709cb",
+    "company_name": "Boston Dynamics",
+    "company_url": "https://simplify.jobs/c/Boston-Dynamics",
+    "title": "Systems Test Engineer Co-op",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798675200,
+    "date_updated": 1798748679,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "other",
+    "detail_pay": "$32–$37/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Hardware Validation & Testing",
+      "Hardware Engineering"
+    ]
+  },
+  {
     "id": "f7487d0b-6f1f-4df8-ae6c-3f999309caae",
     "company_name": "Empower",
     "company_url": "https://simplify.jobs/c/Empower-Advisory-Group",
@@ -572,6 +682,80 @@
     "detail_desc_terms": "Summer 2027",
     "functions": [
       "Data Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "aff3ad44-03b7-4213-8f56-34c08561c939",
+    "company_name": "Hypertherm Associates",
+    "company_url": "https://simplify.jobs/c/Hypertherm-Associates",
+    "title": "Product Marketing Co-op Intern - Laser Business",
+    "url": "https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221",
+    "locations": [
+      "Lebanon, NH",
+      "Hanover, NH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798675200,
+    "date_updated": 1798748481,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "MBA"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "program": "other",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "f12edd28-7430-4c0d-9db0-ed7461757328",
+    "company_name": "Loblaw Companies",
+    "company_url": "https://simplify.jobs/c/Loblaw-Companies",
+    "title": "Master Data Analyst Co-op",
+    "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798675200,
+    "date_updated": 1798748118,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$16.88–CA$31.59/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
       "Data & Analytics"
     ]
   },
@@ -53719,6 +53903,42 @@
     "functions": [
       "AI Research",
       "AI & Machine Learning"
+    ]
+  },
+  {
+    "id": "93639a2f-fa8a-4b59-bf8f-2a2af24a68d7",
+    "company_name": "Greenheck Group",
+    "company_url": "https://simplify.jobs/c/Greenheck-Group",
+    "title": "Product Application Engineer Co-op",
+    "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Product-Application-Engineer-Co-op-Opportunities_JR105141",
+    "locations": [
+      "Schofield, WI"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1796947200,
+    "date_updated": 1798747406,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$22–$28/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
     ]
   },
   {

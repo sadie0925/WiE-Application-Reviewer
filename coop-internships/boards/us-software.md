@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**987 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 15:12 ET
+**989 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,8 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Overwatch Imaging | Computer Vision Intern - Computer Vision/AI | Hood River, OR |  | US person, US work auth |  | 2026-12-31 | [Apply](https://overwatchimaging.bamboohr.com/careers/102/) |
+| 🔥 Microsoft | Research Intern - Azure Research, Systems | United States |  |  | \$32.83–\$70.67/hr | 2026-12-31 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168499) |
 | Mayo Clinic | Computational Pathology and AI Intern | Rochester, MN |  | No sponsorship | \$25/hr | 2026-12-31 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028) |
 | Great West Casualty Company | Data Science Intern | South Sioux City, NE, Sioux City, IA |  |  |  | 2026-12-31 | [Apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) |
 | CNH Industrial | Firmware Software Intern | Oak Brook, IL | Summer 2027 |  | \$28.84–\$38.11/hr | 2026-12-31 | [Apply](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) |
