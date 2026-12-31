@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**311 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 16:02 ET
+**310 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 16:32 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -320,4 +320,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Tesla | Electrical Design Engineer Intern - Battery Electronics | Palo Alto, CA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291586) |
 | Shamrock Foods Company | Sales Analytics Intern | Phoenix, AZ | Summer 2027 |  |  | 2026-12-01 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) |
 | Rivian | FPGA Design Engineering Intern - FPGA Design | Champaign, IL | Winter/Spring 2027 | No sponsorship | \$25–\$40/hr | 2026-12-01 | [Apply](https://careers.rivian.com/jobs/38593?icims=1&lang=en-us) |
-| Podium | Product Intern | Lehi, UT | Winter/Spring 2027, Summer 2027 |  |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930) |
