@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**986 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 19:02 ET
+**1000 open** · newest first · removed when closed or after 30 days · Updated 2026-12-30 19:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,20 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Qualitest | Software Development Intern | Remote in USA |  |  | \$25/hr | 2026-12-30 | [Apply](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors) |
+| ROC | SDK Engineering Intern | Denver, CO |  |  | \$25/hr | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bffbc02a-0a2a-4349-8940-5403dfad1135&jobId=9202055532357_1&requisitionId=9202055532357_1) |
+| Sungrow | Service Innovation & Development Intern | Houston, TX |  | No sponsorship | \$25–\$30/hr | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&jobId=9201306470227_21&requisitionId=9201306470227_21) |
+| Woven | Software Engineer Intern - Full Stack | Ann Arbor, MI |  |  |  | 2026-12-30 | [Apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply) |
+| The Venetian Resort Las Vegas | Enterprise Analytics Intern | Las Vegas, NV |  | US work auth |  | 2026-12-30 | [Apply](https://careers.venetianlasvegas.com/us/en/job/56905) |
+| The Venetian Resort Las Vegas | WFM & Labor Analytics Intern | Las Vegas, NV |  | US work auth |  | 2026-12-30 | [Apply](https://careers.venetianlasvegas.com/us/en/job/56904) |
+| Idaho National Laboratory | Embedded Software Engineer Intern | Idaho Falls, ID | Summer 2027 | US work auth | \$26.94–\$41.29/hr | 2026-12-30 | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517) |
+| Idaho National Laboratory | NRIC SI Solutions Intern | Idaho Falls, ID | Summer 2027 | US work auth | \$26.94–\$37.73/hr | 2026-12-30 | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520) |
+| Idaho National Laboratory | Automated Spectrum Test System Development Intern - Aspect | Idaho Falls, ID | Summer 2027 | US work auth | \$26.94–\$32.41/hr | 2026-12-30 | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544) |
+| Idaho National Laboratory | Gamma/Neutron Imaging Intern | Idaho Falls, ID | Summer 2027 | US work auth | \$26.94–\$41.29/hr | 2026-12-30 | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417) |
+| U.S. Venture | Data Analytics Engineer Intern | Green Bay, WI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-30 | [Apply](https://careers.usventure.com/us/en/job/R8572) |
+| The Kresge Foundation | Information Technology Intern | Troy, MI | Summer 2027 | US work auth | \$30/hr | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87274f4c-cc7a-4ce9-97ab-d86186933f96&jobId=9207393043473_149&requisitionId=9207393043473_149) |
+| ITI Engineering | Applied AI Intern | Winter Springs, FL |  | US citizenship, No sponsorship |  | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1) |
+| Sweetwater | Data Products Intern | Fort Wayne, IN |  |  |  | 2026-12-30 | [Apply](https://careers.sweetwater.com/us/en/job/P-101809) |
 | Univera Healthcare | College Intern - AI Engineering | Rochester, NY, De Witt, NY (+4) | Winter/Spring 2027 |  | \$18–\$20/hr | 2026-12-30 | [Apply](https://careers.univerahealthcare.com/us/en/job/JR104463) |
 | Brooks Running | AI & Data Innovation Intern | Seattle, WA | Summer 2027 |  | \$31/hr | 2026-12-30 | [Apply](https://careers.brooksrunning.com/us/en/job/P-100099) |
 | Brooks Running | Run Research Data Science Intern | Seattle, WA | Summer 2027 |  | \$31/hr | 2026-12-30 | [Apply](https://careers.brooksrunning.com/us/en/job/P-100095) |
@@ -48,7 +62,6 @@ Software, data, and AI co-ops and internships in the United States.
 | DC Water | Water Infrastructure Intern | Washington, DC | Summer 2027 |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407) |
 | DC Water | Water Infrastructure Intern | Washington, DC | Summer 2027 |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406) |
 | DC Water | Water Infrastructure Intern | Washington, DC | Summer 2027 |  | \$20–\$26/hr | 2026-12-30 | [Apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404) |
-| ENGIE | Utility Performance Engineer Intern | Iowa City, IA | Winter/Spring 2027 | No sponsorship | \$22.50–\$32/hr | 2026-12-29 | [Apply](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) |
 | Haemonetics | Service Org Analytics Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$21.15–\$35.95/hr | 2026-12-29 | [Apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354) |
 | Haemonetics | Software Development Intern - R&D | Boston, MA | Summer 2027 | No sponsorship, US work auth | \$21.15–\$35.95/hr | 2026-12-29 | [Apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359) |
 | Moog | Software Engineer Intern | Torrance, CA | Summer 2027 | US work auth | \$28.79–\$34.29/hr | 2026-12-29 | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102) |
@@ -759,6 +772,7 @@ Software, data, and AI co-ops and internships in the United States.
 | BioMarin | Data Management Science Intern | Remote in USA | Summer 2027 |  | \$24–\$50/hr | 2026-12-10 | [Apply](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) |
 | Hologic | Software Engineer Co-op | Marlborough, MA | Winter/Spring 2027 |  | \$26–\$28/hr | 2026-12-10 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) |
 | 🔥 Lucid Motors | ADAS Product Benchmarking & Analytics Intern | Newark, CA | Summer 2027 | No sponsorship | \$53–\$72/hr | 2026-12-10 | [Apply](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) |
+| Activision-Blizzard | Summer Intern UI/UX Tech Design - UI/UX Tech Design | Middleton, WI | Summer |  | \$20–\$50/hr | 2026-12-10 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) |
 | ASML | EUV End to End Industrialization Intern | Hillsboro, OR |  |  |  | 2026-12-10 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929) |
 | 🔥 ASML | EUV Software Engineer Intern | San Diego, CA |  |  | \$17–\$53/hr | 2026-12-10 | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) |
 | Barr | GIS Intern - GIS | Minneapolis, MN | Summer 2027 | No sponsorship, US work auth | \$22.66–\$25.78/hr | 2026-12-10 | [Apply](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467) |

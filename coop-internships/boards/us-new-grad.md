@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 19:02 ET
+**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-30 19:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Phenom People | Product Development Engineer 1 - AI-Native | Horsham, PA |  | No sponsorship | \$38–\$43/hr | 2026-12-30 | [Apply](https://careers.phenom.com/global/en/job/P-104781) |
 | MITRE | Associate Cloud Developer | McLean, VA |  | US clearance | \$38–\$48/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R117424) |
 | 🔥 MITRE | Associate Software Engineer | McLean, VA, Bedford, MA |  | US clearance, US citizenship, No sponsorship | \$38–\$57/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R118031) |
 | 🔥 MITRE | Modeling and Simulation Engineer - Associate | McLean, VA |  | US clearance, US citizenship, No sponsorship | \$41–\$52/hr | 2026-12-30 | [Apply](https://careers.mitre.org/us/en/job/R118190) |
@@ -545,7 +546,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Draper | Software Engineer 1 | Cambridge, MA |  | US clearance | \$40–\$106/hr | 2026-11-03 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Flight-Engr_JR003108) |
 | 🔥 endeavorai.com | Forward Deployed Engineer | Chicago, IL |  |  | \$67/hr | 2026-11-03 | [Apply](https://jobs.ashbyhq.com/endeavorai/00a6bb4f-fccb-4948-a2e9-71b736c2b0b4/application?embed=true) |
 | 🔥 Guidewire | Software Engineer | Exton, PA |  |  | \$41–\$79/hr | 2026-11-03 | [Apply](https://wd5.myworkdaysite.com/en-US/recruiting/guidewire/external/job/United-States---Exton-PA/Software-Engineer_JR_15373-1) |
-| Maverick Power | Junior Software Developer - Research and Development | Plano, TX |  |  |  | 2026-11-03 | [Apply](https://maverickpwr.clearcompany.com/careers/jobs/3f3e4e71-0ad2-6320-60e6-8cef4d2c4a6d/apply) |
 | 🔥 Nooks | Software Engineer | Seattle, WA |  |  | \$96–\$159/hr | 2026-11-03 | [Apply](https://jobs.ashbyhq.com/nooks/6cdc7c9c-d782-415c-91c5-12bdcc31a7b0/application?embed=true) |
 | 🔥 Target | Technology Leadership Program | Brooklyn Park, MN |  |  | \$35–\$63/hr | 2026-11-03 | [Apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Technology-Leadership-Program---Hybrid--Starting-August-2027-_R0000402314) |
 | Wash U | Neuroimaging Engineer - Psychiatry | St. Louis, MO |  |  | \$26–\$44/hr | 2026-11-03 | [Apply](https://wustl.wd1.myworkdayjobs.com/external/job/Washington-University-Medical-Campus/Neuroimaging-Engineer---Psychiatry_JR98464) |
