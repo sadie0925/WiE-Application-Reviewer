@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**988 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 13:42 ET
+**985 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 14:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -982,7 +982,6 @@ Software, data, and AI co-ops and internships in the United States.
 | RTX | Engineer Intern - Agile Software Development | East Hartford, CT | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-01 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) |
 | Tapestry | Data Analyst Intern | Jacksonville, FL | Summer 2027 |  | \$20/hr | 2026-12-01 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) |
 | Texas Capital Bank | Technology Intern | Richardson, TX | Summer 2027 |  |  | 2026-12-01 | [Apply](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) |
-| Veradigm | Client Success Analytics Intern | Raleigh, NC | Winter/Spring 2027 | No sponsorship, US work auth, Canada work auth |  | 2026-12-01 | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224) |
 | W.R. Berkley | Data Science Intern | Chesterfield, MO |  | No sponsorship |  | 2026-12-01 | [Apply](https://careers-berkley.icims.com/jobs/15835/job?mobile=true&needsRedirect=false) |
 | NOV | Engineering Intern - Oil & Gas Industry | Midland, TX, Odessa, TX |  |  |  | 2026-12-01 | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45917) |
 | Ralliant | Software Architecture Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150) |
@@ -996,5 +995,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Data Systems Analysts | Critical Infrastructure Protection Engineer Co-op | Charlottesville, VA |  | US clearance, US citizenship, No sponsorship | \$30–\$32/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/dsa-coop/jobs/5498454008) |
 | Solidigm | Competitive Intelligence Undergraduate Intern | Rancho Cordova, CA |  |  | \$32/hr | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000164654760) |
 | Formlabs | Business Systems Engineer Intern | Somerville, MA | Summer 2027 |  | \$34–\$46/hr | 2026-12-01 | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) |
-| 🔥 Moloco | Machine Learning Engineer Intern | Seattle, WA, Menlo Park, CA | Summer 2027 |  | \$54–\$82/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
-| 🔥 Moloco | Software Engineer Intern | Seattle, WA, Menlo Park, CA | Summer 2027 |  | \$47–\$77/hr | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |

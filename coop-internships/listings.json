@@ -68154,46 +68154,6 @@
     ]
   },
   {
-    "id": "924e30ed-5f9a-4dcf-980c-cc3e473e4b12",
-    "company_name": "Veradigm",
-    "company_url": "https://simplify.jobs/c/Veradigm",
-    "title": "Client Success Analytics Intern",
-    "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224",
-    "locations": [
-      "Raleigh, NC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796169600,
-    "date_updated": 1796253304,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth",
-      "Canada work auth",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "2f1adc8a-83a4-4c5f-9d99-547586363859",
     "company_name": "W.R. Berkley",
     "company_url": "https://simplify.jobs/c/WR-Berkley",
@@ -69019,84 +68979,6 @@
     "detail_desc_terms": "Summer 2027",
     "functions": [
       "Hardware Engineering"
-    ]
-  },
-  {
-    "id": "a42c08df-6da1-4ea8-90a9-c393162acdc4",
-    "company_name": "Moloco",
-    "company_url": "https://simplify.jobs/c/Moloco",
-    "title": "Machine Learning Engineer Intern",
-    "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
-    "locations": [
-      "Seattle, WA",
-      "Menlo Park, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796153728,
-    "date_updated": 1796167623,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$54–$82/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "d9bfb3b7-c504-48ac-8f1e-adf618a567f2",
-    "company_name": "Moloco",
-    "company_url": "https://simplify.jobs/c/Moloco",
-    "title": "Software Engineer Intern",
-    "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
-    "locations": [
-      "Seattle, WA",
-      "Menlo Park, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796153716,
-    "date_updated": 1796167623,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$47–$77/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
     ]
   },
   {
