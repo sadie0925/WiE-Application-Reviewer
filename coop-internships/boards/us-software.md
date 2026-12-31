@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**980 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 18:42 ET
+**979 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 18:52 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -989,4 +989,3 @@ Software, data, and AI co-ops and internships in the United States.
 | W.R. Berkley | Data Science Intern | Chesterfield, MO |  | No sponsorship |  | 2026-12-01 | [Apply](https://careers-berkley.icims.com/jobs/15835/job?mobile=true&needsRedirect=false) |
 | NOV | Engineering Intern - Oil & Gas Industry | Midland, TX, Odessa, TX |  |  |  | 2026-12-01 | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45917) |
 | Ralliant | Software Architecture Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150) |
-| 🔥 Meta | Research Scientist Intern - Applied Perception Science | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-01 | [Apply](https://www.metacareers.com/jobs/1416472113892601) |
