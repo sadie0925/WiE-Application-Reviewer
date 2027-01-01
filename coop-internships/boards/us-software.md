@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**954 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 06:12 ET
+**953 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 06:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -472,7 +472,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Rolls-Royce Motorcars | Software Engineer Co-op - Data/AI | Greenville, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors) |
 | Rolls-Royce Motorcars | Quality & Data Analytics Co-op | Spartanburg, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors) |
 | Rolls-Royce Motorcars | Quality Systems Apex Co-op | Spartanburg, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors) |
-| Seagate Technology | AFM Software and Data Analytics Development Intern | United States | Summer 2027 |  | \$27–\$37/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) |
 | Seagate Technology | Embedded Software Engineer Intern | Shakopee, MN, Longmont, CO | Summer 2027 |  | \$22–\$29/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors) |
 | Seagate Technology | Software Engineer Intern - Edge Engineering, Client Software | Bloomington, MN, Fremont, CA (+4) | Summer 2027 |  | \$27–\$32/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) |
 | Seagate Technology | Physical Intelligence Engineer Intern | Shakopee, MN | Summer 2027 |  | \$27–\$45/hr | 2026-12-21 | [Apply](https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453520200/?ats=successfactors) |

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**553 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 06:12 ET
+**552 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 06:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -109,7 +109,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Lockheed Martin | Embedded Software Engineer Associate | Grand Prairie, TX |  | US clearance, US citizenship, No sponsorship | \$32–\$60/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478151819) |
 | 🔥 Lockheed Martin | Software Engineer - RMS Core | Orlando, FL |  | US clearance, US citizenship, No sponsorship | \$39–\$72/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477956490) |
 | 🔥 Lockheed Martin | Software Engineer - Modeling & Simulation, RMS Core | Mt Laurel Township, NJ |  | US clearance, US citizenship, No sponsorship | \$36–\$69/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478247901) |
-| 🔥 Lockheed Martin | Software Engineer – Early Career - Space | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$32–\$60/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413305) |
 | 🔥 Lockheed Martin | Software Engineer – Early Career - Space | Littleton, CO |  | US clearance, US citizenship, No sponsorship | \$36–\$67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477384815) |
 | 🔥 Lockheed Martin | Machine Learning Engineer Associate – Early Career - Space | Littleton, CO |  | US clearance, US citizenship, No sponsorship | \$36–\$67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477266627) |
 | 🔥 Lockheed Martin | Software Engineer Early Career | King of Prussia, PA |  | US clearance, US citizenship, No sponsorship | \$36–\$67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478132136) |
