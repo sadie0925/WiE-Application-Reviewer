@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**951 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 10:52 ET
+**948 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 11:52 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -958,6 +958,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Staples | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
 | 🔥 Tesla | CAE Engineer Intern - Drive Systems | Palo Alto, CA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291767) |
 | Podium | Software Engineer Intern | Lehi, UT | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
-| Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Denver, CO | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) |
-| Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Philadelphia, PA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
-| Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Charlotte, NC | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
