@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**960 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 01:02 ET
+**959 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 01:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -249,7 +249,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Edible Brands | Software Engineer Intern | Sandy Springs, GA | Summer 2027 |  |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66) |
 | IPG Photonics | Data Quality Analyst Co-op Intern | Marlborough, MA |  |  |  | 2026-12-26 | [Apply](https://myjobs.adp.com/ipgjobs/cx/job-details?reqId=5001229433800) |
 | Southwire | Senior Analyst Intern - Quality Data & Systems | Carrollton, GA | Summer 2027 |  |  | 2026-12-26 | [Apply](https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors) |
-| New York Power Authority | AI Engineer Intern | White Plains, NY | Summer 2027 | US work auth | \$18–\$25/hr | 2026-12-26 | [Apply](https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors) |
 | New York Power Authority | Data Management Intern | White Plains, NY | Summer 2027 | No sponsorship, US work auth | \$18–\$25/hr | 2026-12-26 | [Apply](https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors) |
 | Schaeffler | Pricing Co-op | Fort Mill, SC |  |  |  | 2026-12-26 | [Apply](https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors) |
 | The Energy Authority | Energy Market Analytics Intern | Bellevue, WA |  |  | \$20.98–\$28.40/hr | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1) |
