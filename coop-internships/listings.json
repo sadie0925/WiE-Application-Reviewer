@@ -5847,42 +5847,6 @@
     ]
   },
   {
-    "id": "aad28f54-48df-4ad0-9737-87a87153e2bf",
-    "company_name": "BAE Systems",
-    "company_url": "https://simplify.jobs/c/BAE-Systems",
-    "title": "Technical Intern 3",
-    "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304264",
-    "locations": [
-      "Westminster, CO",
-      "Boulder, CO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798508633,
-    "date_updated": 1798508701,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$26.50–$35.75/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US person"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Analysis",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "99da993e-9a19-4a60-932c-7e3b5eab4c74",
     "company_name": "Archer Daniels Midland",
     "company_url": "https://simplify.jobs/c/Archer-Daniels-Midland",
@@ -15237,42 +15201,6 @@
     ]
   },
   {
-    "id": "aafc5258-1592-4e1b-a6d4-ae3481ec87b7",
-    "company_name": "New York Power Authority",
-    "company_url": "https://simplify.jobs/c/New-York-Power-Authority",
-    "title": "Product Development Intern",
-    "url": "https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors",
-    "locations": [
-      "White Plains, NY"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798284873,
-    "date_updated": 1798284962,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$18–$25/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
     "id": "ed9d7dcf-c1bf-4631-aac2-ded98746686e",
     "company_name": "Constellium",
     "company_url": "https://simplify.jobs/c/Constellium",
@@ -19456,46 +19384,6 @@
     ]
   },
   {
-    "id": "a117f14e-2788-4d15-8f21-2f9bea8ad3ab",
-    "company_name": "MIT Lincoln Laboratory",
-    "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
-    "title": "Human Health and Performance Systems Co-op",
-    "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors",
-    "locations": [
-      "Lexington, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798280606,
-    "date_updated": 1798280651,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027",
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$23–$32/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027",
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Computer Vision",
-      "AI & Machine Learning"
-    ]
-  },
-  {
     "id": "31348570-90f2-424a-967d-f9c5d84c8721",
     "company_name": "MIT Lincoln Laboratory",
     "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
@@ -22001,72 +21889,6 @@
       "Hardware Validation & Testing",
       "Hardware Engineering",
       "Hardware Systems Integration"
-    ]
-  },
-  {
-    "id": "b5280d63-518a-4482-b34f-885cc0fb72d0",
-    "company_name": "Lockheed Martin",
-    "company_url": "https://simplify.jobs/c/Lockheed-Martin",
-    "title": "Software Intern - Technical, RMS Sikorsky Core",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895",
-    "locations": [
-      "Jupiter, FL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798228490,
-    "date_updated": 1798228642,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$20.14–$28.15/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "b7a61548-f060-43ea-9a4c-8a239c11d33b",
-    "company_name": "Lockheed Martin",
-    "company_url": "https://simplify.jobs/c/Lockheed-Martin",
-    "title": "Software Engineer Associate - RMS Core",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478597866",
-    "locations": [
-      "Owego, NY"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798228489,
-    "date_updated": 1798228639,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$32–$60/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
     ]
   },
   {

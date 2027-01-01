@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**295 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 22:42 ET
+**294 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 00:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -68,7 +68,6 @@ Other co-ops and internships in the United States (not software).
 | Rocketdyne | Electrical Engineer Intern | Mason, OH | Summer 2027 |  |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371) |
 | Palomar Products | Hardware Engineering Intern | Rancho Santa Margarita, CA |  | US citizenship, US person, No sponsorship | \$22–\$25/hr | 2026-12-26 | [Apply](https://palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite) |
 | Boats Group | Product Manager Intern | Miami, FL | Summer 2027 | US work auth | \$20/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) |
-| New York Power Authority | Product Development Intern | White Plains, NY | Summer 2027 | No sponsorship, US work auth | \$18–\$25/hr | 2026-12-26 | [Apply](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) |
 | MACOM | Acoustic Wave Device Modeling and Design Intern | Lowell, MA |  |  | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3684/application?c=macomtech) |
 | MACOM | Device Integration Engineer Intern | Lowell, MA |  | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3756/application?c=macomtech) |
 | MACOM | Device Integration Intern | Lowell, MA |  | US citizenship, US person, No sponsorship | \$20–\$50/hr | 2026-12-26 | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3735/application?c=macomtech) |
