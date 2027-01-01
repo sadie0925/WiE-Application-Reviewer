@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**958 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 02:12 ET
+**957 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 02:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -342,7 +342,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Oceaneering | C++ Software Intern | Austin, TX, Lafayette, LA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-25 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514) |
 | Oceaneering | Software Engineer Intern | Hanover, MD | Summer 2027 | US citizenship, No sponsorship | \$30/hr | 2026-12-25 | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988) |
 | Tenet Healthcare | Data Engineer Intern | Dallas, TX | Summer 2027 |  |  | 2026-12-25 | [Apply](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291) |
-| Glenmede | Automation and AI Co-op | Philadelphia, PA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403) |
 | Mapei | Analytics Specialist Intern | Deerfield Beach, FL | Summer 2027 |  | \$23/hr | 2026-12-25 | [Apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868) |
 | First Solar | Product Strategy & AI Intern | Perrysburg, OH | Winter/Spring 2027 | US work auth | \$22–\$25/hr | 2026-12-25 | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166) |
 | First Solar | Software Engineer Intern | Perrysburg, OH | Winter/Spring 2027 |  | \$22–\$25/hr | 2026-12-25 | [Apply](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352) |
