@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**224 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 19:12 ET
+**222 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 19:32 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -232,5 +232,3 @@ Software, data, and AI co-ops and internships in Canada.
 | Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI & Analytics | Toronto, ON, Canada | Summer 2027 |  | CA\$30–CA\$33.75/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083/application?embed=true) |
 | Twin Labs | Research Engineer Intern - Core Platform | Remote in Åland Islands |  |  |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) |
 | Helcim | Software Intern | Calgary, AB, Canada | Summer 2027 |  |  | 2026-12-02 | [Apply](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314) |
-| Klick | Associate Data Solutions Consultant Intern | Toronto, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$31–CA\$34/hr | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
-| Klick | Associate Analyst Intern | Toronto, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$29/hr | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670459) |
