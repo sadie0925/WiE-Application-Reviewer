@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**297 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 21:42 ET
+**295 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 22:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -305,5 +305,3 @@ Other co-ops and internships in the United States (not software).
 | Staples | Print & Marketing Services Intern | Framingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
 | 🔥 Tesla | Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291570) |
 | Trackman | Baseball Data Operations Intern | Stamford, CT | Winter/Spring 2027 |  | \$18/hr | 2026-12-02 | [Apply](https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1) |
-| 🔥 Tesla | Hardware Validation Engineer Intern - Optimus | Palo Alto, CA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291556) |
-| 🔥 Tesla | Test Engineer Intern - Vehicle Engineering | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291555) |
