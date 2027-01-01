@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**948 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 17:52 ET
+**947 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 18:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -957,4 +957,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Hyundai Motor Company | UX Prototype Intern | Irvine, CA | Summer 2027 | No sponsorship, US work auth | \$30–\$36/hr | 2026-12-02 | [Apply](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/?ats=successfactors) |
 | Shamrock Foods Company | Data Science Intern - Workforce Intelligence | Phoenix, AZ | Summer 2027 |  |  | 2026-12-02 | [Apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df) |
 | Staples | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
-| 🔥 Tesla | CAE Engineer Intern - Drive Systems | Palo Alto, CA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291767) |
