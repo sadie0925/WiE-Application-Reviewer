@@ -1,5 +1,69 @@
 [
   {
+    "id": "6ad29600-4b23-4ec1-9c26-8a41dbc7b90e",
+    "company_name": "Stuller",
+    "company_url": "https://simplify.jobs/c/Stuller",
+    "title": "Design Technologist Intern",
+    "url": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US",
+    "locations": [
+      "Lafayette, LA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798762376,
+    "date_updated": 1798762501,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Desktop Application Development",
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "3db7fec6-aa39-4fcf-89f6-f9784349a457",
+    "company_name": "Medical Mutual of Ohio",
+    "company_url": "https://simplify.jobs/c/Medical-Mutual-Of-Ohio",
+    "title": "Software Developer 1",
+    "url": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42",
+    "locations": [
+      "Brooklyn, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798762355,
+    "date_updated": 1798762514,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "63aeb6b8-ac78-405d-bcee-883c0951cf71",
     "company_name": "Fortinet",
     "company_url": "https://simplify.jobs/c/Fortinet",
@@ -31282,6 +31346,40 @@
     "detail_desc_terms": "",
     "functions": [
       "Data Engineering",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "f5bb4d30-a840-4cc8-8446-13cb80d6d91d",
+    "company_name": "City of Seattle",
+    "company_url": "https://simplify.jobs/c/City-Of-Seattle",
+    "title": "Data Analyst Intern",
+    "url": "https://www.governmentjobs.com/careers/seattle/jobs/5589660-0",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797926400,
+    "date_updated": 1798761782,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$27.36–$30.79/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
       "Data & Analytics"
     ]
   },

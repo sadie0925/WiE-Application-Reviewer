@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**963 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 19:32 ET
+**965 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 19:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Stuller | Design Technologist Intern | Lafayette, LA |  |  |  | 2026-12-31 | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
 | Overwatch Imaging | Computer Vision Intern - Computer Vision/AI | Hood River, OR |  | US person, US work auth |  | 2026-12-31 | [Apply](https://overwatchimaging.bamboohr.com/careers/102/) |
 | 🔥 Microsoft | Research Intern - Azure Research, Systems | United States |  |  | \$32.83–\$70.67/hr | 2026-12-31 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168499) |
 | Mayo Clinic | Computational Pathology and AI Intern | Rochester, MN |  | No sponsorship | \$25/hr | 2026-12-31 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028) |
@@ -467,6 +468,7 @@ Software, data, and AI co-ops and internships in the United States.
 | Savannah River National Laboratory | Global Security Software Engineer ASPIRE Undergraduate Intern | Aiken, SC |  | US work auth |  | 2026-12-22 | [Apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
 | AccuWeather | Forecasting Intern | Wichita, KS | Summer 2027 |  |  | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509792) |
 | Phoenix Contact | Business Intelligence Intern | Harrisburg, PA | Summer 2027 |  |  | 2026-12-22 | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) |
+| City of Seattle | Data Analyst Intern | Seattle, WA |  |  | \$27.36–\$30.79/hr | 2026-12-22 | [Apply](https://www.governmentjobs.com/careers/seattle/jobs/5589660-0) |
 | Village of Hoffman Estates | Spatial Technology Intern | Hoffman Estates, IL | Summer 2027 |  | \$18–\$20/hr | 2026-12-22 | [Apply](https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0) |
 | 🔥 Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | Summer 2027 |  |  | 2026-12-21 | [Apply](https://www.tesla.com/careers/search/job/293543) |
 | Rolls-Royce Motorcars | IT Innovation & Research Intern - Summer 2027 | Greenville, SC | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors) |

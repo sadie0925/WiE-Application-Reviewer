@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**558 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 19:32 ET
+**559 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 19:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software engineering new-grad and entry-level roles in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Medical Mutual of Ohio | Software Developer 1 | Brooklyn, OH |  |  |  | 2026-12-31 | [Apply](https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42) |
 | 🔥 Fortinet | Early Careers: Applied AI Engineer | Sunnyvale, CA |  | No sponsorship, US work auth | \$49–\$60/hr | 2026-12-31 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587) |
 | 🔥 HMSA | Associate AI Engineer | Honolulu, HI |  |  | \$28–\$56/hr | 2026-12-31 | [Apply](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001245930006) |
 | Red Hawk Technologies | Entry Level AI Engineer | Cincinnati, OH |  | No sponsorship, US work auth | \$40/hr | 2026-12-31 | [Apply](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer) |
