@@ -39096,40 +39096,6 @@
     ]
   },
   {
-    "id": "ab671250-1457-4537-8d6c-4705856f2666",
-    "company_name": "Novonesis",
-    "company_url": "https://simplify.jobs/c/Novonesis",
-    "title": "Student Worker Intern - Data Pipeline Operations",
-    "url": "https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212",
-    "locations": [
-      "Franklinton, NC"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1797552000,
-    "date_updated": 1798282345,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "other",
-    "detail_pay": "$23/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "af264b82-c790-4ca3-9772-40aac3391dc5",
     "company_name": "OpusClip",
     "company_url": "https://simplify.jobs/c/OpusClip",
@@ -53400,40 +53366,6 @@
     ]
   },
   {
-    "id": "e2b1027e-d147-4e35-b00f-a256a1144814",
-    "company_name": "ASML",
-    "company_url": "https://simplify.jobs/c/ASML",
-    "title": "EUV End to End Industrialization Intern",
-    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929",
-    "locations": [
-      "Hillsboro, OR"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796947200,
-    "date_updated": 1797033273,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
-    ]
-  },
-  {
     "id": "8fa29852-0880-499e-bf0e-1891690bd635",
     "company_name": "Barr",
     "company_url": "https://simplify.jobs/c/Barr",
@@ -58240,35 +58172,6 @@
     ],
     "detail_desc_terms": "",
     "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
-    "id": "f06165a6-0474-4f13-b3f9-55e9cb0225a3",
-    "company_name": "Salesforce",
-    "company_url": "https://simplify.jobs/c/Salesforce",
-    "title": "AI Builder New Grad - Emerging Talent",
-    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796774400,
-    "date_updated": 1796832587,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$49/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "AI Application Engineering",
       "Software Engineering"
     ]
   },
