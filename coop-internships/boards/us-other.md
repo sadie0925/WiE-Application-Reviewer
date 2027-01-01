@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**298 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 19:42 ET
+**297 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 21:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -189,7 +189,6 @@ Other co-ops and internships in the United States (not software).
 | Pacific Northwest National Laboratory | NSIP Undergraduate Intern - Physical Detection Systems & Deployment | Seattle, WA, Richland, WA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$17.13–\$27.02/hr | 2026-12-15 | [Apply](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us) |
 | onsemi | Mask Design Automation Intern | Allen, TX | Summer 2027 |  |  | 2026-12-15 | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474) |
 | Akamai Technologies | Product Management Intern | Remote in USA | Summer 2027 |  |  | 2026-12-15 | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) |
-| Vantage MedTech | Medical Device Electrical Engineer Intern | Olathe, KS | Summer 2026 | US work auth | \$25/hr | 2026-12-15 | [Apply](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) |
 | 🔥 Meta | Optical Engineer Intern - AR Display Engines | Redmond, WA |  |  | \$42–\$73/hr | 2026-12-15 | [Apply](https://www.metacareers.com/jobs/3579602805553049) |
 | Major League Baseball | Baseball Operations Intern - Development & Analysis | Cleveland, OH | Summer 2027 |  | \$24/hr | 2026-12-15 | [Apply](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
 | Twenty-Six Defense | Electrical Engineer Intern | Roanoke, VA | Summer 2027 | US clearance |  | 2026-12-15 | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753) |
