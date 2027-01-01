@@ -1,5 +1,39 @@
 [
   {
+    "id": "f3b03198-02a1-45ad-a969-18a559c1d6d5",
+    "company_name": "JANSON",
+    "company_url": "https://simplify.jobs/c/Janson",
+    "title": "Junior Data Analyst/Developer",
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768",
+    "locations": [
+      "Fort Cavazos, TX"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798845316,
+    "date_updated": 1798845481,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data & Analytics",
+      "Business Intelligence"
+    ]
+  },
+  {
     "id": "00ee020a-e7d9-4a4e-a777-b7389b18dcde",
     "company_name": "Apogee Research",
     "company_url": "https://simplify.jobs/c/Apogee-Research",
@@ -66122,42 +66156,6 @@
     ]
   },
   {
-    "id": "d056788a-e4f4-44fe-ba90-162030a2fa6c",
-    "company_name": "Shamrock Foods Company",
-    "company_url": "https://simplify.jobs/c/ShamrockFoodsCompany",
-    "title": "Data Science Intern - Workforce Intelligence",
-    "url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df",
-    "locations": [
-      "Phoenix, AZ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796254842,
-    "date_updated": 1796254990,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "15343a9f-8596-4e85-8334-745e019dad63",
     "company_name": "Marcus Thomas",
     "company_url": "https://simplify.jobs/c/Marcus-Thomas",
@@ -66188,78 +66186,6 @@
     "functions": [
       "Data Engineering",
       "Data & Analytics"
-    ]
-  },
-  {
-    "id": "0ed9b14b-d946-40fe-926b-ff516bc4841d",
-    "company_name": "Staples",
-    "company_url": "https://simplify.jobs/c/Staples",
-    "title": "Print & Marketing Services Intern",
-    "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289",
-    "locations": [
-      "Framingham, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796254601,
-    "date_updated": 1796254769,
-    "category": "Product",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Product Management",
-      "Product"
-    ]
-  },
-  {
-    "id": "5c52ed5c-4a25-46e5-b313-c9deb23d22ab",
-    "company_name": "Staples",
-    "company_url": "https://simplify.jobs/c/Staples",
-    "title": "Software Engineer Intern - Enterprise Product & Pricing Platforms",
-    "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151",
-    "locations": [
-      "Framingham, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796254592,
-    "date_updated": 1796254746,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
     ]
   },
   {

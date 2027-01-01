@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**292 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 18:32 ET
+**291 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 18:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -301,4 +301,3 @@ Other co-ops and internships in the United States (not software).
 | 🔥 Marvell | Hardware & Design Verification Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$28–\$56/hr | 2026-12-02 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865) |
 | Starfish Space | Electrical Engineering Intern | Tukwila, WA | Summer 2027 | US person, Citizen/PR only, US work auth | \$30–\$35/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true) |
 | Emerson Electric | Digital Hardware Engineer Intern | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-02 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) |
-| Staples | Print & Marketing Services Intern | Framingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
