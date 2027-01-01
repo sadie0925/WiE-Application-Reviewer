@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**962 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 00:42 ET
+**960 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 01:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -970,5 +970,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Philadelphia, PA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
 | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Charlotte, NC | Summer 2027 |  |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) |
 | Spotlight | Software Development Intern | Kansas City, MO | Summer 2027 | No sponsorship, US work auth | \$18/hr | 2026-12-02 | [Apply](https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor) |
-| City of Saint Paul | GIS Engineering Intern | St Paul, MN | Winter/Spring 2027, Summer 2027 |  | \$20/hr | 2026-12-02 | [Apply](https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0) |
-| State of Iowa | Data Analytics and Visualization Intern | Des Moines, IA |  | US work auth | \$8–\$26/hr | 2026-12-02 | [Apply](https://www.governmentjobs.com/careers/iowa/jobs/5567242-0) |
