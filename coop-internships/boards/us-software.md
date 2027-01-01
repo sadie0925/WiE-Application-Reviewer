@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**951 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 05:42 ET
+**954 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 06:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,7 +10,11 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| ASTM International | Additive Manufacturing Materials Data Intern | West Conshohocken, PA, United States | Summer 2027 |  | \$20/hr | 2027-01-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) |
+| ASTM International | Additive Manufacturing Data Analyst Intern | West Conshohocken, PA, United States | Summer 2027 |  | \$20/hr | 2027-01-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92) |
+| ASTM International | Publishing Analyst Intern | West Conshohocken, PA, United States | Summer 2027 |  | \$20/hr | 2027-01-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33) |
 | Adidas | AI & Automation Engineering Intern - Software Engineering | Portland, OR | Summer 2027 | US work auth |  | 2027-01-01 | [Apply](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) |
+| Pasco County | GIS Intern - GIS, Utilities | Land O' Lakes, FL |  |  | \$13–\$18.50/hr | 2027-01-01 | [Apply](https://www.governmentjobs.com/careers/pasco/jobs/5593927-0) |
 | Stuller | Design Technologist Intern | Lafayette, LA |  |  |  | 2026-12-31 | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
 | Overwatch Imaging | Computer Vision Intern - Computer Vision/AI | Hood River, OR |  | US person, US work auth |  | 2026-12-31 | [Apply](https://overwatchimaging.bamboohr.com/careers/102/) |
 | 🔥 Microsoft | Research Intern - Azure Research, Systems | United States |  |  | \$32.83–\$70.67/hr | 2026-12-31 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168499) |
@@ -31,7 +35,6 @@ Software, data, and AI co-ops and internships in the United States.
 | The Venetian Resort Las Vegas | WFM & Labor Analytics Intern | Las Vegas, NV |  | US work auth |  | 2026-12-30 | [Apply](https://careers.venetianlasvegas.com/us/en/job/56904) |
 | Idaho National Laboratory | Embedded Software Engineer Intern | Idaho Falls, ID | Summer 2027 | US work auth | \$26.94–\$41.29/hr | 2026-12-30 | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517) |
 | Idaho National Laboratory | NRIC SI Solutions Intern | Idaho Falls, ID | Summer 2027 | US work auth | \$26.94–\$37.73/hr | 2026-12-30 | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520) |
-| Idaho National Laboratory | Automated Spectrum Test System Development Intern - Aspect | Idaho Falls, ID | Summer 2027 | US work auth | \$26.94–\$32.41/hr | 2026-12-30 | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544) |
 | Idaho National Laboratory | Gamma/Neutron Imaging Intern | Idaho Falls, ID | Summer 2027 | US work auth | \$26.94–\$41.29/hr | 2026-12-30 | [Apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417) |
 | U.S. Venture | Data Analytics Engineer Intern | Green Bay, WI | Summer 2027 | No sponsorship, US work auth |  | 2026-12-30 | [Apply](https://careers.usventure.com/us/en/job/R8572) |
 | The Kresge Foundation | Information Technology Intern | Troy, MI | Summer 2027 | US work auth | \$30/hr | 2026-12-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87274f4c-cc7a-4ce9-97ab-d86186933f96&jobId=9207393043473_149&requisitionId=9207393043473_149) |

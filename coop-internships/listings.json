@@ -1,5 +1,150 @@
 [
   {
+    "id": "9601e6bf-bf1b-4efb-8ec3-006daba7d1ec",
+    "company_name": "ASTM International",
+    "company_url": "https://simplify.jobs/c/ASTM-International",
+    "title": "Additive Manufacturing Materials Data Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42",
+    "locations": [
+      "West Conshohocken, PA",
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798800861,
+    "date_updated": 1798801059,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "be584220-517a-40f3-92df-16a573830948",
+    "company_name": "ASTM International",
+    "company_url": "https://simplify.jobs/c/ASTM-International",
+    "title": "Additive Manufacturing Data Analyst Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92",
+    "locations": [
+      "West Conshohocken, PA",
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798800860,
+    "date_updated": 1798801051,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Analysis",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "id": "097f23ea-89ef-4910-a4a4-bfaaa9066b42",
+    "company_name": "ASTM International",
+    "company_url": "https://simplify.jobs/c/ASTM-International",
+    "title": "Product Management Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1",
+    "locations": [
+      "Remote in USA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798800860,
+    "date_updated": 1798801054,
+    "category": "Product",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "other",
+    "detail_pay": "$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Product Management",
+      "Product"
+    ]
+  },
+  {
+    "id": "5e9666e2-df32-4457-8fe6-72e426e1720e",
+    "company_name": "ASTM International",
+    "company_url": "https://simplify.jobs/c/ASTM-International",
+    "title": "Publishing Analyst Intern",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33",
+    "locations": [
+      "West Conshohocken, PA",
+      "United States"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798800860,
+    "date_updated": 1798801053,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "$20/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
+    ]
+  },
+  {
     "id": "c593c83f-767e-418e-a4c1-2099e353db44",
     "company_name": "Adidas",
     "company_url": "https://simplify.jobs/c/Adidas",
@@ -36,6 +181,40 @@
     "functions": [
       "AI Application Engineering",
       "Software Engineering"
+    ]
+  },
+  {
+    "id": "91368a17-5acd-4360-9bbf-de91e15bbe18",
+    "company_name": "Pasco County",
+    "company_url": "https://simplify.jobs/c/Pasco-County",
+    "title": "GIS Intern - GIS, Utilities",
+    "url": "https://www.governmentjobs.com/careers/pasco/jobs/5593927-0",
+    "locations": [
+      "Land O' Lakes, FL"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798779600,
+    "date_updated": 1798801052,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "N/A"
+    ],
+    "program": "cs",
+    "detail_pay": "$13–$18.50/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
     ]
   },
   {
@@ -1286,41 +1465,6 @@
     "functions": [
       "Data & Analytics",
       "Business Intelligence"
-    ]
-  },
-  {
-    "id": "aa6b07b0-1ce8-479c-be11-5e8b9af7ebbb",
-    "company_name": "Idaho National Laboratory",
-    "company_url": "https://simplify.jobs/c/Idaho-National-Laboratory",
-    "title": "Automated Spectrum Test System Development Intern - Aspect",
-    "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544",
-    "locations": [
-      "Idaho Falls, ID"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798673879,
-    "date_updated": 1798673965,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$26.94–$32.41/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
     ]
   },
   {
@@ -44503,6 +44647,44 @@
     ]
   },
   {
+    "id": "6e705d5e-d9df-4543-bc6e-7a0dce7aa0eb",
+    "company_name": "Vantage MedTech",
+    "company_url": "https://simplify.jobs/c/Vantage-MedTech",
+    "title": "Medical Device Electrical Engineer Intern",
+    "url": "https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS",
+    "locations": [
+      "Olathe, KS"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797361931,
+    "date_updated": 1797362104,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2026"
+    ],
+    "program": "other",
+    "detail_pay": "$25/hr",
+    "detail_auth": [
+      "US work auth"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "Summer 2026",
+    "functions": [
+      "Hardware Engineering",
+      "Hardware Systems Integration"
+    ]
+  },
+  {
     "id": "b62054bb-d54a-4c86-aa85-7ba825641c48",
     "company_name": "Lactalis",
     "company_url": "https://simplify.jobs/c/Lactalis",
@@ -48816,6 +48998,42 @@
     "functions": [
       "AI & Machine Learning",
       "Natural Language Processing & LLMs"
+    ]
+  },
+  {
+    "id": "de16fa30-e19a-479b-bde7-82f303ea9dd2",
+    "company_name": "City of Woodstock",
+    "company_url": "https://simplify.jobs/c/City-Of-Woodstock",
+    "title": "GIS Co-op",
+    "url": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies",
+    "locations": [
+      "Woodstock, ON, Canada"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797263034,
+    "date_updated": 1797263153,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Summer 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "CA$20.16/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [
+      "Summer 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Data Management",
+      "Data & Analytics"
     ]
   },
   {
@@ -60832,38 +61050,6 @@
     "functions": [
       "AI Research",
       "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "a205b1c1-7868-488e-a537-af133025b629",
-    "company_name": "Microsoft",
-    "company_url": "https://simplify.jobs/c/Microsoft",
-    "title": "Software Engineering - CoreAI",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
-    "locations": [
-      "United States"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796638609,
-    "date_updated": 1796638713,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$41–$88/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "AI Application Engineering",
-      "Software Engineering"
     ]
   },
   {

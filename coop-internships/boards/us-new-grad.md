@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**554 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 05:42 ET
+**553 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 06:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -332,7 +332,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Built Technologies | Software Engineer 1 - Internal Tooling | Nashville, TN |  |  | \$41–\$55/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/getbuilt/jobs/4761399005) |
 | 🔥 Astera Labs | Platform Software Diagnostics Engineer | San Jose, CA |  |  | \$67–\$77/hr | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724097005) |
 | Third Wave Systems | Software Development Engineer | Eden Prairie, MN |  |  | \$34–\$50/hr | 2026-12-07 | [Apply](https://apply.workable.com/third-wave-systems/j/CA3B53B825/apply) |
-| 🔥 Microsoft | Software Engineering - CoreAI | United States | Summer 2027 |  | \$41–\$88/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114914) |
 | 🔥 Western Governors University | Associate Software Engineer | Salt Lake City, UT |  |  | \$35–\$53/hr | 2026-12-06 | [Apply](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026835) |
 | Amentum | C/C++ GUI Developer | Houston, TX |  | US citizenship | \$30/hr | 2026-12-04 | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3) |
 | Global Lending Services | Data Developer | Greenville, SC |  | US work auth |  | 2026-12-04 | [Apply](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0/apply) |

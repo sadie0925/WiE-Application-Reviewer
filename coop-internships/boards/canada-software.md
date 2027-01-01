@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**216 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 05:42 ET
+**217 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 06:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -161,6 +161,7 @@ Software, data, and AI co-ops and internships in Canada.
 | Scotiabank | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) |
 | Scotiabank | Wealth Management Data Analytics Internship/Co-op | Toronto, ON, Canada | Summer 2027 |  |  | 2026-12-14 | [Apply](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) |
 | Orennia | Analytics Intern | Calgary, AB, Canada |  |  |  | 2026-12-14 | [Apply](https://boards.greenhouse.io/orennia/jobs/5510007008) |
+| City of Woodstock | GIS Co-op | Woodstock, ON, Canada | Summer 2027 |  | CA\$20.16/hr | 2026-12-14 | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) |
 | Capital One | Backend Software Engineer Intern - Customer Acquisitions App Experience | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) |
 | Capital One | Backend Software Engineer Intern - Team BackToTheCRedit | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) |
 | Capital One | Full Stack Software Engineer Intern | Toronto, ON, Canada | Summer 2027 |  | CA\$33.33–CA\$48.72/hr | 2026-12-13 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273) |
