@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**551 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 12:52 ET
+**550 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 13:52 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -560,4 +560,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Apple | Cellular Power Optimization Software Engineer - Wireless Technologies & Ecosystems | San Diego, CA |  |  |  | 2026-11-02 | [Apply](https://jobs.apple.com/en-us/details/200692894) |
 | 🔥 Apple | Cellular Power Optimization Software Engineer - Wireless Technologies & Ecosystems | San Diego, CA |  |  |  | 2026-11-02 | [Apply](https://jobs.apple.com/en-us/details/200692907) |
 | Stuller | Data Engineer | Lafayette, LA |  | No sponsorship, US work auth |  | 2026-11-02 | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057248002&lang=en-US) |
-| 🔥 Verkada | Backend Software Engineer | San Mateo, CA |  | Sponsors | \$58–\$67/hr | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5280545007) |

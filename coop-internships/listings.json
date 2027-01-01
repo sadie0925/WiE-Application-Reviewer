@@ -73610,39 +73610,5 @@
       "Data Engineering",
       "Data & Analytics"
     ]
-  },
-  {
-    "id": "e9db29d3-8963-43ba-8092-0817d1304cc0",
-    "company_name": "Verkada",
-    "company_url": "https://simplify.jobs/c/Verkada",
-    "title": "Backend Software Engineer",
-    "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793645249,
-    "date_updated": 1793662416,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$58–$67/hr",
-    "detail_auth": [
-      "Sponsors"
-    ],
-    "detail_h1b": true,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Backend Engineering",
-      "Software Engineering"
-    ]
   }
 ]
