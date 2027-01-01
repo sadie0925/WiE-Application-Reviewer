@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**295 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 08:42 ET
+**294 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 09:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -304,4 +304,3 @@ Other co-ops and internships in the United States (not software).
 | Emerson Electric | Digital Hardware Engineer Intern | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-02 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) |
 | Staples | Print & Marketing Services Intern | Framingham, MA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) |
 | 🔥 Tesla | Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering | Palo Alto, CA | Summer 2027 |  |  | 2026-12-02 | [Apply](https://www.tesla.com/careers/search/job/291570) |
-| Trackman | Baseball Data Operations Intern | Stamford, CT | Winter/Spring 2027 |  | \$18/hr | 2026-12-02 | [Apply](https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1) |
