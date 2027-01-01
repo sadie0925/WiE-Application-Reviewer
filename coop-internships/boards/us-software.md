@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**948 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 13:52 ET
+**949 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 15:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -15,6 +15,7 @@ Software, data, and AI co-ops and internships in the United States.
 | ASTM International | Additive Manufacturing Data Analyst Intern | West Conshohocken, PA, United States | Summer 2027 |  | \$20/hr | 2027-01-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92) |
 | ASTM International | Publishing Analyst Intern | West Conshohocken, PA, United States | Summer 2027 |  | \$20/hr | 2027-01-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33) |
 | Adidas | AI & Automation Engineering Intern - Software Engineering | Portland, OR | Summer 2027 | US work auth |  | 2027-01-01 | [Apply](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) |
+| Asbury Automotive Group | Software Development Intern | Sandy Springs, GA |  |  |  | 2027-01-01 | [Apply](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983) |
 | Pasco County | GIS Intern - GIS, Utilities | Land O' Lakes, FL |  |  | \$13–\$18.50/hr | 2027-01-01 | [Apply](https://www.governmentjobs.com/careers/pasco/jobs/5593927-0) |
 | Stuller | Design Technologist Intern | Lafayette, LA |  |  |  | 2026-12-31 | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
 | Dollar Tree | Merchandising Intern Co-op - Advanced Analytics | Chesapeake, VA | Summer 2027 |  | \$19/hr | 2026-12-31 | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) |
