@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**550 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 18:12 ET
+**547 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 18:22 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -557,6 +557,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | RELX | Software Engineer 1 New Grad - Software Engineer I | Alpharetta, GA |  |  | \$28–\$47/hr | 2026-11-02 | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836-1) |
 | 🔥 Shield AI | Autonomous Software Engineer New Grad | San Diego, CA |  |  |  | 2026-11-02 | [Apply](https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606/application?embed=true) |
 | Vantive | Embedded Software Engineer | Plymouth, MN |  |  | \$37–\$50/hr | 2026-11-02 | [Apply](https://vantive.wd108.myworkdayjobs.com/Vantive/job/Plymouth-Minnesota/Embedded-Software-Engineer--hybrid-_JR-198138-1) |
-| 🔥 Apple | Cellular Power Optimization Software Engineer - Wireless Technologies & Ecosystems | San Diego, CA |  |  |  | 2026-11-02 | [Apply](https://jobs.apple.com/en-us/details/200692894) |
-| 🔥 Apple | Cellular Power Optimization Software Engineer - Wireless Technologies & Ecosystems | San Diego, CA |  |  |  | 2026-11-02 | [Apply](https://jobs.apple.com/en-us/details/200692907) |
-| Stuller | Data Engineer | Lafayette, LA |  | No sponsorship, US work auth |  | 2026-11-02 | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057248002&lang=en-US) |
