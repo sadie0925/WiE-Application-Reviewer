@@ -1,5 +1,37 @@
 [
   {
+    "id": "00ee020a-e7d9-4a4e-a777-b7389b18dcde",
+    "company_name": "Apogee Research",
+    "company_url": "https://simplify.jobs/c/Apogee-Research",
+    "title": "Embedded Software Engineer",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&jobId=9201233103824_1&requisitionId=9201233103824_1",
+    "locations": [
+      "Arlington County, Arlington, VA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798804889,
+    "date_updated": 1798805006,
+    "category": "Hardware",
+    "sponsorship": "Other",
+    "degrees": [],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$40–$128/hr",
+    "detail_auth": [
+      "US citizenship",
+      "US clearance"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "Embedded Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "7f62580f-d629-49f7-a7c2-6a85edc7291e",
     "company_name": "The Church of Jesus Christ of Latter-day Saints",
     "company_url": "https://simplify.jobs/c/The-Church-Of-Jesus-Christ-Of-Latter-Day-Saints",
@@ -14780,42 +14812,6 @@
     "functions": [
       "Computer Vision",
       "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "eb9b07ca-938f-46f4-84e9-4b1d2f90fa8c",
-    "company_name": "SLB",
-    "company_url": "https://simplify.jobs/c/SLB",
-    "title": "Student Intern - Human Resources",
-    "url": "https://slb.eightfold.ai/careers/job/563499734370973",
-    "locations": [
-      "Houston, TX"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798298173,
-    "date_updated": 1798298281,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "other",
-    "detail_pay": "",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data & Analytics",
-      "Business Intelligence"
     ]
   },
   {
@@ -65403,42 +65399,6 @@
     "source": "simplify",
     "date_posted": 1796256000,
     "date_updated": 1796340464,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$29–$50/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "86799902-d631-4976-b3cf-b9a18945c02e",
-    "company_name": "KLA",
-    "company_url": "https://simplify.jobs/c/KLA",
-    "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
-    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804",
-    "locations": [
-      "Ann Arbor, MI"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796256000,
-    "date_updated": 1796340992,
     "category": "AI/ML/Data",
     "sponsorship": "Other",
     "degrees": [

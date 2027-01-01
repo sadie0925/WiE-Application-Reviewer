@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**297 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 07:12 ET
+**296 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 07:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -66,7 +66,6 @@ Other co-ops and internships in the United States (not software).
 | TetraMem | Digital Hardware Intern | San Jose, CA |  |  | \$35–\$45/hr | 2026-12-26 | [Apply](https://tetramem.clearcompany.com/careers/jobs/6e0366f9-460f-0ce8-5e12-11e93d13b466/apply) |
 | Design Ready Controls | Test and Automation Intern | Brooklyn Park, MN |  |  | \$19–\$23/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b) |
 | Teradyne | Test Engineer Co-op | North Reading, MA | Winter/Spring 2027 | No sponsorship | \$25.50–\$47/hr | 2026-12-26 | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300/?ats=successfactors) |
-| SLB | Student Intern - Human Resources | Houston, TX |  | US work auth |  | 2026-12-26 | [Apply](https://slb.eightfold.ai/careers/job/563499734370973) |
 | Rocketdyne | Electrical Engineer Intern | Mason, OH | Summer 2027 |  |  | 2026-12-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371) |
 | Palomar Products | Hardware Engineering Intern | Rancho Santa Margarita, CA |  | US citizenship, US person, No sponsorship | \$22–\$25/hr | 2026-12-26 | [Apply](https://palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite) |
 | Boats Group | Product Manager Intern | Miami, FL | Summer 2027 | US work auth | \$20/hr | 2026-12-26 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) |
