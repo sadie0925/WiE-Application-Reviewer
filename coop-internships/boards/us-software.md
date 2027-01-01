@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**952 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 05:12 ET
+**951 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 05:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| Adidas | AI & Automation Engineering Intern - Software Engineering | Portland, OR | Summer 2027 | US work auth |  | 2027-01-01 | [Apply](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) |
 | Stuller | Design Technologist Intern | Lafayette, LA |  |  |  | 2026-12-31 | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
 | Overwatch Imaging | Computer Vision Intern - Computer Vision/AI | Hood River, OR |  | US person, US work auth |  | 2026-12-31 | [Apply](https://overwatchimaging.bamboohr.com/careers/102/) |
 | 🔥 Microsoft | Research Intern - Azure Research, Systems | United States |  |  | \$32.83–\$70.67/hr | 2026-12-31 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168499) |
@@ -593,7 +594,6 @@ Software, data, and AI co-ops and internships in the United States.
 | MillerKnoll | AI Solutions Engineering Intern | Holland, MI | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2) |
 | MillerKnoll | Product Data Intern | Holland, MI | Summer 2027 | US work auth |  | 2026-12-17 | [Apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
 | Proofpoint | Software Engineer Intern | Sunnyvale, CA | Summer 2027 |  |  | 2026-12-17 | [Apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) |
-| Publishers Circulation Fulfillment | IT Intern - Software Development | Remote in USA | Summer 2027 | No sponsorship | \$18–\$20/hr | 2026-12-17 | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) |
 | Sunoco | Data Analytics Intern | Dallas, TX |  | US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1) |
 | Sunoco | Data Analytics Intern | Dallas, TX |  | US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics---UNB_JR_2610003377-1) |
 | Sunoco | Scheduling Intern | Newtown Square, PA |  | No sponsorship, US work auth |  | 2026-12-17 | [Apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1) |
@@ -882,7 +882,6 @@ Software, data, and AI co-ops and internships in the United States.
 | GM Financial | Robotic Process Automation Intern | Irving, TX | Summer 2027 | No sponsorship, US work auth |  | 2026-12-07 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
 | AbbVie | RDQA External Partner Oversight Intern | North Chicago, IL | Summer 2027 |  | \$21–\$37.80/hr | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
 | 🔥 Pinterest | Software Engineer Intern | Remote in USA | Summer 2027 | No sponsorship, US work auth | \$48–\$63/hr | 2026-12-07 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
-| 🔥 Microsoft | Software Engineer Intern - CoreAI | Redmond, WA | Summer 2027 |  | \$32.83–\$70.67/hr | 2026-12-07 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
 | ArchWell Health | Medical Economics Intern | Nashville, TN |  |  |  | 2026-12-07 | [Apply](https://jobs.dayforcehcm.com/en-US/archwellhealth/CANDIDATEPORTAL/jobs/30583) |
 | AeroVironment | Data Analytics and GenAI Intern | Albuquerque, NM | Summer 2027 | US citizenship, US person | \$31/hr | 2026-12-06 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) |
 | AeroVironment | Data Analytics and Generative AI Intern | Simi Valley, CA | Summer 2027 | US citizenship, US person | \$31/hr | 2026-12-06 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) |
