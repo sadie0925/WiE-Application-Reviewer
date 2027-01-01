@@ -1,5 +1,39 @@
 [
   {
+    "id": "63aeb6b8-ac78-405d-bcee-883c0951cf71",
+    "company_name": "Fortinet",
+    "company_url": "https://simplify.jobs/c/Fortinet",
+    "title": "Early Careers: Applied AI Engineer",
+    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798760900,
+    "date_updated": 1798761061,
+    "category": "AI/ML/Data",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$49–$60/hr",
+    "detail_auth": [
+      "US work auth",
+      "No sponsorship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [],
+    "detail_desc_terms": "",
+    "functions": [
+      "AI & Machine Learning",
+      "Natural Language Processing & LLMs"
+    ]
+  },
+  {
     "id": "d01c76b4-234e-46df-b428-6158d345c91d",
     "company_name": "HMSA",
     "company_url": "https://simplify.jobs/c/HMSA",
