@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**558 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 02:42 ET
+**554 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 03:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -110,7 +110,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Lockheed Martin | Software Engineer - RMS Core | Orlando, FL |  | US clearance, US citizenship, No sponsorship | \$39–\$72/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477956490) |
 | 🔥 Lockheed Martin | Software Engineer - Modeling & Simulation, RMS Core | Mt Laurel Township, NJ |  | US clearance, US citizenship, No sponsorship | \$36–\$69/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478247901) |
 | 🔥 Lockheed Martin | Software Engineer – Early Career - Space | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$32–\$60/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413305) |
-| 🔥 Lockheed Martin | Software Engineer – Early Career - Space | Huntsville, AL |  | US clearance, US citizenship, No sponsorship | \$32–\$60/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477413298) |
 | 🔥 Lockheed Martin | Software Engineer – Early Career - Space | Littleton, CO |  | US clearance, US citizenship, No sponsorship | \$36–\$67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477384815) |
 | 🔥 Lockheed Martin | Machine Learning Engineer Associate – Early Career - Space | Littleton, CO |  | US clearance, US citizenship, No sponsorship | \$36–\$67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477266627) |
 | 🔥 Lockheed Martin | Software Engineer Early Career | King of Prussia, PA |  | US clearance, US citizenship, No sponsorship | \$36–\$67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478132136) |
@@ -293,7 +292,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | Komatsu | Software Engineer | Franklin, PA |  |  |  | 2026-12-11 | [Apply](https://komatsu.jobs/job/Franklin-Software-Engineer-PA-16323/1455204800/?ats=successfactors) |
 | Allianz | TechSTART Associate | Minneapolis, MN |  |  | \$33/hr | 2026-12-11 | [Apply](https://internal-careers.allianz.com/job/Minneapolis-TechSTART-Associate-2027_3318-MN-55416/1433610833/?ats=successfactors) |
 | Sonova | Digital Signal Processing Engineer 1 | Valencia, Santa Clarita, CA |  |  | \$38–\$48/hr | 2026-12-11 | [Apply](https://jobs.sonova.com/job/Valencia-(CA)-Engineer,-Digital-Signal-Processing/1458610333/?ats=successfactors) |
-| 🔥 BNSF Railway | Product – Platform & Enterprise Full Stack Software Engineer | Remote in USA |  | US work auth, Sponsors | \$45–\$84/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors) |
 | BNSF Railway | Technology Trainee | Remote in USA |  | No sponsorship, US work auth | \$50/hr | 2026-12-11 | [Apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Trainee-2027-(Remote-US)-US-76131/1428269800/?ats=successfactors) |
 | 🔥 Apple | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA |  |  | \$62–\$94/hr | 2026-12-10 | [Apply](https://jobs.apple.com/en-us/details/200698930) |
 | 🔥 Snap | Software Engineer 3 - Augmented Reality | Sunnyvale, CA |  |  | \$48–\$85/hr | 2026-12-10 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1) |
@@ -431,9 +429,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Honeywell Aerospace | Software Engineer Recent Grad | United States |  | US citizenship, No sponsorship | \$46–\$59/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120265) |
 | 🔥 Honeywell Aerospace | Software Engineering New Grad | United States |  | No sponsorship, US work auth | \$46–\$59/hr | 2026-11-20 | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524) |
 | 🔥 Apple | AR/VR Software Engineer - Spatial System UI - Vision Products Software | Sunnyvale, CA, Boulder, CO |  |  | \$56–\$84/hr | 2026-11-20 | [Apply](https://jobs.apple.com/en-us/details/200696147) |
-| Rise Internet | Software Engineer 1 | Irving, TX |  | US work auth |  | 2026-11-20 | [Apply](https://workforcenow.adp.com/job?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=9204447887026_1) |
 | 🔥 Qualcomm | DSP Applications Software Engineer - ASICS Engineering | Austin, TX |  |  | \$49–\$73/hr | 2026-11-20 | [Apply](https://qualcomm.eightfold.ai/careers/job/446722230518) |
-| Lattice Semiconductor | Junior BMC Firmware Engineer | Duluth, GA |  | US citizenship, No sponsorship |  | 2026-11-19 | [Apply](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309) |
 | 🔥 Microsoft | Software Engineer | United States |  | US clearance, US citizenship, No sponsorship | \$41–\$88/hr | 2026-11-19 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557075456) |
 | Red Arch Solutions | Junior Software Engineer | Annapolis Junction, MD |  | US clearance, No sponsorship | \$43–\$50/hr | 2026-11-19 | [Apply](https://redarchsolutions.applytojob.com/apply/SjXMZVX4He/Jr-Software-Engineer) |
 | 🔥 Koch Industries | Software Engineer - AI Agents | Fremont, CA |  |  | \$53–\$58/hr | 2026-11-19 | [Apply](https://koch.avature.net/en_US/careers/JobDetail/197657) |
