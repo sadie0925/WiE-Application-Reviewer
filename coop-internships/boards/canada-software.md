@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**221 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 01:12 ET
+**219 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 01:42 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,7 +10,6 @@ Software, data, and AI co-ops and internships in Canada.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
-| Loblaw Companies | Master Data Analyst Co-op | Toronto, ON, Canada |  |  | CA\$16.88–CA\$31.59/hr | 2026-12-30 | [Apply](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437) |
 | Royal Bank of Canada | Data Engineer Intern | Toronto, ON, Canada |  |  |  | 2026-12-29 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458) |
 | Turner & Townsend | Digital Intern Co-op | Toronto, ON, Canada |  |  | CA\$20–CA\$28/hr | 2026-12-29 | [Apply](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) |
 | RidgeTech Automation | Integrated Software Co-op | Cambridge, ON, Canada | Winter/Spring 2027 |  | CA\$22.71–CA\$28.12/hr | 2026-12-29 | [Apply](https://ridgetech.bamboohr.com/careers/112/) |
@@ -54,7 +53,6 @@ Software, data, and AI co-ops and internships in Canada.
 | Simon-Kucher | Data Science Intern - Elevate | Toronto, ON, Canada | Summer 2027 | Canada work auth | CA\$40/hr | 2026-12-26 | [Apply](https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher) |
 | Trench Group | AI & ML Developer Intern | Scarborough, ON, Canada |  |  | CA\$22–CA\$30/hr | 2026-12-26 | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench) |
 | Trench Group | AI & Robotics Intern | Scarborough, ON, Canada |  |  | CA\$22–CA\$30/hr | 2026-12-26 | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) |
-| Trench Group | AI & ML Intern | Scarborough, ON, Canada | Winter/Spring 2027 |  | CA\$24–CA\$30/hr | 2026-12-26 | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) |
 | Trench Group | Artificial Intelligence & Machine Learning Intern - Applied Sciences | Scarborough, ON, Canada |  |  | CA\$22–CA\$30/hr | 2026-12-26 | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench) |
 | Brim Financial | Engineer Intern | Remote in Canada |  |  |  | 2026-12-26 | [Apply](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply) |
 | Interfor | GIS Intern | Castlegar, BC, Canada, Grand Forks, BC, Canada | Summer 2027 |  | CA\$21.35/hr | 2026-12-26 | [Apply](https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor) |

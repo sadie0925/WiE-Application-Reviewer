@@ -855,40 +855,6 @@
     ]
   },
   {
-    "id": "f12edd28-7430-4c0d-9db0-ed7461757328",
-    "company_name": "Loblaw Companies",
-    "company_url": "https://simplify.jobs/c/Loblaw-Companies",
-    "title": "Master Data Analyst Co-op",
-    "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798675200,
-    "date_updated": 1798748118,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "CA$16.88–CA$31.59/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Management",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "0f4e0eaf-020c-465c-b7e3-118e39a53384",
     "company_name": "Northwestern Mutual",
     "company_url": "https://simplify.jobs/c/Northwestern-Mutual",
@@ -13809,42 +13775,6 @@
     "detail_desc_terms": "",
     "functions": [
       "Robotics & Autonomous Systems",
-      "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "01d78269-a848-4b15-aa87-bc0e688cfe18",
-    "company_name": "Trench Group",
-    "company_url": "https://simplify.jobs/c/Trench-Group",
-    "title": "AI & ML Intern",
-    "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
-    "locations": [
-      "Scarborough, ON, Canada"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798300002,
-    "date_updated": 1798300081,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Winter 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "CA$24–CA$30/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Winter 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
       "AI & Machine Learning"
     ]
   },
