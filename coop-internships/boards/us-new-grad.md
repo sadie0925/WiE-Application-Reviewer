@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**554 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 03:12 ET
+**555 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 05:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -274,6 +274,7 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Ryan | Full Stack AI Engineer | Houston, TX, Plano, TX (+1) |  |  | \$72–\$123/hr | 2026-12-14 | [Apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1) |
 | TXSE | Core Exchange Developer | Dallas, TX |  |  |  | 2026-12-14 | [Apply](https://jobs.lever.co/txse/5853e3e9-24d2-4c36-b23f-d527fa911a21/apply) |
 | Wolverine Trading | Entry Level C++ Software Engineer | Chicago, IL | Summer 2027 | No sponsorship, US work auth |  | 2026-12-14 | [Apply](https://wolve.pinpointhq.com/en/postings/942c46cb-5ba6-4902-b2e2-b982335603f7?ats=pinpointhq) |
+| NetJets | Software Engineer New Grad | Columbus, OH |  |  | \$34–\$45/hr | 2026-12-14 | [Apply](https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors) |
 | 🔥 Johns Hopkins Applied Physics Laboratory | Quantum Software Engineer New Grad | Laurel, MD |  | US clearance, US citizenship, No sponsorship | \$41–\$79/hr | 2026-12-14 | [Apply](https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us) |
 | 🔥 Leidos | Software Developer | Eagan, MN |  | US citizenship, No sponsorship | \$29–\$52/hr | 2026-12-13 | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Software-Developer_R-00199173) |
 | Rocket Companies | Software Engineer 1 | Detroit, MI |  |  |  | 2026-12-13 | [Apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858) |

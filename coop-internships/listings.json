@@ -9060,47 +9060,6 @@
     ]
   },
   {
-    "id": "47bd67f8-9b9b-4dba-824e-4db253b33b87",
-    "company_name": "Gallo",
-    "company_url": "https://simplify.jobs/c/Gallo",
-    "title": "Geospatial Data Science Intern",
-    "url": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors",
-    "locations": [
-      "Modesto, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798486420,
-    "date_updated": 1798486577,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$26.50–$27.50/hr",
-    "detail_auth": [
-      "US work auth",
-      "US clearance",
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Science",
-      "Data & Analytics"
-    ]
-  },
-  {
     "id": "e7dc5882-85aa-417e-ba50-a01d9a728ab7",
     "company_name": "Apex Tool Group",
     "company_url": "https://simplify.jobs/c/Apex-Tool-Group",
@@ -48646,6 +48605,36 @@
     "detail_seasons": [
       "Summer 2027"
     ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Software Engineering"
+    ]
+  },
+  {
+    "id": "5d07a338-7e90-4e44-b20a-fc12e318d0d4",
+    "company_name": "NetJets",
+    "company_url": "https://simplify.jobs/c/NetJets",
+    "title": "Software Engineer New Grad",
+    "url": "https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors",
+    "locations": [
+      "Columbus, OH"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1797272512,
+    "date_updated": 1798797444,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "new_grad",
+    "program": "cs",
+    "detail_pay": "$34–$45/hr",
+    "detail_auth": [],
+    "detail_h1b": null,
+    "detail_seasons": [],
     "detail_desc_terms": "",
     "functions": [
       "Software Engineering"

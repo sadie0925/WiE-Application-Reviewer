@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**953 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 03:12 ET
+**952 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 05:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -156,7 +156,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Keurig Dr Pepper | Platform Integrations/eCommerce Co-op - Platform Integrations/eCommerce, Engineering/Technology | Burlington, MA | Fall 2027 | No sponsorship, US work auth | \$31/hr | 2026-12-28 | [Apply](https://kdrp.eightfold.ai/careers/job/1305713746420) |
 | Keurig Dr Pepper | Quality Data Analytics Co-op - Quality Data Analytics, Research & Development | Frisco, TX | Fall 2027 | No sponsorship, US work auth | \$31/hr | 2026-12-28 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714951840) |
 | Keurig Dr Pepper | Quality Data Analytics Intern - Quality Data Analytics, Research & Development | Frisco, TX | Summer 2027 | No sponsorship, US work auth | \$31/hr | 2026-12-28 | [Apply](https://kdrp.eightfold.ai/careers/job/1305714951841) |
-| Gallo | Geospatial Data Science Intern | Modesto, CA | Summer 2027 | US clearance, No sponsorship, US work auth | \$26.50–\$27.50/hr | 2026-12-28 | [Apply](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) |
 | Leonardo DRS | Embedded Software Engineer Intern | Goleta, CA | Summer 2027 |  | \$30/hr | 2026-12-28 | [Apply](https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors) |
 | Brightstar Lottery | AI & Automation Analyst Intern | Providence, RI |  | No sponsorship | \$25.50–\$30/hr | 2026-12-28 | [Apply](https://careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533/?ats=successfactors) |
 | MTSI | Software Development Intern | St. Louis, MO | Summer 2027 | US clearance, US citizenship, No sponsorship | \$19–\$23/hr | 2026-12-28 | [Apply](https://mtsi-va.eightfold.ai/careers/job/1133916568075) |
