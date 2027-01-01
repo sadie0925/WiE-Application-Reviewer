@@ -2,36 +2,17 @@
 
 Upcoming hackathons and innovation challenges, Waterloo clubs first. **Deadline** is when applications close (blank if the organizer hasn't posted one). Events are removed once applications close or the event starts.
 
-**20 upcoming** · 0 Waterloo · 20 other Canada/US · Updated 2026-12-31 18:52 ET
+**1 upcoming** · 1 Waterloo · 0 other Canada/US · Updated 2026-12-31 19:02 ET
 
 [All boards](../README.md)
 
 ## Waterloo clubs and committees
 
-None open right now.
-
+| Event | Where | When | Deadline | Link |
+| ----- | ----- | ---- | -------- | ---- |
+| The Co-op Workplace Simulation by Velocity | University of Waterloo | 2027-02-08 |  | [Open](https://www.velocityincubator.com/programs-events/velocity-co-op-innovation-challenge) |
 
 ## Other Canada and US hackathons
 
-| Event | Where | When | Deadline | Link |
-| ----- | ----- | ---- | -------- | ---- |
-| BrébeufHx 10.0 | Montreal, Quebec | 2027-01-08 |  | [Open](https://brebeufhackathon.com/) |
-| Hack Canada 2027 | Toronto, Ontario | 2027-01-08 |  | [Open](https://hackcanada.org) |
-| SheHacks+ 11 | London, Ontario | 2027-01-08 |  | [Open](https://www.shehacks.ca/) |
-| DeltaHacks | Hamilton, Ontario | 2027-01-09 |  | [Open](https://www.deltahacks.com/) |
-| SB Hacks XIII | Isla Vista, CA | 2027-01-09 |  | [Open](https://sbhacks.com/) |
-| Cruzhacks | Santa Cruz, California | 2027-01-15 |  | [Open](https://cruzhacks.com) |
-| UofTHacks | Toronto, Ontario | 2027-01-15 |  | [Open](https://uofthacks.com/) |
-| uOttaHack 9 | Ottawa, Ontario  | 2027-01-15 |  | [Open](https://2027.uottahack.ca/) |
-| DragonHacks | Philadelphia, Pennsylvania | 2027-01-15 |  | [Open](https://dragonhacks.xyz) |
-| DataHacks | La Jolla, California | 2027-01-16 |  | [Open](https://datahacks.ds3ucsd.com) |
-| McHacks 14 | Montreal, Quebec | 2027-01-16 |  | [Open](https://mchacks.ca/) |
-| HackBI X | Alexandria, Virginia | 2027-01-16 |  | [Open](https://hackbi.org/) |
-| nwHacks | Vancouver, British Columbia | 2027-01-16 |  | [Open](https://nwhacks.io/) |
-| QWER Hacks | Los Angeles, CA | 2027-01-16 |  | [Open](https://www.qwerhacks.com/) |
-| Boilermake XIV | West Lafayette, Indiana | 2027-01-22 |  | [Open](https://boilermake.org/) |
-| Hoya Hacks | Washington, DC | 2027-01-22 |  | [Open](https://www.hoyahacks.com/) |
-| TechNova | Waterloo, Ontario | 2027-01-22 |  | [Open](https://itstechnova.org/) |
-| ElleHacks | North York, Ontario | 2027-01-29 |  | [Open](https://ellehacks.com/) |
-| QHacks | Kingston, Ontario | 2027-01-29 |  | [Open](https://qhacks.io) |
-| HackHive | Oshawa, Ontario | 2027-01-29 |  | [Open](https://www.hackhive.ca/) |
+None open right now.
+

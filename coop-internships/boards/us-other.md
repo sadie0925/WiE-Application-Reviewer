@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**306 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 18:52 ET
+**298 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -308,11 +308,3 @@ Other co-ops and internships in the United States (not software).
 | Trackman | Baseball Data Operations Intern | Stamford, CT | Winter/Spring 2027 |  | \$18/hr | 2026-12-02 | [Apply](https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1) |
 | 🔥 Tesla | Hardware Validation Engineer Intern - Optimus | Palo Alto, CA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291556) |
 | 🔥 Tesla | Test Engineer Intern - Vehicle Engineering | Palo Alto, CA, Fremont, CA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://www.tesla.com/careers/search/job/291555) |
-| Trane Technologies | Electronics Technician Intern | La Crosse, WI |  |  | \$22/hr | 2026-12-01 | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-18168) |
-| Analog Devices | Product Applications Intern | Colorado Springs, CO |  | US citizenship | \$19–\$35/hr | 2026-12-01 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CO-Colorado-Springs-Centennial/Product-Applications-Intern_R267465) |
-| Boston Dynamics | Electrical Engineer Co-op | Waltham, MA | Summer 2027 | No sponsorship, US work auth | \$32–\$37/hr | 2026-12-01 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432) |
-| Philips | MBA Marketing Intern | San Diego, CA | Summer 2027 | No sponsorship, US work auth | \$33–\$46/hr | 2026-12-01 | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) |
-| Rivet Industries | Hardware Engineer Intern | San Jose, CA, Bellevue, WA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$21/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true) |
-| 🔥 Shield AI | Electrical Engineering Co-op - Electrical Engineering - Hardware Test | Seattle, WA | Summer 2027 |  | \$35–\$65/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true) |
-| Sygaldry Technologies | Quantum Hardware Intern | Ann Arbor, MI | Summer 2027 | Sponsors |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true) |
-| Ralliant | Marketing Analyst Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |

@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**226 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 18:52 ET
+**224 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -234,5 +234,3 @@ Software, data, and AI co-ops and internships in Canada.
 | Helcim | Software Intern | Calgary, AB, Canada | Summer 2027 |  |  | 2026-12-02 | [Apply](https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314) |
 | Klick | Associate Data Solutions Consultant Intern | Toronto, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$31–CA\$34/hr | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164669430) |
 | Klick | Associate Analyst Intern | Toronto, ON, Canada | Summer 2027 | No sponsorship, Canada work auth | CA\$29/hr | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Klick1/744000164670459) |
-| 🔥 NVIDIA | Software Engineer Intern - AI Inference Systems | Canada, Remote in Canada | Summer 2027 |  | CA\$29–CA\$53/hr | 2026-12-01 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) |
-| SOTI | Software Developer Intern - Full-Stack Development | Mississauga, ON, Canada | Summer 2027 |  | CA\$26/hr | 2026-12-01 | [Apply](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748) |

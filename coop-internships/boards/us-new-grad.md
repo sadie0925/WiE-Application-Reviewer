@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**559 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 18:52 ET
+**557 open** · newest first · removed when closed or after 60 days · Updated 2026-12-31 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -567,5 +567,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | Stuller | Data Engineer | Lafayette, LA |  | No sponsorship, US work auth |  | 2026-11-02 | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057248002&lang=en-US) |
 | 🔥 Verkada | Backend Software Engineer | San Mateo, CA |  | Sponsors | \$58–\$67/hr | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5280545007) |
 | 🔥 Integration Innovation (i3) | Junior Machine Learning Engineer | Arlington County, Arlington, VA |  | US clearance, US citizenship, No sponsorship | \$45–\$101/hr | 2026-11-02 | [Apply](https://i3-corps.jibeapply.com/jobs/5417?icims=1) |
-| 🔥 Pennsylvania State University | Software Engineer | Reston, VA |  | US clearance, US citizenship, No sponsorship | \$61–\$101/hr | 2026-11-01 | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/Software-Engineer_REQ_0000083537-2) |
-| RealCold | Associate Integration Developer | Polk City, FL |  | No sponsorship |  | 2026-11-01 | [Apply](https://realcold.clearcompany.com/careers/jobs/52c6ba14-3073-ca74-d326-12c87a355161/apply) |

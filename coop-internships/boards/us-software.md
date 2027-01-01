@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**979 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 18:52 ET
+**963 open** · newest first · removed when closed or after 30 days · Updated 2026-12-31 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -973,19 +973,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Spotlight | Software Development Intern | Kansas City, MO | Summer 2027 | No sponsorship, US work auth | \$18/hr | 2026-12-02 | [Apply](https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor) |
 | City of Saint Paul | GIS Engineering Intern | St Paul, MN | Winter/Spring 2027, Summer 2027 |  | \$20/hr | 2026-12-02 | [Apply](https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0) |
 | State of Iowa | Data Analytics and Visualization Intern | Des Moines, IA |  | US work auth | \$8–\$26/hr | 2026-12-02 | [Apply](https://www.governmentjobs.com/careers/iowa/jobs/5567242-0) |
-| Ameren | Application Development Co-op | St. Louis, MO | Fall 2027 |  | \$21–\$30/hr | 2026-12-01 | [Apply](https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Application-Development-Co-Op_034623-1) |
-| Arkansas Blue Cross | Data Integration Developer Intern | Little Rock, AR | Summer 2027 |  | \$16–\$18/hr | 2026-12-01 | [Apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897) |
-| Bloomberg Industry Group | Engineer Intern - AI Enablement | Arlington County, Arlington, VA |  |  |  | 2026-12-01 | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846) |
-| General Dynamics Mission Systems | Engineer Intern | Scottsdale, AZ |  | US citizenship, No sponsorship | \$29.25/hr | 2026-12-01 | [Apply](https://careers-gdms.icims.com/jobs/84936/job?mobile=true&needsRedirect=false) |
-| General Dynamics Mission Systems | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC, Chantilly, VA (+2) |  | US clearance, US citizenship, No sponsorship | \$26.25–\$29.25/hr | 2026-12-01 | [Apply](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) |
-| Granite Construction | People Analytics Intern - Data Engineering | Watsonville, CA |  |  | \$25–\$30/hr | 2026-12-01 | [Apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545) |
-| M&T Bank | Technology Intern | Buffalo, NY | Summer 2027 | No sponsorship | \$18–\$28/hr | 2026-12-01 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) |
-| RaceTrac | Operation Data and Analytics Intern | Atlanta, GA | Summer 2027 |  |  | 2026-12-01 | [Apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) |
-| 🔥 Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI & Analytics | Palo Alto, CA, Irvine, CA | Fall 2027, Summer 2027 |  | \$40–\$51/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c/application?embed=true) |
-| 🔥 Rivian and Volkswagen Group Technologies | Software Engineer Intern - Applications - Infotainment & Mobile | Palo Alto, CA, Irvine, CA | Summer 2027 |  | \$40–\$51/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true) |
-| RTX | Engineer Intern - Agile Software Development | East Hartford, CT | Summer 2027 | US clearance, US citizenship, No sponsorship | \$18–\$39/hr | 2026-12-01 | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) |
-| Tapestry | Data Analyst Intern | Jacksonville, FL | Summer 2027 |  | \$20/hr | 2026-12-01 | [Apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) |
-| Texas Capital Bank | Technology Intern | Richardson, TX | Summer 2027 |  |  | 2026-12-01 | [Apply](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) |
-| W.R. Berkley | Data Science Intern | Chesterfield, MO |  | No sponsorship |  | 2026-12-01 | [Apply](https://careers-berkley.icims.com/jobs/15835/job?mobile=true&needsRedirect=false) |
-| NOV | Engineering Intern - Oil & Gas Industry | Midland, TX, Odessa, TX |  |  |  | 2026-12-01 | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45917) |
-| Ralliant | Software Architecture Intern | Beaverton, OR | Summer 2027 |  |  | 2026-12-01 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150) |
