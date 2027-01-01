@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**953 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 06:42 ET
+**954 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 07:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,12 +10,14 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| The Church of Jesus Christ of Latter-day Saints | Software Engineer Technical Intern | Riverton, UT, Lehi, UT | Fall 2027, Summer 2027 |  |  | 2027-01-01 | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) |
 | ASTM International | Additive Manufacturing Materials Data Intern | West Conshohocken, PA, United States | Summer 2027 |  | \$20/hr | 2027-01-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) |
 | ASTM International | Additive Manufacturing Data Analyst Intern | West Conshohocken, PA, United States | Summer 2027 |  | \$20/hr | 2027-01-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92) |
 | ASTM International | Publishing Analyst Intern | West Conshohocken, PA, United States | Summer 2027 |  | \$20/hr | 2027-01-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33) |
 | Adidas | AI & Automation Engineering Intern - Software Engineering | Portland, OR | Summer 2027 | US work auth |  | 2027-01-01 | [Apply](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) |
 | Pasco County | GIS Intern - GIS, Utilities | Land O' Lakes, FL |  |  | \$13–\$18.50/hr | 2027-01-01 | [Apply](https://www.governmentjobs.com/careers/pasco/jobs/5593927-0) |
 | Stuller | Design Technologist Intern | Lafayette, LA |  |  |  | 2026-12-31 | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
+| Dollar Tree | Merchandising Intern Co-op - Advanced Analytics | Chesapeake, VA | Summer 2027 |  | \$19/hr | 2026-12-31 | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) |
 | Overwatch Imaging | Computer Vision Intern - Computer Vision/AI | Hood River, OR |  | US person, US work auth |  | 2026-12-31 | [Apply](https://overwatchimaging.bamboohr.com/careers/102/) |
 | 🔥 Microsoft | Research Intern - Azure Research, Systems | United States |  |  | \$32.83–\$70.67/hr | 2026-12-31 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168499) |
 | Mayo Clinic | Computational Pathology and AI Intern | Rochester, MN |  | No sponsorship | \$25/hr | 2026-12-31 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028) |
@@ -330,7 +332,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Lockheed Martin | Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services | Fort Worth, TX |  |  | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477363194) |
 | Lockheed Martin | Software Engineer Intern | Archbald, PA |  | US citizenship, No sponsorship | \$24.37–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478257928) |
 | Lockheed Martin | Data Engineer Intern - Enterprise Business Services | Colorado Springs, CO |  |  | \$25.18–\$35.19/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478360115) |
-| Lockheed Martin | Software Engineer Intern - Space | Huntsville, AL | Summer 2027 | US clearance, US citizenship, No sponsorship | \$20.14–\$28.15/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477783263) |
 | Drive Medical | Firmware Intern 1 | Somerset, PA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201600327972_17&requisitionId=9201600327972_17) |
 | Drive Medical | Software Engineer 1 Intern | Somerset, PA |  | No sponsorship | \$17/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101) |
 | Lockheed Martin | Engineering Intern - RMS Core | Mt Laurel Township, NJ | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478131488) |
