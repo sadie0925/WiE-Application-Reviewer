@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**920 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 05:42 ET
+**921 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 07:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Software, data, and AI co-ops and internships in the United States.
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| WoodmenLife | Software Engineer Intern | Omaha, NE | Summer 2027 |  |  | 2027-01-02 | [Apply](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048) |
 | WingSwept | Full Stack Web Developer Intern | Garner, NC | Winter/Spring 2027 | US citizenship, No sponsorship |  | 2027-01-01 | [Apply](https://wingswept.bamboohr.com/careers/10/) |
 | The Church of Jesus Christ of Latter-day Saints | Software Engineer Technical Intern | Riverton, UT, Lehi, UT | Fall 2027, Summer 2027 |  |  | 2027-01-01 | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) |
 | ASTM International | Additive Manufacturing Materials Data Intern | West Conshohocken, PA, United States | Summer 2027 |  | \$20/hr | 2027-01-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) |

@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**282 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 05:42 ET
+**283 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 07:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -10,6 +10,7 @@ Other co-ops and internships in the United States (not software).
 
 | Company | Role | Location | Term | Work auth | Pay | Added | Apply |
 | ------- | ---- | -------- | ---- | --------- | --- | ----- | ----- |
+| WoodmenLife | Product Owner Intern | Omaha, NE | Summer 2027 |  |  | 2027-01-02 | [Apply](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3050) |
 | The Church of Jesus Christ of Latter-day Saints | Product Management Technical Intern | Riverton, UT | Fall 2027, Summer 2027 |  |  | 2027-01-01 | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290) |
 | ASTM International | Product Management Intern | Remote in USA | Summer 2027 |  | \$20/hr | 2027-01-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1) |
 | Dollar Tree | Supply Chain Intern - Engineering & Analytics | Chesapeake, VA | Summer 2027 |  | \$19/hr | 2026-12-31 | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958) |
