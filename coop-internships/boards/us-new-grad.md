@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**541 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 20:42 ET
+**540 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 20:52 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -550,4 +550,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | Aero Simulation | Software Engineer | Tampa, FL |  | US clearance, US citizenship, No sponsorship |  | 2026-11-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4636107) |
 | 🔥 SambaNova Systems | Machine Learning Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$95/hr | 2026-11-03 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) |
 | 🔥 Alarm.com | Software Rotation Program Associate | Tysons, VA |  | No sponsorship, US work auth | \$50–\$53/hr | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/alarmcom/jobs/8923631002) |
-| 🔥 K2 Space | Ground Software Engineer | Torrance, CA |  | US clearance, US citizenship, No sponsorship | \$59–\$72/hr | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5470597008) |

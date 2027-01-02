@@ -72035,40 +72035,5 @@
     "functions": [
       "Software Engineering"
     ]
-  },
-  {
-    "id": "969a6a47-97c6-4dbe-abf9-34febbd03ced",
-    "company_name": "K2 Space",
-    "company_url": "https://simplify.jobs/c/K2-Space",
-    "title": "Ground Software Engineer",
-    "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5470597008",
-    "locations": [
-      "Torrance, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793670234,
-    "date_updated": 1797502513,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$59–$72/hr",
-    "detail_auth": [
-      "US work auth",
-      "US clearance",
-      "US citizenship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Full-Stack Engineering",
-      "Software Engineering"
-    ]
   }
 ]
