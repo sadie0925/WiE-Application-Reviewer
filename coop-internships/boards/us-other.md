@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**283 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 01:12 ET
+**282 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 02:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -153,7 +153,6 @@ Other co-ops and internships in the United States (not software).
 | PADNOS | Business Analyst Intern | Livonia, MI | Summer 2027 |  |  | 2026-12-21 | [Apply](https://jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692) |
 | Microchip Technology | Engineering Intern - Product Validation | Chandler, AZ |  |  |  | 2026-12-20 | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) |
 | Plexus | Digital Engineer Intern | Neenah, WI | Fall 2027 |  | \$23–\$27/hr | 2026-12-20 | [Apply](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Engineer--Fall-2027-_R041064) |
-| Santander | Digital Product Management Intern | Boston, MA | Summer 2027 | No sponsorship, US work auth |  | 2026-12-20 | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
 | DwyerOmega | Electrical Engineer Intern | Westerville, OH | Summer 2027 | No sponsorship | \$26–\$31/hr | 2026-12-19 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Electrical-Engineering-Intern_JR_1079) |
 | DwyerOmega | Electrical Engineer Intern | Westerville, OH | Summer 2027 | No sponsorship | \$26–\$31/hr | 2026-12-19 | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Electrical-Engineering-Intern_JR_1080) |
 | 🔥 Astera Labs | Signal Integrity Engineer Intern | San Jose, CA | Fall 2027 |  | \$35–\$55/hr | 2026-12-19 | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) |
