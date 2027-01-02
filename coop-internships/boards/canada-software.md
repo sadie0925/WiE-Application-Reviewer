@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**213 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 23:12 ET
+**212 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 00:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -222,4 +222,3 @@ Software, data, and AI co-ops and internships in Canada.
 | Huawei | Engineer Intern - Research | Markham, ON, Canada |  |  | CA\$28–CA\$50/hr | 2026-12-04 | [Apply](https://huaweicanada.recruitee.com/o/intern-engineer-research) |
 | 4AG Robotics | Robotics Software Co-op | Salmon Arm, BC, Canada | Winter/Spring 2027 |  | CA\$25–CA\$31/hr | 2026-12-03 | [Apply](https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077) |
 | 🔥 Huawei | Researcher Intern - Physical AI | Montreal, QC, Canada |  |  | CA\$50–CA\$74/hr | 2026-12-03 | [Apply](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) |
-| Give and Go | Data Analyst Intern | Etobicoke, ON, Canada |  |  |  | 2026-12-03 | [Apply](https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745) |
