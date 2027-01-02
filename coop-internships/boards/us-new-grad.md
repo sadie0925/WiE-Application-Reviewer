@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**541 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 21:42 ET
+**540 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 23:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -346,7 +346,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Snap | Embedded Software Engineer - Camera - Level 3 | San Diego, CA |  |  | \$48–\$85/hr | 2026-12-03 | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) |
 | 🔥 Snap | Embedded Software Engineer - Camera - Level 3 | San Diego, CA |  |  | \$48–\$85/hr | 2026-12-03 | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694) |
 | WOOD Consulting Services | Software Engineer 0 | Fort Meade, MD |  | US clearance, US citizenship, No sponsorship | \$38–\$48/hr | 2026-12-03 | [Apply](https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false) |
-| 🔥 PayPal | Machine Learning Engineer - Machine Learning Engineering | San Jose, CA |  | No sponsorship | \$62–\$73/hr | 2026-12-03 | [Apply](https://paypal.eightfold.ai/careers/job/274923791064) |
 | 🔥 Relativity Space | Software Engineer 1 | Long Beach, CA |  |  | \$55–\$83/hr | 2026-12-03 | [Apply](https://boards.greenhouse.io/relativity/jobs/8969954002) |
 | 🔥 Keysight Technologies | R&D Software Engineer | Calabasas, CA |  |  | \$61–\$79/hr | 2026-12-03 | [Apply](https://jobs.keysight.com/jobs/60963?icims=1&lang=en-us) |
 | Monarch Quantum | Robotics Software Engineer | San Diego, CA |  | US person, US work auth | \$36–\$48/hr | 2026-12-02 | [Apply](https://apply.workable.com/monarch-quantum/j/A4277C493D/apply) |
