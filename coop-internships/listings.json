@@ -21767,44 +21767,6 @@
     ]
   },
   {
-    "id": "e2ca2135-6d8b-40f8-bf39-defba60718e1",
-    "company_name": "Lockheed Martin",
-    "company_url": "https://simplify.jobs/c/Lockheed-Martin",
-    "title": "Engineering Intern - RMS Core",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
-    "locations": [
-      "Mt Laurel Township, NJ"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798228486,
-    "date_updated": 1798228622,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$22.66–$31.67/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "c5589ee5-b3d8-4fe6-a7d3-ed502610c6a6",
     "company_name": "Lockheed Martin",
     "company_url": "https://simplify.jobs/c/Lockheed-Martin",
@@ -27689,39 +27651,6 @@
     "functions": [
       "Hardware Engineering",
       "Hardware Systems Integration"
-    ]
-  },
-  {
-    "id": "d3316079-b533-4939-9fde-e6eeb4302d9a",
-    "company_name": "CHS",
-    "company_url": "https://simplify.jobs/c/CHS",
-    "title": "Data Engineer - Associate",
-    "url": "https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors",
-    "locations": [
-      "Inver Grove Heights, MN"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798079121,
-    "date_updated": 1798079222,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$30–$47/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Data Engineering",
-      "Data & Analytics"
     ]
   },
   {

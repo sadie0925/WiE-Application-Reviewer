@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**540 open** · newest first · removed when closed or after 60 days · Updated 2027-01-02 02:42 ET
+**539 open** · newest first · removed when closed or after 60 days · Updated 2027-01-02 03:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -142,7 +142,6 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Culper Technology | Software Engineer | Annapolis Junction, MD |  | US clearance, US citizenship, No sponsorship | \$55–\$130/hr | 2026-12-24 | [Apply](https://ats.rippling.com/culpertechnology/jobs/26553180-3df3-4311-af38-b9d5044c95b6) |
 | 🔥 Amazon | Software Development Engineer - Machine Learning/Automated Reasoning | Seattle, WA, Arlington County, Arlington, VA (+2) |  | US work auth | \$62–\$71/hr | 2026-12-24 | [Apply](https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) |
 | Derex Technologies | Hyland OnBase Developer | Erie, PA |  |  |  | 2026-12-24 | [Apply](https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502) |
-| CHS | Data Engineer - Associate | Inver Grove Heights, MN |  | No sponsorship, US work auth | \$30–\$47/hr | 2026-12-23 | [Apply](https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors) |
 | Emerson Electric | Software Developer - C#/.NET | Round Rock, TX |  | No sponsorship, US work auth |  | 2026-12-23 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844) |
 | CareBridge | Engineer 1 | Norfolk, VA |  | No sponsorship | \$32–\$48/hr | 2026-12-23 | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-NORFOLK-5800-NORTHAMPTON-BLVD/Engineer-I--US-_JR213326) |
 | General Dynamics Information Technology | Software Engineer Junior | Tampa, FL |  | US clearance, US citizenship, No sponsorship | \$35–\$47/hr | 2026-12-23 | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379-1) |

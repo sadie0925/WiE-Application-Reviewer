@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**921 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 02:42 ET
+**920 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 03:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -332,7 +332,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Lockheed Martin | Data Engineer Intern - Enterprise Business Services | Colorado Springs, CO |  |  | \$25.18–\$35.19/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478360115) |
 | Drive Medical | Firmware Intern 1 | Somerset, PA |  |  |  | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201600327972_17&requisitionId=9201600327972_17) |
 | Drive Medical | Software Engineer 1 Intern | Somerset, PA |  | No sponsorship | \$17/hr | 2026-12-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101) |
-| Lockheed Martin | Engineering Intern - RMS Core | Mt Laurel Township, NJ | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478131488) |
 | Lockheed Martin | AI Software Engineer Intern - Enterprise Business Services | Atlanta, GA |  |  | \$18.31–\$35.19/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478497993) |
 | Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477642584) |
 | Lockheed Martin | Software Engineer Intern - Technical, Space | Herndon, VA | Summer 2027 | US clearance, US citizenship, No sponsorship | \$22.66–\$31.67/hr | 2026-12-25 | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477645556) |
