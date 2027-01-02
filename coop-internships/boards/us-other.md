@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**291 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 18:52 ET
+**285 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -295,9 +295,3 @@ Other co-ops and internships in the United States (not software).
 | Schneider Electric | Product & Marketing Intern | Boston, MA, Nashville, TN | Summer 2027 | No sponsorship, US work auth | \$23–\$35.50/hr | 2026-12-03 | [Apply](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) |
 | WoodmenLife | Product Owner Intern | Omaha, NE | Summer 2027 |  |  | 2026-12-03 | [Apply](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) |
 | SK hynix | ECC Design Engineering Intern | San Jose, CA | Winter/Spring 2027 |  | \$35–\$45/hr | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) |
-| Analog Devices | Design Evaluation Engineer Intern - Summer 2027 | Wilmington, MA | Summer 2027 | US citizenship | \$22–\$41/hr | 2026-12-02 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555) |
-| Lennox International | Product Management Intern | Columbia, SC |  |  | \$22.50–\$25/hr | 2026-12-02 | [Apply](https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false) |
-| 🔥 Marvell | Hardware & Design Verification Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$28–\$56/hr | 2026-12-02 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1) |
-| 🔥 Marvell | Hardware & Design Verification Intern | Santa Clara, CA | Summer 2027 | US citizenship | \$28–\$56/hr | 2026-12-02 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865) |
-| Starfish Space | Electrical Engineering Intern | Tukwila, WA | Summer 2027 | US person, Citizen/PR only, US work auth | \$30–\$35/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true) |
-| Emerson Electric | Digital Hardware Engineer Intern | Austin, TX |  | No sponsorship, US work auth |  | 2026-12-02 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) |

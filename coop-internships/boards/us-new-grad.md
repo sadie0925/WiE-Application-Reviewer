@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**548 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 18:52 ET
+**541 open** · newest first · removed when closed or after 60 days · Updated 2027-01-01 19:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -551,10 +551,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 SambaNova Systems | Machine Learning Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$95/hr | 2026-11-03 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) |
 | 🔥 Alarm.com | Software Rotation Program Associate | Tysons, VA |  | No sponsorship, US work auth | \$50–\$53/hr | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/alarmcom/jobs/8923631002) |
 | 🔥 K2 Space | Ground Software Engineer | Torrance, CA |  | US clearance, US citizenship, No sponsorship | \$59–\$72/hr | 2026-11-02 | [Apply](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5470597008) |
-| 🔥 CrowdStrike | Engineer 3 - OverWatch Labs | Remote in USA |  | US citizenship, No sponsorship | \$58–\$89/hr | 2026-11-02 | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III--OverWatch-Labs--Remote-_R30760) |
-| LexisNexis Risk Solutions | Software Engineer 1 New Grad - Software Engineer I | Alpharetta, GA |  |  | \$28–\$47/hr | 2026-11-02 | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836) |
-| M&T Bank | Technology Development Program - Software Engineering - Data Engineering | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-02 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Data-Engineering-_R91882) |
-| M&T Bank | Technology Development Program - Software Engineering - Digital Banking Applications & Platforms | Buffalo, NY |  | No sponsorship | \$29.57–\$43.99/hr | 2026-11-02 | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--Digital-Banking-Applications---Platforms-_R91883) |
-| RELX | Software Engineer 1 New Grad - Software Engineer I | Alpharetta, GA |  |  | \$28–\$47/hr | 2026-11-02 | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836-1) |
-| 🔥 Shield AI | Autonomous Software Engineer New Grad | San Diego, CA |  |  |  | 2026-11-02 | [Apply](https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606/application?embed=true) |
-| Vantive | Embedded Software Engineer | Plymouth, MN |  |  | \$37–\$50/hr | 2026-11-02 | [Apply](https://vantive.wd108.myworkdayjobs.com/Vantive/job/Plymouth-Minnesota/Embedded-Software-Engineer--hybrid-_JR-198138-1) |
