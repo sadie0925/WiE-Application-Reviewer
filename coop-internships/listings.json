@@ -64455,40 +64455,6 @@
     ]
   },
   {
-    "id": "9e249b8e-6ce3-406a-8e73-a8a498313a51",
-    "company_name": "Solidigm",
-    "company_url": "https://simplify.jobs/c/Solidigm",
-    "title": "AI Software Engineer Intern",
-    "url": "https://jobs.smartrecruiters.com/Solidigm/744000165085689",
-    "locations": [
-      "Longmont, CO"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1796315090,
-    "date_updated": 1796340791,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "N/A"
-    ],
-    "program": "cs",
-    "detail_pay": "$32/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Applied Machine Learning",
-      "AI & Machine Learning"
-    ]
-  },
-  {
     "id": "f2b2cde1-b298-41ff-9e65-1d49be171918",
     "company_name": "Monarch Quantum",
     "company_url": "https://simplify.jobs/c/Monarch-Quantum",
@@ -71538,38 +71504,6 @@
     "functions": [
       "AI & Machine Learning",
       "Natural Language Processing & LLMs"
-    ]
-  },
-  {
-    "id": "74a85429-eafb-40a1-bca4-b27492a2b384",
-    "company_name": "Alarm.com",
-    "company_url": "https://simplify.jobs/c/Alarm",
-    "title": "Software Rotation Program Associate",
-    "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8923631002",
-    "locations": [
-      "Tysons, VA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1793723417,
-    "date_updated": 1793748243,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "new_grad",
-    "program": "cs",
-    "detail_pay": "$50–$53/hr",
-    "detail_auth": [
-      "US work auth"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [],
-    "detail_desc_terms": "",
-    "functions": [
-      "Software Engineering"
     ]
   }
 ]

@@ -2,7 +2,7 @@
 
 Software engineering new-grad and entry-level roles in the United States.
 
-**537 open** · newest first · removed when closed or after 60 days · Updated 2027-01-02 10:12 ET
+**536 open** · newest first · removed when closed or after 60 days · Updated 2027-01-02 11:32 ET
 
 **Term**: Fall, Winter/Spring, or Summer (new-grad roles only show one when the posting gives a start season). **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -546,4 +546,3 @@ Software engineering new-grad and entry-level roles in the United States.
 | 🔥 Amazon | Software Development Engineer – Early Career - Embedded Systems | Seattle, WA, Cupertino, CA (+1) |  |  | \$62–\$71/hr | 2026-11-03 | [Apply](https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us) |
 | Aero Simulation | Software Engineer | Tampa, FL |  | US clearance, US citizenship, No sponsorship |  | 2026-11-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4636107) |
 | 🔥 SambaNova Systems | Machine Learning Engineer New Grad | Austin, TX, San Jose, CA |  |  | \$63–\$95/hr | 2026-11-03 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) |
-| 🔥 Alarm.com | Software Rotation Program Associate | Tysons, VA |  | No sponsorship, US work auth | \$50–\$53/hr | 2026-11-03 | [Apply](https://job-boards.greenhouse.io/alarmcom/jobs/8923631002) |
