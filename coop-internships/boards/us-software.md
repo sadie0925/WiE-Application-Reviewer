@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**927 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 00:42 ET
+**926 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 01:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -936,4 +936,3 @@ Software, data, and AI co-ops and internships in the United States.
 | Mill | Data Infrastructure Intern - Spring 2027 | San Bruno, CA | Winter/Spring 2027 | No sponsorship, US work auth | \$35–\$45/hr | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005) |
 | Solidigm | AI Software Engineer Intern | Longmont, CO |  |  | \$32/hr | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000165085689) |
 | First Citizens BancShares | Model Risk/Validation Intern - Model Risk Management/Validation | Raleigh, NC | Summer 2027 |  |  | 2026-12-03 | [Apply](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) |
-| WoodmenLife | Software Engineer Intern | Omaha, NE | Summer 2027 |  |  | 2026-12-03 | [Apply](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007) |
