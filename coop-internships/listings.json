@@ -5319,42 +5319,6 @@
     ]
   },
   {
-    "id": "9afdd24d-11ee-4a69-8076-8aafd1ac2843",
-    "company_name": "ALTREN AI",
-    "company_url": "https://simplify.jobs/c/ALTREN-AI",
-    "title": "AI Data Science Intern",
-    "url": "https://apply.workable.com/altrenai/j/AC536E5EE2/apply",
-    "locations": [
-      "Santa Monica, CA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798508709,
-    "date_updated": 1798508881,
-    "category": "Quant",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$50/hr",
-    "detail_auth": [],
-    "detail_h1b": null,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "Summer 2027",
-    "functions": [
-      "Quantitative Research",
-      "Quantitative Finance"
-    ]
-  },
-  {
     "id": "1a19e3f8-38df-44c6-bd24-dcbf54502d21",
     "company_name": "Progress Rail",
     "company_url": "https://simplify.jobs/c/Progress-Rail",
@@ -28420,7 +28384,7 @@
       "Spring 2027"
     ],
     "program": "cs",
-    "detail_pay": "CA$26.44/hr",
+    "detail_pay": "CA$26/hr",
     "detail_auth": [],
     "detail_h1b": null,
     "detail_seasons": [

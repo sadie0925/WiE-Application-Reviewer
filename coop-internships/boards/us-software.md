@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in the United States.
 
-**926 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 01:02 ET
+**925 open** · newest first · removed when closed or after 30 days · Updated 2027-01-02 01:12 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -111,7 +111,6 @@ Software, data, and AI co-ops and internships in the United States.
 | Redwire | Software Engineer Intern | Centennial, CO | Summer 2027 | US clearance, US citizenship | \$28–\$36/hr | 2026-12-28 | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f) |
 | United States Steel | Software Engineer Intern | Pittsburgh, PA |  |  |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655) |
 | United States Steel | IT / Software Intern | Fairfield, AL | Summer 2027 | No sponsorship, US work auth |  | 2026-12-28 | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) |
-| ALTREN AI | AI Data Science Intern | Santa Monica, CA | Summer 2027 |  | \$50/hr | 2026-12-28 | [Apply](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) |
 | Progress Rail | AI Intern 3 - Student Support | La Grange, IL |  |  | \$22.16–\$36.90/hr | 2026-12-28 | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478) |
 | Progress Rail | Software Intern 3 - Student Support | Southlake, TX |  |  |  | 2026-12-28 | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481) |
 | Progress Rail | AI Intern 3 - Student Support | Southlake, TX |  |  |  | 2026-12-28 | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) |
