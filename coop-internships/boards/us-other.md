@@ -2,7 +2,7 @@
 
 Other co-ops and internships in the United States (not software).
 
-**285 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 19:42 ET
+**284 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 20:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -294,4 +294,3 @@ Other co-ops and internships in the United States (not software).
 | Texas Instruments | Product/Test Engineer Intern - Atd | Dallas, TX |  | No sponsorship, US work auth |  | 2026-12-03 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016) |
 | Schneider Electric | Product & Marketing Intern | Boston, MA, Nashville, TN | Summer 2027 | No sponsorship, US work auth | \$23–\$35.50/hr | 2026-12-03 | [Apply](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) |
 | WoodmenLife | Product Owner Intern | Omaha, NE | Summer 2027 |  |  | 2026-12-03 | [Apply](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) |
-| SK hynix | ECC Design Engineering Intern | San Jose, CA | Winter/Spring 2027 |  | \$35–\$45/hr | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) |

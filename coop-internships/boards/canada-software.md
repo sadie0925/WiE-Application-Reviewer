@@ -2,7 +2,7 @@
 
 Software, data, and AI co-ops and internships in Canada.
 
-**213 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 19:42 ET
+**213 open** · newest first · removed when closed or after 30 days · Updated 2027-01-01 20:02 ET
 
 **Term**: Fall, Winter/Spring, or Summer. **Work auth**: citizenship, clearance, or visa limits the posting states. **Pay**: per hour; salaries are converted at 2,080 hours a year. 🔥 = popular tech or quant company, or pays over \$50/hr. A blank cell means the posting doesn't say.
 
@@ -131,7 +131,7 @@ Software, data, and AI co-ops and internships in Canada.
 | Activision-Blizzard | Engine Programming Intern | Montreal, QC, Canada | Summer 2027 |  |  | 2026-12-17 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420) |
 | Activision-Blizzard | Gameplay Programmer Intern | Montreal, QC, Canada | Summer 2027 |  |  | 2026-12-17 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Programmation-en-Jouabilit_R028424) |
 | Activision-Blizzard | Programming and Automation Intern | Québec City, QC, Canada | Summer 2027 |  |  | 2026-12-17 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Beenox-t-2027---Stagiaire-en-programmation-et-automatisation_R028425-1) |
-| Activision-Blizzard | Software Engineering Co-op - Software Development | Vancouver, BC, Canada | Summer 2027 |  | CA\$21.73–CA\$45.99/hr | 2026-12-17 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404) |
+| Activision-Blizzard | Software Engineering Co-op - Software Development | Vancouver, BC, Canada | Summer 2027 |  | CA\$22–CA\$46/hr | 2026-12-17 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404) |
 | Activision-Blizzard | UI Programming Intern | Québec City, QC, Canada | Summer 2027 |  |  | 2026-12-17 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423) |
 | TechInsights | Junior Data Analyst Co-op | Ottawa, ON, Canada | Winter/Spring 2027 |  | CA\$20–CA\$25/hr | 2026-12-17 | [Apply](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) |
 | Clarius Mobile Health | Software Development Co-op | Vancouver, BC, Canada |  |  | CA\$22–CA\$25/hr | 2026-12-17 | [Apply](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
