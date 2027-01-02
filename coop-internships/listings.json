@@ -4605,44 +4605,6 @@
     ]
   },
   {
-    "id": "3a7d14b9-84c6-4754-a0fc-a27fde38efbe",
-    "company_name": "Teradyne",
-    "company_url": "https://simplify.jobs/c/Teradyne",
-    "title": "Software Engineering Co-op",
-    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors",
-    "locations": [
-      "North Reading, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798585430,
-    "date_updated": 1798585588,
-    "category": "Software",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "track": "intern",
-    "terms": [
-      "Spring 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25.50–$47/hr",
-    "detail_auth": [
-      "No sponsorship"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Spring 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Desktop Application Development",
-      "Software Engineering"
-    ]
-  },
-  {
     "id": "bb4ef25b-c750-4105-b31a-d7fdde364ed7",
     "company_name": "CareSource",
     "company_url": "https://simplify.jobs/c/Care-Source",
@@ -19328,43 +19290,6 @@
     ]
   },
   {
-    "id": "3a6d9152-e566-4870-9968-e9736b7d50b7",
-    "company_name": "MIT Lincoln Laboratory",
-    "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
-    "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
-    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
-    "locations": [
-      "Lexington, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798280607,
-    "date_updated": 1798280720,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25–$43.50/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "AI Research",
-      "AI & Machine Learning"
-    ]
-  },
-  {
     "id": "27577b71-4eee-486d-8b03-9e45a4864b4b",
     "company_name": "MIT Lincoln Laboratory",
     "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
@@ -19428,47 +19353,6 @@
     ],
     "program": "cs",
     "detail_pay": "$25.50–$43.50/hr",
-    "detail_auth": [
-      "US citizenship",
-      "US clearance"
-    ],
-    "detail_h1b": false,
-    "detail_seasons": [
-      "Summer 2027"
-    ],
-    "detail_desc_terms": "",
-    "functions": [
-      "Robotics & Autonomous Systems",
-      "AI & Machine Learning"
-    ]
-  },
-  {
-    "id": "20dbc690-6a46-49d5-8799-e50803538575",
-    "company_name": "MIT Lincoln Laboratory",
-    "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
-    "title": "Summer Research Program Intern - Tactical Autonomy Group",
-    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1439585400/?ats=successfactors",
-    "locations": [
-      "Lexington, MA"
-    ],
-    "active": true,
-    "is_visible": true,
-    "source": "simplify",
-    "date_posted": 1798280607,
-    "date_updated": 1798280723,
-    "category": "AI/ML/Data",
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "track": "intern",
-    "terms": [
-      "Summer 2027"
-    ],
-    "program": "cs",
-    "detail_pay": "$25–$43.50/hr",
     "detail_auth": [
       "US citizenship",
       "US clearance"
