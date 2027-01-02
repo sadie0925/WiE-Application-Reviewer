@@ -1,5 +1,43 @@
 [
   {
+    "id": "c88207df-b92b-4bd8-b016-d13902b74c27",
+    "company_name": "WingSwept",
+    "company_url": "https://simplify.jobs/c/WingSwept",
+    "title": "Full Stack Web Developer Intern",
+    "url": "https://wingswept.bamboohr.com/careers/10/",
+    "locations": [
+      "Garner, NC"
+    ],
+    "active": true,
+    "is_visible": true,
+    "source": "simplify",
+    "date_posted": 1798848442,
+    "date_updated": 1798848541,
+    "category": "Software",
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "track": "intern",
+    "terms": [
+      "Spring 2027"
+    ],
+    "program": "cs",
+    "detail_pay": "",
+    "detail_auth": [
+      "US citizenship"
+    ],
+    "detail_h1b": false,
+    "detail_seasons": [
+      "Spring 2027"
+    ],
+    "detail_desc_terms": "",
+    "functions": [
+      "Full-Stack Engineering",
+      "Software Engineering"
+    ]
+  },
+  {
     "id": "f3b03198-02a1-45ad-a969-18a559c1d6d5",
     "company_name": "JANSON",
     "company_url": "https://simplify.jobs/c/Janson",
